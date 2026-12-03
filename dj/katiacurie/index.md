@@ -1,6 +1,6 @@
 # Katia Curie
 
-Katia Curie is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depot Mayfield, Manchester on Sat, 19 Dec 2026.
+Katia Curie is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depot Mayfield, Manchester on Sat, 19 Dec 2026.
 
 Katia Curie is a house and techno artist based in Ukraine, with 132 gigs on soundcheck across Amsterdam, Austria, Barcelona and Berlin and 28 more. Often billed alongside Nizar Sarakbi, KATIA (ES) and vince. Next up: Depot Mayfield, Manchester on Sat 19 Dec.
 
@@ -31,4 +31,4 @@ Katia Curie is a house and techno artist based in Ukraine, with 132 gigs on soun
 
 Nizar Sarakbi, KATIA (ES), vince
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiacurie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiacurie/)*

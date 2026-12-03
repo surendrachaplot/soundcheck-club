@@ -1,8 +1,8 @@
 # Linda Grazia
 
-Linda Grazia is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stromwerk Dresden, Dresden on Sat, 24 Apr 2027.
+Linda Grazia is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stromwerk Dresden, Dresden on Sat, 24 Apr 2027.
 
-Linda Grazia is a techno and psytrance artist based in Switzerland, with 7 gigs on soundcheck across Berlin, Dresden and Zurich. Often billed alongside Basstronauten, Daniel Boon and LORD of Psychedelics. Next up: Stromwerk Dresden, Dresden on Sat 24 Apr.
+Linda Grazia is a psytrance and techno artist based in Switzerland, with 7 gigs on soundcheck across Berlin, Dresden and Zurich. Often billed alongside Basstronauten, Daniel Boon and LORD of Psychedelics. Next up: Stromwerk Dresden, Dresden on Sat 24 Apr.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Linda Grazia is a techno and psytrance artist based in Switzerland, with 7 gigs 
 
 Basstronauten, Daniel Boon, LORD of Psychedelics (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lindagrazia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lindagrazia/)*

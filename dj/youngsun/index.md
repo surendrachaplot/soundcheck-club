@@ -1,6 +1,6 @@
 # Young Sun
 
-Young Sun is a Tech House and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at teller, Seoul on Fri, 11 Dec 2026.
+Young Sun is a Tech House and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at teller, Seoul on Fri, 11 Dec 2026.
 
 Young Sun is a tech house and minimal techno artist based in United States of America, with 116 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 13 more. Often billed alongside Lyumin, .2ndfloor and Mihak. Next up: teller, Seoul on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Young Sun is a tech house and minimal techno artist based in United States of Am
 
 Lyumin, .2ndfloor, Mihak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngsun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngsun/)*

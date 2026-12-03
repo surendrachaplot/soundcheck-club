@@ -1,8 +1,8 @@
 # Yous
 
-Yous is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 11 Dec 2026.
+Yous is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Petit Bain, Paris on Fri, 11 Dec 2026.
 
-Yous is a trance and techno artist based in France, with 11 gigs on soundcheck across Berlin and Paris. Often billed alongside Bady (FR), E.T. and ADB (FR). Next up: Petit Bain, Paris on Fri 11 Dec.
+Yous is a techno and trance artist based in France, with 11 gigs on soundcheck across Berlin and Paris. Often billed alongside Bady (FR), E.T. and ADB (FR). Next up: Petit Bain, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Yous is a trance and techno artist based in France, with 11 gigs on soundcheck a
 
 Bady (FR), E.T., ADB (FR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yous-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yous-fr/)*

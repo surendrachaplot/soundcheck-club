@@ -1,6 +1,6 @@
 # Phil Warner
 
-Phil Warner is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Arches Social, Leeds on Sat, 5 Dec 2026.
+Phil Warner is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Arches Social, Leeds on Sat, 5 Dec 2026.
 
 Phil Warner is a house and techno artist based in United Kingdom, with 63 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Roya Brehl, Joe Reece and Pete Melba. Next up: The Arches Social, Leeds on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Phil Warner is a house and techno artist based in United Kingdom, with 63 gigs o
 
 Roya Brehl, Joe Reece, Pete Melba
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philwarner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philwarner/)*

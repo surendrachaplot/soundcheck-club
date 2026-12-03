@@ -1,6 +1,6 @@
 # Lollipop Janosz
 
-Lollipop Janosz is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
+Lollipop Janosz is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 11 Dec 2026.
 
 Lollipop Janosz is a techno and electronica artist based in Serbia, with 52 gigs on soundcheck across Belgrade. Often billed alongside Filip Xavi, Luka Jukic and Impedance. Next up: Drugstore Beograd, Belgrade on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Lollipop Janosz is a techno and electronica artist based in Serbia, with 52 gigs
 
 Filip Xavi, Luka Jukic, Impedance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lollipopjanosz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lollipopjanosz/)*

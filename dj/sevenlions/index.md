@@ -1,8 +1,8 @@
 # Seven Lions
 
-Seven Lions is a Dubstep and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rebel, Toronto on Fri, 4 Dec 2026.
+Seven Lions is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rebel, Toronto on Fri, 4 Dec 2026.
 
-Seven Lions is a dubstep and house artist based in United States of America, with 20 gigs on soundcheck across Amsterdam, Arizona, Boston and Chicago and 9 more. Often billed alongside James Hype (UK), Deadmau5 and Deorro. Next up: Rebel, Toronto on Fri 4 Dec.
+Seven Lions is a dubstep and bass artist based in United States of America, with 20 gigs on soundcheck across Amsterdam, Arizona, Boston and Chicago and 9 more. Often billed alongside James Hype (UK), Deadmau5 and Deorro. Next up: Rebel, Toronto on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Seven Lions is a dubstep and house artist based in United States of America, wit
 
 James Hype (UK), Deadmau5, Deorro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevenlions/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevenlions/)*

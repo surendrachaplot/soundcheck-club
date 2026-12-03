@@ -1,8 +1,8 @@
 # Async Figure
 
-Async Figure is a Club and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Reactor Shanghai, Shanghai on Fri, 4 Dec 2026.
+Async Figure is a Club and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Reactor Shanghai, Shanghai on Fri, 4 Dec 2026.
 
-Async Figure is a club and experimental artist based in United Kingdom, with 16 gigs on soundcheck across Beijing, Bristol, Cork and Glasgow and 8 more. Often billed alongside AKUMU, Tzusing and -Doubt. Next up: Reactor Shanghai, Shanghai on Fri 4 Dec.
+Async Figure is a club and bass artist based in United Kingdom, with 16 gigs on soundcheck across Beijing, Bristol, Cork and Glasgow and 8 more. Often billed alongside AKUMU, Tzusing and -Doubt. Next up: Reactor Shanghai, Shanghai on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Async Figure is a club and experimental artist based in United Kingdom, with 16 
 
 AKUMU, Tzusing, -Doubt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asyncfigure/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asyncfigure/)*

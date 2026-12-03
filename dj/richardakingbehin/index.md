@@ -1,8 +1,8 @@
 # Richard Akingbehin
 
-Richard Akingbehin is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+Richard Akingbehin is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
-Richard Akingbehin is a techno and house artist based in United Kingdom, with 149 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 33 more. Often billed alongside Tikiman, Fadi Mohem and OK Williams. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
+Richard Akingbehin is a techno and house artist based in United Kingdom, with 149 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 33 more. Often billed alongside Tikiman, Fadi Mohem and livwutang. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -30,6 +30,6 @@ Richard Akingbehin is a techno and house artist based in United Kingdom, with 14
 
 ## Shares bills with
 
-Tikiman, Fadi Mohem, OK Williams
+Tikiman, Fadi Mohem, livwutang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardakingbehin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardakingbehin/)*

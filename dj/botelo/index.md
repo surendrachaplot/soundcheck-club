@@ -1,8 +1,8 @@
 # Botelo
 
-Botelo is a Techno and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
+Botelo is a Techno and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
 
-Botelo is a techno and reggaeton artist based in Mexico, with 28 gigs on soundcheck across Mexico City. Often billed alongside Eliel Capa, MKRUL and Cruz de Cal. Next up: YuYu Cine Club, Mexico City on Sat 19 Dec.
+Botelo is a techno and reggaeton artist based in Mexico, with 28 gigs on soundcheck across Mexico City. Often billed alongside Eliel Capa, MKRUL and allangrank. Next up: YuYu Cine Club, Mexico City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Botelo is a techno and reggaeton artist based in Mexico, with 28 gigs on soundch
 
 ## Shares bills with
 
-Eliel Capa, MKRUL, Cruz de Cal
+Eliel Capa, MKRUL, allangrank
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/botelo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/botelo/)*

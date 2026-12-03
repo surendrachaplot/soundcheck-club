@@ -1,8 +1,8 @@
 # Left/Right
 
-Left/Right is a Breakbeat and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Location With Ticket, Denver on Sat, 5 Dec 2026.
+Left/Right is a Breakbeat and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Location With Ticket, Denver on Sat, 5 Dec 2026.
 
-Left/Right is a breakbeat and garage artist based in United States of America, with 17 gigs on soundcheck across Austin, Dallas/Fort Worth, Denver and Los Angeles and 3 more. Often billed alongside Choopsie, DSQISE and canary yellow. Next up: TBA - Location With Ticket, Denver on Sat 5 Dec.
+Left/Right is a breakbeat and garage artist based in United States of America, with 17 gigs on soundcheck across Austin, Dallas/Fort Worth, Denver and Los Angeles and 3 more. Often billed alongside canary yellow, Choopsie and DSQISE. Next up: TBA - Location With Ticket, Denver on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Left/Right is a breakbeat and garage artist based in United States of America, w
 
 ## Shares bills with
 
-Choopsie, DSQISE, canary yellow
+canary yellow, Choopsie, DSQISE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leftright/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leftright/)*

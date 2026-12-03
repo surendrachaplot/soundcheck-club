@@ -1,8 +1,8 @@
 # Amalle
 
-Amalle is a Funk / Soul and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TAM TAM Treppenbar, Munich on Thu, 3 Dec 2026.
+Amalle is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TAM TAM Treppenbar, Munich on Thu, 3 Dec 2026.
 
-Amalle is a funk / soul and disco artist, with 4 gigs on soundcheck across Berlin and Munich. Often billed alongside Alex Iso, Annechoic and Calvin Banks. Next up: TAM TAM Treppenbar, Munich on Thu 3 Dec.
+Amalle is a disco and funk / soul artist, with 4 gigs on soundcheck across Berlin and Munich. Often billed alongside Alex Iso, amp garage and Annechoic. Next up: TAM TAM Treppenbar, Munich on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Amalle is a funk / soul and disco artist, with 4 gigs on soundcheck across Berli
 
 ## Shares bills with
 
-Alex Iso, Annechoic, Calvin Banks
+Alex Iso, amp garage, Annechoic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amalle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amalle/)*

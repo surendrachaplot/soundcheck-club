@@ -1,6 +1,6 @@
 # Quartiere Intelligente
 
-Quartiere Intelligente is a music venue in Naples with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dreamers RECORDS" on Fri, 4 Dec 2026.
+Quartiere Intelligente is a music venue in Naples with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dreamers RECORDS" on Fri, 4 Dec 2026.
 
 Quartiere Intelligente is a music venue in Naples listed on soundcheck. 4 upcoming gigs, with line-ups including Alfonso Mauro, Fantasie Safari, FIMIANI and Fizya and 2 more. See dates, start times and who's playing. Scala Montesanto, 3, 80135, Naples.
 
@@ -17,4 +17,4 @@ Quartiere Intelligente is a music venue in Naples listed on soundcheck. 4 upcomi
 
 Scala Montesanto, 3, 80135, Naples, Naples
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/quartiere-intelligente/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/naples/club/quartiere-intelligente/)*

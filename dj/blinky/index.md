@@ -1,6 +1,6 @@
 # Blinky
 
-Blinky is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BIKO, Milan on Fri, 4 Dec 2026.
+Blinky is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BIKO, Milan on Fri, 4 Dec 2026.
 
 Blinky is a techno and house artist based in Italy, with 16 gigs on soundcheck across Melbourne, Milan and Shanghai. Often billed alongside Milangeles, Andrewww and Dam.no. Next up: BIKO, Milan on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Blinky is a techno and house artist based in Italy, with 16 gigs on soundcheck a
 
 Milangeles, Andrewww, Dam.no
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blinky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blinky/)*

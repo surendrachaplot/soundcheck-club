@@ -1,6 +1,6 @@
 # Lia Plutonic
 
-Lia Plutonic is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sans Soleil, Montreal on Thu, 10 Dec 2026.
+Lia Plutonic is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sans Soleil, Montreal on Thu, 10 Dec 2026.
 
 Lia Plutonic is a house and techno artist based in Canada, with 78 gigs on soundcheck across Chicago, Montreal, Toronto and Vancouver. Often billed alongside Guthrie, Lis Dalton and Pascale Project. Next up: Sans Soleil, Montreal on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Lia Plutonic is a house and techno artist based in Canada, with 78 gigs on sound
 
 Guthrie, Lis Dalton, Pascale Project
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liaplutonic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liaplutonic/)*

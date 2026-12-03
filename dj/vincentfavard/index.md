@@ -1,8 +1,8 @@
 # Vincent Favard
 
-Vincent Favard is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
+Vincent Favard is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
 
-Vincent Favard is a techno and tech house artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside Rickey Shannon, ABOUT SOFIYA and CHIKA. Next up: Enter Shibuya, Tokyo on Fri 4 Dec.
+Vincent Favard is a tech house and techno artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside Rickey Shannon, ABOUT SOFIYA and Calavera. Next up: Enter Shibuya, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Vincent Favard is a techno and tech house artist based in Japan, with 4 gigs on 
 
 ## Shares bills with
 
-Rickey Shannon, ABOUT SOFIYA, CHIKA
+Rickey Shannon, ABOUT SOFIYA, Calavera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vincentfavard/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vincentfavard/)*

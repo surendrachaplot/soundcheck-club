@@ -1,6 +1,6 @@
 # Alix Perez
 
-Alix Perez is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed, 30 Dec 2026.
+Alix Perez is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed, 30 Dec 2026.
 
 Alix Perez is a drum & bass and bass artist based in United Kingdom, with 67 gigs on soundcheck across Antwerp, Auckland, Basel and Berlin and 32 more. Often billed alongside SP:MC, Cesco and Visages. Next up: Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed 30 Dec.
 
@@ -27,4 +27,4 @@ Alix Perez is a drum & bass and bass artist based in United Kingdom, with 67 gig
 
 SP:MC, Cesco, Visages
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alixperez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alixperez/)*

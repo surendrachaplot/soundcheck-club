@@ -1,8 +1,8 @@
 # Shiba
 
-Shiba is a New Wave and Post-Punk artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon, 7 Dec 2026.
+Shiba is a New Wave and Post-Punk artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon, 7 Dec 2026.
 
-Shiba is a new wave and post-punk artist based in Japan, with 5 gigs on soundcheck across Chubu, Osaka, Tokyo and Washington DC. Often billed alongside DJ SPOT, ANASI and AOKI takamasa. Next up: Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon 7 Dec.
+Shiba is a new wave and post-punk artist based in Japan, with 5 gigs on soundcheck across Chubu, Osaka, Tokyo and Washington DC. Often billed alongside DJ SPOT, Akira Saotome and ANASI. Next up: Cafe&diner ｽﾀｼﾞｵ, Tokyo on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Shiba is a new wave and post-punk artist based in Japan, with 5 gigs on soundche
 
 ## Shares bills with
 
-DJ SPOT, ANASI, AOKI takamasa
+DJ SPOT, Akira Saotome, ANASI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shiba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shiba/)*

@@ -1,6 +1,6 @@
 # estro
 
-estro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 21 Dec 2026.
+estro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 21 Dec 2026.
 
 estro is a techno and house artist based in United States of America, with 66 gigs on soundcheck across Austin, London and New York City. Often billed alongside SENAIDA, Junkfile and A lana. Next up: Bossa Nova Civic Club, New York City on Mon 21 Dec.
 
@@ -25,4 +25,4 @@ estro is a techno and house artist based in United States of America, with 66 gi
 
 SENAIDA, Junkfile, A lana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estro/)*

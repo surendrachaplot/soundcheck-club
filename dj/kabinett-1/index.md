@@ -1,6 +1,6 @@
 # Kabinett
 
-Kabinett is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Estrella, Bogotá on Fri, 4 Dec 2026.
+Kabinett is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Estrella, Bogotá on Fri, 4 Dec 2026.
 
 Kabinett is a house and techno artist based in Colombia, with 51 gigs on soundcheck across Barcelona, Berlin, Bogotá and Bucharest and 10 more. Often billed alongside Nuclear Digital Transistor, Juanitablue and Joint4nine. Next up: Radio Estrella, Bogotá on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Kabinett is a house and techno artist based in Colombia, with 51 gigs on soundch
 
 Nuclear Digital Transistor, Juanitablue, Joint4nine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabinett-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabinett-1/)*

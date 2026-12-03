@@ -1,8 +1,8 @@
 # Marka San
 
-Marka San is a Footwork and Grime artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Channel Zero, Ljubljana on Thu, 31 Dec 2026.
+Marka San is a Footwork and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Channel Zero, Ljubljana on Thu, 31 Dec 2026.
 
-Marka San is a footwork and grime artist based in Slovenia, with 17 gigs on soundcheck across Berlin, Brighton and Ljubljana. Often billed alongside Raketa (SL), Akaj and DJ Spinn. Next up: Channel Zero, Ljubljana on Thu 31 Dec.
+Marka San is a footwork and dubstep artist based in Slovenia, with 17 gigs on soundcheck across Berlin, Brighton and Ljubljana. Often billed alongside Raketa (SL), Akaj and DJ Spinn. Next up: Channel Zero, Ljubljana on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Marka San is a footwork and grime artist based in Slovenia, with 17 gigs on soun
 
 Raketa (SL), Akaj, DJ Spinn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markasan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markasan/)*

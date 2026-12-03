@@ -1,6 +1,6 @@
 # AWSM
 
-AWSM is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aqua-Höfe, Berlin on Sat, 12 Dec 2026.
+AWSM is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aqua-Höfe, Berlin on Sat, 12 Dec 2026.
 
 AWSM is a house and tech house artist based in Germany, with 29 gigs on soundcheck across Berlin. Often billed alongside Thomas Haak, Alex Gallus and BUTTCHIN. Next up: Aqua-Höfe, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ AWSM is a house and tech house artist based in Germany, with 29 gigs on soundche
 
 Thomas Haak, Alex Gallus, BUTTCHIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/awsm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/awsm/)*

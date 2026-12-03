@@ -1,8 +1,8 @@
 # Puce Mary
 
-Puce Mary is a Noise and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Barbican Hall, London on Sun, 24 Jan 2027.
+Puce Mary is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Barbican Hall, London on Sun, 24 Jan 2027.
 
-Puce Mary is a noise and experimental artist based in Denmark, with 19 gigs on soundcheck across Amsterdam, Berlin, Brussels and Copenhagen and 7 more. Often billed alongside Rainy Miller, Amnesia Scanner and Assyouti. Next up: The Barbican Hall, London on Sun 24 Jan.
+Puce Mary is an electro and experimental artist based in Denmark, with 19 gigs on soundcheck across Amsterdam, Berlin, Brussels and Copenhagen and 7 more. Often billed alongside Rainy Miller, Amnesia Scanner and Assyouti. Next up: The Barbican Hall, London on Sun 24 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Puce Mary is a noise and experimental artist based in Denmark, with 19 gigs on s
 
 Rainy Miller, Amnesia Scanner, Assyouti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pucemary/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pucemary/)*

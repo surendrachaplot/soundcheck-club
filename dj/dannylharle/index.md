@@ -1,8 +1,8 @@
 # Danny L Harle
 
-Danny L Harle is a Dubstep and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Autódromo de Interlagos, Sao Paulo on Sat, 5 Dec 2026.
+Danny L Harle is a Club and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Autódromo de Interlagos, Sao Paulo on Sat, 5 Dec 2026.
 
-Danny L Harle is a dubstep and pop artist based in United Kingdom, with 22 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 11 more. Often billed alongside Crystallmess, Lauren Duffus and Malibu. Next up: Autódromo de Interlagos, Sao Paulo on Sat 5 Dec.
+Danny L Harle is a club and dubstep artist based in United Kingdom, with 22 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 11 more. Often billed alongside aya, Crystallmess and Lauren Duffus. Next up: Autódromo de Interlagos, Sao Paulo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Danny L Harle is a dubstep and pop artist based in United Kingdom, with 22 gigs 
 
 ## Shares bills with
 
-Crystallmess, Lauren Duffus, Malibu
+aya, Crystallmess, Lauren Duffus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannylharle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannylharle/)*

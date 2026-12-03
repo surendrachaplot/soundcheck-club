@@ -1,6 +1,6 @@
 # Nicole Moudaber
 
-Nicole Moudaber is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sun, 20 Dec 2026.
+Nicole Moudaber is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DRUMSHEDS, London on Sun, 20 Dec 2026.
 
 Nicole Moudaber is a techno and house artist based in United Kingdom, with 157 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 51 more. Often billed alongside Paco Osuna, Ilario Alicante and Jamie Jones. Next up: DRUMSHEDS, London on Sun 20 Dec.
 
@@ -36,4 +36,4 @@ Nicole Moudaber is a techno and house artist based in United Kingdom, with 157 g
 
 Paco Osuna, Ilario Alicante, Jamie Jones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolemoudaber/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolemoudaber/)*

@@ -1,8 +1,8 @@
 # 2B (1)
 
-2B (1) is a Techno and IDM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1983, Riga on Fri, 11 Dec 2026.
+2B (1) is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1983, Riga on Fri, 11 Dec 2026.
 
-2B is a techno and idm artist based in Latvia, with 15 gigs on soundcheck across Malta and Riga. Often billed alongside EKVA, Gretjane and Wodders. Next up: 1983, Riga on Fri 11 Dec.
+2B is a techno and hardcore artist based in Latvia, with 15 gigs on soundcheck across Malta and Riga. Often billed alongside EKVA, Gretjane and rabenau. Next up: 1983, Riga on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@
 
 ## Shares bills with
 
-EKVA, Gretjane, Wodders
+EKVA, Gretjane, rabenau
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2b-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2b-1/)*

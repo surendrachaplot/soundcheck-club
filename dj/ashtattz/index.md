@@ -1,8 +1,8 @@
 # ASHTATTZ
 
-ASHTATTZ is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Fri, 4 Dec 2026.
+ASHTATTZ is a Club and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Fri, 4 Dec 2026.
 
-ASHTATTZ is a house and disco artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 2 more. Often billed alongside Absoluut, Doppelgang and Protopapa. Next up: Colour Factory, London on Fri 4 Dec.
+ASHTATTZ is a club and disco artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 2 more. Often billed alongside Absoluut, Doppelgang and Protopapa. Next up: Colour Factory, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ASHTATTZ is a house and disco artist based in Spain, with 16 gigs on soundcheck 
 
 Absoluut, Doppelgang, Protopapa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashtattz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashtattz/)*

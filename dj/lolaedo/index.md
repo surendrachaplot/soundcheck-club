@@ -1,8 +1,8 @@
 # Lola Edo
 
-Lola Edo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NAR, Utrecht on Thu, 3 Dec 2026.
+Lola Edo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NAR, Utrecht on Thu, 3 Dec 2026.
 
-Lola Edo is a house and techno artist based in Netherlands, with 100 gigs on soundcheck across Amsterdam, Brussels, Leipzig and Nantes and 5 more. Often billed alongside Doppelgang, Lucky Done Gone and angelboy. Next up: NAR, Utrecht on Thu 3 Dec.
+Lola Edo is a house and techno artist based in Netherlands, with 100 gigs on soundcheck across Amsterdam, Brussels, Leipzig and Nantes and 5 more. Often billed alongside Doppelgang, angelboy and Lucky Done Gone. Next up: NAR, Utrecht on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Lola Edo is a house and techno artist based in Netherlands, with 100 gigs on sou
 
 ## Shares bills with
 
-Doppelgang, Lucky Done Gone, angelboy
+Doppelgang, angelboy, Lucky Done Gone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolaedo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolaedo/)*

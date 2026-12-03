@@ -1,8 +1,8 @@
 # Anderson Bourne
 
-Anderson Bourne is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 5 Dec 2026.
+Anderson Bourne is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 5 Dec 2026.
 
-Anderson Bourne is a techno and tech house artist based in United States of America, with 8 gigs on soundcheck across San Francisco/Oakland and Tokyo. Often billed alongside ALMAS, ENJII and Emanate. Next up: The Great Northern, San Francisco/Oakland on Sat 5 Dec.
+Anderson Bourne is a techno and house artist based in United States of America, with 8 gigs on soundcheck across San Francisco/Oakland and Tokyo. Often billed alongside ALMAS, Emanate and ENJII. Next up: The Great Northern, San Francisco/Oakland on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Anderson Bourne is a techno and tech house artist based in United States of Amer
 
 ## Shares bills with
 
-ALMAS, ENJII, Emanate
+ALMAS, Emanate, ENJII
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andersonbourne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andersonbourne/)*

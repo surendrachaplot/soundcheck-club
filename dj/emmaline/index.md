@@ -1,6 +1,6 @@
 # EMMALINE
 
-EMMALINE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Wed, 20 Jan 2027.
+EMMALINE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Wed, 20 Jan 2027.
 
 EMMALINE is a techno and house artist based in United States of America, with 31 gigs on soundcheck across Atlanta and New York City. Often billed alongside David Lunch, Ben Zo and Janus Rose. Next up: Bossa Nova Civic Club, New York City on Wed 20 Jan.
 
@@ -25,4 +25,4 @@ EMMALINE is a techno and house artist based in United States of America, with 31
 
 David Lunch, Ben Zo, Janus Rose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmaline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmaline/)*

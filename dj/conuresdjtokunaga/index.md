@@ -1,6 +1,6 @@
 # Conures (DJ Tokunaga)
 
-Conures (DJ Tokunaga) is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
+Conures (DJ Tokunaga) is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at or, Tokyo on Sat, 5 Dec 2026.
 
 Conures (DJ Tokunaga) is a progressive house and techno artist based in Japan, with 33 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Kamekawa, Shingo Nakamura and Tuyetmizuno. Next up: or, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Conures (DJ Tokunaga) is a progressive house and techno artist based in Japan, w
 
 Kamekawa, Shingo Nakamura, Tuyetmizuno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conuresdjtokunaga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conuresdjtokunaga/)*

@@ -1,6 +1,6 @@
 # Hex Embrace
 
-Hex Embrace is a EBM and Club artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 8 Dec 2026.
+Hex Embrace is a EBM and Club artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Tue, 8 Dec 2026.
 
 Hex Embrace is an ebm and club artist based in United States of America, with 137 gigs on soundcheck across San Francisco/Oakland. Often billed alongside ImpirumCrypt, Byter and Hopelesss. Next up: F8 1192 Folsom, San Francisco/Oakland on Tue 8 Dec.
 
@@ -29,4 +29,4 @@ Hex Embrace is an ebm and club artist based in United States of America, with 13
 
 ImpirumCrypt, Byter, Hopelesss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexembrace/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hexembrace/)*

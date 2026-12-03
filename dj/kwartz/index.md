@@ -1,6 +1,6 @@
 # Kwartz
 
-Kwartz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
+Kwartz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Smolna, Warsaw on Sat, 5 Dec 2026.
 
 Kwartz is a techno and house artist based in Spain, with 113 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 40 more. Often billed alongside Kaiser (K S R), BLANKA and Nørbak. Next up: Smolna, Warsaw on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Kwartz is a techno and house artist based in Spain, with 113 gigs on soundcheck 
 
 Kaiser (K S R), BLANKA, Nørbak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kwartz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kwartz/)*

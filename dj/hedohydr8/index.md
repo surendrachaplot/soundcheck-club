@@ -1,8 +1,8 @@
 # HEDO HYDR8
 
-HEDO HYDR8 is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
+HEDO HYDR8 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
 
-HEDO HYDR8 is a techno and bass artist based in Denmark, with 26 gigs on soundcheck across Beijing, Belgrade, Berlin and Brussels and 7 more. Often billed alongside Muskila, Gavnlig and CAYOOTEE. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
+HEDO HYDR8 is a bass and techno artist based in Denmark, with 26 gigs on soundcheck across Beijing, Belgrade, Berlin and Brussels and 7 more. Often billed alongside Muskila, Gavnlig and CAYOOTEE. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ HEDO HYDR8 is a techno and bass artist based in Denmark, with 26 gigs on soundch
 
 Muskila, Gavnlig, CAYOOTEE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hedohydr8/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hedohydr8/)*

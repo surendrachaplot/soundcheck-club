@@ -1,8 +1,8 @@
 # Tovsky
 
-Tovsky is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
+Tovsky is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
 
-Tovsky is a club and electro artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Karim Bitar, Avran and Isochrone. Next up: The Marquee Moon, London on Thu 31 Dec.
+Tovsky is a club and bass artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Karim Bitar, Avran and Isochrone. Next up: The Marquee Moon, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Tovsky is a club and electro artist based in United Kingdom, with 6 gigs on soun
 
 Karim Bitar, Avran, Isochrone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tovsky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tovsky/)*

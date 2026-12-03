@@ -1,8 +1,8 @@
 # Kaori Watt
 
-Kaori Watt is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Tue, 29 Dec 2026.
+Kaori Watt is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Tue, 29 Dec 2026.
 
-Kaori Watt is a techno and industrial artist based in Japan, with 49 gigs on soundcheck across Tokyo. Often billed alongside marimari, Akiko Iwahara and YUXI. Next up: Daikanyama ORD., Tokyo on Tue 29 Dec.
+Kaori Watt is a techno and industrial artist based in Japan, with 49 gigs on soundcheck across Tokyo. Often billed alongside marimari, Akiko Iwahara and tech-nas. Next up: Daikanyama ORD., Tokyo on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kaori Watt is a techno and industrial artist based in Japan, with 49 gigs on sou
 
 ## Shares bills with
 
-marimari, Akiko Iwahara, YUXI
+marimari, Akiko Iwahara, tech-nas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaoriwatt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaoriwatt/)*

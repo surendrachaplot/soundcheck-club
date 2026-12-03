@@ -1,8 +1,8 @@
 # VICKY
 
-VICKY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Fin Taipei, Taipei on Sat, 5 Dec 2026.
+VICKY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Fin Taipei, Taipei on Sat, 5 Dec 2026.
 
-VICKY is a techno and trance artist based in Taiwan, with 25 gigs on soundcheck across Berlin, Florence, Hannover and Ibiza and 3 more. Often billed alongside Deltapeak, ASTAT and AK SPORTS. Next up: La Fin Taipei, Taipei on Sat 5 Dec.
+VICKY is a techno and trance artist based in Taiwan, with 25 gigs on soundcheck across Berlin, Florence, Hannover and Ibiza and 3 more. Often billed alongside Deltapeak, ASTAT and Aël Solara. Next up: La Fin Taipei, Taipei on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ VICKY is a techno and trance artist based in Taiwan, with 25 gigs on soundcheck 
 
 ## Shares bills with
 
-Deltapeak, ASTAT, AK SPORTS
+Deltapeak, ASTAT, Aël Solara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vicky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vicky/)*

@@ -1,6 +1,6 @@
 # Gabrielle Kwarteng
 
-Gabrielle Kwarteng is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
+Gabrielle Kwarteng is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
 
 Gabrielle Kwarteng is a house and techno artist based in United States of America, with 287 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 80 more. Often billed alongside BASHKKA, Sedef Adasï and Peach. Next up: BASEMENT, New York City on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Gabrielle Kwarteng is a house and techno artist based in United States of Americ
 
 BASHKKA, Sedef Adasï, Peach
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellekwarteng/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabriellekwarteng/)*

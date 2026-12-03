@@ -1,8 +1,8 @@
 # DJ Lukey
 
-DJ Lukey is a Breakbeat and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Fri, 15 Jan 2027.
+DJ Lukey is a Breakbeat and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Fri, 15 Jan 2027.
 
-DJ Lukey is a breakbeat and house artist based in United Kingdom, with 36 gigs on soundcheck across Copenhagen. Often billed alongside Sound and Fury, Gavnlig and SUE SIX. Next up: H15 Scene & Studio, Copenhagen on Fri 15 Jan.
+DJ Lukey is a breakbeat and bass artist based in United Kingdom, with 36 gigs on soundcheck across Copenhagen. Often billed alongside Sound and Fury, Gavnlig and SUE SIX. Next up: H15 Scene & Studio, Copenhagen on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DJ Lukey is a breakbeat and house artist based in United Kingdom, with 36 gigs o
 
 Sound and Fury, Gavnlig, SUE SIX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlukey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlukey/)*

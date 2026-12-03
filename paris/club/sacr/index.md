@@ -1,6 +1,6 @@
 # Sacré
 
-Sacré is a music venue in Paris with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sacré présente: Lemtom & oOgo" on Fri, 4 Dec 2026.
+Sacré is a music venue in Paris with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sacré présente: Lemtom & oOgo" on Fri, 4 Dec 2026.
 
 Sacré is a music venue in Paris listed on soundcheck. 14 upcoming gigs, with line-ups including Alois, Baccus, Beave and COEO and 2 more. See dates, start times and who's playing. 142 rue montmartre 75002 Paris.
 
@@ -23,4 +23,4 @@ Sacré is a music venue in Paris listed on soundcheck. 14 upcoming gigs, with li
 
 142 rue montmartre 75002 Paris, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/sacr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/sacr/)*

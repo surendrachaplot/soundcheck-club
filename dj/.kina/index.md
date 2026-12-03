@@ -1,8 +1,8 @@
 # .KINA
 
-.KINA is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Sat, 5 Dec 2026.
+.KINA is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Sat, 5 Dec 2026.
 
-.KINA is a house and disco artist based in United States of America, with 4 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Alkemiss Erika, Dahaman and Gru.di. Next up: Monarch, San Francisco/Oakland on Sat 5 Dec.
+.KINA is a house and disco artist based in United States of America, with 5 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Alkemiss Erika, Bo (Borzu) and Dahaman. Next up: Monarch, San Francisco/Oakland on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Monarch | San Francisco/Oakland |
 | Sun, 13 Dec 2026 | Butter | San Francisco/Oakland |
+| Sat, 9 Jan 2027 | Public Works | San Francisco/Oakland |
 
 ## Recently played
 
@@ -18,6 +19,6 @@
 
 ## Shares bills with
 
-Alkemiss Erika, Dahaman, Gru.di
+Alkemiss Erika, Bo (Borzu), Dahaman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/.kina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/.kina/)*

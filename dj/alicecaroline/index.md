@@ -1,8 +1,8 @@
 # Alice Caroline
 
-Alice Caroline is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Thu, 10 Dec 2026.
+Alice Caroline is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Thu, 10 Dec 2026.
 
-Alice Caroline is a house and electro artist based in Ukraine, with 37 gigs on soundcheck across Barcelona, Bucharest, Buenos Aires and Paris. Often billed alongside Onna Boo, Sash (BCN) and TC80. Next up: 303 Audiophile Bar, Barcelona on Thu 10 Dec.
+Alice Caroline is an electro and house artist based in Ukraine, with 37 gigs on soundcheck across Barcelona, Bucharest, Buenos Aires and Paris. Often billed alongside Onna Boo, Sash (BCN) and TC80. Next up: 303 Audiophile Bar, Barcelona on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alice Caroline is a house and electro artist based in Ukraine, with 37 gigs on s
 
 Onna Boo, Sash (BCN), TC80
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alicecaroline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alicecaroline/)*

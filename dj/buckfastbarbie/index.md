@@ -1,8 +1,8 @@
 # Buckfast Barbie
 
-Buckfast Barbie is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Thu, 3 Dec 2026.
+Buckfast Barbie is a Bass and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sneaky Pete's, Edinburgh on Thu, 3 Dec 2026.
 
-Buckfast Barbie is a bass and club artist based in United Kingdom, with 88 gigs on soundcheck across Dundee, Edinburgh, Glasgow and London. Often billed alongside miira, Sweet Philly and DV60. Next up: Sneaky Pete's, Edinburgh on Thu 3 Dec.
+Buckfast Barbie is a bass and club artist based in United Kingdom, with 89 gigs on soundcheck across Dundee, Edinburgh, Glasgow and London. Often billed alongside miira, Sweet Philly and DV60. Next up: Sneaky Pete's, Edinburgh on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Buckfast Barbie is a bass and club artist based in United Kingdom, with 88 gigs 
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Sneaky Pete's | Edinburgh |
 | Sun, 6 Dec 2026 | Sneaky Pete's | Edinburgh |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Buckfast Barbie is a bass and club artist based in United Kingdom, with 88 gigs 
 
 miira, Sweet Philly, DV60
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buckfastbarbie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buckfastbarbie/)*

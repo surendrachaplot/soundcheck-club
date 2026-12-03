@@ -1,6 +1,6 @@
 # LEGO
 
-LEGO is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bron, Stockholm on Fri, 4 Dec 2026.
+LEGO is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Bron, Stockholm on Fri, 4 Dec 2026.
 
 LEGO is a house and deep house artist based in United Kingdom, with 22 gigs on soundcheck across Bordeaux, Chicago, Leipzig and Melbourne and 4 more. Often billed alongside Adorio, Gene Hunt and Jevon Jackson. Next up: Under Bron, Stockholm on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ LEGO is a house and deep house artist based in United Kingdom, with 22 gigs on s
 
 Adorio, Gene Hunt, Jevon Jackson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lego/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lego/)*

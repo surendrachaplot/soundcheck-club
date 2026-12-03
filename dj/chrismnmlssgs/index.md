@@ -1,8 +1,8 @@
 # Chris SSG
 
-Chris SSG is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spanners, London on Thu, 3 Dec 2026.
+Chris SSG is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spanners, London on Thu, 3 Dec 2026.
 
-Chris SSG is an ambient and experimental artist based in Japan, with 15 gigs on soundcheck across Brussels, Ho Chi Minh City, London and Shanghai and 2 more. Often billed alongside David Dicembre, Actress and Akie. Next up: Spanners, London on Thu 3 Dec.
+Chris SSG is an ambient and downtempo artist based in Japan, with 15 gigs on soundcheck across Brussels, Ho Chi Minh City, London and Shanghai and 2 more. Often billed alongside David Dicembre, Actress and Akie. Next up: Spanners, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Chris SSG is an ambient and experimental artist based in Japan, with 15 gigs on 
 
 David Dicembre, Actress, Akie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismnmlssgs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrismnmlssgs/)*

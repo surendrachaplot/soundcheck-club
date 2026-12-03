@@ -1,8 +1,8 @@
 # Casual Plaza
 
-Casual Plaza is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Rotonde Stalingrad, Paris on Sat, 19 Dec 2026.
+Casual Plaza is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Rotonde Stalingrad, Paris on Sat, 19 Dec 2026.
 
-Casual Plaza is a house and electro artist based in France, with 5 gigs on soundcheck across Paris. Often billed alongside Seabra, Alex Picone and Aérienne. Next up: La Rotonde Stalingrad, Paris on Sat 19 Dec.
+Casual Plaza is an electro and house artist based in France, with 5 gigs on soundcheck across Paris. Often billed alongside Seabra, Aérienne and Alex Picone. Next up: La Rotonde Stalingrad, Paris on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Casual Plaza is a house and electro artist based in France, with 5 gigs on sound
 
 ## Shares bills with
 
-Seabra, Alex Picone, Aérienne
+Seabra, Aérienne, Alex Picone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casualplaza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casualplaza/)*

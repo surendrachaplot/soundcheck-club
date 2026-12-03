@@ -1,8 +1,8 @@
 # Alexander Paulski
 
-Alexander Paulski is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Promenaden Eck, Berlin on Sat, 19 Dec 2026.
+Alexander Paulski is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Promenaden Eck, Berlin on Sat, 19 Dec 2026.
 
-Alexander Paulski is a house and disco artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside Rafa Paella, Eren and ALKARLINE. Next up: Promenaden Eck, Berlin on Sat 19 Dec.
+Alexander Paulski is a house and disco artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside Rafa Paella, Eren and Aamun Koi. Next up: Promenaden Eck, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Alexander Paulski is a house and disco artist based in Germany, with 11 gigs on 
 
 ## Shares bills with
 
-Rafa Paella, Eren (2), ALKARLINE
+Rafa Paella, Eren (2), Aamun Koi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderpaulski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexanderpaulski/)*

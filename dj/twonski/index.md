@@ -1,8 +1,8 @@
 # TWONSKi
 
-TWONSKi is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
+TWONSKi is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
 
-TWONSKi is a club and techno artist, with 23 gigs on soundcheck across Denver, Los Angeles, New York City and Philadelphia. Often billed alongside Ghozt (NYC), Mondai and Mujuice. Next up: Bossa Nova Civic Club, New York City on Mon 7 Dec.
+TWONSKi is a club and techno artist, with 23 gigs on soundcheck across Denver, Los Angeles, New York City and Philadelphia. Often billed alongside Ghozt (NYC), camgirll8 and Mondai. Next up: Bossa Nova Civic Club, New York City on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ TWONSKi is a club and techno artist, with 23 gigs on soundcheck across Denver, L
 
 ## Shares bills with
 
-Ghozt (NYC), Mondai, Mujuice
+Ghozt (NYC), camgirll8, Mondai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twonski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twonski/)*

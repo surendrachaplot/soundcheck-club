@@ -1,8 +1,8 @@
 # Hortense de Beauharnais
 
-Hortense de Beauharnais is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
+Hortense de Beauharnais is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
 
-Hortense de Beauharnais is a techno and trance artist based in France, with 24 gigs on soundcheck across Berlin, Bordeaux, Lausanne and Lille and 9 more. Often billed alongside uphoria, Blaame and Christie. Next up: Hidden, Manchester on Fri 1 Jan.
+Hortense de Beauharnais is a techno and acid artist based in France, with 24 gigs on soundcheck across Berlin, Bordeaux, Lausanne and Lille and 9 more. Often billed alongside uphoria, Blaame and Christie. Next up: Hidden, Manchester on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Hortense de Beauharnais is a techno and trance artist based in France, with 24 g
 
 uphoria, Blaame, Christie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hortensedebeauharnais/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hortensedebeauharnais/)*

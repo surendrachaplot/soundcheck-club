@@ -1,8 +1,8 @@
 # Fingers Of God
 
-Fingers Of God is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WUK, Vienna on Sat, 5 Dec 2026.
+Fingers Of God is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WUK, Vienna on Sat, 5 Dec 2026.
 
-Fingers Of God is a techno and electro artist based in Austria, with 12 gigs on soundcheck across Vienna. Often billed alongside Luca Carlotta, Maara and Nkisi. Next up: WUK, Vienna on Sat 5 Dec.
+Fingers Of God is a techno and bass artist based in Austria, with 12 gigs on soundcheck across Vienna. Often billed alongside aua&angst, Luca Carlotta and Maara. Next up: WUK, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fingers Of God is a techno and electro artist based in Austria, with 12 gigs on 
 
 ## Shares bills with
 
-Luca Carlotta, Maara, Nkisi
+aua&angst, Luca Carlotta, Maara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fingersofgod/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fingersofgod/)*

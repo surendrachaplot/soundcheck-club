@@ -1,6 +1,6 @@
 # SMUUV
 
-SMUUV is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 18 Dec 2026.
+SMUUV is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 18 Dec 2026.
 
 SMUUV is a techno and experimental artist based in Poland, with 9 gigs on soundcheck across Warsaw. Often billed alongside PAWEL (PL), Viennaus and ATARMAL. Next up: K-Bar Powiśle, Warsaw on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ SMUUV is a techno and experimental artist based in Poland, with 9 gigs on soundc
 
 PAWEL (PL), Viennaus, ATARMAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smuuv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smuuv/)*

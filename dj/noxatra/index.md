@@ -1,8 +1,8 @@
 # NOXATRA
 
-NOXATRA is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fonderie / Usine Kugler, Geneva on Sat, 19 Dec 2026.
+NOXATRA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fonderie / Usine Kugler, Geneva on Sat, 19 Dec 2026.
 
-NOXATRA is a techno and ebm artist, with 17 gigs on soundcheck across Berlin, Geneva, Milan and Paris and 1 more. Often billed alongside AMBRA, Litoshka and 36birds. Next up: Fonderie / Usine Kugler, Geneva on Sat 19 Dec.
+NOXATRA is a techno and bass artist, with 17 gigs on soundcheck across Berlin, Geneva, Milan and Paris and 1 more. Often billed alongside AMBRA, Litoshka and 36birds. Next up: Fonderie / Usine Kugler, Geneva on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ NOXATRA is a techno and ebm artist, with 17 gigs on soundcheck across Berlin, Ge
 
 AMBRA, Litoshka, 36birds
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxatra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxatra/)*

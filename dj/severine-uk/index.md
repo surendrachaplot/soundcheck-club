@@ -1,6 +1,6 @@
 # severine
 
-severine is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Love Inn, Bristol on Thu, 3 Dec 2026.
+severine is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Love Inn, Bristol on Thu, 3 Dec 2026.
 
 severine is a bass and techno artist based in United Kingdom, with 27 gigs on soundcheck across Austin, Beijing, Bristol and Chengdu and 4 more. Often billed alongside Yours Truly, SSSLIP and Amy Kisnorbo. Next up: The Love Inn, Bristol on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ severine is a bass and techno artist based in United Kingdom, with 27 gigs on so
 
 Yours Truly (2), SSSLIP, Amy Kisnorbo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/severine-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/severine-uk/)*

@@ -1,8 +1,8 @@
 # Hamish
 
-Hamish is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oven Club, Valencia on Sat, 5 Dec 2026.
+Hamish is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oven Club, Valencia on Sat, 5 Dec 2026.
 
-Hamish is a tech house and house artist, with 6 gigs on soundcheck across Bristol, London, Manchester and Seoul and 1 more. Often billed alongside Blanch, Toby (UK) and Arrosa. Next up: Oven Club, Valencia on Sat 5 Dec.
+Hamish is a house and tech house artist, with 6 gigs on soundcheck across Bristol, London, Manchester and Seoul and 1 more. Often billed alongside Blanch, Toby (UK) and Arrosa. Next up: Oven Club, Valencia on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Hamish is a tech house and house artist, with 6 gigs on soundcheck across Bristo
 
 Blanch, Toby (UK), Arrosa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hamish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hamish/)*

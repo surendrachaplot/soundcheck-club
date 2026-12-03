@@ -1,8 +1,8 @@
 # Hitch
 
-Hitch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 12 Dec 2026.
+Hitch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 12 Dec 2026.
 
-Hitch is a techno and house artist based in Spain, with 104 gigs on soundcheck across Amsterdam, Barcelona, Bucharest and Dubai and 6 more. Often billed alongside Alex (ES), Sampol and Javier Carballo. Next up: Les Enfants Brillants, Barcelona on Sat 12 Dec.
+Hitch is a techno and house artist based in Spain, with 104 gigs on soundcheck across Amsterdam, Barcelona, Bucharest and Dubai and 6 more. Often billed alongside Alex (ES), Sampol and ildec. Next up: Les Enfants Brillants, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hitch is a techno and house artist based in Spain, with 104 gigs on soundcheck a
 
 ## Shares bills with
 
-Alex (ES), Sampol, Javier Carballo
+Alex (ES), Sampol, ildec
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hitch/)*

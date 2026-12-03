@@ -1,8 +1,8 @@
 # SP:MC
 
-SP:MC is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Notting Hill Arts Club, London on Sat, 12 Dec 2026.
+SP:MC is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Notting Hill Arts Club, London on Sat, 12 Dec 2026.
 
-SP:MC is a drum & bass and jungle artist based in United Kingdom, with 167 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Basel and 24 more. Often billed alongside Skeptical, Alix Perez and Breakage. Next up: Notting Hill Arts Club, London on Sat 12 Dec.
+SP:MC is a drum & bass and jungle artist based in United Kingdom, with 168 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Basel and 24 more. Often billed alongside Skeptical, Alix Perez and Breakage. Next up: Notting Hill Arts Club, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ SP:MC is a drum & bass and jungle artist based in United Kingdom, with 167 gigs 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Notting Hill Arts Club | London |
 | Fri, 18 Dec 2026 | Palais | London |
+| Sat, 19 Dec 2026 | Lakota | Bristol |
 | Fri, 8 Jan 2027 | Phonox | London |
 | Fri, 15 Jan 2027 | Phonox | London |
 | Fri, 22 Jan 2027 | Phonox | London |
@@ -32,4 +33,4 @@ SP:MC is a drum & bass and jungle artist based in United Kingdom, with 167 gigs 
 
 Skeptical, Alix Perez, Breakage
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spmc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spmc/)*

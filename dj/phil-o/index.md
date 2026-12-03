@@ -1,8 +1,8 @@
 # Phil-o
 
-Phil-o is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yellow House, Amsterdam on Sat, 5 Dec 2026.
+Phil-o is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yellow House, Amsterdam on Sat, 5 Dec 2026.
 
-Phil-o is a house and tech house artist based in Italy, with 12 gigs on soundcheck across Amsterdam, Dortmund / Essen and Rome. Often billed alongside Be Lion, Luca Bortolo and Sanne Dammers. Next up: Yellow House, Amsterdam on Sat 5 Dec.
+Phil-o is a house and tech house artist based in Italy, with 12 gigs on soundcheck across Amsterdam, Dortmund / Essen and Rome. Often billed alongside Be Lion, brokenhead and Luca Bortolo. Next up: Yellow House, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Phil-o is a house and tech house artist based in Italy, with 12 gigs on soundche
 
 ## Shares bills with
 
-Be Lion, Luca Bortolo, Sanne Dammers
+Be Lion, brokenhead, Luca Bortolo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phil-o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phil-o/)*

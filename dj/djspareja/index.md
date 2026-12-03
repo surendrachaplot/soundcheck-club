@@ -1,8 +1,8 @@
 # Djs Pareja
 
-Djs Pareja is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Shamrock Bar & Basement, Buenos Aires on Sat, 12 Dec 2026.
+Djs Pareja is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Shamrock Bar & Basement, Buenos Aires on Sat, 12 Dec 2026.
 
-Djs Pareja is a house and techno artist based in Argentina, with 63 gigs on soundcheck across Bogotá, Buenos Aires, Guadalajara and Los Angeles and 3 more. Often billed alongside Tom Tom Clubber, Bermani and Camila Isabel. Next up: The Shamrock Bar & Basement, Buenos Aires on Sat 12 Dec.
+Djs Pareja is a house and tech house artist based in Argentina, with 63 gigs on soundcheck across Bogotá, Buenos Aires, Guadalajara and Los Angeles and 3 more. Often billed alongside Tom Tom Clubber, Bermani and Camila Isabel. Next up: The Shamrock Bar & Basement, Buenos Aires on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Djs Pareja is a house and techno artist based in Argentina, with 63 gigs on soun
 
 Tom Tom Clubber, Bermani, Camila Isabel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspareja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspareja/)*

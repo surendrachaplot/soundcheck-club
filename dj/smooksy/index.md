@@ -1,6 +1,6 @@
 # smooksy
 
-smooksy is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
+smooksy is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
 
 smooksy is a techno and bass artist based in Germany, with 12 gigs on soundcheck across Leipzig. Often billed alongside DJ Annita, Kontingency and monotony. Next up: elipamanoke, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ smooksy is a techno and bass artist based in Germany, with 12 gigs on soundcheck
 
 DJ Annita, Kontingency, monotony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smooksy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smooksy/)*

@@ -1,6 +1,6 @@
 # Zukunftsfritze
 
-Zukunftsfritze is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
+Zukunftsfritze is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
 
 Zukunftsfritze is a trance and techno artist based in Germany, with 25 gigs on soundcheck across Berlin. Often billed alongside MILANCHOLIE, DJ Jetset and senaitstar. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Zukunftsfritze is a trance and techno artist based in Germany, with 25 gigs on s
 
 MILANCHOLIE, DJ Jetset, senaitstar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zukunftsfritze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zukunftsfritze/)*

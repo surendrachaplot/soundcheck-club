@@ -1,6 +1,6 @@
 # Bastet
 
-Bastet is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Nativesun & DJ Sylo // DJ JAMZ & Ciara Chaii" on Fri, 4 Dec 2026.
+Bastet is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Nativesun & DJ Sylo // DJ JAMZ & Ciara Chaii" on Fri, 4 Dec 2026.
 
 Bastet is a music venue in Philadelphia listed on soundcheck. 7 upcoming gigs, with line-ups including Auspex, Bridget B, Chancleta and Dave P and 2 more. See dates, start times and who's playing. 601 Spring Garden St, Philadelphia PA 19123.
 
@@ -20,4 +20,4 @@ Bastet is a music venue in Philadelphia listed on soundcheck. 7 upcoming gigs, w
 
 601 Spring Garden St, Philadelphia PA 19123, Philadelphia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/bastet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/bastet/)*

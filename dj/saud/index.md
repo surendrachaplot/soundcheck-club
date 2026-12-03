@@ -1,6 +1,6 @@
 # SAUD
 
-SAUD is a Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
+SAUD is a Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
 
 SAUD is a bass and jungle artist based in Serbia, with 36 gigs on soundcheck across Belgrade, Berlin, Budapest and Chengdu and 9 more. Often billed alongside Carne, Laksa and Phillie P. Next up: KC Grad, Belgrade on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ SAUD is a bass and jungle artist based in Serbia, with 36 gigs on soundcheck acr
 
 Carne, Laksa, Phillie P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saud/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saud/)*

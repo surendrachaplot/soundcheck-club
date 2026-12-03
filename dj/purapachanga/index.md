@@ -1,8 +1,8 @@
 # Pura Pachanga
 
-Pura Pachanga is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supperclub, Amsterdam on Sat, 13 Feb 2027.
+Pura Pachanga is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supperclub, Amsterdam on Sat, 13 Feb 2027.
 
-Pura Pachanga is a house and techno artist based in Argentina, with 50 gigs on soundcheck across Amsterdam, Barcelona and London. Often billed alongside Kirilski, Snooz and Emma Champagne Queen. Next up: Supperclub, Amsterdam on Sat 13 Feb.
+Pura Pachanga is a house and disco artist based in Argentina, with 50 gigs on soundcheck across Amsterdam, Barcelona and London. Often billed alongside Kirilski, Snooz and Emma Champagne Queen. Next up: Supperclub, Amsterdam on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Pura Pachanga is a house and techno artist based in Argentina, with 50 gigs on s
 
 Kirilski, Snooz, Emma Champagne Queen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purapachanga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purapachanga/)*

@@ -1,8 +1,8 @@
 # lenox
 
-lenox is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
+lenox is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
 
-lenox is a techno and house artist based in Germany, with 9 gigs on soundcheck across Hamburg, Hannover, New York City and Toronto. Often billed alongside AKIIM, Lenard Klein and Linh. Next up: Garage Nord, Hannover on Sat 5 Dec.
+lenox is a techno and house artist based in Germany, with 9 gigs on soundcheck across Hamburg, Hannover, New York City and Toronto. Often billed alongside AKIIM, co:co and Lenard Klein. Next up: Garage Nord, Hannover on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ lenox is a techno and house artist based in Germany, with 9 gigs on soundcheck a
 
 ## Shares bills with
 
-AKIIM, Lenard Klein, Linh (2)
+AKIIM, co:co, Lenard Klein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenox/)*

@@ -1,6 +1,6 @@
 # ETERNAL JOE
 
-ETERNAL JOE is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
+ETERNAL JOE is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
 
 ETERNAL JOE is a house artist based in Netherlands, with 14 gigs on soundcheck across Amsterdam. Often billed alongside Khun, Luis Ripa and Mees Mattern. Next up: Skatecafe, Amsterdam on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ ETERNAL JOE is a house artist based in Netherlands, with 14 gigs on soundcheck a
 
 Khun, Luis Ripa, Mees Mattern
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eternaljoe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eternaljoe/)*

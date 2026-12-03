@@ -1,8 +1,8 @@
 # Michenlo
 
-Michenlo is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
+Michenlo is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
 
-Michenlo is a tech house and electronica artist based in Spain, with 10 gigs on soundcheck across London, Madrid, Mallorca and Miami. Often billed alongside ART NO LOGIA, Alex Clap and Andres Campo. Next up: Fabrik, Madrid on Fri 1 Jan.
+Michenlo is an electronica and house artist based in Spain, with 10 gigs on soundcheck across London, Madrid, Mallorca and Miami. Often billed alongside Alex Clap, Andres Campo and ART NO LOGIA. Next up: Fabrik, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Michenlo is a tech house and electronica artist based in Spain, with 10 gigs on 
 
 ## Shares bills with
 
-ART NO LOGIA, Alex Clap, Andres Campo
+Alex Clap, Andres Campo, ART NO LOGIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michenlo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michenlo/)*

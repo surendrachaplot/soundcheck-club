@@ -1,6 +1,6 @@
 # Studio Club Malaga
 
-Studio Club Malaga is a music venue in Malaga with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Studio Club Invites: Charlie Sparks" on Fri, 4 Dec 2026.
+Studio Club Malaga is a music venue in Malaga with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Studio Club Invites: Charlie Sparks" on Fri, 4 Dec 2026.
 
 Studio Club Malaga is a music venue in Malaga listed on soundcheck. 10 upcoming gigs, with line-ups including Adrian Mills, Agustin Giri, Akua and Alci and 2 more. See dates, start times and who's playing. Avenida Palma de Mallorca 36, Torremolinos, Málaga.
 
@@ -23,4 +23,4 @@ Studio Club Malaga is a music venue in Malaga listed on soundcheck. 10 upcoming 
 
 Avenida Palma de Mallorca 36, Torremolinos, Málaga, Malaga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/studio-club-malaga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/studio-club-malaga/)*

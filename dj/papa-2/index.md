@@ -1,6 +1,6 @@
 # PAPA (US)
 
-PAPA (US) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+PAPA (US) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
 PAPA (US) is a house and techno artist based in United States of America, with 24 gigs on soundcheck across Miami and New York City. Often billed alongside Extra Meesh, Gee Dee and JÄK-87. Next up: Good Room, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ PAPA (US) is a house and techno artist based in United States of America, with 2
 
 Extra Meesh, Gee Dee, JÄK-87
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papa-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papa-2/)*

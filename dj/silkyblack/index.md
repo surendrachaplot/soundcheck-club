@@ -1,8 +1,8 @@
 # SilkyBlack
 
-SilkyBlack is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SILO, New York City on Wed, 9 Dec 2026.
+SilkyBlack is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SILO, New York City on Wed, 9 Dec 2026.
 
-SilkyBlack is a house and techno artist based in United States of America, with 26 gigs on soundcheck across New York City. Often billed alongside EEVEE, L B33 and Marvelito. Next up: SILO, New York City on Wed 9 Dec.
+SilkyBlack is a house and techno artist based in United States of America, with 26 gigs on soundcheck across New York City. Often billed alongside EEVEE, k.tea and L B33. Next up: SILO, New York City on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ SilkyBlack is a house and techno artist based in United States of America, with 
 
 ## Shares bills with
 
-EEVEE (3), L B33, Marvelito
+EEVEE (3), k.tea, L B33
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silkyblack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/silkyblack/)*

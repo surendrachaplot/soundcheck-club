@@ -1,6 +1,6 @@
 # Facta
 
-Facta is a Bass and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 12 Dec 2026.
+Facta is a Bass and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 12 Dec 2026.
 
 Facta is a bass and house artist based in United Kingdom, with 62 gigs on soundcheck across Amsterdam, Auckland, Berlin and Bristol and 18 more. Often billed alongside K-LONE, Yushh and EMA. Next up: Yamamori Tengu, Dublin on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Facta is a bass and house artist based in United Kingdom, with 62 gigs on soundc
 
 K-LONE, Yushh, EMA (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/facta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/facta/)*

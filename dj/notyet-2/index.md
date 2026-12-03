@@ -1,8 +1,8 @@
 # Not Yet (2)
 
-Not Yet (2) is a Baile Funk and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treehouse NDSM, Amsterdam on Sun, 20 Dec 2026.
+Not Yet (2) is a Baile Funk and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treehouse NDSM, Amsterdam on Sun, 20 Dec 2026.
 
-Not Yet is a baile funk and bass artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Pedro da Mata, AAlva and Guiz. Next up: Treehouse NDSM, Amsterdam on Sun 20 Dec.
+Not Yet is a baile funk and bass artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Pedro da Mata, AAlva and franchistein. Next up: Treehouse NDSM, Amsterdam on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Not Yet is a baile funk and bass artist based in Netherlands, with 24 gigs on so
 
 ## Shares bills with
 
-Pedro da Mata, AAlva, Guiz
+Pedro da Mata, AAlva, franchistein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notyet-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notyet-2/)*

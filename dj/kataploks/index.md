@@ -1,6 +1,6 @@
 # Kataploks
 
-Kataploks is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
+Kataploks is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
 
 Kataploks is a trance and progressive house artist based in South Korea, with 37 gigs on soundcheck across Seoul and South Korea. Often billed alongside Casepeat, Rubato and Kago Pengchi. Next up: Lion Super Club, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kataploks is a trance and progressive house artist based in South Korea, with 37
 
 Casepeat, Rubato, Kago Pengchi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kataploks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kataploks/)*

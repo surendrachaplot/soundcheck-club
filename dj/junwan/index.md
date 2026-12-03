@@ -1,8 +1,8 @@
 # Jun Wan
 
-Jun Wan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
+Jun Wan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
 
-Jun Wan is a techno and house artist based in Australia, with 12 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Obeido, Alilia and Ash Lauryn. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
+Jun Wan is a house and techno artist based in Australia, with 12 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Obeido, Alilia and anusha. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jun Wan is a techno and house artist based in Australia, with 12 gigs on soundch
 
 ## Shares bills with
 
-Obeido, Alilia, Ash Lauryn
+Obeido, Alilia, anusha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junwan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junwan/)*

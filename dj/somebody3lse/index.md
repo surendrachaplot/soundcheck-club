@@ -1,14 +1,15 @@
 # somebody3lse
 
-somebody3lse is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
+somebody3lse is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sans Soleil, Montreal on Sun, 6 Dec 2026.
 
-somebody3lse is a bass and house artist based in United Kingdom, with 60 gigs on soundcheck across Montreal. Often billed alongside CMD, Emil Paquin and Mok-T. Next up: Sans Soleil, Montreal on Sun 6 Dec.
+somebody3lse is a bass and house artist based in United Kingdom, with 61 gigs on soundcheck across Montreal. Often billed alongside CMD, Emil Paquin and Mok-T. Next up: Sans Soleil, Montreal on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Sans Soleil | Montreal |
+| Thu, 31 Dec 2026 | Loft 14 | Montreal |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ somebody3lse is a bass and house artist based in United Kingdom, with 60 gigs on
 
 CMD, Emil Paquin, Mok-T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somebody3lse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somebody3lse/)*

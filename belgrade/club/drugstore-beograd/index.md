@@ -1,6 +1,6 @@
 # Drugstore Beograd
 
-Drugstore Beograd is a music venue in Belgrade with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "10 Years of Music Reactions" on Fri, 4 Dec 2026.
+Drugstore Beograd is a music venue in Belgrade with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "10 Years of Music Reactions" on Fri, 4 Dec 2026.
 
 Drugstore Beograd is a music venue in Belgrade listed on soundcheck. 4 upcoming gigs, with line-ups including .Paragon, Alarico, aleksssa and Ana Rs and 2 more. See dates, start times and who's playing. Bulevar Despota Stefana 115 - Poenkareova.
 
@@ -17,4 +17,4 @@ Drugstore Beograd is a music venue in Belgrade listed on soundcheck. 4 upcoming 
 
 Bulevar Despota Stefana 115 - Poenkareova, Belgrade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/drugstore-beograd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/drugstore-beograd/)*

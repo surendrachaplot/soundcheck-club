@@ -1,14 +1,15 @@
 # wilder förster
 
-wilder förster is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La18, Berlin on Sun, 13 Dec 2026.
+wilder förster is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La18, Berlin on Sun, 13 Dec 2026.
 
-wilder förster is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside Quolcat, MIMI404 and Trippyverse. Next up: La18, Berlin on Sun 13 Dec.
+wilder förster is a techno and house artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Quolcat, MIMI404 and Nothing Left. Next up: La18, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | La18 | Berlin |
+| Fri, 25 Dec 2026 | DNA. CLUB | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ wilder förster is a techno and house artist based in Germany, with 14 gigs on s
 
 ## Shares bills with
 
-Quolcat, MIMI404, Trippyverse
+Quolcat, MIMI404, Nothing Left
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilderforster/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilderforster/)*

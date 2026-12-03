@@ -1,8 +1,8 @@
 # fiber.optyik
 
-fiber.optyik is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+fiber.optyik is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-fiber.optyik is a techno and tech house artist based in Nigeria, with 3 gigs on soundcheck across Berlin. Often billed alongside *Tia*, Alexander Pohl and Amin Fallaha. Next up: ://about blank, Berlin on Fri 4 Dec.
+fiber.optyik is a techno and house artist based in Nigeria, with 3 gigs on soundcheck across Berlin. Often billed alongside *Tia*, Alexander Pohl and Amin Fallaha. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ fiber.optyik is a techno and tech house artist based in Nigeria, with 3 gigs on 
 
 *Tia*, Alexander Pohl, Amin Fallaha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiber.optyik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiber.optyik/)*

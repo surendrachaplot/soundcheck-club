@@ -1,14 +1,15 @@
 # Maybe Tonight
 
-Maybe Tonight is a Disco and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tengu Shokudo, Tokyo on Fri, 4 Dec 2026.
+Maybe Tonight is a Balearic and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tengu Shokudo, Tokyo on Fri, 4 Dec 2026.
 
-Maybe Tonight is a disco and balearic artist based in France, with 21 gigs on soundcheck across London, Paris and Tokyo. Often billed alongside Tolouse Low Trax, Zaltan and 404 eros. Next up: Tengu Shokudo, Tokyo on Fri 4 Dec.
+Maybe Tonight is a balearic and disco artist based in France, with 22 gigs on soundcheck across London, Paris and Tokyo. Often billed alongside Aoi Kurihara, Tolouse Low Trax and Zaltan. Next up: Tengu Shokudo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Tengu Shokudo | Tokyo |
+| Tue, 8 Dec 2026 | Koara | Tokyo |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Maybe Tonight is a disco and balearic artist based in France, with 21 gigs on so
 
 ## Shares bills with
 
-Tolouse Low Trax, Zaltan, 404 eros
+Aoi Kurihara, Tolouse Low Trax, Zaltan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maybetonight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maybetonight/)*

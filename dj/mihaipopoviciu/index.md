@@ -1,6 +1,6 @@
 # Mihai Popoviciu
 
-Mihai Popoviciu is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+Mihai Popoviciu is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
 Mihai Popoviciu is a house and deep house artist based in Romania, with 87 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 39 more. Often billed alongside Andrey Pushkarev, Lola Palmer and Priku. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Mihai Popoviciu is a house and deep house artist based in Romania, with 87 gigs 
 
 Andrey Pushkarev, Lola Palmer, Priku
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mihaipopoviciu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mihaipopoviciu/)*

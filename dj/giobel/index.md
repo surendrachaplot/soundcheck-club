@@ -1,8 +1,8 @@
 # Giöbel
 
-Giöbel is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ivans Pilsnerbar, Gothenburg on Sat, 5 Dec 2026.
+Giöbel is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ivans Pilsnerbar, Gothenburg on Sat, 5 Dec 2026.
 
-Giöbel is a house and electro artist based in Sweden, with 11 gigs on soundcheck across Gothenburg and Sofia. Often billed alongside Baldor, Christian Séance and DINO. Next up: Ivans Pilsnerbar, Gothenburg on Sat 5 Dec.
+Giöbel is a house and electro artist based in Sweden, with 11 gigs on soundcheck across Gothenburg and Sofia. Often billed alongside Baldor, Christian Séance and Daniel Lien. Next up: Ivans Pilsnerbar, Gothenburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Giöbel is a house and electro artist based in Sweden, with 11 gigs on soundchec
 
 ## Shares bills with
 
-Baldor, Christian Séance, DINO (3)
+Baldor, Christian Séance, Daniel Lien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giobel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giobel/)*

@@ -1,6 +1,6 @@
 # Major Gruv
 
-Major Gruv is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 21 Dec 2026.
+Major Gruv is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 21 Dec 2026.
 
 Major Gruv is a house and progressive house artist based in United States of America, with 16 gigs on soundcheck across New York City and Washington DC. Often billed alongside microfossil, Giovannii and maenad. Next up: Bossa Nova Civic Club, New York City on Mon 21 Dec.
 
@@ -25,4 +25,4 @@ Major Gruv is a house and progressive house artist based in United States of Ame
 
 microfossil, Giovannii, maenad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majorgruv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majorgruv/)*

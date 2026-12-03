@@ -1,6 +1,6 @@
 # Bellicose
 
-Bellicose is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kafe Hærverk, Oslo on Sat, 5 Dec 2026.
+Bellicose is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kafe Hærverk, Oslo on Sat, 5 Dec 2026.
 
 Bellicose is a techno artist based in Norway, with 13 gigs on soundcheck across Copenhagen and Oslo. Often billed alongside SJ yellow, SORT SIND and Commissar  Lag. Next up: Kafe Hærverk, Oslo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Bellicose is a techno artist based in Norway, with 13 gigs on soundcheck across 
 
 SJ yellow, SORT SIND, Commissar  Lag
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellicose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellicose/)*

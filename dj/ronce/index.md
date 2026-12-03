@@ -1,8 +1,8 @@
 # Ronce
 
-Ronce is a Experimental and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Zeralda, Paris on Sat, 19 Dec 2026.
+Ronce is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Zeralda, Paris on Sat, 19 Dec 2026.
 
-Ronce is an experimental and hardcore artist based in France, with 11 gigs on soundcheck across Helsinki, London, Milan and Paris and 1 more. Often billed alongside Hajj, Modern Collapse and bela. Next up: Le Zeralda, Paris on Sat 19 Dec.
+Ronce is an experimental and electro artist based in France, with 11 gigs on soundcheck across Helsinki, London, Milan and Paris and 1 more. Often billed alongside Hajj, bela and Modern Collapse. Next up: Le Zeralda, Paris on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ronce is an experimental and hardcore artist based in France, with 11 gigs on so
 
 ## Shares bills with
 
-Hajj, Modern Collapse, bela
+Hajj, bela, Modern Collapse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronce/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronce/)*

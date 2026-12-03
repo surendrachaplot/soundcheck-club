@@ -1,8 +1,8 @@
 # CHRSBRRY
 
-CHRSBRRY is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Faceclock Gallery, Philadelphia on Fri, 11 Dec 2026.
+CHRSBRRY is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Faceclock Gallery, Philadelphia on Fri, 11 Dec 2026.
 
-CHRSBRRY is a bass and garage artist based in United States of America, with 15 gigs on soundcheck across New York City and Philadelphia. Often billed alongside Feral Sound, Nic Baker and mel b. Next up: Faceclock Gallery, Philadelphia on Fri 11 Dec.
+CHRSBRRY is a bass and breakbeat artist based in United States of America, with 15 gigs on soundcheck across New York City and Philadelphia. Often billed alongside Feral Sound, mel b and Nic Baker. Next up: Faceclock Gallery, Philadelphia on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ CHRSBRRY is a bass and garage artist based in United States of America, with 15 
 
 ## Shares bills with
 
-Feral Sound, Nic Baker, mel b
+Feral Sound, mel b, Nic Baker
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrsbrry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrsbrry/)*

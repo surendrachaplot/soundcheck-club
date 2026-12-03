@@ -1,8 +1,8 @@
 # MALVADØNA
 
-MALVADØNA is a Footwork and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Liquidate, Manchester on Fri, 4 Dec 2026.
+MALVADØNA is a Bass and Footwork artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Liquidate, Manchester on Fri, 4 Dec 2026.
 
-MALVADØNA is a footwork and bass artist based in United Kingdom, with 10 gigs on soundcheck across Manchester. Often billed alongside AdomasLP, Girlfriend and 2CUTE2CUE. Next up: Liquidate, Manchester on Fri 4 Dec.
+MALVADØNA is a bass and footwork artist based in United Kingdom, with 10 gigs on soundcheck across Manchester. Often billed alongside AdomasLP, Girlfriend and 2CUTE2CUE. Next up: Liquidate, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MALVADØNA is a footwork and bass artist based in United Kingdom, with 10 gigs o
 
 AdomasLP, Girlfriend, 2CUTE2CUE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malvadona/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malvadona/)*

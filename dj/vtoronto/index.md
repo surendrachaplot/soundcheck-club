@@ -1,8 +1,8 @@
 # V (Toronto)
 
-V (Toronto) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 821 Runnymede Rd, Toronto on Sat, 9 Jan 2027.
+V (Toronto) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 821 Runnymede Rd, Toronto on Sat, 9 Jan 2027.
 
-V (Toronto) is a techno and trance artist based in Canada, with 7 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, MENACE. and R4TS. Next up: 821 Runnymede Rd, Toronto on Sat 9 Jan.
+V (Toronto) is a techno and hardcore artist based in Canada, with 7 gigs on soundcheck across Toronto. Often billed alongside KILL 9 1, MENACE. and R4TS. Next up: 821 Runnymede Rd, Toronto on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ V (Toronto) is a techno and trance artist based in Canada, with 7 gigs on soundc
 
 KILL 9 1, MENACE., R4TS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vtoronto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vtoronto/)*

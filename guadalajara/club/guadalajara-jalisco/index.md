@@ -1,6 +1,6 @@
 # Guadalajara, Jalisco
 
-Guadalajara, Jalisco is a music venue in Guadalajara with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PervertMX Guadalajara DarkRoom" on Sat, 5 Dec 2026.
+Guadalajara, Jalisco is a music venue in Guadalajara with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PervertMX Guadalajara DarkRoom" on Sat, 5 Dec 2026.
 
 Guadalajara, Jalisco is a music venue in Guadalajara listed on soundcheck. 3 upcoming gigs, with line-ups including Cameron St Denis, Mystery Affair, Paskal Vallis and Portugal. See dates, start times and who's playing.
 
@@ -12,4 +12,4 @@ Guadalajara, Jalisco is a music venue in Guadalajara listed on soundcheck. 3 upc
 | Fri, 18 Dec 2026 | EMOMx 3er Aniversario |  |
 | Sat, 13 Feb 2027 | PervertMx Guadalajara AMOR |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/guadalajara-jalisco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/guadalajara/club/guadalajara-jalisco/)*

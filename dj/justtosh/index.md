@@ -1,8 +1,8 @@
 # Just Tosh
 
-Just Tosh is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Foundry, San Francisco/Oakland on Thu, 3 Dec 2026.
+Just Tosh is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Foundry, San Francisco/Oakland on Thu, 3 Dec 2026.
 
-Just Tosh is a trance and techno artist, with 10 gigs on soundcheck across San Francisco/Oakland. Often billed alongside ELA MENTAL, Olivia Lauren and AGROPOL. Next up: The Foundry, San Francisco/Oakland on Thu 3 Dec.
+Just Tosh is a techno and trance artist, with 10 gigs on soundcheck across San Francisco/Oakland. Often billed alongside ELA MENTAL, Olivia Lauren and AGROPOL. Next up: The Foundry, San Francisco/Oakland on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Just Tosh is a trance and techno artist, with 10 gigs on soundcheck across San F
 
 ELA MENTAL, Olivia Lauren, AGROPOL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justtosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justtosh/)*

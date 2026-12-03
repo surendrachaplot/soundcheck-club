@@ -1,8 +1,8 @@
 # Girlfriend
 
-Girlfriend is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New Century Locker, Manchester on Fri, 4 Dec 2026.
+Girlfriend is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at New Century Locker, Manchester on Fri, 4 Dec 2026.
 
-Girlfriend is a house and techno artist based in United Kingdom, with 28 gigs on soundcheck across Manchester. Often billed alongside caonix, Shelle.y and Baba Sketch. Next up: New Century Locker, Manchester on Fri 4 Dec.
+Girlfriend is a house and techno artist based in United Kingdom, with 28 gigs on soundcheck across Manchester. Often billed alongside caonix, Shelle.y and atalaya. Next up: New Century Locker, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Girlfriend is a house and techno artist based in United Kingdom, with 28 gigs on
 
 ## Shares bills with
 
-caonix, Shelle.y, Baba Sketch
+caonix, Shelle.y, atalaya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/girlfriend/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/girlfriend/)*

@@ -1,6 +1,6 @@
 # Sam Farsio
 
-Sam Farsio is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Suma Han, Istanbul on Sat, 26 Dec 2026.
+Sam Farsio is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Suma Han, Istanbul on Sat, 26 Dec 2026.
 
 Sam Farsio is a techno and house artist based in United Arab Emirates, with 173 gigs on soundcheck across Dubai and Istanbul. Often billed alongside Mar+Mer, MOii and Jean B. Next up: Suma Han, Istanbul on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Sam Farsio is a techno and house artist based in United Arab Emirates, with 173 
 
 Mar+Mer, MOii, Jean B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfarsio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfarsio/)*

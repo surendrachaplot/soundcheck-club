@@ -1,8 +1,8 @@
 # Man From Rio
 
-Man From Rio is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Rio de Janeiro on Sat, 5 Dec 2026.
+Man From Rio is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Rio de Janeiro on Sat, 5 Dec 2026.
 
-Man From Rio is a house and disco artist based in Brazil, with 23 gigs on soundcheck across Berlin, Lisbon, Paris and Rio de Janeiro and 1 more. Often billed alongside Lysia, Bia Marques and Dj Nepal. Next up: TBA, Rio de Janeiro on Sat 5 Dec.
+Man From Rio is a house and baile funk artist based in Brazil, with 23 gigs on soundcheck across Berlin, Lisbon, Paris and Rio de Janeiro and 1 more. Often billed alongside Lysia, Bia Marques and Dj Nepal. Next up: TBA, Rio de Janeiro on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Man From Rio is a house and disco artist based in Brazil, with 23 gigs on soundc
 
 Lysia, Bia Marques, Dj Nepal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manfromrio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manfromrio/)*

@@ -1,8 +1,8 @@
 # DJ CHUY
 
-DJ CHUY is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dead Birds, Philadelphia on Fri, 4 Dec 2026.
+DJ CHUY is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dead Birds, Philadelphia on Fri, 4 Dec 2026.
 
-DJ CHUY is a club and techno artist based in United States of America, with 5 gigs on soundcheck across Philadelphia. Often billed alongside Quean, miipmiip and BLACKMDNA. Next up: Dead Birds, Philadelphia on Fri 4 Dec.
+DJ CHUY is a club and techno artist based in United States of America, with 5 gigs on soundcheck across Philadelphia. Often billed alongside miipmiip, Quean and BLACKMDNA. Next up: Dead Birds, Philadelphia on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ DJ CHUY is a club and techno artist based in United States of America, with 5 gi
 
 ## Shares bills with
 
-Quean, miipmiip, BLACKMDNA
+miipmiip, Quean, BLACKMDNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djchuy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djchuy/)*

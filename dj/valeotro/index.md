@@ -1,6 +1,6 @@
 # valeotro
 
-valeotro is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Metronomo, Santiago on Sat, 19 Dec 2026.
+valeotro is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Metronomo, Santiago on Sat, 19 Dec 2026.
 
 valeotro is a house and electronica artist based in Chile, with 14 gigs on soundcheck across Mexico City, Rio de Janeiro and Santiago. Often billed alongside Saulo, Javierss and Alejandro Paz. Next up: Sala Metronomo, Santiago on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ valeotro is a house and electronica artist based in Chile, with 14 gigs on sound
 
 Saulo, Javierss, Alejandro Paz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeotro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeotro/)*

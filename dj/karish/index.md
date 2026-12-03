@@ -1,13 +1,14 @@
 # KARISH
 
-KARISH is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Wed, 30 Dec 2026.
+KARISH is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 11 Dec 2026.
 
-KARISH is a trance and techno artist based in Netherlands, with 26 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 5 more. Often billed alongside 3LEEZA, two girls one mom and HANÀ. Next up: DSTRKT Club Berlin, Berlin on Wed 30 Dec.
+KARISH is a trance and techno artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 5 more. Often billed alongside 3LEEZA, two girls one mom and HANÀ. Next up: Lokschuppen Berlin, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Wed, 30 Dec 2026 | DSTRKT Club Berlin | Berlin |
 | Fri, 19 Feb 2027 | Lokschuppen Berlin | Berlin |
 
@@ -26,4 +27,4 @@ KARISH is a trance and techno artist based in Netherlands, with 26 gigs on sound
 
 3LEEZA, two girls one mom, HANÀ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karish/)*

@@ -1,8 +1,8 @@
 # Bouffant Bouffant
 
-Bouffant Bouffant is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Bouffant Bouffant is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Bouffant Bouffant is a house and techno artist based in United States of America, with 57 gigs on soundcheck across Berlin, Hanoi, Ho Chi Minh City and Hong Kong and 10 more. Often billed alongside Tristan Dufrene, phlegm and D1ME. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Bouffant Bouffant is a house and techno artist based in United States of America, with 57 gigs on soundcheck across Berlin, Hanoi, Ho Chi Minh City and Hong Kong and 10 more. Often billed alongside phlegm, Tristan Dufrene and D1ME. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bouffant Bouffant is a house and techno artist based in United States of America
 
 ## Shares bills with
 
-Tristan Dufrene, phlegm, D1ME
+phlegm, Tristan Dufrene, D1ME
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bouffantbouffant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bouffantbouffant/)*

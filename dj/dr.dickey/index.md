@@ -1,8 +1,8 @@
 # Dr. Dickey
 
-Dr. Dickey is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 4 Dec 2026.
+Dr. Dickey is a Hardcore and Breakcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Velvet, Berlin on Fri, 4 Dec 2026.
 
-Dr. Dickey is a hardcore and gabber artist based in Belgium, with 10 gigs on soundcheck across Amsterdam, Berlin and Brussels. Often billed alongside Gabybaby, Neutralised and PIPA DE MA$$A. Next up: Blue Velvet, Berlin on Fri 4 Dec.
+Dr. Dickey is a hardcore and breakcore artist based in Belgium, with 10 gigs on soundcheck across Amsterdam, Berlin and Brussels. Often billed alongside Gabybaby, malicedeejay and Neutralised. Next up: Blue Velvet, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dr. Dickey is a hardcore and gabber artist based in Belgium, with 10 gigs on sou
 
 ## Shares bills with
 
-Gabybaby, Neutralised, PIPA DE MA$$A
+Gabybaby, malicedeejay, Neutralised
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.dickey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.dickey/)*

@@ -1,8 +1,8 @@
 # Solo (3)
 
-Solo (3) is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wharf Chambers, Leeds on Fri, 15 Jan 2027.
+Solo (3) is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wharf Chambers, Leeds on Fri, 15 Jan 2027.
 
-Solo is a jungle and drum & bass artist based in United Kingdom, with 24 gigs on soundcheck across Leeds and London. Often billed alongside Diverge, LD50 and Chinese Daughter. Next up: Wharf Chambers, Leeds on Fri 15 Jan.
+Solo is a drum & bass and jungle artist based in United Kingdom, with 24 gigs on soundcheck across Leeds and London. Often billed alongside Diverge, LD50 and Chinese Daughter. Next up: Wharf Chambers, Leeds on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Solo is a jungle and drum & bass artist based in United Kingdom, with 24 gigs on
 
 Diverge, LD50, Chinese Daughter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solo-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solo-3/)*

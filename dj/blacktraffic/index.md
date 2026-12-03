@@ -1,6 +1,6 @@
 # Black Traffic
 
-Black Traffic is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Groundless Factory, Beijing on Sat, 5 Dec 2026.
+Black Traffic is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Groundless Factory, Beijing on Sat, 5 Dec 2026.
 
 Black Traffic is a techno and hardcore artist based in Ireland, with 84 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Beijing and 16 more. Often billed alongside blk., Jezza & Jod and Jason Cluff. Next up: Groundless Factory, Beijing on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Black Traffic is a techno and hardcore artist based in Ireland, with 84 gigs on 
 
 blk., Jezza & Jod, Jason Cluff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blacktraffic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blacktraffic/)*

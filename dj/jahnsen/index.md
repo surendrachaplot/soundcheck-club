@@ -1,6 +1,6 @@
 # Jahnsen
 
-Jahnsen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Franca, Los Angeles on Fri, 11 Dec 2026.
+Jahnsen is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Franca, Los Angeles on Fri, 11 Dec 2026.
 
 Jahnsen is a house and tech house artist, with 12 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Sharkydilla, Fabri Es and Hey Two Step!. Next up: Bar Franca, Los Angeles on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Jahnsen is a house and tech house artist, with 12 gigs on soundcheck across Los 
 
 Sharkydilla, Fabri Es, Hey Two Step!
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jahnsen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jahnsen/)*

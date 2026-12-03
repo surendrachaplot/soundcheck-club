@@ -1,8 +1,8 @@
 # Sinopoli
 
-Sinopoli is a House and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Floyd, Miami on Thu, 3 Dec 2026.
+Sinopoli is a House and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Floyd, Miami on Thu, 3 Dec 2026.
 
-Sinopoli is a house and experimental artist based in United States of America, with 12 gigs on soundcheck across Bogotá and Miami. Often billed alongside Cami di Marzo, Nikita Green and SIEGEL. Next up: Floyd, Miami on Thu 3 Dec.
+Sinopoli is a house and experimental artist based in United States of America, with 12 gigs on soundcheck across Bogotá and Miami. Often billed alongside Cami di Marzo, grant sabadash and Nikita Green. Next up: Floyd, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sinopoli is a house and experimental artist based in United States of America, w
 
 ## Shares bills with
 
-Cami di Marzo, Nikita Green, SIEGEL (2)
+Cami di Marzo, grant sabadash, Nikita Green
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinopoli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinopoli/)*

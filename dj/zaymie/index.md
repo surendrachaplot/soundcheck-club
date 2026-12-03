@@ -1,8 +1,8 @@
 # zaymie
 
-zaymie is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Fri, 15 Jan 2027.
+zaymie is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Fri, 15 Jan 2027.
 
-zaymie is an electronic artist based in Denmark, with 5 gigs on soundcheck across Copenhagen. Often billed alongside CALIFANO, SimSi and sendo. Next up: H15 Scene & Studio, Copenhagen on Fri 15 Jan.
+zaymie is an electronic artist based in Denmark, with 5 gigs on soundcheck across Copenhagen. Often billed alongside CALIFANO, sendo and SimSi. Next up: H15 Scene & Studio, Copenhagen on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ zaymie is an electronic artist based in Denmark, with 5 gigs on soundcheck acros
 
 ## Shares bills with
 
-CALIFANO, SimSi, sendo
+CALIFANO, sendo, SimSi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zaymie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zaymie/)*

@@ -1,8 +1,8 @@
 # Sébastien Forrester
 
-Sébastien Forrester is a Experimental and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Péniche Adélaïde, Paris on Sat, 5 Dec 2026.
+Sébastien Forrester is a Bass and Experimental artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Péniche Adélaïde, Paris on Sat, 5 Dec 2026.
 
-Sébastien Forrester is an experimental and bass artist based in France, with 11 gigs on soundcheck across Brussels, Lyon, Montreal and Paris and 2 more. Often billed alongside Brodinski, Sara Persico and 0neo. Next up: Péniche Adélaïde, Paris on Sat 5 Dec.
+Sébastien Forrester is a bass and experimental artist based in France, with 11 gigs on soundcheck across Brussels, Lyon, Montreal and Paris and 2 more. Often billed alongside Brodinski, Sara Persico and 0neo. Next up: Péniche Adélaïde, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Sébastien Forrester is an experimental and bass artist based in France, with 11
 
 Brodinski, Sara Persico, 0neo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebastienforrester/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebastienforrester/)*

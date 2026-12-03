@@ -1,6 +1,6 @@
 # KINKY RAVE w/ Lockhart (UK) at TBA - Secret place / Zemitana
 
-KINKY RAVE w/ Lockhart (UK) at TBA - Secret place / Zemitana on Fri 4 Dec, Riga. 5 artists: Ksenia Kamikaza, LETRIX, Lockhart and Pulss and 1 more. Techno and House. See the line-up on soundcheck.
+KINKY RAVE w/ Lockhart (UK) at TBA - Secret place / Zemitana on Fri 4 Dec, Riga. 4 artists: Ksenia Kamikaza, Lockhart, Pulss and UZAY. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,7 +11,6 @@ KINKY RAVE w/ Lockhart (UK) at TBA - Secret place / Zemitana on Fri 4 Dec, Riga.
 ## Line-up
 
 - Ksenia Kamikaza
-- LETRIX
 - Lockhart
 - Pulss
 - UZAY

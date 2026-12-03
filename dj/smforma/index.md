@@ -1,8 +1,8 @@
 # SMFORMA
 
-SMFORMA is a EBM and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Thu, 17 Dec 2026.
+SMFORMA is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Thu, 17 Dec 2026.
 
-SMFORMA is an ebm and techno artist based in Spain, with 13 gigs on soundcheck across Barcelona, Berlin, Madrid and Tallinn and 2 more. Often billed alongside Squaric, Alemal and Alpha Sect. Next up: Moog Club, Barcelona on Thu 17 Dec.
+SMFORMA is an ebm and industrial artist based in Spain, with 13 gigs on soundcheck across Barcelona, Berlin, Madrid and Tallinn and 2 more. Often billed alongside Squaric, Alemal and Alpha Sect. Next up: Moog Club, Barcelona on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SMFORMA is an ebm and techno artist based in Spain, with 13 gigs on soundcheck a
 
 Squaric, Alemal, Alpha Sect
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smforma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smforma/)*

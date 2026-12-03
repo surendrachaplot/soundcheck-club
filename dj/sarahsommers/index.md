@@ -1,6 +1,6 @@
 # Sarah Sommers
 
-Sarah Sommers is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trough X Sydney, Sydney on Sat, 5 Dec 2026.
+Sarah Sommers is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Trough X Sydney, Sydney on Sat, 5 Dec 2026.
 
 Sarah Sommers is a techno and house artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Austin, Barcelona and Beijing and 28 more. Often billed alongside Handmade, Josef Kunz and Dr. Rubinstein. Next up: Trough X Sydney, Sydney on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Sarah Sommers is a techno and house artist based in Germany, with 65 gigs on sou
 
 Handmade, Josef Kunz, Dr. Rubinstein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahsommers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahsommers/)*

@@ -1,8 +1,8 @@
 # Fes Bondat
 
-Fes Bondat is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Fri, 25 Dec 2026.
+Fes Bondat is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Fri, 25 Dec 2026.
 
-Fes Bondat is a house and afro house artist based in Spain, with 10 gigs on soundcheck across Valencia. Often billed alongside Gurrex, alvar. and Clemente (ES). Next up: Spook Club, Valencia on Fri 25 Dec.
+Fes Bondat is a house and afro house artist based in Spain, with 10 gigs on soundcheck across Valencia. Often billed alongside alvar., Gurrex and Clemente (ES). Next up: Spook Club, Valencia on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fes Bondat is a house and afro house artist based in Spain, with 10 gigs on soun
 
 ## Shares bills with
 
-Gurrex, alvar., Clemente (ES)
+alvar., Gurrex, Clemente (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fesbondat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fesbondat/)*

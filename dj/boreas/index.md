@@ -1,6 +1,6 @@
 # Boreas
 
-Boreas is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gapclub, Chengdu on Fri, 4 Dec 2026.
+Boreas is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gapclub, Chengdu on Fri, 4 Dec 2026.
 
 Boreas is a techno and club artist based in China, with 140 gigs on soundcheck across Beijing, Chengdu, Chongqing and Shanghai. Often billed alongside KITINN, Terra and 150xs. Next up: Gapclub, Chengdu on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Boreas is a techno and club artist based in China, with 140 gigs on soundcheck a
 
 KITINN, Terra, 150xs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boreas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boreas/)*

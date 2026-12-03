@@ -1,8 +1,8 @@
 # KLAU (6)
 
-KLAU (6) is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Club (Málaga), Malaga on Sat, 5 Dec 2026.
+KLAU (6) is a Electronica and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Club (Málaga), Malaga on Sat, 5 Dec 2026.
 
-KLAU is an electronica and house artist based in Spain, with 11 gigs on soundcheck across Madrid, Malaga and Marseille. Often billed alongside Miqui Brightside, Neeiv and TSVI. Next up: The Club (Málaga), Malaga on Sat 5 Dec.
+KLAU is an electronica and baile funk artist based in Spain, with 11 gigs on soundcheck across Madrid, Malaga and Marseille. Often billed alongside Miqui Brightside, Neeiv and TSVI. Next up: The Club (Málaga), Malaga on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KLAU is an electronica and house artist based in Spain, with 11 gigs on soundche
 
 Miqui Brightside, Neeiv, TSVI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klau-6/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klau-6/)*

@@ -1,6 +1,6 @@
 # Asha Jasz
 
-Asha Jasz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moondog Hifi, New York City on Sat, 5 Dec 2026.
+Asha Jasz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moondog Hifi, New York City on Sat, 5 Dec 2026.
 
 Asha Jasz is a house and techno artist based in Poland, with 38 gigs on soundcheck across Detroit, New York City and Washington DC. Often billed alongside Jay Prouty, Vivian Wang and Connie. Next up: Moondog Hifi, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Asha Jasz is a house and techno artist based in Poland, with 38 gigs on soundche
 
 Jay Prouty, Vivian Wang, Connie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashajasz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashajasz/)*

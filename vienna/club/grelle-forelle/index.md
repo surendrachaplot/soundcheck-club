@@ -1,6 +1,6 @@
 # Grelle Forelle
 
-Grelle Forelle is a music venue in Vienna with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Step Forward pres. Eargasmgod" on Fri, 4 Dec 2026.
+Grelle Forelle is a music venue in Vienna with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Step Forward pres. Eargasmgod" on Fri, 4 Dec 2026.
 
 Grelle Forelle is a music venue in Vienna listed on soundcheck. 8 upcoming gigs, with line-ups including Anna Ullrich, BOHO, Crazy Sonic and Crystal O and 2 more. See dates, start times and who's playing. Spittelauer Lände 12; 1090 Vienna; Austria.
 
@@ -21,4 +21,4 @@ Grelle Forelle is a music venue in Vienna listed on soundcheck. 8 upcoming gigs,
 
 Spittelauer Lände 12; 1090 Vienna; Austria, Vienna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/grelle-forelle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/grelle-forelle/)*

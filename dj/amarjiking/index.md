@@ -1,6 +1,6 @@
 # Amarji King
 
-Amarji King is a Club and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
+Amarji King is a Club and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
 
 Amarji King is a club and techno artist based in United States of America, with 67 gigs on soundcheck across Atlanta, Austin, Baltimore and Chicago and 12 more. Often billed alongside HYPERFEMME, Shy Margiela and BLAIZE. Next up: Ausgang Plaza, Montreal on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Amarji King is a club and techno artist based in United States of America, with 
 
 HYPERFEMME, Shy Margiela, BLAIZE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amarjiking/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amarjiking/)*

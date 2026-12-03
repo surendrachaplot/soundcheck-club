@@ -1,8 +1,8 @@
 # Benefice
 
-Benefice is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Thu, 31 Dec 2026.
+Benefice is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M7 Club, Barcelona on Thu, 31 Dec 2026.
 
-Benefice is a techno and industrial artist, with 12 gigs on soundcheck across Barcelona, Milan and Prague. Often billed alongside LeStrange, Adviro and Ansea. Next up: M7 Club, Barcelona on Thu 31 Dec.
+Benefice is a techno and electronica artist, with 12 gigs on soundcheck across Barcelona, Milan and Prague. Often billed alongside LeStrange, Adviro and Ansea. Next up: M7 Club, Barcelona on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Benefice is a techno and industrial artist, with 12 gigs on soundcheck across Ba
 
 LeStrange, Adviro, Ansea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benefice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benefice/)*

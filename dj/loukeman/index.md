@@ -1,8 +1,8 @@
 # Loukeman
 
-Loukeman is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Newspeak, Montreal on Fri, 4 Dec 2026.
+Loukeman is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Newspeak, Montreal on Fri, 4 Dec 2026.
 
-Loukeman is a house and electronica artist based in Canada, with 36 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Bristol and 13 more. Often billed alongside Vegyn, Lis Dalton and Marie Davidson. Next up: Newspeak, Montreal on Fri 4 Dec.
+Loukeman is a house and electronica artist based in Canada, with 36 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Bristol and 13 more. Often billed alongside Vegyn, ¥ØU$UK€ ¥UK1MAT$U and Lis Dalton. Next up: Newspeak, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Loukeman is a house and electronica artist based in Canada, with 36 gigs on soun
 
 ## Shares bills with
 
-Vegyn, Lis Dalton, Marie Davidson
+Vegyn, ¥ØU$UK€ ¥UK1MAT$U, Lis Dalton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loukeman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loukeman/)*

@@ -1,6 +1,6 @@
 # Giorgio Gigli
 
-Giorgio Gigli is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
+Giorgio Gigli is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
 
 Giorgio Gigli is a techno and house artist based in Italy, with 43 gigs on soundcheck across Berlin, Naples and Rome. Often billed alongside Zerø, GNMR and Alessandro Adriani. Next up: Cieloterra, Rome on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Giorgio Gigli is a techno and house artist based in Italy, with 43 gigs on sound
 
 Zerø, GNMR, Alessandro Adriani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiogigli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiogigli/)*

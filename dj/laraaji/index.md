@@ -1,8 +1,8 @@
 # Laraaji
 
-Laraaji is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW / WWW X / WWW β, Tokyo on Thu, 31 Dec 2026.
+Laraaji is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WWW / WWW X / WWW β, Tokyo on Thu, 31 Dec 2026.
 
-Laraaji is an ambient and experimental artist based in United States of America, with 48 gigs on soundcheck across Baltimore, Berlin, Brussels and Cologne and 12 more. Often billed alongside K Wata, Avalon Emerson and Baby Leo. Next up: WWW / WWW X / WWW β, Tokyo on Thu 31 Dec.
+Laraaji is an ambient and experimental artist based in United States of America, with 48 gigs on soundcheck across Baltimore, Berlin, Brussels and Cologne and 12 more. Often billed alongside K Wata, aka-Sol and Avalon Emerson. Next up: WWW / WWW X / WWW β, Tokyo on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Laraaji is an ambient and experimental artist based in United States of America,
 
 ## Shares bills with
 
-K Wata, Avalon Emerson, Baby Leo
+K Wata, aka-Sol, Avalon Emerson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laraaji/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laraaji/)*

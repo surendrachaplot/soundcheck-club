@@ -1,6 +1,6 @@
 # Dj female
 
-Dj female is a Experimental and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eris, New York City on Fri, 11 Dec 2026.
+Dj female is a Experimental and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Eris, New York City on Fri, 11 Dec 2026.
 
 Dj female is an experimental and house artist based in United States of America, with 5 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside Alien D, Baroque Hoe and Carpet (F.L.H.P). Next up: Eris, New York City on Fri 11 Dec.
 
@@ -21,4 +21,4 @@ Dj female is an experimental and house artist based in United States of America,
 
 Alien D, Baroque Hoe, Carpet (F.L.H.P)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfemale/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfemale/)*

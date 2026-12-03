@@ -1,8 +1,8 @@
 # Jody Wisternoff
 
-Jody Wisternoff is a Progressive House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat, 5 Dec 2026.
+Jody Wisternoff is a Progressive House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat, 5 Dec 2026.
 
-Jody Wisternoff is a progressive house and house artist based in United Kingdom, with 119 gigs on soundcheck across Amsterdam, Auckland, Austin and Baltimore and 44 more. Often billed alongside Nicky Elisabeth, Dosem and Marsh. Next up: Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat 5 Dec.
+Jody Wisternoff is a progressive house and house artist based in United Kingdom, with 120 gigs on soundcheck across Amsterdam, Auckland, Austin and Baltimore and 44 more. Often billed alongside Nicky Elisabeth, Dosem and Marsh. Next up: Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Jody Wisternoff is a progressive house and house artist based in United Kingdom,
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Pica (Port Melbourne Industrial Centre for the Arts) | Melbourne |
 | Sat, 12 Dec 2026 | The Cause | London |
+| Thu, 31 Dec 2026 | 1015 Folsom | San Francisco/Oakland |
 | Sat, 30 Jan 2027 | Archive | Leeds |
 
 ## Recently played
@@ -27,4 +28,4 @@ Jody Wisternoff is a progressive house and house artist based in United Kingdom,
 
 Nicky Elisabeth, Dosem, Marsh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jodywisternoff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jodywisternoff/)*

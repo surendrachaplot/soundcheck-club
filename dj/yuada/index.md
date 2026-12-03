@@ -1,8 +1,8 @@
 # Yuada
 
-Yuada is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
+Yuada is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
 
-Yuada is a techno and trance artist based in Japan, with 13 gigs on soundcheck across Berlin, Cologne, Frankfurt and Malmo and 4 more. Often billed alongside Chris Liebing, 42L and ABOUT SOFIYA. Next up: WOMB, Tokyo on Fri 18 Dec.
+Yuada is a techno and tech house artist based in Japan, with 13 gigs on soundcheck across Berlin, Cologne, Frankfurt and Malmo and 4 more. Often billed alongside Chris Liebing, 42L and ABOUT SOFIYA. Next up: WOMB, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Yuada is a techno and trance artist based in Japan, with 13 gigs on soundcheck a
 
 Chris Liebing, 42L (1), ABOUT SOFIYA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuada/)*

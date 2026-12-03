@@ -1,6 +1,6 @@
 # JADE CAO
 
-JADE CAO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
+JADE CAO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
 
 JADE CAO is a techno and house artist based in United States of America, with 37 gigs on soundcheck across Baltimore, Boston, New York City and Washington DC. Often billed alongside Matthew Cha, Marteka Fair and CLAUDIX. Next up: 618 DC, Washington DC on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ JADE CAO is a techno and house artist based in United States of America, with 37
 
 Matthew Cha, Marteka Fair, CLAUDIX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jadecao/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jadecao/)*

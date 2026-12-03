@@ -1,6 +1,6 @@
 # Red Laser with Franz Scala at The White Hotel
 
-Red Laser with Franz Scala at The White Hotel on Sat 5 Dec, Manchester. 6 artists: Ellie Anderson, Flash Mitra, Franz Scala and Il Bosco and 2 more. Disco and Acid. See the line-up on soundcheck.
+Red Laser with Franz Scala at The White Hotel on Sat 5 Dec, Manchester. 6 artists: Ellie Anderson, Flash Mitra, Franz Scala and Il Bosco and 2 more. Acid and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

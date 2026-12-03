@@ -1,8 +1,8 @@
 # submarine
 
-submarine is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Fri, 8 Jan 2027.
+submarine is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Fri, 8 Jan 2027.
 
-submarine is a drum & bass and dubstep artist based in Germany, with 21 gigs on soundcheck across Auckland, Basel, Berlin and Bristol and 8 more. Often billed alongside Alix Perez, Monty and SP:MC. Next up: Phonox, London on Fri 8 Jan.
+submarine is a drum & bass and dubstep artist based in Germany, with 21 gigs on soundcheck across Auckland, Basel, Berlin and Bristol and 8 more. Often billed alongside Alix Perez, Monty and Sancta. Next up: Phonox, London on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ submarine is a drum & bass and dubstep artist based in Germany, with 21 gigs on 
 
 ## Shares bills with
 
-Alix Perez, Monty, SP:MC
+Alix Perez, Monty, Sancta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/submarine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/submarine/)*

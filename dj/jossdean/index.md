@@ -1,6 +1,6 @@
 # Joss Dean
 
-Joss Dean is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Studios, Sheffield on Fri, 11 Dec 2026.
+Joss Dean is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Studios, Sheffield on Fri, 11 Dec 2026.
 
 Joss Dean is a house and tech house artist based in United Kingdom, with 100 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 33 more. Often billed alongside Tommy Phillips, Max Dean and Ozzie Guven. Next up: Electric Studios, Sheffield on Fri 11 Dec.
 
@@ -31,4 +31,4 @@ Joss Dean is a house and tech house artist based in United Kingdom, with 100 gig
 
 Tommy Phillips, Max Dean, Ozzie Guven
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jossdean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jossdean/)*

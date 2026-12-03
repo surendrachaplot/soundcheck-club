@@ -1,6 +1,6 @@
 # Notwelcome
 
-Notwelcome is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at B2 Rīga, Riga on Sat, 5 Dec 2026.
+Notwelcome is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at B2 Rīga, Riga on Sat, 5 Dec 2026.
 
 Notwelcome is a house and techno artist based in Latvia, with 49 gigs on soundcheck across Riga. Often billed alongside ARRISHA, Kelvin and Aniri Chan. Next up: B2 Rīga, Riga on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Notwelcome is a house and techno artist based in Latvia, with 49 gigs on soundch
 
 ARRISHA, Kelvin, Aniri Chan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notwelcome/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notwelcome/)*

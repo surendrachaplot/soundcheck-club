@@ -1,8 +1,8 @@
 # ELLE FIERCE
 
-ELLE FIERCE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Thu, 31 Dec 2026.
+ELLE FIERCE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Thu, 31 Dec 2026.
 
-ELLE FIERCE is a techno and house artist based in United Kingdom, with 24 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 3 more. Often billed alongside Suzie The Cockroach, dj g2g and Britney Speed. Next up: Den Anden Side, Copenhagen on Thu 31 Dec.
+ELLE FIERCE is a techno and house artist based in United Kingdom, with 24 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 3 more. Often billed alongside dj g2g, Suzie The Cockroach and Britney Speed. Next up: Den Anden Side, Copenhagen on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ELLE FIERCE is a techno and house artist based in United Kingdom, with 24 gigs o
 
 ## Shares bills with
 
-Suzie The Cockroach, dj g2g, Britney Speed
+dj g2g, Suzie The Cockroach, Britney Speed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellefierce/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellefierce/)*

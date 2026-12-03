@@ -1,6 +1,6 @@
 # akii
 
-akii is a Bass and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Wed, 20 Jan 2027.
+akii is a Bass and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Numm, Tokyo on Wed, 20 Jan 2027.
 
 akii is a bass and dub artist based in Japan, with 63 gigs on soundcheck across Barcelona, Berlin, Chubu and Kyoto and 1 more. Often billed alongside M.I.O, Aliceyuki and MUNÉO. Next up: Numm, Tokyo on Wed 20 Jan.
 
@@ -25,4 +25,4 @@ akii is a bass and dub artist based in Japan, with 63 gigs on soundcheck across 
 
 M.I.O, Aliceyuki, MUNÉO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akii/)*

@@ -1,8 +1,8 @@
 # alizé.e
 
-alizé.e is a Dub and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
+alizé.e is a Dub and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
 
-alizé.e is a dub and house artist based in France, with 22 gigs on soundcheck across Berlin, Bologna and Brussels. Often billed alongside scdr, Andriy K. and Kat Never. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
+alizé.e is a dub and bass artist based in France, with 22 gigs on soundcheck across Berlin, Bologna and Brussels. Often billed alongside scdr, Andriy K. and Kat Never. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ alizé.e is a dub and house artist based in France, with 22 gigs on soundcheck a
 
 scdr, Andriy K., Kat Never
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alize.e/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alize.e/)*

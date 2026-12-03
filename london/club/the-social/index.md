@@ -1,6 +1,6 @@
 # The Social
 
-The Social is a music venue in London with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SOCIAL JUNGLE: Jumping Jack Frost + DJ Ron + Ros Atkins + Illmatika" on Sat, 5 Dec 2026.
+The Social is a music venue in London with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SOCIAL JUNGLE: Jumping Jack Frost + DJ Ron + Ros Atkins + Illmatika" on Sat, 5 Dec 2026.
 
 The Social is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Andy Dunn, Ben Repertoire, Bradley Circles and Deselecta and 2 more. See dates, start times and who's playing. 5 Little Portland Street; Fitzrovia; London W1W 7JD; United Kingdom.
 
@@ -19,4 +19,4 @@ The Social is a music venue in London listed on soundcheck. 6 upcoming gigs, wit
 
 5 Little Portland Street; Fitzrovia; London W1W 7JD; United Kingdom, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-social/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-social/)*

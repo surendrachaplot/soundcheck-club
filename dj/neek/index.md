@@ -1,8 +1,8 @@
 # Neek
 
-Neek is a Techno and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
+Neek is a Dubstep and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
-Neek is a techno and dubstep artist based in United Kingdom, with 78 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 36 more. Often billed alongside Kahn, Medis and KRUELTY. Next up: fabric, London on Fri 4 Dec.
+Neek is a dubstep and techno artist based in United Kingdom, with 78 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 36 more. Often billed alongside Kahn, Medis and KRUELTY. Next up: fabric, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Neek is a techno and dubstep artist based in United Kingdom, with 78 gigs on sou
 
 Kahn, Medis, KRUELTY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neek/)*

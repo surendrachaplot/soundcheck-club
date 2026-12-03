@@ -1,6 +1,6 @@
 # Bok Bok
 
-Bok Bok is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Thu, 31 Dec 2026.
+Bok Bok is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Thu, 31 Dec 2026.
 
 Bok Bok is a club and bass artist based in United Kingdom, with 89 gigs on soundcheck across Amsterdam, Baltimore, Beijing and Berlin and 28 more. Often billed alongside Ikonika, Girl Unit and Nico Adomako. Next up: Colour Factory, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Bok Bok is a club and bass artist based in United Kingdom, with 89 gigs on sound
 
 Ikonika, Girl Unit, Nico Adomako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bokbok/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bokbok/)*

@@ -1,6 +1,6 @@
 # Lorenzo Aribone
 
-Lorenzo Aribone is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
+Lorenzo Aribone is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
 Lorenzo Aribone is a house and techno artist based in Italy, with 47 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 12 more. Often billed alongside Cristian Sarde, Alex Dima and Munir Nadir. Next up: Bunker, Turin on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Lorenzo Aribone is a house and techno artist based in Italy, with 47 gigs on sou
 
 Cristian Sarde, Alex Dima, Munir Nadir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lorenzoaribone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lorenzoaribone/)*

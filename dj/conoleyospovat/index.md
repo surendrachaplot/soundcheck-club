@@ -1,6 +1,6 @@
 # Conoley Ospovat
 
-Conoley Ospovat is a Acid and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Chicago on Fri, 25 Dec 2026.
+Conoley Ospovat is a Acid and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Chicago on Fri, 25 Dec 2026.
 
 Conoley Ospovat is an acid and ambient artist based in United States of America, with 22 gigs on soundcheck across Chicago and Portland. Often billed alongside m50, Dan Lodig and Mesak. Next up: TBA, Chicago on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Conoley Ospovat is an acid and ambient artist based in United States of America,
 
 m50, Dan Lodig, Mesak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conoleyospovat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conoleyospovat/)*

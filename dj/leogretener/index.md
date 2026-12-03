@@ -1,8 +1,8 @@
 # Leo Gretener
 
-Leo Gretener is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+Leo Gretener is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
-Leo Gretener is a house and electronica artist based in Switzerland, with 27 gigs on soundcheck across Geneva, Manchester and Zurich. Often billed alongside Princess P, Kalabrese and Ethimm. Next up: Kauz, Zurich on Fri 11 Dec.
+Leo Gretener is an electronica and house artist based in Switzerland, with 27 gigs on soundcheck across Geneva, Manchester and Zurich. Often billed alongside Princess P, Kalabrese and Ethimm. Next up: Kauz, Zurich on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Leo Gretener is a house and electronica artist based in Switzerland, with 27 gig
 
 Princess P, Kalabrese, Ethimm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leogretener/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leogretener/)*

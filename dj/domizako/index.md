@@ -1,8 +1,8 @@
 # domizako
 
-domizako is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Fri, 11 Dec 2026.
+domizako is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Fri, 11 Dec 2026.
 
-domizako is a techno and experimental artist, with 58 gigs on soundcheck across Amsterdam, Berlin, Bratislava and London and 3 more. Often billed alongside Kaa Glo, NEW MAGIC MEDIA and Kewu. Next up: Fuchs2, Prague on Fri 11 Dec.
+domizako is a techno and club artist, with 58 gigs on soundcheck across Amsterdam, Berlin, Bratislava and London and 3 more. Often billed alongside Kaa Glo, NEW MAGIC MEDIA and Kewu. Next up: Fuchs2, Prague on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ domizako is a techno and experimental artist, with 58 gigs on soundcheck across 
 
 Kaa Glo, NEW MAGIC MEDIA, Kewu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domizako/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domizako/)*

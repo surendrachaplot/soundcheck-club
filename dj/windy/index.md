@@ -1,8 +1,8 @@
 # Windy
 
-Windy is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Meteor Studio, Tbilisi on Sat, 5 Dec 2026.
+Windy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Meteor Studio, Tbilisi on Sat, 5 Dec 2026.
 
-Windy is a house and trance artist based in Georgia, with 7 gigs on soundcheck across Berlin, Seoul and Tbilisi. Often billed alongside Aku, Kanko and SADUN. Next up: Meteor Studio, Tbilisi on Sat 5 Dec.
+Windy is a house and techno artist based in Georgia, with 7 gigs on soundcheck across Berlin, Seoul and Tbilisi. Often billed alongside Aku, iceworld and Kanko. Next up: Meteor Studio, Tbilisi on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Windy is a house and trance artist based in Georgia, with 7 gigs on soundcheck a
 
 ## Shares bills with
 
-Aku, Kanko, SADUN
+Aku, iceworld, Kanko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/windy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/windy/)*

@@ -1,8 +1,8 @@
 # miranda ku
 
-miranda ku is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Thu, 31 Dec 2026.
+miranda ku is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawnshop, Taipei on Thu, 31 Dec 2026.
 
-miranda ku is a techno and trance artist based in Taiwan, with 62 gigs on soundcheck across Manila, Seoul, Taipei and Tokyo. Often billed alongside Kerena, Tsui and Al Burro. Next up: Pawnshop, Taipei on Thu 31 Dec.
+miranda ku is a techno and minimal artist based in Taiwan, with 62 gigs on soundcheck across Manila, Seoul, Taipei and Tokyo. Often billed alongside Kerena, Tsui and Al Burro. Next up: Pawnshop, Taipei on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ miranda ku is a techno and trance artist based in Taiwan, with 62 gigs on soundc
 
 Kerena, Tsui, Al Burro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miranda-ku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miranda-ku/)*

@@ -1,8 +1,8 @@
 # Young Marco
 
-Young Marco is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Young Marco is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
-Young Marco is a house and techno artist based in Netherlands, with 241 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 74 more. Often billed alongside Job Jobse, DJ Gigola and Narciss. Next up: FVTVR, Paris on Fri 4 Dec.
+Young Marco is a house and techno artist based in Netherlands, with 242 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 74 more. Often billed alongside Job Jobse, DJ Gigola and Narciss. Next up: FVTVR, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Young Marco is a house and techno artist based in Netherlands, with 241 gigs on 
 | Sat, 19 Dec 2026 | 013 Poppodium | Netherlands |
 | Fri, 8 Jan 2027 | Palais | London |
 | Fri, 29 Jan 2027 | gallery 1986 | Vilnius |
+| Sun, 7 Feb 2027 | Lofi | Amsterdam |
 | Sat, 15 May 2027 | Het Twiske | Amsterdam |
 | Thu, 19 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -30,4 +31,4 @@ Young Marco is a house and techno artist based in Netherlands, with 241 gigs on 
 
 Job Jobse, DJ Gigola, Narciss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngmarco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngmarco/)*

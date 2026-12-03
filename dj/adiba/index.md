@@ -1,8 +1,8 @@
 # Adiba
 
-Adiba is a Garage and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jumbi, London on Thu, 31 Dec 2026.
+Adiba is a Amapiano and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jumbi, London on Thu, 31 Dec 2026.
 
-Adiba is a garage and dancehall artist based in United Kingdom, with 8 gigs on soundcheck across Berlin and London. Often billed alongside Bussa, Chris Collins and DJ Nate. Next up: Jumbi, London on Thu 31 Dec.
+Adiba is an amapiano and dancehall artist based in United Kingdom, with 8 gigs on soundcheck across Berlin and London. Often billed alongside blissy e, Bussa and Chris Collins. Next up: Jumbi, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Adiba is a garage and dancehall artist based in United Kingdom, with 8 gigs on s
 
 ## Shares bills with
 
-Bussa, Chris Collins, DJ Nate
+blissy e, Bussa, Chris Collins
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adiba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adiba/)*

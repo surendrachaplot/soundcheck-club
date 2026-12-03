@@ -1,8 +1,8 @@
 # TRID3NT
 
-TRID3NT is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 26 Dec 2026.
+TRID3NT is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 26 Dec 2026.
 
-TRID3NT is a club and hip-hop artist based in Japan, with 9 gigs on soundcheck across Tokyo. Often billed alongside RYO2, HATSUYUKI and CHIKA. Next up: ZEROTOKYO, Tokyo on Sat 26 Dec.
+TRID3NT is a club and hip-hop artist based in Japan, with 9 gigs on soundcheck across Tokyo. Often billed alongside RYO2, HATSUYUKI and æ-chan. Next up: ZEROTOKYO, Tokyo on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ TRID3NT is a club and hip-hop artist based in Japan, with 9 gigs on soundcheck a
 
 ## Shares bills with
 
-RYO2, HATSUYUKI, CHIKA
+RYO2, HATSUYUKI, æ-chan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trid3nt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trid3nt/)*

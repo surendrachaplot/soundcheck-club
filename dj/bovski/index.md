@@ -1,6 +1,6 @@
 # BOVSKI
 
-BOVSKI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
+BOVSKI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
 
 BOVSKI is a techno and house artist based in Germany, with 28 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Dublin and 12 more. Often billed alongside A.N.I., Charleen Herzig and Johannes Schuster. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ BOVSKI is a techno and house artist based in Germany, with 28 gigs on soundcheck
 
 A.N.I., Charleen Herzig, Johannes Schuster
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bovski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bovski/)*

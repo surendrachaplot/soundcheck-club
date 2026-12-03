@@ -1,14 +1,14 @@
 # SAFA
 
-SAFA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+SAFA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Sat, 19 Dec 2026.
 
-SAFA is a house and techno artist based in Germany, with 35 gigs on soundcheck across Berlin, Cologne, Denver and Frankfurt and 2 more. Often billed alongside not even noticed, Anna Hjalmarsson and Bliss Inc.. Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+SAFA is a house and techno artist based in Germany, with 36 gigs on soundcheck across Berlin, Cologne, Denver and Frankfurt and 2 more. Often billed alongside not even noticed, Anna Hjalmarsson and Bliss Inc.. Next up: Tokonoma Club, Frankfurt on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
+| Sat, 19 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ SAFA is a house and techno artist based in Germany, with 35 gigs on soundcheck a
 
 not even noticed, Anna Hjalmarsson, Bliss Inc.
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/safa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/safa/)*

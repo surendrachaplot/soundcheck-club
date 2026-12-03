@@ -1,8 +1,8 @@
 # Selassie TBC
 
-Selassie TBC is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Portico Gallery, London on Thu, 31 Dec 2026.
+Selassie TBC is a House and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Portico Gallery, London on Thu, 31 Dec 2026.
 
-Selassie TBC is a house and club artist based in United Kingdom, with 35 gigs on soundcheck across Berlin, Bristol, London and Malaga. Often billed alongside Mr. Redley, blissy e and dOnüt. Next up: The Portico Gallery, London on Thu 31 Dec.
+Selassie TBC is a house and broken beat artist based in United Kingdom, with 35 gigs on soundcheck across Berlin, Bristol, London and Malaga. Often billed alongside Mr. Redley, blissy e and dOnüt. Next up: The Portico Gallery, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Selassie TBC is a house and club artist based in United Kingdom, with 35 gigs on
 
 Mr. Redley, blissy e, dOnüt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selassietbc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selassietbc/)*

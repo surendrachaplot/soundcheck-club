@@ -1,6 +1,6 @@
 # La Gravière
 
-La Gravière is a music venue in Geneva with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dj Babatr · Brutal Pony · 4 Sambucas · Karlota" on Fri, 4 Dec 2026.
+La Gravière is a music venue in Geneva with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dj Babatr · Brutal Pony · 4 Sambucas · Karlota" on Fri, 4 Dec 2026.
 
 La Gravière is a music venue in Geneva listed on soundcheck. 5 upcoming gigs, with line-ups including Corailx, Dj Babatr, e-garbage and Habiboo and 2 more. See dates, start times and who's playing. Chemin de la Gravière 9, 1227 Genève, Switzerland.
 
@@ -18,4 +18,4 @@ La Gravière is a music venue in Geneva listed on soundcheck. 5 upcoming gigs, w
 
 Chemin de la Gravière 9, 1227 Genève, Switzerland, Geneva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/la-gravi-re/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/la-gravi-re/)*

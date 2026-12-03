@@ -1,8 +1,8 @@
 # fb5 (1)
 
-fb5 (1) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at rake?raka?, Osaka on Fri, 4 Dec 2026.
+fb5 (1) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at rake?raka?, Osaka on Fri, 4 Dec 2026.
 
-fb5 is a house and tech house artist based in Japan, with 26 gigs on soundcheck across Osaka. Often billed alongside Tokumoto, DJ Shu-ma and IBAKI. Next up: rake?raka?, Osaka on Fri 4 Dec.
+fb5 is a house and tech house artist based in Japan, with 26 gigs on soundcheck across Osaka. Often billed alongside Tokumoto, beatman and coolsurf. Next up: rake?raka?, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ fb5 is a house and tech house artist based in Japan, with 26 gigs on soundcheck 
 
 ## Shares bills with
 
-Tokumoto, DJ Shu-ma, IBAKI
+Tokumoto, beatman, coolsurf
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fb5-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fb5-1/)*

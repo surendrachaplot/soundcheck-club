@@ -1,6 +1,6 @@
 # Socialness
 
-Socialness is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
+Socialness is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
 
 Socialness is a disco and house artist based in United Kingdom, with 15 gigs on soundcheck across London and Newcastle. Often billed alongside Alousea, Bradley Circles and LA!NE. Next up: The Social, London on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Socialness is a disco and house artist based in United Kingdom, with 15 gigs on 
 
 Alousea, Bradley Circles, LA!NE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/socialness/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/socialness/)*

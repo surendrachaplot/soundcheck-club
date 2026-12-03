@@ -1,8 +1,8 @@
 # Sue Veneers
 
-Sue Veneers is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Sue Veneers is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
-Sue Veneers is a house and techno artist based in United Kingdom, with 18 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside Prosumer, Chester Hayes and Hannah Holland. Next up: The Cause, London on Sat 5 Dec.
+Sue Veneers is a house and club artist based in United Kingdom, with 18 gigs on soundcheck across Bristol, London and Manchester. Often billed alongside Prosumer, Chester Hayes and Hannah Holland. Next up: The Cause, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Sue Veneers is a house and techno artist based in United Kingdom, with 18 gigs o
 
 Prosumer, Chester Hayes, Hannah Holland
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sueveneers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sueveneers/)*

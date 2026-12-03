@@ -1,14 +1,15 @@
 # lu:ka
 
-lu:ka is a EBM and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KG Radio, Belgrade on Fri, 11 Dec 2026.
+lu:ka is a Electronica and EBM artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KG Radio, Belgrade on Fri, 11 Dec 2026.
 
-lu:ka is an ebm and electronica artist based in Serbia, with 17 gigs on soundcheck across Belgrade. Often billed alongside tsola, Ali Guney and Edin (Oma). Next up: KG Radio, Belgrade on Fri 11 Dec.
+lu:ka is an electronica and ebm artist based in Serbia, with 18 gigs on soundcheck across Belgrade. Often billed alongside tsola, Ali Guney and Anatolian Weapons. Next up: KG Radio, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | KG Radio | Belgrade |
+| Sat, 19 Dec 2026 | Dim | Belgrade |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ lu:ka is an ebm and electronica artist based in Serbia, with 17 gigs on soundche
 
 ## Shares bills with
 
-tsola, Ali Guney, Edin (Oma)
+tsola, Ali Guney, Anatolian Weapons
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luka/)*

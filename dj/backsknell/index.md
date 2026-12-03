@@ -1,8 +1,8 @@
 # Backsknell
 
-Backsknell is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sun, 6 Dec 2026.
+Backsknell is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sun, 6 Dec 2026.
 
-Backsknell is a techno and afro tech artist based in Georgia, with 5 gigs on soundcheck across Tbilisi. Often billed alongside Seqta, gwän and NASI (GE). Next up: Cafe-Gallery, Tbilisi on Sun 6 Dec.
+Backsknell is a techno and afro tech artist based in Georgia, with 5 gigs on soundcheck across Tbilisi. Often billed alongside gwän, Seqta and NASI (GE). Next up: Cafe-Gallery, Tbilisi on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Backsknell is a techno and afro tech artist based in Georgia, with 5 gigs on sou
 
 ## Shares bills with
 
-Seqta, gwän, NASI (GE)
+gwän, Seqta, NASI (GE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backsknell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backsknell/)*

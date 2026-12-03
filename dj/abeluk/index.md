@@ -1,8 +1,8 @@
 # ABEL (UK)
 
-ABEL (UK) is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
+ABEL (UK) is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
 
-ABEL (UK) is a techno and deep house artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Ibiza and London. Often billed alongside James Hype (UK), Meduza and David Guetta. Next up: E1, London on Sat 12 Dec.
+ABEL (UK) is a deep house and progressive house artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Ibiza and London. Often billed alongside James Hype (UK), Meduza and David Guetta. Next up: E1, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ABEL (UK) is a techno and deep house artist based in United Kingdom, with 25 gig
 
 James Hype (UK), Meduza, David Guetta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abeluk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abeluk/)*

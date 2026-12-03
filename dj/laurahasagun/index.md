@@ -1,14 +1,14 @@
 # Laura Hasagun
 
-Laura Hasagun is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lisboa, Lisbon on Thu, 31 Dec 2026.
+Laura Hasagun is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden Metro Olaias, Lisbon on Thu, 31 Dec 2026.
 
-Laura Hasagun is a techno artist based in Portugal, with 21 gigs on soundcheck across Lisbon and Porto. Often billed alongside Brusca, Midinoize and Alarico. Next up: TBA - Lisboa, Lisbon on Thu 31 Dec.
+Laura Hasagun is a techno artist based in Portugal, with 21 gigs on soundcheck across Lisbon and Porto. Often billed alongside Brusca, Midinoize and Alarico. Next up: Hidden Metro Olaias, Lisbon on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 31 Dec 2026 | TBA - Lisboa | Lisbon |
+| Thu, 31 Dec 2026 | Hidden Metro Olaias | Lisbon |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Laura Hasagun is a techno artist based in Portugal, with 21 gigs on soundcheck a
 
 Brusca, Midinoize, Alarico
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurahasagun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurahasagun/)*

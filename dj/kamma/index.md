@@ -1,6 +1,6 @@
 # Kamma
 
-Kamma is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Kamma is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
 Kamma is a house and disco artist based in Netherlands, with 161 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 46 more. Often billed alongside Masalo, Antal and DJ Tennis. Next up: FVTVR, Paris on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Kamma is a house and disco artist based in Netherlands, with 161 gigs on soundch
 
 Masalo, Antal, DJ Tennis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamma/)*

@@ -1,6 +1,6 @@
 # Last Arch
 
-Last Arch is a music venue in London with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA" on Fri, 4 Dec 2026.
+Last Arch is a music venue in London with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Utility Cupboard Revival: BEADS, HEADHIGH, SELECTA" on Fri, 4 Dec 2026.
 
 Last Arch is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including BEADS, Ben Boe, Bunney and Conspiracy and 2 more. See dates, start times and who's playing. 392 Wandsworth Road SW84PH (Through the black gates, last arch).
 
@@ -23,4 +23,4 @@ Last Arch is a music venue in London listed on soundcheck. 10 upcoming gigs, wit
 
 392 Wandsworth Road SW84PH (Through the black gates, last arch), London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/last-arch/)*

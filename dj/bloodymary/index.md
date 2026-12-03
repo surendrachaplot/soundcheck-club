@@ -1,8 +1,8 @@
 # Bloody Mary
 
-Bloody Mary is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Bloody Mary is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
 
-Bloody Mary is a techno and acid artist, with 162 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 47 more. Often billed alongside Alienata, Afra and Shaleen. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
+Bloody Mary is a techno and acid artist, with 163 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 47 more. Often billed alongside Alienata, Afra and Shaleen. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Bloody Mary is a techno and acid artist, with 162 gigs on soundcheck across Amst
 | --- | --- | --- |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 2 Jan 2027 | Tresor / Globus | Berlin |
+| Fri, 15 Jan 2027 | RSO.BERLIN | Berlin |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Bloody Mary is a techno and acid artist, with 162 gigs on soundcheck across Amst
 
 Alienata, Afra, Shaleen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bloodymary/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bloodymary/)*

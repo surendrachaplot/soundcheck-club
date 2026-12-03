@@ -1,6 +1,6 @@
 # Alisa Murphy
 
-Alisa Murphy is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dark Sun Club, Athens on Sat, 5 Dec 2026.
+Alisa Murphy is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dark Sun Club, Athens on Sat, 5 Dec 2026.
 
 Alisa Murphy is a techno and acid artist based in Greece, with 53 gigs on soundcheck across Athens, London, Sofia and Tbilisi and 1 more. Often billed alongside Imperium, Pelany and EMPERØR. Next up: Dark Sun Club, Athens on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Alisa Murphy is a techno and acid artist based in Greece, with 53 gigs on soundc
 
 Imperium, Pelany, EMPERØR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alisamurphy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alisamurphy/)*

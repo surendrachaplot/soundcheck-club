@@ -1,8 +1,8 @@
 # Coe (1)
 
-Coe (1) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
+Coe (1) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
 
-Coe is a techno and club artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Berlin, Bristol and Glasgow and 3 more. Often billed alongside Simkin, DJ Pitch and DE SILVA. Next up: Ormside Projects, London on Sat 12 Dec.
+Coe is a techno and bass artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Berlin, Bristol and Glasgow and 3 more. Often billed alongside Simkin, DJ Pitch and Daire Carolan. Next up: Ormside Projects, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Coe is a techno and club artist based in United Kingdom, with 21 gigs on soundch
 
 ## Shares bills with
 
-Simkin, DJ Pitch, DE SILVA
+Simkin, DJ Pitch, Daire Carolan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coe-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coe-1/)*

@@ -1,6 +1,6 @@
 # DJ Cringey
 
-DJ Cringey is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
+DJ Cringey is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
 
 DJ Cringey is a techno and trance artist based in New Zealand, with 123 gigs on soundcheck across Amsterdam, Antwerp, Basel and Belfast and 31 more. Often billed alongside TOXIMAMI, DJ Hyperdrive and davyboi. Next up: elipamanoke, Leipzig on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ DJ Cringey is a techno and trance artist based in New Zealand, with 123 gigs on 
 
 TOXIMAMI, DJ Hyperdrive, davyboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcringey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcringey/)*

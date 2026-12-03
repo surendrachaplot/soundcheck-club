@@ -28,7 +28,7 @@ YOON Fest 2027 at Sequoia National Forest on Fri 7 May, Los Angeles. 52 artists:
 - Etari
 - Ferg
 - Franky A
-- HALO
+- Halo Varga
 - Hank (US)
 - Honeydü
 - Huerta

@@ -1,6 +1,6 @@
 # Coeus
 
-Coeus is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - KLUB VIBE, Belgrade on Fri, 25 Dec 2026.
+Coeus is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - KLUB VIBE, Belgrade on Fri, 25 Dec 2026.
 
 Coeus is a techno and house artist based in Serbia, with 54 gigs on soundcheck across Amsterdam, Athens, Basel and Beijing and 18 more. Often billed alongside Justrice, Ilija Djokovic and Jean B. Next up: TBA - KLUB VIBE, Belgrade on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Coeus is a techno and house artist based in Serbia, with 54 gigs on soundcheck a
 
 Justrice, Ilija Djokovic, Jean B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coeus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coeus/)*

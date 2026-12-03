@@ -1,6 +1,6 @@
 # Wilfy D
 
-Wilfy D is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Wilfy D is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Wilfy D is a garage and house artist based in United Kingdom, with 48 gigs on soundcheck across Bristol, Glasgow, Leeds and London and 3 more. Often billed alongside DJ Stolen, Tommy Gold and Elliot Schooling. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Wilfy D is a garage and house artist based in United Kingdom, with 48 gigs on so
 
 DJ Stolen, Tommy Gold, Elliot Schooling
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilfy-d/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilfy-d/)*

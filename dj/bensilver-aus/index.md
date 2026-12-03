@@ -1,6 +1,6 @@
 # Ben Silver (AUS)
 
-Ben Silver (AUS) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Revolver Upstairs, Melbourne on Sun, 6 Dec 2026.
+Ben Silver (AUS) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Revolver Upstairs, Melbourne on Sun, 6 Dec 2026.
 
 Ben Silver (AUS) is a house and techno artist based in Australia, with 53 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Boogs, Spacey Space and Casey Leaver. Next up: Revolver Upstairs, Melbourne on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Ben Silver (AUS) is a house and techno artist based in Australia, with 53 gigs o
 
 Boogs, Spacey Space, Casey Leaver
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bensilver-aus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bensilver-aus/)*

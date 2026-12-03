@@ -1,6 +1,6 @@
 # Kaaimusic
 
-Kaaimusic is a Hardcore and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gapclub, Chengdu on Fri, 4 Dec 2026.
+Kaaimusic is a Hardcore and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gapclub, Chengdu on Fri, 4 Dec 2026.
 
 Kaaimusic is a hardcore and industrial artist based in Italy, with 40 gigs on soundcheck across Amsterdam, Chengdu, Milan and Slovenia and 2 more. Often billed alongside PULSE (NL), Gino Lightner and HEMPTOTE. Next up: Gapclub, Chengdu on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kaaimusic is a hardcore and industrial artist based in Italy, with 40 gigs on so
 
 PULSE (NL), Gino Lightner, HEMPTOTE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaaimusic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaaimusic/)*

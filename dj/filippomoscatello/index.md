@@ -1,8 +1,8 @@
 # Filippo Moscatello
 
-Filippo Moscatello is a Disco and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
+Filippo Moscatello is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
 
-Filippo Moscatello is a disco and techno artist based in Germany, with 22 gigs on soundcheck across Berlin. Often billed alongside Finn Johannsen, Sasse and Acid Washed. Next up: Kater, Berlin on Fri 4 Dec.
+Filippo Moscatello is a disco and house artist based in Germany, with 22 gigs on soundcheck across Berlin. Often billed alongside Finn Johannsen, Sasse and Acid Washed. Next up: Kater, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Filippo Moscatello is a disco and techno artist based in Germany, with 22 gigs o
 
 Finn Johannsen, Sasse, Acid Washed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/filippomoscatello/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/filippomoscatello/)*

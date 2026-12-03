@@ -1,8 +1,8 @@
 # Rachel de Moncuit
 
-Rachel de Moncuit is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Wed, 2 Dec 2026.
+Rachel de Moncuit is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Wed, 2 Dec 2026.
 
-Rachel de Moncuit is a techno and house artist based in United Kingdom, with 11 gigs on soundcheck across Berlin, London and Manchester. Often billed alongside Varanasi, sweetestcape and Daskaran. Next up: ÆDEN, Berlin on Wed 2 Dec.
+Rachel de Moncuit is a techno and house artist based in United Kingdom, with 11 gigs on soundcheck across Berlin, London and Manchester. Often billed alongside sweetestcape, Varanasi and Daskaran. Next up: ÆDEN, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ Rachel de Moncuit is a techno and house artist based in United Kingdom, with 11 
 
 ## Recently played
 
+- ÆDEN, Berlin · Wed, 2 Dec 2026
 - FOLD, London · Sat, 28 Nov 2026
 - Vittoria Wharf Studio, London · Sun, 15 Nov 2026
 - Honey Street Studio, Manchester · Sat, 31 Oct 2026
@@ -25,6 +26,6 @@ Rachel de Moncuit is a techno and house artist based in United Kingdom, with 11 
 
 ## Shares bills with
 
-Varanasi, sweetestcape, Daskaran
+sweetestcape, Varanasi, Daskaran
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/racheldemoncuit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/racheldemoncuit/)*

@@ -1,6 +1,6 @@
 # Bootshaus
 
-Bootshaus is a music venue in Cologne with 23 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NEONSPLASH PAINT-RAVE" on Fri, 4 Dec 2026.
+Bootshaus is a music venue in Cologne with 23 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "NEONSPLASH PAINT-RAVE" on Fri, 4 Dec 2026.
 
 Bootshaus is a music venue in Cologne listed on soundcheck. 23 upcoming gigs, with line-ups including Against All Ødds, AJNA, AKARI and AVANT and 2 more. See dates, start times and who's playing. Auenweg 173; 51063 Cologne; Germany.
 
@@ -23,4 +23,4 @@ Bootshaus is a music venue in Cologne listed on soundcheck. 23 upcoming gigs, wi
 
 Auenweg 173; 51063 Cologne; Germany, Cologne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/bootshaus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/bootshaus/)*

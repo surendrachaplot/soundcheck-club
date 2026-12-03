@@ -1,8 +1,8 @@
 # Bulletproof
 
-Bulletproof is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Bulletproof is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
-Bulletproof is a hardcore and gabber artist, with 13 gigs on soundcheck across Brussels, Frankfurt, Glasgow and Madrid and 1 more. Often billed alongside Partyraiser, Angerfist and DRS. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
+Bulletproof is a hardcore and gabber artist, with 13 gigs on soundcheck across Brussels, Frankfurt, Glasgow and Madrid and 1 more. Often billed alongside Partyraiser, Angerfist and Deadly Guns. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bulletproof is a hardcore and gabber artist, with 13 gigs on soundcheck across B
 
 ## Shares bills with
 
-Partyraiser, Angerfist, DRS
+Partyraiser, Angerfist, Deadly Guns
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bulletproof/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bulletproof/)*

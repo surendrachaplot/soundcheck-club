@@ -1,6 +1,6 @@
 # Kalopsia (CL)
 
-Kalopsia (CL) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
+Kalopsia (CL) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 1, Santiago on Thu, 31 Dec 2026.
 
 Kalopsia (CL) is a techno and electronica artist based in Chile, with 16 gigs on soundcheck across Buenos Aires and Santiago. Often billed alongside Leonor Baesler, Andrea Riffo and Daniela Fuzz. Next up: Club 1, Santiago on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Kalopsia (CL) is a techno and electronica artist based in Chile, with 16 gigs on
 
 Leonor Baesler, Andrea Riffo, Daniela Fuzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalopsiacl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kalopsiacl/)*

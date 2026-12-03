@@ -1,6 +1,6 @@
 # The Roxy
 
-The Roxy is a music venue in Los Angeles with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Joey Cash" on Wed, 16 Dec 2026.
+The Roxy is a music venue in Los Angeles with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Joey Cash" on Wed, 16 Dec 2026.
 
 The Roxy is a music venue in Los Angeles listed on soundcheck. 6 upcoming gigs, with line-ups including camoufly. See dates, start times and who's playing. 9009 W Sunset Blvd; West Hollywood, CA 90069.
 
@@ -19,4 +19,4 @@ The Roxy is a music venue in Los Angeles listed on soundcheck. 6 upcoming gigs, 
 
 9009 W Sunset Blvd; West Hollywood, CA 90069, Los Angeles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-roxy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-roxy/)*

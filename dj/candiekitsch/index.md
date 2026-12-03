@@ -1,6 +1,6 @@
 # Candie Kitsch
 
-Candie Kitsch is a Funk / Soul and R&B artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vagabond, Washington DC on Sun, 20 Dec 2026.
+Candie Kitsch is a Funk / Soul and R&B artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vagabond, Washington DC on Sun, 20 Dec 2026.
 
 Candie Kitsch is a funk / soul and r&b artist based in United States of America, with 19 gigs on soundcheck across Washington DC. Next up: Vagabond, Washington DC on Sun 20 Dec.
 
@@ -22,4 +22,4 @@ Candie Kitsch is a funk / soul and r&b artist based in United States of America,
 - Vagabond, Washington DC · Sun, 19 Jul 2026
 - Neptune Room, Washington DC · Fri, 10 Jul 2026
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/candiekitsch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/candiekitsch/)*

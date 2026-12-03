@@ -1,6 +1,6 @@
 # MËRO
 
-MËRO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
+MËRO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
 
 MËRO is a techno and trance artist based in Ireland, with 31 gigs on soundcheck across Barcelona, Belfast, Berlin and Dublin and 11 more. Often billed alongside MIMI404, The Jakob Sister and Bouncy Bitch. Next up: Parc del Fòrum, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ MËRO is a techno and trance artist based in Ireland, with 31 gigs on soundcheck
 
 MIMI404, The Jakob Sister, Bouncy Bitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mero/)*

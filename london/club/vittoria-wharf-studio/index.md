@@ -1,8 +1,8 @@
 # Vittoria Wharf Studio
 
-Vittoria Wharf Studio is a music venue in London with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Shed" on Fri, 4 Dec 2026.
+Vittoria Wharf Studio is a music venue in London with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "The Shed" on Fri, 4 Dec 2026.
 
-Vittoria Wharf Studio is a music venue in London listed on soundcheck. 10 upcoming gigs, with line-ups including AKWA, Basement Maxx, CRL and Customs and 2 more. See dates, start times and who's playing. Vittoria Wharf Yard, Hackney Wick, E3 2NT.
+Vittoria Wharf Studio is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including AKWA, Basement Maxx, CRL and Customs and 2 more. See dates, start times and who's playing. Vittoria Wharf Yard, Hackney Wick, E3 2NT.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Vittoria Wharf Studio is a music venue in London listed on soundcheck. 10 upcomi
 
 Vittoria Wharf Yard, Hackney Wick, E3 2NT, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/vittoria-wharf-studio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/vittoria-wharf-studio/)*

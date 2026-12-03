@@ -1,14 +1,15 @@
 # Jack Brown
 
-Jack Brown is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Fri, 4 Dec 2026.
+Jack Brown is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Fri, 4 Dec 2026.
 
-Jack Brown is a house and techno artist based in United Kingdom, with 7 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Bash Man, Mi$$ Co$mix and DSG. Next up: People's Leisure Club, Edinburgh on Fri 4 Dec.
+Jack Brown is a house and techno artist based in United Kingdom, with 8 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Bash Man, Mi$$ Co$mix and Yogi Haughton. Next up: People's Leisure Club, Edinburgh on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | People's Leisure Club | Edinburgh |
+| Thu, 31 Dec 2026 | The People's Leisure Club | Edinburgh |
 
 ## Recently played
 
@@ -21,6 +22,6 @@ Jack Brown is a house and techno artist based in United Kingdom, with 7 gigs on 
 
 ## Shares bills with
 
-Bash Man, Mi$$ Co$mix, DSG
+Bash Man, Mi$$ Co$mix, Yogi Haughton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackbrown/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackbrown/)*

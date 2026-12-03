@@ -1,8 +1,8 @@
 # DVDE
 
-DVDE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Wed, 9 Dec 2026.
+DVDE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Silencio, Paris on Wed, 9 Dec 2026.
 
-DVDE is a house and techno artist based in France, with 118 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 23 more. Often billed alongside Maison Blanche, CL Beats and Cinthie. Next up: Silencio, Paris on Wed 9 Dec.
+DVDE is a house and techno artist based in France, with 118 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 23 more. Often billed alongside Maison Blanche, Cinthie and CL Beats. Next up: Silencio, Paris on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DVDE is a house and techno artist based in France, with 118 gigs on soundcheck a
 
 ## Shares bills with
 
-Maison Blanche, CL Beats, Cinthie
+Maison Blanche, Cinthie, CL Beats
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvde/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvde/)*

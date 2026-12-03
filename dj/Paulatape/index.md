@@ -1,6 +1,6 @@
 # Paula Tape
 
-Paula Tape is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Paula Tape is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Paula Tape is a house and techno artist based in Chile, with 184 gigs on soundcheck across Amsterdam, Athens, Bali and Bangkok and 60 more. Often billed alongside Avalon Emerson, Bonobo and Budino. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -18,6 +18,7 @@ Paula Tape is a house and techno artist based in Chile, with 184 gigs on soundch
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - mess Biarritz, South-west · Fri, 27 Nov 2026
 - Gewölbe, Cologne · Sat, 21 Nov 2026
 - Gazarte, Athens · Sat, 14 Nov 2026
@@ -25,10 +26,9 @@ Paula Tape is a house and techno artist based in Chile, with 184 gigs on soundch
 - 528 Ibiza, Ibiza · Sat, 31 Oct 2026
 - Nitsa Club, Barcelona · Fri, 30 Oct 2026
 - San Francisco, Amsterdam · Sat, 24 Oct 2026
-- Het Dorp, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 Avalon Emerson, Bonobo, Budino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Paulatape/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Paulatape/)*

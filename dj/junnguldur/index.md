@@ -1,6 +1,6 @@
 # JUNN GULDUR
 
-JUNN GULDUR is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Sat, 2 Jan 2027.
+JUNN GULDUR is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Sat, 2 Jan 2027.
 
 JUNN GULDUR is a techno and industrial artist based in Australia, with 34 gigs on soundcheck across Brisbane and Sydney. Often billed alongside Bleach, I-SO and PRMIDV. Next up: The Flinders, Sydney on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ JUNN GULDUR is a techno and industrial artist based in Australia, with 34 gigs o
 
 Bleach, I-SO, PRMIDV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junnguldur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junnguldur/)*

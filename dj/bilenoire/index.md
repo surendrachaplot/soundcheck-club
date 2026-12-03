@@ -1,6 +1,6 @@
 # Bile Noire
 
-Bile Noire is a Club and Dembow artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
+Bile Noire is a Club and Dembow artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Maison Bistrot, Paris on Fri, 11 Dec 2026.
 
 Bile Noire is a club and dembow artist based in France, with 10 gigs on soundcheck across Paris. Often billed alongside Philou CxC, BJF and Jeune Gaou. Next up: La Maison Bistrot, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Bile Noire is a club and dembow artist based in France, with 10 gigs on soundche
 
 Philou CxC, BJF, Jeune Gaou
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bilenoire/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bilenoire/)*

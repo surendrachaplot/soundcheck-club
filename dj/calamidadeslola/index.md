@@ -1,14 +1,15 @@
 # Calamidades Lola
 
-Calamidades Lola is a Disco and Pop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Mexico City on Sun, 6 Dec 2026.
+Calamidades Lola is a Disco and Guaracha artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Mexico City on Sun, 6 Dec 2026.
 
-Calamidades Lola is a disco and pop artist based in Colombia, with 31 gigs on soundcheck across Amsterdam, Berlin, Colombia and Leipzig and 1 more. Often billed alongside Amuleto Manuela, Coco Maria and D'Monk. Next up: TBA, Mexico City on Sun 6 Dec.
+Calamidades Lola is a disco and guaracha artist based in Colombia, with 32 gigs on soundcheck across Amsterdam, Berlin, Colombia and Leipzig and 1 more. Often billed alongside Amuleto Manuela, Coco Maria and D'Monk. Next up: TBA, Mexico City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | TBA | Mexico City |
+| Sat, 12 Dec 2026 | TBA | Mexico City |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 
 ## Recently played
@@ -26,4 +27,4 @@ Calamidades Lola is a disco and pop artist based in Colombia, with 31 gigs on so
 
 Amuleto Manuela, Coco Maria, D'Monk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calamidadeslola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calamidadeslola/)*

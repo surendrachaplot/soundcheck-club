@@ -1,6 +1,6 @@
 # Guy J
 
-Guy J is a Progressive House and House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Public Works, San Francisco/Oakland on Fri, 4 Dec 2026.
+Guy J is a Progressive House and House artist with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Public Works, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 Guy J is a progressive house and house artist based in Israel, with 152 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 45 more. Often billed alongside Guy Mantzur, Sahar Z and Khen. Next up: Public Works, San Francisco/Oakland on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Guy J is a progressive house and house artist based in Israel, with 152 gigs on 
 
 Guy Mantzur, Sahar Z, Khen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guyj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guyj/)*

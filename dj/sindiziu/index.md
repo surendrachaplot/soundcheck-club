@@ -1,8 +1,8 @@
 # Sindi Ziu
 
-Sindi Ziu is a Breakbeat and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Frekuence, Tirana on Sat, 5 Dec 2026.
+Sindi Ziu is a Breakbeat and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Frekuence, Tirana on Sat, 5 Dec 2026.
 
-Sindi Ziu is a breakbeat and techno artist based in Albania, with 7 gigs on soundcheck across Tirana. Often billed alongside ZeroCase, Christian Duka and DUNISHA. Next up: Frekuence, Tirana on Sat 5 Dec.
+Sindi Ziu is a breakbeat and ambient artist based in Albania, with 7 gigs on soundcheck across Tirana. Often billed alongside ZeroCase, Christian Duka and Deus Ex Machina. Next up: Frekuence, Tirana on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Sindi Ziu is a breakbeat and techno artist based in Albania, with 7 gigs on soun
 
 ## Shares bills with
 
-ZeroCase, Christian Duka, DUNISHA
+ZeroCase, Christian Duka, Deus Ex Machina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sindiziu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sindiziu/)*

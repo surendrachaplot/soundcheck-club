@@ -1,8 +1,8 @@
 # Laeia
 
-Laeia is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 3 Dec 2026.
+Laeia is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 3 Dec 2026.
 
-Laeia is a techno and trance artist based in France, with 7 gigs on soundcheck across Berlin and Paris. Often billed alongside Nincha, Fo Ewa and Gabricoti. Next up: Crack Bellmer, Berlin on Thu 3 Dec.
+Laeia is a house and progressive house artist based in France, with 7 gigs on soundcheck across Berlin and Paris. Often billed alongside Nincha, Fo Ewa and Gabricoti. Next up: Crack Bellmer, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Laeia is a techno and trance artist based in France, with 7 gigs on soundcheck a
 
 Nincha, Fo Ewa, Gabricoti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laeia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laeia/)*

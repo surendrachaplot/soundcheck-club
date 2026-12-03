@@ -1,6 +1,6 @@
 # Hetum
 
-Hetum is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kramladen, Vienna on Fri, 18 Dec 2026.
+Hetum is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kramladen, Vienna on Fri, 18 Dec 2026.
 
 Hetum is an industrial and techno artist based in Austria, with 14 gigs on soundcheck across Vienna. Often billed alongside Roton, Michel Lauriola and Techflex. Next up: Kramladen, Vienna on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Hetum is an industrial and techno artist based in Austria, with 14 gigs on sound
 
 Roton, Michel Lauriola, Techflex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hetum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hetum/)*

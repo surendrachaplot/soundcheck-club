@@ -1,6 +1,6 @@
 # Sulk
 
-Sulk is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
+Sulk is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
 
 Sulk is a techno and club artist based in Taiwan, with 98 gigs on soundcheck across Beijing, Chengdu, Chongqing and Hanoi and 5 more. Often billed alongside KATRINA, DJ 86 and KUAN. Next up: OIL Club, Shenzhen on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Sulk is a techno and club artist based in Taiwan, with 98 gigs on soundcheck acr
 
 KATRINA, DJ 86, KUAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sulk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sulk/)*

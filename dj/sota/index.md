@@ -1,13 +1,14 @@
 # SOTA
 
-SOTA is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vivo Beach Club, Puerto-rico on Fri, 19 Mar 2027.
+SOTA is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blackstone Street Warehouse, Liverpool on Sat, 13 Feb 2027.
 
-SOTA is a house and techno artist based in Japan, with 134 gigs on soundcheck across Antwerp, Auckland, Birmingham and Brisbane and 16 more. Often billed alongside Sota Shimada, EUREKA and Hayato. Next up: Vivo Beach Club, Puerto Rico on Fri 19 Mar.
+SOTA is a house and techno artist based in Japan, with 135 gigs on soundcheck across Antwerp, Auckland, Birmingham and Brisbane and 17 more. Often billed alongside Sota Shimada, EUREKA and Hayato. Next up: Blackstone Street Warehouse, Liverpool on Sat 13 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 13 Feb 2027 | Blackstone Street Warehouse | Liverpool |
 | Fri, 19 Mar 2027 | Vivo Beach Club | Puerto-rico |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Sat, 5 Jun 2027 | Wollaton Park | Nottingham |
@@ -28,4 +29,4 @@ SOTA is a house and techno artist based in Japan, with 134 gigs on soundcheck ac
 
 Sota Shimada, EUREKA, Hayato
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sota/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sota/)*

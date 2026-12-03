@@ -1,6 +1,6 @@
 # Aprigoat
 
-Aprigoat is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
+Aprigoat is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
 
 Aprigoat is an electronic artist, with 7 gigs on soundcheck across London. Often billed alongside DJAGUAR, SEMINA and Apu Nanu. Next up: Metamorphika Studio, London on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Aprigoat is an electronic artist, with 7 gigs on soundcheck across London. Often
 
 DJAGUAR, SEMINA, Apu Nanu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aprigoat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aprigoat/)*

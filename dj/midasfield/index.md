@@ -1,8 +1,8 @@
 # Midas Field
 
-Midas Field is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
+Midas Field is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 6 Dec 2026.
 
-Midas Field is a house and tech house artist based in Netherlands, with 33 gigs on soundcheck across Amsterdam, Dublin, Hamburg and Ibiza and 5 more. Often billed alongside Dam Swindle, Drabes and Laura Meester. Next up: Thuishaven, Amsterdam on Sun 6 Dec.
+Midas Field is a house and deep house artist based in Netherlands, with 33 gigs on soundcheck across Amsterdam, Dublin, Hamburg and Ibiza and 5 more. Often billed alongside Dam Swindle, Drabes and Laura Meester. Next up: Thuishaven, Amsterdam on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Midas Field is a house and tech house artist based in Netherlands, with 33 gigs 
 
 Dam Swindle, Drabes, Laura Meester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midasfield/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midasfield/)*

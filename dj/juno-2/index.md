@@ -1,6 +1,6 @@
 # Juno (NY)
 
-Juno (NY) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Call Infoline for Secret Location, Boston on Fri, 4 Dec 2026.
+Juno (NY) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Call Infoline for Secret Location, Boston on Fri, 4 Dec 2026.
 
 Juno (NY) is a techno and house artist based in United States of America, with 43 gigs on soundcheck across Amsterdam, Berlin, Boston and Chicago and 9 more. Often billed alongside LINDA (US), 1morning and KYRUH. Next up: TBA - Call Infoline for Secret Location, Boston on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Juno (NY) is a techno and house artist based in United States of America, with 4
 
 LINDA (US), 1morning, KYRUH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juno-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juno-2/)*

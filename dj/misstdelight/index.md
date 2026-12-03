@@ -1,8 +1,8 @@
 # Miss T Delight
 
-Miss T Delight is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sun, 13 Dec 2026.
+Miss T Delight is a Techno and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Sun, 13 Dec 2026.
 
-Miss T Delight is a techno and bass artist based in Turkey, with 28 gigs on soundcheck across Berlin and Paris. Often billed alongside Kiar Oscuro, hi.fí and Butch2Bitch. Next up: Fitzroy, Berlin on Sun 13 Dec.
+Miss T Delight is a techno and baile funk artist based in Turkey, with 28 gigs on soundcheck across Berlin and Paris. Often billed alongside hi.fí, Kiar Oscuro and Butch2Bitch. Next up: Fitzroy, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Miss T Delight is a techno and bass artist based in Turkey, with 28 gigs on soun
 
 ## Shares bills with
 
-Kiar Oscuro, hi.fí, Butch2Bitch
+hi.fí, Kiar Oscuro, Butch2Bitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misstdelight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misstdelight/)*

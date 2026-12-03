@@ -1,8 +1,8 @@
 # Osiris (4)
 
-Osiris (4) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
+Osiris (4) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
 
-Osiris is a techno and house artist based in Switzerland, with 6 gigs on soundcheck across Basel. Often billed alongside Elsa (CH), Martinesque and Agonis. Next up: Postkantine, Basel on Thu 31 Dec.
+Osiris is a house and techno artist based in Switzerland, with 6 gigs on soundcheck across Basel. Often billed alongside Elsa (CH), Martinesque and Agonis. Next up: Postkantine, Basel on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Osiris is a techno and house artist based in Switzerland, with 6 gigs on soundch
 
 Elsa (CH), Martinesque, Agonis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osiris-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osiris-4/)*

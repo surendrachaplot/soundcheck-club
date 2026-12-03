@@ -1,6 +1,6 @@
 # Ace Shyllon
 
-Ace Shyllon is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - VARIOUS, Malta on Thu, 16 Sept 2027.
+Ace Shyllon is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - VARIOUS, Malta on Thu, 16 Sept 2027.
 
 Ace Shyllon is a house and deep house artist based in United Kingdom, with 15 gigs on soundcheck across London and Malta. Often billed alongside VIBRANT C, Booker T and Lil Meesh. Next up: TBA - VARIOUS, Malta on Thu 16 Sept.
 
@@ -25,4 +25,4 @@ Ace Shyllon is a house and deep house artist based in United Kingdom, with 15 gi
 
 VIBRANT C, Booker T, Lil Meesh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aceshyllon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aceshyllon/)*

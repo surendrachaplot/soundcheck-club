@@ -1,6 +1,6 @@
 # Cabaret Berlin
 
-Cabaret Berlin is a music venue in Montreal with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Daddy" on Sat, 5 Dec 2026.
+Cabaret Berlin is a music venue in Montreal with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Daddy" on Sat, 5 Dec 2026.
 
 Cabaret Berlin is a music venue in Montreal listed on soundcheck. 3 upcoming gigs, with line-ups including Draris, Ian Jackman and Plastik Patrik. See dates, start times and who's playing. 1982 Ste-Catherine East, H2K 2H7.
 
@@ -16,4 +16,4 @@ Cabaret Berlin is a music venue in Montreal listed on soundcheck. 3 upcoming gig
 
 1982 Ste-Catherine East, H2K 2H7, Montreal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/cabaret-berlin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/cabaret-berlin/)*

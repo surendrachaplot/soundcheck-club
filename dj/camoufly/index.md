@@ -1,8 +1,8 @@
 # camoufly
 
-camoufly is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 99 Scott Ave, New York City on Sat, 30 Jan 2027.
+camoufly is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 99 Scott Ave, New York City on Sat, 30 Jan 2027.
 
-camoufly is a house and garage artist based in Italy, with 65 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Berlin and 28 more. Often billed alongside Oppidan, ATRIP and Arthi. Next up: 99 Scott Ave, New York City on Sat 30 Jan.
+camoufly is a house and garage artist based in Italy, with 65 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Berlin and 28 more. Often billed alongside Oppidan, Arthi and ATRIP. Next up: 99 Scott Ave, New York City on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ camoufly is a house and garage artist based in Italy, with 65 gigs on soundcheck
 
 ## Shares bills with
 
-Oppidan, ATRIP, Arthi
+Oppidan, Arthi, ATRIP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camoufly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camoufly/)*

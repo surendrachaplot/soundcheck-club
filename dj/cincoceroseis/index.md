@@ -1,8 +1,8 @@
 # CINCOCEROSEIS
 
-CINCOCEROSEIS is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Thu, 3 Dec 2026.
+CINCOCEROSEIS is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Thu, 3 Dec 2026.
 
-CINCOCEROSEIS is an electronica and house artist based in Argentina, with 16 gigs on soundcheck across Madrid. Often billed alongside Cabin Luv Affair, Jorge Padilla and Leandro Bordoni. Next up: Club Malasaña, Madrid on Thu 3 Dec.
+CINCOCEROSEIS is an electronica and house artist based in Argentina, with 16 gigs on soundcheck across Madrid. Often billed alongside Cabin Luv Affair, Jorge Padilla and lea. Next up: Club Malasaña, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ CINCOCEROSEIS is an electronica and house artist based in Argentina, with 16 gig
 
 ## Shares bills with
 
-Cabin Luv Affair, Jorge Padilla, Leandro Bordoni
+Cabin Luv Affair, Jorge Padilla, lea (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cincoceroseis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cincoceroseis/)*

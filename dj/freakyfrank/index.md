@@ -1,6 +1,6 @@
 # Freaky Frank
 
-Freaky Frank is a Tech House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Haven Lounge, New York City on Fri, 4 Dec 2026.
+Freaky Frank is a Tech House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Haven Lounge, New York City on Fri, 4 Dec 2026.
 
 Freaky Frank is a tech house and breakbeat artist based in United States of America, with 8 gigs on soundcheck across New York City. Often billed alongside Decibel Flekx, Demus Whisper and Karen Von K. Next up: Haven Lounge, New York City on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ Freaky Frank is a tech house and breakbeat artist based in United States of Amer
 
 Decibel Flekx, Demus Whisper, Karen Von K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakyfrank/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakyfrank/)*

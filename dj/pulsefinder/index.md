@@ -1,8 +1,8 @@
 # Pulse Finder
 
-Pulse Finder is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Public Works, San Francisco/Oakland on Thu, 3 Dec 2026.
+Pulse Finder is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Public Works, San Francisco/Oakland on Thu, 3 Dec 2026.
 
-Pulse Finder is a techno and garage artist based in United States of America, with 10 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Zero Idea, Curb Alert and AFFIRM. Next up: Public Works, San Francisco/Oakland on Thu 3 Dec.
+Pulse Finder is a techno and garage artist based in United States of America, with 10 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Zero Idea, Curb Alert and Adware. Next up: Public Works, San Francisco/Oakland on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Pulse Finder is a techno and garage artist based in United States of America, wi
 
 ## Shares bills with
 
-Zero Idea, Curb Alert, AFFIRM
+Zero Idea, Curb Alert, Adware
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pulsefinder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pulsefinder/)*

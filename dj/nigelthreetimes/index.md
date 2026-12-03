@@ -1,6 +1,6 @@
 # NIGELTHREETIMES
 
-NIGELTHREETIMES is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Fri, 15 Jan 2027.
+NIGELTHREETIMES is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Fri, 15 Jan 2027.
 
 NIGELTHREETIMES is a house and techno artist based in United States of America, with 81 gigs on soundcheck across Chubu, Miami, New Orleans and New York City and 3 more. Often billed alongside Andrew Devlin, Jubilee and No Sir. Next up: Good Room, New York City on Fri 15 Jan.
 
@@ -26,4 +26,4 @@ NIGELTHREETIMES is a house and techno artist based in United States of America, 
 
 Andrew Devlin, Jubilee, No Sir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nigelthreetimes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nigelthreetimes/)*

@@ -1,14 +1,15 @@
 # Firefly
 
-Firefly is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sydenham Underpass, Christchurch on Fri, 18 Dec 2026.
+Firefly is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sydenham Underpass, Christchurch on Fri, 18 Dec 2026.
 
-Firefly is a techno and industrial artist, with 19 gigs on soundcheck across Christchurch, Hobart, Krakow and Prague. Often billed alongside A.C., Hikikomori and 2LAV. Next up: Sydenham Underpass, Christchurch on Fri 18 Dec.
+Firefly is a techno and acid artist, with 20 gigs on soundcheck across Basel, Christchurch, Hobart and Krakow and 1 more. Often billed alongside A.C., Hikikomori and 2LAV. Next up: Sydenham Underpass, Christchurch on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Sydenham Underpass | Christchurch |
+| Sat, 19 Dec 2026 | Elysia | Basel |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Firefly is a techno and industrial artist, with 19 gigs on soundcheck across Chr
 
 A.C., Hikikomori, 2LAV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/firefly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/firefly/)*

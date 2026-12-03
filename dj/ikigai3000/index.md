@@ -1,8 +1,8 @@
 # Ikigai 3000
 
-Ikigai 3000 is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wigwam, Dublin on Sat, 26 Dec 2026.
+Ikigai 3000 is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wigwam, Dublin on Sat, 26 Dec 2026.
 
-Ikigai 3000 is a techno artist, with 12 gigs on soundcheck across Belfast, Berlin, Dublin and Manchester. Often billed alongside AYDJ, Princess Elf Bar and SUS-R. Next up: Wigwam, Dublin on Sat 26 Dec.
+Ikigai 3000 is a techno artist, with 12 gigs on soundcheck across Belfast, Berlin, Dublin and Manchester. Often billed alongside AYDJ, Princess Elf Bar and station44. Next up: Wigwam, Dublin on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ikigai 3000 is a techno artist, with 12 gigs on soundcheck across Belfast, Berli
 
 ## Shares bills with
 
-AYDJ, Princess Elf Bar, SUS-R
+AYDJ, Princess Elf Bar, station44
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ikigai3000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ikigai3000/)*

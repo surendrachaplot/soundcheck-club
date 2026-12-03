@@ -1,8 +1,8 @@
 # Bergen (DE)
 
-Bergen (DE) is a Deep House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at JAKI, Cologne on Thu, 31 Dec 2026.
+Bergen (DE) is a Deep House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at JAKI, Cologne on Thu, 31 Dec 2026.
 
-Bergen (DE) is a deep house and tech house artist based in Germany, with 6 gigs on soundcheck across Cologne and Düsseldorf. Often billed alongside Anna Cainelli, Arninho and DJ PLUS PLUS. Next up: JAKI, Cologne on Thu 31 Dec.
+Bergen (DE) is a deep house and tech house artist based in Germany, with 6 gigs on soundcheck across Cologne and Düsseldorf. Often billed alongside alleira, Anna Cainelli and Arninho. Next up: JAKI, Cologne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Bergen (DE) is a deep house and tech house artist based in Germany, with 6 gigs 
 
 ## Shares bills with
 
-Anna Cainelli, Arninho, DJ PLUS PLUS
+alleira, Anna Cainelli, Arninho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bergende/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bergende/)*

@@ -1,6 +1,6 @@
 # Luwei
 
-Luwei is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hakkabar 院吧, Chengdu on Sun, 6 Dec 2026.
+Luwei is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hakkabar 院吧, Chengdu on Sun, 6 Dec 2026.
 
 Luwei is a techno and breakbeat artist based in China, with 58 gigs on soundcheck across Berlin, Bologna, Chengdu and Florence and 6 more. Often billed alongside Waldo, Industrial Romantico and Elisa Bee. Next up: Hakkabar 院吧, Chengdu on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Luwei is a techno and breakbeat artist based in China, with 58 gigs on soundchec
 
 Waldo, Industrial Romantico, Elisa Bee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luwei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luwei/)*

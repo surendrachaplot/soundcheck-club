@@ -1,6 +1,6 @@
 # DJ-Ween
 
-DJ-Ween is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 19 Dec 2026.
+DJ-Ween is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 19 Dec 2026.
 
 DJ-Ween is a trance and techno artist based in Germany, with 25 gigs on soundcheck across Berlin. Often billed alongside S.3000, Zetson and Daddy Short Leg. Next up: Humboldthain Club, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ-Ween is a trance and techno artist based in Germany, with 25 gigs on soundche
 
 S.3000, Zetson, Daddy Short Leg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-ween/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-ween/)*

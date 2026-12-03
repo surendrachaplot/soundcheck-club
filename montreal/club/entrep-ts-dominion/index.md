@@ -1,6 +1,6 @@
 # Entrepôts Dominion
 
-Entrepôts Dominion is a music venue in Montreal with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HH presents: NYE 2027 with MUTEK - Marie Davidson, Rose Kourts, Alan Harman, Quan, Naë" on Thu, 31 Dec 2026.
+Entrepôts Dominion is a music venue in Montreal with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HH presents: NYE 2027 with MUTEK - Marie Davidson, Rose Kourts, Alan Harman, Quan, Naë" on Thu, 31 Dec 2026.
 
 Entrepôts Dominion is a music venue in Montreal listed on soundcheck. 2 upcoming gigs, with line-ups including 7AZ, Alan Harman, Aurélie Schleger and Katamina and 2 more. See dates, start times and who's playing. 3968 Rue Saint-Ambroise; Montréal, QC H4C 2E1; Canada.
 
@@ -15,4 +15,4 @@ Entrepôts Dominion is a music venue in Montreal listed on soundcheck. 2 upcomin
 
 3968 Rue Saint-Ambroise; Montréal, QC H4C 2E1; Canada, Montreal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/entrep-ts-dominion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/montreal/club/entrep-ts-dominion/)*

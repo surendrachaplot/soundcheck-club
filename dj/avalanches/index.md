@@ -1,8 +1,8 @@
 # The Avalanches
 
-The Avalanches is a Electronica and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Haus der Visionäre, Berlin on Sat, 5 Dec 2026.
+The Avalanches is a Electronica and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Haus der Visionäre, Berlin on Sat, 5 Dec 2026.
 
-The Avalanches is an electronica and house artist based in Australia, with 15 gigs on soundcheck across Adelaide, Bali, Berlin and Bristol and 9 more. Often billed alongside Ben UFO, Blawan and Chaos In The CBD. Next up: Haus der Visionäre, Berlin on Sat 5 Dec.
+The Avalanches is an electronica and electro artist based in Australia, with 15 gigs on soundcheck across Adelaide, Bali, Berlin and Bristol and 9 more. Often billed alongside Ben UFO, Blawan and Chaos In The CBD. Next up: Haus der Visionäre, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ The Avalanches is an electronica and house artist based in Australia, with 15 gi
 
 Ben UFO, Blawan, Chaos In The CBD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avalanches/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avalanches/)*

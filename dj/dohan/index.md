@@ -1,8 +1,8 @@
 # dohan
 
-dohan is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Wed, 16 Dec 2026.
+dohan is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Wed, 16 Dec 2026.
 
-dohan is a tech house and house artist based in Spain, with 9 gigs on soundcheck across Barcelona, Geneva, Madrid and Tirana. Often billed alongside Saulo Pisa, Belu Rodriguez and Black Paps. Next up: Macarena Club, Barcelona on Wed 16 Dec.
+dohan is a house and tech house artist based in Spain, with 9 gigs on soundcheck across Barcelona, Geneva, Madrid and Tirana. Often billed alongside Saulo Pisa, Belu Rodriguez and Black Paps. Next up: Macarena Club, Barcelona on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ dohan is a tech house and house artist based in Spain, with 9 gigs on soundcheck
 
 Saulo Pisa, Belu Rodriguez, Black Paps
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dohan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dohan/)*

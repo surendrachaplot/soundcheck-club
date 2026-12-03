@@ -1,6 +1,6 @@
 # Human Safari
 
-Human Safari is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Human Safari is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Human Safari is a techno and house artist based in Malta, with 69 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 20 more. Often billed alongside SHDW, Kyle Cortis and Budg. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Human Safari is a techno and house artist based in Malta, with 69 gigs on soundc
 
 SHDW, Kyle Cortis, Budg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humansafari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humansafari/)*

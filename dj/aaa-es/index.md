@@ -1,8 +1,8 @@
 # AAA+
 
-AAA+ is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LA Rítmica Club, Valencia on Mon, 7 Dec 2026.
+AAA+ is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LA Rítmica Club, Valencia on Mon, 7 Dec 2026.
 
-AAA+ is a techno and minimal artist based in Spain, with 20 gigs on soundcheck across Madrid and Valencia. Often billed alongside AARON GEHRIG, Finalversion3 and Dj badtrip. Next up: LA Rítmica Club, Valencia on Mon 7 Dec.
+AAA+ is a techno and minimal artist based in Spain, with 20 gigs on soundcheck across Madrid and Valencia. Often billed alongside AARON GEHRIG, Finalversion3 and b2d. Next up: LA Rítmica Club, Valencia on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ AAA+ is a techno and minimal artist based in Spain, with 20 gigs on soundcheck a
 
 ## Shares bills with
 
-AARON GEHRIG, Finalversion3, Dj badtrip
+AARON GEHRIG, Finalversion3, b2d (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaa-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaa-es/)*

@@ -1,6 +1,6 @@
 # ALICE VR
 
-ALICE VR is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
+ALICE VR is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
 
 ALICE VR is a techno and trance artist based in Bulgaria, with 22 gigs on soundcheck across Sofia. Often billed alongside Royal Flush, AMY (BG) and ANGL. Next up: Купе / Kupe, Sofia on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ ALICE VR is a techno and trance artist based in Bulgaria, with 22 gigs on soundc
 
 Royal Flush, AMY (BG), ANGL (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alicevr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alicevr/)*

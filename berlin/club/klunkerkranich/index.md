@@ -1,6 +1,6 @@
 # Klunkerkranich
 
-Klunkerkranich is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SUMPFKRÜGE x Klunkerkranich w. JaMoll, KBLZ, LEI, Messy Sassy, Willifee + more" on Sat, 5 Dec 2026.
+Klunkerkranich is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SUMPFKRÜGE x Klunkerkranich w. JaMoll, KBLZ, LEI, Messy Sassy, Willifee + more" on Sat, 5 Dec 2026.
 
 Klunkerkranich is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including Kahl & Kæmena, kayBe (UK) and LEI. See dates, start times and who's playing. Karl-Marx-Straße 66, 12043 Berlin.
 
@@ -15,4 +15,4 @@ Klunkerkranich is a music venue in Berlin listed on soundcheck. 2 upcoming gigs,
 
 Karl-Marx-Straße 66, 12043 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/klunkerkranich/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/klunkerkranich/)*

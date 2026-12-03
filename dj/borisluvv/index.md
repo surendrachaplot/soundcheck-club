@@ -1,8 +1,8 @@
 # borisluvv
 
-borisluvv is a Club and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
+borisluvv is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
 
-borisluvv is a club and dancehall artist based in Georgia, with 22 gigs on soundcheck across Tbilisi. Often billed alongside ORBITA, Anketa and Punk Attack. Next up: Tbili Orgia, Tbilisi on Sat 5 Dec.
+borisluvv is a club and bass artist based in Georgia, with 22 gigs on soundcheck across Tbilisi. Often billed alongside ORBITA, Anketa and Punk Attack. Next up: Tbili Orgia, Tbilisi on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ borisluvv is a club and dancehall artist based in Georgia, with 22 gigs on sound
 
 ORBITA, Anketa, Punk Attack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borisluvv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borisluvv/)*

@@ -1,13 +1,14 @@
 # DJ Vibe
 
-DJ Vibe is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Refuge, New York City on Sat, 2 Jan 2027.
+DJ Vibe is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch, Porto on Thu, 31 Dec 2026.
 
-DJ Vibe is a house and tech house artist based in Portugal, with 47 gigs on soundcheck across Lausanne, Lisbon, Montreal and New York City and 2 more. Often billed alongside Rui Vargas, Kaesar and Miguel Nery. Next up: Refuge, New York City on Sat 2 Jan.
+DJ Vibe is a house and electronica artist based in Portugal, with 48 gigs on soundcheck across Lausanne, Lisbon, Montreal and New York City and 2 more. Often billed alongside Rui Vargas, Kaesar and Miguel Nery. Next up: Switch, Porto on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Switch | Porto |
 | Sat, 2 Jan 2027 | Refuge | New York City |
 
 ## Recently played
@@ -25,4 +26,4 @@ DJ Vibe is a house and tech house artist based in Portugal, with 47 gigs on soun
 
 Rui Vargas, Kaesar, Miguel Nery
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvibe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvibe/)*

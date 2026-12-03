@@ -1,8 +1,8 @@
 # tamanaramen
 
-tamanaramen is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Umeda Club Quattro, Osaka on Fri, 4 Dec 2026.
+tamanaramen is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Umeda Club Quattro, Osaka on Fri, 4 Dec 2026.
 
-tamanaramen is an experimental and electronica artist based in Japan, with 48 gigs on soundcheck across Beijing, Berlin, Brussels and Hong Kong and 9 more. Often billed alongside HIMAWARI, DJ Quietstorm and JUN INAGAWA. Next up: Umeda Club Quattro, Osaka on Fri 4 Dec.
+tamanaramen is an experimental and electronica artist based in Japan, with 48 gigs on soundcheck across Beijing, Berlin, Brussels and Hong Kong and 9 more. Often billed alongside HIMAWARI, DJ Quietstorm and ecec. Next up: Umeda Club Quattro, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ tamanaramen is an experimental and electronica artist based in Japan, with 48 gi
 
 ## Shares bills with
 
-HIMAWARI, DJ Quietstorm, JUN INAGAWA
+HIMAWARI, DJ Quietstorm, ecec
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamanaramen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamanaramen/)*

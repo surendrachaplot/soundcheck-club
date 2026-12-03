@@ -1,6 +1,6 @@
 # Desiludildo
 
-Desiludildo is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
+Desiludildo is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
 
 Desiludildo is a hardcore and gabber artist based in Portugal, with 15 gigs on soundcheck across Glasgow and London. Often billed alongside AC (dot robot), Becky Stroke and Lewis G. Burton. Next up: Colour Factory, London on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ Desiludildo is a hardcore and gabber artist based in Portugal, with 15 gigs on s
 
 AC (dot robot), Becky Stroke, Lewis G. Burton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desiludildo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desiludildo/)*

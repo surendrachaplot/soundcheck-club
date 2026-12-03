@@ -1,6 +1,6 @@
 # h1ghkey
 
-h1ghkey is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 12 Dec 2026.
+h1ghkey is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 12 Dec 2026.
 
 h1ghkey is a techno and trance artist, with 8 gigs on soundcheck across Dresden. Often billed alongside ESSENCE (DE), Acid Adams and Fenimore. Next up: Louise / LOU-1, Dresden on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ h1ghkey is a techno and trance artist, with 8 gigs on soundcheck across Dresden.
 
 ESSENCE (DE), Acid Adams, Fenimore
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/h1ghkey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/h1ghkey/)*

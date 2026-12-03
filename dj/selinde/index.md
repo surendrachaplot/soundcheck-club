@@ -1,14 +1,15 @@
 # Selin (DE)
 
-Selin (DE) is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bulbul Berlin, Berlin on Sat, 5 Dec 2026.
+Selin (DE) is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bulbul Berlin, Berlin on Sat, 5 Dec 2026.
 
-Selin (DE) is a house and club artist based in Germany, with 20 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Kat_Es, Brahmski and Bress Underground. Next up: Bulbul Berlin, Berlin on Sat 5 Dec.
+Selin (DE) is a house and club artist based in Germany, with 21 gigs on soundcheck across Berlin, Frankfurt and Hamburg. Often billed alongside Kat_Es, Brahmski and Bress Underground. Next up: Bulbul Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Bulbul Berlin | Berlin |
+| Sat, 12 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Selin (DE) is a house and club artist based in Germany, with 20 gigs on soundche
 
 Kat_Es, Brahmski, Bress Underground
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selinde/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selinde/)*

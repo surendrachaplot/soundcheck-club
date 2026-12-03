@@ -1,6 +1,6 @@
 # Basement Vesterbro
 
-Basement Vesterbro is a music venue in Copenhagen with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Rewild" on Fri, 11 Dec 2026.
+Basement Vesterbro is a music venue in Copenhagen with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Rewild" on Fri, 11 Dec 2026.
 
 Basement Vesterbro is a music venue in Copenhagen listed on soundcheck. 4 upcoming gigs, with line-ups including Alfredo92, Bjørn Svin, Cristian Vogel and DJ Nah Care and 2 more. See dates, start times and who's playing. Enghavevej 42, 1674 København V.
 
@@ -17,4 +17,4 @@ Basement Vesterbro is a music venue in Copenhagen listed on soundcheck. 4 upcomi
 
 Enghavevej 42, 1674 København V, Copenhagen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/basement-vesterbro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/basement-vesterbro/)*

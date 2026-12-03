@@ -1,6 +1,6 @@
 # Quail
 
-Quail is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club, Glasgow on Mon, 28 Dec 2026.
+Quail is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sub Club, Glasgow on Mon, 28 Dec 2026.
 
 Quail is a techno and industrial artist based in United Kingdom, with 56 gigs on soundcheck across Edinburgh, Glasgow and Leeds. Often billed alongside LAZLO, AXION and AISHA. Next up: Sub Club, Glasgow on Mon 28 Dec.
 
@@ -25,4 +25,4 @@ Quail is a techno and industrial artist based in United Kingdom, with 56 gigs on
 
 LAZLO, AXION, AISHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quail/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quail/)*

@@ -1,14 +1,14 @@
 # Alfa Cornae
 
-Alfa Cornae is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Bridge 48, Barcelona on Thu, 3 Dec 2026.
+Alfa Cornae is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Sat, 16 Jan 2027.
 
-Alfa Cornae is a techno and electronica artist based in Italy, with 5 gigs on soundcheck across Barcelona, Berlin, Milan and Turin. Often billed alongside Alex Wilcox, Amo (IT) and BENZA. Next up: Bridge 48, Barcelona on Thu 3 Dec.
+Alfa Cornae is a techno and electronica artist based in Italy, with 5 gigs on soundcheck across Berlin, Milan and Turin. Often billed alongside Alex Wilcox, Amo (IT) and Bélavie. Next up: Tempio del Futuro Perduto, Milan on Sat 16 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 3 Dec 2026 | Bridge 48 | Barcelona |
+| Sat, 16 Jan 2027 | Tempio del Futuro Perduto | Milan |
 
 ## Recently played
 
@@ -19,6 +19,6 @@ Alfa Cornae is a techno and electronica artist based in Italy, with 5 gigs on so
 
 ## Shares bills with
 
-Alex Wilcox, Amo (IT), BENZA
+Alex Wilcox, Amo (IT), Bélavie
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alfacornae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alfacornae/)*

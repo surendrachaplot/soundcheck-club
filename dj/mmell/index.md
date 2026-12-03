@@ -1,8 +1,8 @@
 # MMELL
 
-MMELL is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kindergarten Club, Bologna on Mon, 7 Dec 2026.
+MMELL is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kindergarten Club, Bologna on Mon, 7 Dec 2026.
 
-MMELL is a techno and electronica artist based in Italy, with 3 gigs on soundcheck across Bologna. Often billed alongside AVA, Aegony and Ale De Tuglie. Next up: Kindergarten Club, Bologna on Mon 7 Dec.
+MMELL is a techno and electronica artist based in Italy, with 3 gigs on soundcheck across Bologna. Often billed alongside Aegony, Ale De Tuglie and Alis. Next up: Kindergarten Club, Bologna on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ MMELL is a techno and electronica artist based in Italy, with 3 gigs on soundche
 
 ## Shares bills with
 
-AVA (3), Aegony, Ale De Tuglie
+Aegony, Ale De Tuglie, Alis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mmell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mmell/)*

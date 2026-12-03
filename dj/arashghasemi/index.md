@@ -1,8 +1,8 @@
 # Arash Ghasemi
 
-Arash Ghasemi is a Downtempo and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at QUEST!, Prague on Thu, 10 Dec 2026.
+Arash Ghasemi is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at QUEST!, Prague on Thu, 10 Dec 2026.
 
-Arash Ghasemi is a downtempo and ambient artist based in Czech Republic, with 5 gigs on soundcheck across Prague. Often billed alongside Eva Porating, Abdullah Miniawy and Atch22. Next up: QUEST!, Prague on Thu 10 Dec.
+Arash Ghasemi is an ambient and downtempo artist based in Czech Republic, with 5 gigs on soundcheck across Prague. Often billed alongside Eva Porating, Abdullah Miniawy and Atch22. Next up: QUEST!, Prague on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Arash Ghasemi is a downtempo and ambient artist based in Czech Republic, with 5 
 
 Eva Porating, Abdullah Miniawy, Atch22
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arashghasemi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arashghasemi/)*

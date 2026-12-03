@@ -1,18 +1,17 @@
 # Phoenix Landing
 
-Phoenix Landing is a music venue in Boston with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Re:Set with Ketzaal & ISA" on Wed, 2 Dec 2026.
+Phoenix Landing is a music venue in Boston with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "London Elektricity (Fast Soul Music - Hospital Records - UK)" on Thu, 3 Dec 2026.
 
-Phoenix Landing is a music venue in Boston listed on soundcheck. 2 upcoming gigs, with line-ups including Agent 137, ISA, Ketzaal and London Elektricity and 1 more. See dates, start times and who's playing. 512 Massachusetts Avenue; Cambridge, MA 02123; United States.
+Phoenix Landing is a music venue in Boston listed on soundcheck. 1 upcoming gig, with line-ups including Agent 137, London Elektricity and Mr. EyesLee. See dates, start times and who's playing. 512 Massachusetts Avenue; Cambridge, MA 02123; United States.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Re:Set with Ketzaal & ISA | ISA, Ketzaal |
 | Thu, 3 Dec 2026 | London Elektricity (Fast Soul Music - Hospital Records - UK) | Agent 137, London Elektricity, Mr. EyesLee |
 
 ## Address
 
 512 Massachusetts Avenue; Cambridge, MA 02123; United States, Boston
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/boston/club/phoenix-landing/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/boston/club/phoenix-landing/)*

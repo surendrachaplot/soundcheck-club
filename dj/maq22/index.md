@@ -1,8 +1,8 @@
 # MAQ 22
 
-MAQ 22 is a Experimental and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
+MAQ 22 is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ILLUM, Shanghai on Fri, 4 Dec 2026.
 
-MAQ 22 is an experimental and r&b artist based in Switzerland, with 5 gigs on soundcheck across Berlin, Shanghai, Shenzhen and Zurich. Often billed alongside Pastel Funeral, Anthracene and FoxPaw. Next up: ILLUM, Shanghai on Fri 4 Dec.
+MAQ 22 is a club and experimental artist based in Switzerland, with 5 gigs on soundcheck across Berlin, Shanghai, Shenzhen and Zurich. Often billed alongside Pastel Funeral, Anthracene and auto_timer. Next up: ILLUM, Shanghai on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ MAQ 22 is an experimental and r&b artist based in Switzerland, with 5 gigs on so
 
 ## Shares bills with
 
-Pastel Funeral, Anthracene, FoxPaw
+Pastel Funeral, Anthracene, auto_timer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maq22/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maq22/)*

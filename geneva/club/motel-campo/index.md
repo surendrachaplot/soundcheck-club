@@ -1,6 +1,6 @@
 # Motel Campo
 
-Motel Campo is a music venue in Geneva with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Motel ✰ Quelza" on Sat, 5 Dec 2026.
+Motel Campo is a music venue in Geneva with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Motel ✰ Quelza" on Sat, 5 Dec 2026.
 
 Motel Campo is a music venue in Geneva listed on soundcheck. 4 upcoming gigs, with line-ups including Audrey Danza, Bushbby, FENIM0RE and Oscar Mulero and 2 more. See dates, start times and who's playing. Route des Jeunes 13; Carouge, 1227, Geneva, Switzerland.
 
@@ -17,4 +17,4 @@ Motel Campo is a music venue in Geneva listed on soundcheck. 4 upcoming gigs, wi
 
 Route des Jeunes 13; Carouge, 1227, Geneva, Switzerland, Geneva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/motel-campo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/motel-campo/)*

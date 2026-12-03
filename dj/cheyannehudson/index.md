@@ -1,8 +1,8 @@
 # Cheyanne Hudson
 
-Cheyanne Hudson is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
+Cheyanne Hudson is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
 
-Cheyanne Hudson is a techno and bass artist based in Netherlands, with 37 gigs on soundcheck across Amsterdam, Athens, Bristol and Brussels and 4 more. Often billed alongside T.NO, Christian AB and Eris Drew. Next up: Het Twiske, Amsterdam on Sat 15 May.
+Cheyanne Hudson is a bass and techno artist based in Netherlands, with 37 gigs on soundcheck across Amsterdam, Athens, Bristol and Brussels and 4 more. Often billed alongside T.NO, Christian AB and Eris Drew. Next up: Het Twiske, Amsterdam on Sat 15 May.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Cheyanne Hudson is a techno and bass artist based in Netherlands, with 37 gigs o
 
 T.NO, Christian AB, Eris Drew
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cheyannehudson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cheyannehudson/)*

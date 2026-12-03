@@ -1,6 +1,6 @@
 # kaj garage
 
-kaj garage is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
+kaj garage is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
 
 kaj garage is a techno and house artist based in Poland, with 32 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Mordeaux, KEVS and Mabu. Next up: K-Bar Powiśle, Warsaw on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ kaj garage is a techno and house artist based in Poland, with 32 gigs on soundch
 
 Mordeaux, KEVS, Mabu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kajgarage/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kajgarage/)*

@@ -1,8 +1,8 @@
 # Bryn Avery
 
-Bryn Avery is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Public Works, San Francisco/Oakland on Fri, 4 Dec 2026.
+Bryn Avery is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Public Works, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-Bryn Avery is a tech house and house artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside Moheato, Torteline and Hunter Green. Next up: Public Works, San Francisco/Oakland on Fri 4 Dec.
+Bryn Avery is a house and tech house artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside Moheato, Torteline and Hunter Green. Next up: Public Works, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Bryn Avery is a tech house and house artist based in United States of America, w
 
 Moheato, Torteline, Hunter Green
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brynavery/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brynavery/)*

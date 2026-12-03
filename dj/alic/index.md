@@ -1,6 +1,6 @@
 # Alic
 
-Alic is a Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Studios, Sheffield on Sat, 19 Dec 2026.
+Alic is a Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Studios, Sheffield on Sat, 19 Dec 2026.
 
 Alic is a bass artist based in Germany, with 5 gigs on soundcheck across Leeds, London, Manchester and Sheffield. Often billed alongside Chad Harrison, Sub Zero and AFTR. Next up: Electric Studios, Sheffield on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ Alic is a bass artist based in Germany, with 5 gigs on soundcheck across Leeds, 
 
 Chad Harrison, Sub Zero, AFTR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alic/)*

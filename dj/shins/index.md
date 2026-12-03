@@ -1,6 +1,6 @@
 # Shins
 
-Shins is a Jungle and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Edge Seoul, Seoul on Sat, 19 Dec 2026.
+Shins is a Jungle and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Edge Seoul, Seoul on Sat, 19 Dec 2026.
 
 Shins is a jungle and garage artist based in South Korea, with 126 gigs on soundcheck across Bangkok, Beijing, Hong Kong and Kyoto and 2 more. Often billed alongside Mordecai, DJ Co.kr and Hyejin. Next up: The Edge Seoul, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Shins is a jungle and garage artist based in South Korea, with 126 gigs on sound
 
 Mordecai, DJ Co.kr, Hyejin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shins/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shins/)*

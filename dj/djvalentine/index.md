@@ -1,8 +1,8 @@
 # DJ VALENTINE
 
-DJ VALENTINE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vespers Club, London on Sat, 12 Dec 2026.
+DJ VALENTINE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vespers Club, London on Sat, 12 Dec 2026.
 
-DJ VALENTINE is a techno and trance artist, with 12 gigs on soundcheck across London. Often billed alongside FITS ME FUNNY, Helios Manoeuvres and Scampi. Next up: Vespers Club, London on Sat 12 Dec.
+DJ VALENTINE is a techno and house artist, with 12 gigs on soundcheck across London. Often billed alongside FITS ME FUNNY, Helios Manoeuvres and Scampi. Next up: Vespers Club, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ VALENTINE is a techno and trance artist, with 12 gigs on soundcheck across Lo
 
 FITS ME FUNNY, Helios Manoeuvres, Scampi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvalentine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvalentine/)*

@@ -1,8 +1,8 @@
 # Major K
 
-Major K is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
+Major K is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
 
-Major K is a tech house and techno artist based in Belgium, with 19 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 6 more. Often billed alongside Judoc, Jana Vitiligo and Munay. Next up: Charlatan, Ghent on Sat 30 Jan.
+Major K is a tech house and house artist based in Belgium, with 19 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 6 more. Often billed alongside Judoc, Jana Vitiligo and Munay. Next up: Charlatan, Ghent on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Major K is a tech house and techno artist based in Belgium, with 19 gigs on soun
 
 Judoc, Jana Vitiligo, Munay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majork/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majork/)*

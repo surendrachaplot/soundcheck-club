@@ -1,6 +1,6 @@
 # RAVL
 
-RAVL is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+RAVL is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 RAVL is a techno and bass artist based in France, with 23 gigs on soundcheck across Lisbon, Lyon, Marseille and Paris and 2 more. Often billed alongside 42L, Mila Necchella and CABALE. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ RAVL is a techno and bass artist based in France, with 23 gigs on soundcheck acr
 
 42L (1), Mila Necchella, CABALE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravl/)*

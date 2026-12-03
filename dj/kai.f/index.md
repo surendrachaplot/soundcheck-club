@@ -1,6 +1,6 @@
 # Kai.F
 
-Kai.F is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
+Kai.F is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
 
 Kai.F is a house and techno artist based in China, with 86 gigs on soundcheck across Bangkok, Beijing, Chengdu and Chongqing and 2 more. Often billed alongside Nigls, SunMeng and Paradice Sinema. Next up: 12 x 12, Bangkok on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Kai.F is a house and techno artist based in China, with 86 gigs on soundcheck ac
 
 Nigls, SunMeng, Paradice Sinema
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kai.f/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kai.f/)*

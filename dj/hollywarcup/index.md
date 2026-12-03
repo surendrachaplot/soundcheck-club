@@ -1,8 +1,8 @@
 # Holly Warcup
 
-Holly Warcup is a Hardcore and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
+Holly Warcup is a Hardcore and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
 
-Holly Warcup is a hardcore and trance artist based in United Kingdom, with 34 gigs on soundcheck across Berlin, Glasgow, London and Osaka. Often billed alongside 3DMA, Peggy Viennetta and alterum. Next up: The Greyhound, London on Thu 31 Dec.
+Holly Warcup is a hardcore and breakbeat artist based in United Kingdom, with 34 gigs on soundcheck across Berlin, Glasgow, London and Osaka. Often billed alongside 3DMA, Peggy Viennetta and alterum. Next up: The Greyhound, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Holly Warcup is a hardcore and trance artist based in United Kingdom, with 34 gi
 
 3DMA, Peggy Viennetta, alterum
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollywarcup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollywarcup/)*

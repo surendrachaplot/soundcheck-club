@@ -1,6 +1,6 @@
 # Bianka Banks
 
-Bianka Banks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
+Bianka Banks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
 
 Bianka Banks is a techno and house artist based in Germany, with 63 gigs on soundcheck across Berlin, Frankfurt, Geneva and Hamburg and 7 more. Often billed alongside Leon Licht, Anahit Vardanyan and BOHO. Next up: Der Weiße Hase, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Bianka Banks is a techno and house artist based in Germany, with 63 gigs on soun
 
 Leon Licht, Anahit Vardanyan, BOHO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biankabanks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biankabanks/)*

@@ -1,8 +1,8 @@
 # Anne-Sophie Selig
 
-Anne-Sophie Selig is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DNA. CLUB, Berlin on Fri, 4 Dec 2026.
+Anne-Sophie Selig is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DNA. CLUB, Berlin on Fri, 4 Dec 2026.
 
-Anne-Sophie Selig is a techno and house artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside tzunamic, Der olle Kramer and Fabian Fischbach. Next up: DNA. CLUB, Berlin on Fri 4 Dec.
+Anne-Sophie Selig is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside tzunamic, Der olle Kramer and Fabian Fischbach. Next up: DNA. CLUB, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Anne-Sophie Selig is a techno and house artist based in Germany, with 17 gigs on
 
 tzunamic, Der olle Kramer, Fabian Fischbach
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne-sophieselig/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne-sophieselig/)*

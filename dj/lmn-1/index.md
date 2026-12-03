@@ -1,6 +1,6 @@
 # LMN (1)
 
-LMN (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Thu, 31 Dec 2026.
+LMN (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Thu, 31 Dec 2026.
 
 LMN is a techno and trance artist based in Greece, with 30 gigs on soundcheck across Copenhagen and London. Often billed alongside Kardinal Bertram, steamboi and Cakebutcher. Next up: Den Anden Side, Copenhagen on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ LMN is a techno and trance artist based in Greece, with 30 gigs on soundcheck ac
 
 Kardinal Bertram, steamboi, Cakebutcher
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lmn-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lmn-1/)*

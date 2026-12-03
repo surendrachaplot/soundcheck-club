@@ -1,14 +1,15 @@
 # Pushmann
 
-Pushmann is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Parque Norte, Medellin on Sat, 12 Dec 2026.
+Pushmann is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parque Norte, Medellin on Sat, 12 Dec 2026.
 
-Pushmann is a techno and dub techno artist based in Spain, with 34 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Lisbon and 8 more. Often billed alongside Judy (ES), Paula Cazenave and Truncate. Next up: Parque Norte, Medellin on Sat 12 Dec.
+Pushmann is a techno and dub techno artist based in Spain, with 35 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Lisbon and 9 more. Often billed alongside Judy (ES), Paula Cazenave and Truncate. Next up: Parque Norte, Medellin on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Parque Norte | Medellin |
+| Fri, 18 Jun 2027 | TBA - Castañeda | North |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Pushmann is a techno and dub techno artist based in Spain, with 34 gigs on sound
 
 Judy (ES), Paula Cazenave, Truncate
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pushmann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pushmann/)*

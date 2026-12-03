@@ -1,8 +1,8 @@
 # SIBAST
 
-SIBAST is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+SIBAST is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
-SIBAST is a techno and house artist based in Germany, with 39 gigs on soundcheck across Amsterdam, Berlin, Hamburg and London and 1 more. Often billed alongside CRYME, BODYSHIFT and ANTHRAZIT. Next up: Fitzroy, Berlin on Fri 4 Dec.
+SIBAST is a house and techno artist based in Germany, with 39 gigs on soundcheck across Amsterdam, Berlin, Hamburg and London and 1 more. Often billed alongside CRYME, BODYSHIFT and ANTHRAZIT. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SIBAST is a techno and house artist based in Germany, with 39 gigs on soundcheck
 
 CRYME, BODYSHIFT, ANTHRAZIT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sibast/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sibast/)*

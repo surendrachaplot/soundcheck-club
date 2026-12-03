@@ -1,13 +1,14 @@
 # Sofia Rodina
 
-Sofia Rodina is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Retro Mountain Koh Phangan, Thailand on Thu, 14 Jan 2027.
+Sofia Rodina is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RNDM, Moscow on Fri, 4 Dec 2026.
 
-Sofia Rodina is a techno and electronica artist based in Russia, with 8 gigs on soundcheck across Bali, Bangkok, Istanbul and Lisbon and 3 more. Often billed alongside Séxstasy, Abelle and Kirill Shapovalov. Next up: Retro Mountain Koh Phangan, Thailand on Thu 14 Jan.
+Sofia Rodina is a techno and electro artist based in Russia, with 9 gigs on soundcheck across Bali, Bangkok, Istanbul and Lisbon and 4 more. Often billed alongside Séxstasy, Abelle and Kirill Shapovalov. Next up: RNDM, Moscow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | RNDM | Moscow |
 | Thu, 14 Jan 2027 | Retro Mountain Koh Phangan | Thailand |
 
 ## Recently played
@@ -24,4 +25,4 @@ Sofia Rodina is a techno and electronica artist based in Russia, with 8 gigs on 
 
 Séxstasy, Abelle, Kirill Shapovalov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiarodina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiarodina/)*

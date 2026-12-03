@@ -1,6 +1,6 @@
 # Femcat
 
-Femcat is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Romantica, Stuttgart on Thu, 17 Dec 2026.
+Femcat is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Romantica, Stuttgart on Thu, 17 Dec 2026.
 
 Femcat is a house and techno artist based in Germany, with 101 gigs on soundcheck across Berlin, Stuttgart and Vienna. Often billed alongside Marco Bastone, Jorkes and Alexander Maier. Next up: Romantica, Stuttgart on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Femcat is a house and techno artist based in Germany, with 101 gigs on soundchec
 
 Marco Bastone, Jorkes, Alexander Maier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femcat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femcat/)*

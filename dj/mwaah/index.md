@@ -1,8 +1,8 @@
 # Mwaah
 
-Mwaah is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
+Mwaah is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
 
-Mwaah is a techno and house artist based in Germany, with 29 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Dresden and 2 more. Often billed alongside Barabass, Punching Polly and gemue. Next up: Hafenklang, Hamburg on Sat 5 Dec.
+Mwaah is a house and techno artist based in Germany, with 29 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Dresden and 2 more. Often billed alongside Barabass, gemue and Punching Polly. Next up: Hafenklang, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mwaah is a techno and house artist based in Germany, with 29 gigs on soundcheck 
 
 ## Shares bills with
 
-Barabass, Punching Polly, gemue
+Barabass, gemue, Punching Polly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mwaah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mwaah/)*

@@ -1,8 +1,8 @@
 # laspalas
 
-laspalas is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Fri, 4 Dec 2026.
+laspalas is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Fri, 4 Dec 2026.
 
-laspalas is a techno and electronica artist based in Spain, with 10 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Eder Croket, lebollet and Heinech. Next up: Specka, Madrid on Fri 4 Dec.
+laspalas is an electronica and techno artist based in Spain, with 10 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Eder Croket, lebollet and Heinech. Next up: Specka, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ laspalas is a techno and electronica artist based in Spain, with 10 gigs on soun
 
 Eder Croket, lebollet, Heinech
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laspalas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laspalas/)*

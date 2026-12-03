@@ -1,6 +1,6 @@
 # Eichenbaum
 
-Eichenbaum is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fibre Penthouse, Leeds on Sat, 27 Feb 2027.
+Eichenbaum is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fibre Penthouse, Leeds on Sat, 27 Feb 2027.
 
 Eichenbaum is a progressive house and house artist based in Argentina, with 22 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Budapest and 6 more. Often billed alongside Guy J, Sasha and Franky Wah. Next up: The Fibre Penthouse, Leeds on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Eichenbaum is a progressive house and house artist based in Argentina, with 22 g
 
 Guy J, Sasha, Franky Wah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eichenbaum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eichenbaum/)*

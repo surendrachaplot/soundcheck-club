@@ -1,6 +1,6 @@
 # Gbenga
 
-Gbenga is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Podlasie Club, Chicago on Sat, 5 Dec 2026.
+Gbenga is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Podlasie Club, Chicago on Sat, 5 Dec 2026.
 
 Gbenga is a techno and club artist based in United States of America, with 58 gigs on soundcheck across Berlin, Chicago, Leeds and Los Angeles and 2 more. Often billed alongside Mapamota, Stealth Angel and Umbra Abra. Next up: Podlasie Club, Chicago on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Gbenga is a techno and club artist based in United States of America, with 58 gi
 
 Mapamota, Stealth Angel, Umbra Abra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gbenga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gbenga/)*

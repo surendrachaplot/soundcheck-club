@@ -1,8 +1,8 @@
 # Gioski
 
-Gioski is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Mon, 14 Dec 2026.
+Gioski is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Mon, 14 Dec 2026.
 
-Gioski is a techno and trance artist based in Switzerland, with 74 gigs on soundcheck across Basel, Berlin, Geneva and Lausanne and 1 more. Often billed alongside Pooja B, Alex Nantaya and Frankie Flowerz. Next up: KitKatClub, Berlin on Mon 14 Dec.
+Gioski is a techno and acid artist based in Switzerland, with 74 gigs on soundcheck across Basel, Berlin, Geneva and Lausanne and 1 more. Often billed alongside Pooja B, Alex Nantaya and Frankie Flowerz. Next up: KitKatClub, Berlin on Mon 14 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Gioski is a techno and trance artist based in Switzerland, with 74 gigs on sound
 
 Pooja B, Alex Nantaya, Frankie Flowerz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gioski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gioski/)*

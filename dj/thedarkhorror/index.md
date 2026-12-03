@@ -1,6 +1,6 @@
 # The Dark Horror
 
-The Dark Horror is a Hardcore and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+The Dark Horror is a Hardcore and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 The Dark Horror is a hardcore and techno artist based in Belgium, with 33 gigs on soundcheck across Antwerp, Barcelona, Brussels and Cologne and 13 more. Often billed alongside Pinotello, Angerfist and Dimitri K. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ The Dark Horror is a hardcore and techno artist based in Belgium, with 33 gigs o
 
 Pinotello, Angerfist, Dimitri K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedarkhorror/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedarkhorror/)*

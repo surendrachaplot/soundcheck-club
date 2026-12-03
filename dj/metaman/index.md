@@ -1,8 +1,8 @@
 # METAMAN
 
-METAMAN is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
+METAMAN is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ilion Plus, Athens on Fri, 11 Dec 2026.
 
-METAMAN is a house and electro artist based in Greece, with 23 gigs on soundcheck across Athens. Often billed alongside K.atou, Simos Ares and Athens Computer Underground. Next up: Ilion Plus, Athens on Fri 11 Dec.
+METAMAN is a house and acid artist based in Greece, with 23 gigs on soundcheck across Athens. Often billed alongside K.atou, Simos Ares and Athens Computer Underground. Next up: Ilion Plus, Athens on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ METAMAN is a house and electro artist based in Greece, with 23 gigs on soundchec
 
 K.atou, Simos Ares, Athens Computer Underground
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metaman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metaman/)*

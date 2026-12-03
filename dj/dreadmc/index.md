@@ -1,8 +1,8 @@
 # DREAD MC
 
-DREAD MC is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NX Newcastle, Newcastle on Sat, 12 Dec 2026.
+DREAD MC is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NX Newcastle, Newcastle on Sat, 12 Dec 2026.
 
-DREAD MC is a drum & bass and jungle artist based in United Kingdom, with 49 gigs on soundcheck across Birmingham, Brighton, Bristol and Cardiff and 11 more. Often billed alongside K Motionz, Harriet Jaxxon and goddard.. Next up: NX Newcastle, Newcastle on Sat 12 Dec.
+DREAD MC is a drum & bass and jungle artist based in United Kingdom, with 49 gigs on soundcheck across Birmingham, Brighton, Bristol and Cardiff and 11 more. Often billed alongside K Motionz, goddard. and Harriet Jaxxon. Next up: NX Newcastle, Newcastle on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DREAD MC is a drum & bass and jungle artist based in United Kingdom, with 49 gig
 
 ## Shares bills with
 
-K Motionz, Harriet Jaxxon, goddard.
+K Motionz, goddard., Harriet Jaxxon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreadmc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreadmc/)*

@@ -1,8 +1,8 @@
 # SBBS
 
-SBBS is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
+SBBS is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
 
-SBBS is a techno and tech house artist based in France, with 28 gigs on soundcheck across Brighton, London, Manchester and Mexico City. Often billed alongside Gridlock, Varanasi and RayRay. Next up: Distillery N17, London on Thu 31 Dec.
+SBBS is a techno and deep house artist based in France, with 28 gigs on soundcheck across Brighton, London, Manchester and Mexico City. Often billed alongside Gridlock, Varanasi and RayRay. Next up: Distillery N17, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SBBS is a techno and tech house artist based in France, with 28 gigs on soundche
 
 Gridlock, Varanasi, RayRay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sbbs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sbbs/)*

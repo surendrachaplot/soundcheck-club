@@ -1,8 +1,8 @@
 # DJ Flink
 
-DJ Flink is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
+DJ Flink is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
 
-DJ Flink is a trance and techno artist based in Germany, with 38 gigs on soundcheck across Berlin, Hamburg and Leipzig. Often billed alongside Krash Cora, YOVA and Ivana Parti. Next up: Distillery, Leipzig on Fri 4 Dec.
+DJ Flink is a techno and trance artist based in Germany, with 38 gigs on soundcheck across Berlin, Hamburg and Leipzig. Often billed alongside Krash Cora, YOVA and alemiko. Next up: Distillery, Leipzig on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Flink is a trance and techno artist based in Germany, with 38 gigs on soundch
 
 ## Shares bills with
 
-Krash Cora, YOVA, Ivana Parti
+Krash Cora, YOVA, alemiko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djflink/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djflink/)*

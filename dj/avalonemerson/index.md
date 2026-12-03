@@ -1,6 +1,6 @@
 # Avalon Emerson
 
-Avalon Emerson is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
+Avalon Emerson is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Fri, 4 Dec 2026.
 
 Avalon Emerson is a techno and house artist based in United States of America, with 201 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 58 more. Often billed alongside Sedef Adasï, BASHKKA and Ben UFO. Next up: Factory Town, Miami on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Avalon Emerson is a techno and house artist based in United States of America, w
 
 Sedef Adasï, BASHKKA, Ben UFO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avalonemerson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avalonemerson/)*

@@ -1,8 +1,8 @@
 # Genetica
 
-Genetica is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
+Genetica is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TAG Culture Rome, Rome on Sat, 12 Dec 2026.
 
-Genetica is an industrial and techno artist based in Ukraine, with 16 gigs on soundcheck across Amsterdam, Berlin, Karlsruhe and Leipzig and 4 more. Often billed alongside DJ Europarking, Disguised and Ellen Allien. Next up: TAG Culture Rome, Rome on Sat 12 Dec.
+Genetica is an industrial and techno artist based in Ukraine, with 16 gigs on soundcheck across Amsterdam, Berlin, Karlsruhe and Leipzig and 4 more. Often billed alongside Disguised, DJ Europarking and Ellen Allien. Next up: TAG Culture Rome, Rome on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Genetica is an industrial and techno artist based in Ukraine, with 16 gigs on so
 
 ## Shares bills with
 
-DJ Europarking, Disguised, Ellen Allien
+Disguised, DJ Europarking, Ellen Allien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genetica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genetica/)*

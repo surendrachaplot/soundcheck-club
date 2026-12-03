@@ -1,8 +1,8 @@
 # Bonkers
 
-Bonkers is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Central Florida Fairgrounds, Florida on Fri, 23 Apr 2027.
+Bonkers is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Central Florida Fairgrounds, Florida on Fri, 23 Apr 2027.
 
-Bonkers is a techno and hardcore artist based in United Kingdom, with 8 gigs on soundcheck across Adelaide, Florida, Glasgow and New York City and 3 more. Often billed alongside Sharkey, A Hundred Drums and A-Tweed. Next up: Central Florida Fairgrounds, Florida on Fri 23 Apr.
+Bonkers is a hardcore and techno artist based in United Kingdom, with 8 gigs on soundcheck across Adelaide, Florida, Glasgow and New York City and 3 more. Often billed alongside Sharkey, A Hundred Drums and A-Tweed. Next up: Central Florida Fairgrounds, Florida on Fri 23 Apr.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Bonkers is a techno and hardcore artist based in United Kingdom, with 8 gigs on 
 
 Sharkey (1), A Hundred Drums, A-Tweed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonkers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonkers/)*

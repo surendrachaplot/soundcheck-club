@@ -1,8 +1,8 @@
 # dijaka
 
-dijaka is a Club and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dali, Cork on Sun, 27 Dec 2026.
+dijaka is a Club and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dali, Cork on Sun, 27 Dec 2026.
 
-dijaka is a club and ambient artist based in Ireland, with 22 gigs on soundcheck across Cork, Dublin, Edinburgh and Galway and 1 more. Often billed alongside -Doubt, R.Kitt and Roo Honeychild. Next up: Dali, Cork on Sun 27 Dec.
+dijaka is a club and ambient artist based in Ireland, with 22 gigs on soundcheck across Cork, Dublin, Edinburgh and Galway and 1 more. Often billed alongside -Doubt, oBrother and R.Kitt. Next up: Dali, Cork on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ dijaka is a club and ambient artist based in Ireland, with 22 gigs on soundcheck
 
 ## Shares bills with
 
--Doubt, R.Kitt, Roo Honeychild
+-Doubt, oBrother, R.Kitt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dijaka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dijaka/)*

@@ -1,6 +1,6 @@
 # Dig This
 
-Dig This is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 4 Dec 2026.
+Dig This is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 4 Dec 2026.
 
 Dig This is a house and electro artist based in United Kingdom, with 74 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Bristol and 10 more. Often billed alongside Ben Pugh, Aerofunk and Tarde Loco. Next up: Starlane Pizza Bar, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Dig This is a house and electro artist based in United Kingdom, with 74 gigs on 
 
 Ben Pugh, Aerofunk, Tarde Loco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/digthis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/digthis/)*

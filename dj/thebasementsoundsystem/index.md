@@ -1,8 +1,8 @@
 # The Basement Soundsystem
 
-The Basement Soundsystem is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
+The Basement Soundsystem is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
 
-The Basement Soundsystem is a techno and electro artist, with 13 gigs on soundcheck across Barcelona, Dubai, Ibiza and Madrid and 3 more. Often billed alongside Ryan Elliott, Sweely and Alex Dima. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
+The Basement Soundsystem is an electro and techno artist, with 13 gigs on soundcheck across Barcelona, Dubai, Ibiza and Madrid and 3 more. Often billed alongside Ryan Elliott, Sweely and Alex Dima. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ The Basement Soundsystem is a techno and electro artist, with 13 gigs on soundch
 
 Ryan Elliott, Sweely, Alex Dima
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebasementsoundsystem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebasementsoundsystem/)*

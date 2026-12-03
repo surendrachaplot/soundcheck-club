@@ -1,6 +1,6 @@
 # TECHNO_TARITERU?
 
-TECHNO_TARITERU? is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+TECHNO_TARITERU? is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
 TECHNO_TARITERU? is a techno and acid artist based in Japan, with 7 gigs on soundcheck across Osaka and Tokyo. Often billed alongside STRATAH, EMILIO and JOKESONYOU. Next up: HVEN, Tokyo on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ TECHNO_TARITERU? is a techno and acid artist based in Japan, with 7 gigs on soun
 
 STRATAH, EMILIO (3), JOKESONYOU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techno_tariteru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/techno_tariteru/)*

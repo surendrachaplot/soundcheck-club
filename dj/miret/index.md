@@ -1,6 +1,6 @@
 # MIRET
 
-MIRET is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7833 Soundlab, Barcelona on Sat, 19 Dec 2026.
+MIRET is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 7833 Soundlab, Barcelona on Sat, 19 Dec 2026.
 
 MIRET is a downtempo and electronica artist based in Spain, with 10 gigs on soundcheck across Barcelona and Berlin. Often billed alongside Sydney Seymour, Aman Dava and Joma Route. Next up: 7833 Soundlab, Barcelona on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ MIRET is a downtempo and electronica artist based in Spain, with 10 gigs on soun
 
 Sydney Seymour, Aman Dava, Joma Route
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miret/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miret/)*

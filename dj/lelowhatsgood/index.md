@@ -1,8 +1,8 @@
 # Lelowhatsgood
 
-Lelowhatsgood is a House and Gqom artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Carfax, Johannesburg on Fri, 15 Jan 2027.
+Lelowhatsgood is a Gqom and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Carfax, Johannesburg on Fri, 15 Jan 2027.
 
-Lelowhatsgood is a house and gqom artist based in South Africa, with 12 gigs on soundcheck across Berlin, Cape Town and Johannesburg. Often billed alongside Not A She, Soulchoke and Mamthug. Next up: Carfax, Johannesburg on Fri 15 Jan.
+Lelowhatsgood is a gqom and house artist based in South Africa, with 12 gigs on soundcheck across Berlin, Cape Town and Johannesburg. Often billed alongside Not A She, Soulchoke and blaqkongo. Next up: Carfax, Johannesburg on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lelowhatsgood is a house and gqom artist based in South Africa, with 12 gigs on 
 
 ## Shares bills with
 
-Not A She, Soulchoke, Mamthug
+Not A She, Soulchoke, blaqkongo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lelowhatsgood/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lelowhatsgood/)*

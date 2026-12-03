@@ -1,6 +1,6 @@
 # Mozey
 
-Mozey is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 5 Dec 2026.
+Mozey is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OCZKI, Warsaw on Sat, 5 Dec 2026.
 
 Mozey is a drum & bass and jungle artist based in United Kingdom, with 117 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 39 more. Often billed alongside Hedex, K Motionz and Kanine. Next up: OCZKI, Warsaw on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Mozey is a drum & bass and jungle artist based in United Kingdom, with 117 gigs 
 
 Hedex, K Motionz, Kanine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mozey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mozey/)*

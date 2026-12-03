@@ -1,6 +1,6 @@
 # Michael Clash Gottschalk
 
-Michael Clash Gottschalk is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Climax-Institutes, Stuttgart on Sat, 5 Dec 2026.
+Michael Clash Gottschalk is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Climax-Institutes, Stuttgart on Sat, 5 Dec 2026.
 
 Michael Clash Gottschalk is a house and techno artist based in Germany, with 139 gigs on soundcheck across Stuttgart. Often billed alongside Ben Hille, Bang and Cherry and Chamelio 3000. Next up: Climax-Institutes, Stuttgart on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Michael Clash Gottschalk is a house and techno artist based in Germany, with 139
 
 Ben Hille, Bang and Cherry, Chamelio 3000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelclashgottschalk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelclashgottschalk/)*

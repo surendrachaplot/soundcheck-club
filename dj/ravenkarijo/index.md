@@ -1,8 +1,8 @@
 # Raven Karijo
 
-Raven Karijo is a House and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 17 Dec 2026.
+Raven Karijo is a Ghetto Tech and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 17 Dec 2026.
 
-Raven Karijo is a house and ghetto tech artist based in Netherlands, with 48 gigs on soundcheck across Amsterdam, Stockholm, The Hague and Utrecht and 1 more. Often billed alongside Travis Allen, Rob Black and Floris Fahrenheit. Next up: Radio Radio, Amsterdam on Thu 17 Dec.
+Raven Karijo is a ghetto tech and house artist based in Netherlands, with 48 gigs on soundcheck across Amsterdam, Stockholm, The Hague and Utrecht and 1 more. Often billed alongside Travis Allen, Rob Black and Floris Fahrenheit. Next up: Radio Radio, Amsterdam on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Raven Karijo is a house and ghetto tech artist based in Netherlands, with 48 gig
 
 Travis Allen, Rob Black, Floris Fahrenheit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravenkarijo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravenkarijo/)*

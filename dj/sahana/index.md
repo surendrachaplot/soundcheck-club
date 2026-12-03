@@ -1,8 +1,8 @@
 # Sahana
 
-Sahana is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 12 Dec 2026.
+Sahana is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 12 Dec 2026.
 
-Sahana is a house and disco artist based in United States of America, with 55 gigs on soundcheck across Belfast, Dublin and London. Often billed alongside Moving Still, Neo Cortex and Surferboy. Next up: Yamamori Tengu, Dublin on Sat 12 Dec.
+Sahana is a house and disco artist based in United States of America, with 55 gigs on soundcheck across Belfast, Dublin and London. Often billed alongside Moving Still, deejaytrainwreck and Neo Cortex. Next up: Yamamori Tengu, Dublin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sahana is a house and disco artist based in United States of America, with 55 gi
 
 ## Shares bills with
 
-Moving Still, Neo Cortex, Surferboy
+Moving Still, deejaytrainwreck, Neo Cortex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sahana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sahana/)*

@@ -1,6 +1,6 @@
 # Kameu
 
-Kameu is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 19 Feb 2027.
+Kameu is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 19 Feb 2027.
 
 Kameu is a techno and acid artist based in Lithuania, with 8 gigs on soundcheck across London, Porto and Vilnius. Often billed alongside Amulador, dtekk and Blazej Malinowski. Next up: gallery 1986, Vilnius on Fri 19 Feb.
 
@@ -24,4 +24,4 @@ Kameu is a techno and acid artist based in Lithuania, with 8 gigs on soundcheck 
 
 Amulador, dtekk, Blazej Malinowski
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kameu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kameu/)*

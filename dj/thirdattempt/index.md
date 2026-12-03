@@ -1,8 +1,8 @@
 # Third Attempt
 
-Third Attempt is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smelteverket, Oslo on Sat, 5 Dec 2026.
+Third Attempt is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smelteverket, Oslo on Sat, 5 Dec 2026.
 
-Third Attempt is a house and disco artist based in Norway, with 10 gigs on soundcheck across Amsterdam, Copenhagen and Oslo. Often billed alongside Crystal Touch, Bustin' Loose and Tatiana. Next up: Smelteverket, Oslo on Sat 5 Dec.
+Third Attempt is a disco and house artist based in Norway, with 10 gigs on soundcheck across Amsterdam, Copenhagen and Oslo. Often billed alongside Crystal Touch, Bustin' Loose and Tatiana. Next up: Smelteverket, Oslo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Third Attempt is a house and disco artist based in Norway, with 10 gigs on sound
 
 Crystal Touch, Bustin' Loose, Tatiana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirdattempt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirdattempt/)*

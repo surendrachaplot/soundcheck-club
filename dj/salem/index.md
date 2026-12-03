@@ -1,8 +1,8 @@
 # Salem
 
-Salem is a Dub and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+Salem is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
-Salem is a dub and electronica artist based in United States of America, with 6 gigs on soundcheck across Barcelona, Kyoto, Osaka and Paris and 1 more. Often billed alongside ANOTR, Alfa Mist and Amelie Lens. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
+Salem is a dub and dancehall artist based in United States of America, with 6 gigs on soundcheck across Barcelona, Kyoto, Osaka and Paris and 1 more. Often billed alongside Alfa Mist, Amelie Lens and ANOTR. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Salem is a dub and electronica artist based in United States of America, with 6 
 
 ## Shares bills with
 
-ANOTR, Alfa Mist, Amelie Lens
+Alfa Mist, Amelie Lens, ANOTR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salem/)*

@@ -1,8 +1,8 @@
 # Sonhan
 
-Sonhan is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
+Sonhan is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
 
-Sonhan is a techno and ebm artist based in Belgium, with 55 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 3 more. Often billed alongside Souleiman, Marie-Julie and Phara. Next up: C12, Brussels on Fri 1 Jan.
+Sonhan is a techno and club artist based in Belgium, with 55 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 3 more. Often billed alongside Souleiman, lunar convoy and Marie-Julie. Next up: C12, Brussels on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Sonhan is a techno and ebm artist based in Belgium, with 55 gigs on soundcheck a
 
 ## Shares bills with
 
-Souleiman, Marie-Julie, Phara
+Souleiman, lunar convoy, Marie-Julie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonhan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonhan/)*

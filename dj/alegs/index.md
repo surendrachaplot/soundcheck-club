@@ -1,8 +1,8 @@
 # Alegs
 
-Alegs is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lihovar Smíchov, Prague on Fri, 4 Dec 2026.
+Alegs is a Deep House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lihovar Smíchov, Prague on Fri, 4 Dec 2026.
 
-Alegs is a disco and house artist based in Czech Republic, with 10 gigs on soundcheck across Prague. Often billed alongside Sam Gittis, Daniel Neighbour and Tris Kayo. Next up: Lihovar Smíchov, Prague on Fri 4 Dec.
+Alegs is a deep house and disco artist based in Czech Republic, with 10 gigs on soundcheck across Prague. Often billed alongside Sam Gittis, Daniel Neighbour and Tris Kayo. Next up: Lihovar Smíchov, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alegs is a disco and house artist based in Czech Republic, with 10 gigs on sound
 
 Sam Gittis, Daniel Neighbour, Tris Kayo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alegs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alegs/)*

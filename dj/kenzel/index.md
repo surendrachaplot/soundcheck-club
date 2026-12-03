@@ -1,8 +1,8 @@
 # Kenzel
 
-Kenzel is a Club and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
+Kenzel is a Club and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
 
-Kenzel is a club and afro house artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Karim Bitar, Eds D1 and Mouna Press. Next up: The Marquee Moon, London on Thu 31 Dec.
+Kenzel is a club and afro house artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Karim Bitar, batch and Eds D1. Next up: The Marquee Moon, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Kenzel is a club and afro house artist based in United Kingdom, with 8 gigs on s
 
 ## Shares bills with
 
-Karim Bitar, Eds D1, Mouna Press
+Karim Bitar, batch, Eds D1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzel/)*

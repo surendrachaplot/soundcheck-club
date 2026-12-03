@@ -1,8 +1,8 @@
 # KOOXLA
 
-KOOXLA is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
+KOOXLA is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
 
-KOOXLA is a club and techno artist based in United States of America, with 26 gigs on soundcheck across Baltimore, New York City and San Francisco/Oakland. Often billed alongside Third Self, bossy boots and nextdimensional. Next up: Paragon, New York City on Fri 22 Jan.
+KOOXLA is a club and techno artist based in United States of America, with 26 gigs on soundcheck across Baltimore, New York City and San Francisco/Oakland. Often billed alongside bossy boots, Third Self and nextdimensional. Next up: Paragon, New York City on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KOOXLA is a club and techno artist based in United States of America, with 26 gi
 
 ## Shares bills with
 
-Third Self, bossy boots, nextdimensional
+bossy boots, Third Self, nextdimensional
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kooxla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kooxla/)*

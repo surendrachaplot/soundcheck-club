@@ -1,6 +1,6 @@
 # Narainee
 
-Narainee is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
+Narainee is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
 
 Narainee is a techno and trance artist based in Australia, with 17 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Andy Garvey, DELIRIOUS and Kasper Marott. Next up: TBA, Sydney on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Narainee is a techno and trance artist based in Australia, with 17 gigs on sound
 
 Andy Garvey, DELIRIOUS, Kasper Marott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/narainee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/narainee/)*

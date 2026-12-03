@@ -1,6 +1,6 @@
 # Joanna Kuchta
 
-Joanna Kuchta is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
+Joanna Kuchta is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
 
 Joanna Kuchta is a techno and club artist based in Poland, with 24 gigs on soundcheck across Denver, Los Angeles, Miami and New York City and 1 more. Often billed alongside OZA, DJ Gigola and DREAMINSLOW. Next up: The Miami Beach Edition, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Joanna Kuchta is a techno and club artist based in Poland, with 24 gigs on sound
 
 OZA, DJ Gigola, DREAMINSLOW
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joannakuchta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joannakuchta/)*

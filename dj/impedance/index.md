@@ -1,6 +1,6 @@
 # Impedance
 
-Impedance is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
+Impedance is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
 
 Impedance is a techno and electronica artist based in Serbia, with 38 gigs on soundcheck across Athens, Belgrade, Berlin and Lausanne and 2 more. Often billed alongside Lollipop Janosz, .Paragon and Filip Xavi. Next up: 119, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Impedance is a techno and electronica artist based in Serbia, with 38 gigs on so
 
 Lollipop Janosz, .Paragon, Filip Xavi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/impedance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/impedance/)*

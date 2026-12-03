@@ -1,6 +1,6 @@
 # Luun
 
-Luun is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
+Luun is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
 
 Luun is a house and tech house artist based in United Kingdom, with 12 gigs on soundcheck across London and Rotterdam. Often billed alongside Horne, Cathal and ALISHA. Next up: Cu, London on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Luun is a house and tech house artist based in United Kingdom, with 12 gigs on s
 
 Horne, Cathal, ALISHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luun/)*

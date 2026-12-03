@@ -1,8 +1,8 @@
 # Sjamsoedin
 
-Sjamsoedin is a Electro and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Sjamsoedin is a Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Sjamsoedin is an electro and bass artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam, Ghent and The Hague. Often billed alongside Cinnaman, EYCEE and Jan Koster. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
+Sjamsoedin is a bass and electro artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam, Ghent and The Hague. Often billed alongside Cinnaman, EYCEE and Jan Koster. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sjamsoedin is an electro and bass artist based in Netherlands, with 10 gigs on s
 
 Cinnaman, EYCEE, Jan Koster
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sjamsoedin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sjamsoedin/)*

@@ -1,6 +1,6 @@
 # Nahoomie
 
-Nahoomie is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Paloma, Barcelona on Sat, 12 Dec 2026.
+Nahoomie is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Paloma, Barcelona on Sat, 12 Dec 2026.
 
 Nahoomie is a house and disco artist based in Spain, with 67 gigs on soundcheck across Barcelona, Berlin, Guadalajara and Madrid and 1 more. Often billed alongside Verushka, Alvva and Gazzi. Next up: La Paloma, Barcelona on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Nahoomie is a house and disco artist based in Spain, with 67 gigs on soundcheck 
 
 Verushka, Alvva, Gazzi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nahoomie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nahoomie/)*

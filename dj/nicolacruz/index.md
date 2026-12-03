@@ -1,6 +1,6 @@
 # Nicola Cruz
 
-Nicola Cruz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Aguaverde Wine Lodge , Uruguay on Tue, 5 Jan 2027.
+Nicola Cruz is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Aguaverde Wine Lodge , Uruguay on Tue, 5 Jan 2027.
 
 Nicola Cruz is a techno and house artist based in Ecuador, with 129 gigs on soundcheck across Bali, Bangkok, Barcelona and Belgrade and 50 more. Often billed alongside Juncheol, Shvili and Silvia Ponce. Next up: TBA - Aguaverde Wine Lodge , Uruguay on Tue 5 Jan.
 
@@ -26,4 +26,4 @@ Nicola Cruz is a techno and house artist based in Ecuador, with 129 gigs on soun
 
 Juncheol, Shvili, Silvia Ponce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolacruz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolacruz/)*

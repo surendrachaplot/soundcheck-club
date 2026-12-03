@@ -1,6 +1,6 @@
 # Top Floor
 
-Top Floor is a music venue in Newcastle with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Balance" on Fri, 4 Dec 2026.
+Top Floor is a music venue in Newcastle with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Balance" on Fri, 4 Dec 2026.
 
 Top Floor is a music venue in Newcastle listed on soundcheck. 4 upcoming gigs, with line-ups including Aimz and Pangaea. See dates, start times and who's playing. 13 Bigg Market NE1 1SU.
 
@@ -17,4 +17,4 @@ Top Floor is a music venue in Newcastle listed on soundcheck. 4 upcoming gigs, w
 
 13 Bigg Market NE1 1SU, Newcastle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/top-floor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/top-floor/)*

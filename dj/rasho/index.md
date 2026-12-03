@@ -1,6 +1,6 @@
 # Rasho
 
-Rasho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Philadelphia on Sat, 26 Dec 2026.
+Rasho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Philadelphia on Sat, 26 Dec 2026.
 
 Rasho is a house and techno artist, with 82 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 21 more. Often billed alongside Maksim, Max Sprauer and O.BEE. Next up: TBA, Philadelphia on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Rasho is a house and techno artist, with 82 gigs on soundcheck across Amsterdam,
 
 Maksim, Max Sprauer, O.BEE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rasho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rasho/)*

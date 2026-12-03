@@ -1,6 +1,6 @@
 # Private Press
 
-Private Press is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
+Private Press is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
 
 Private Press is a techno and house artist based in Poland, with 31 gigs on soundcheck across Berlin, Krakow, New York City and Poland and 4 more. Often billed alongside MATRIX3K, Buchan and Contakt (PL). Next up: Centrum Wystawienniczo Kongresowe, Poland on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Private Press is a techno and house artist based in Poland, with 31 gigs on soun
 
 MATRIX3K, Buchan, Contakt (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/privatepress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/privatepress/)*

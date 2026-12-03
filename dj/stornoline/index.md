@@ -1,8 +1,8 @@
 # Stornoline
 
-Stornoline is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
+Stornoline is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
 
-Stornoline is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin, Hamburg, Leipzig and Zurich. Often billed alongside CHOREOPHILA, Multifun and Goldie Palm. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
+Stornoline is a house and progressive house artist based in Germany, with 17 gigs on soundcheck across Berlin, Hamburg, Leipzig and Zurich. Often billed alongside CHOREOPHILA, Multifun and die Rote Dora. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Stornoline is a house and techno artist based in Germany, with 17 gigs on soundc
 
 ## Shares bills with
 
-CHOREOPHILA, Multifun, Goldie Palm
+CHOREOPHILA, Multifun, die Rote Dora
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stornoline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stornoline/)*

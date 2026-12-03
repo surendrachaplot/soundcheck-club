@@ -1,8 +1,8 @@
 # Dr Dubplate
 
-Dr Dubplate is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
+Dr Dubplate is a Garage and Bass artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
 
-Dr Dubplate is a garage and house artist based in United Kingdom, with 157 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 37 more. Often billed alongside Bakey, Soul Mass Transit System and Yemz. Next up: Nitsa Club, Barcelona on Fri 11 Dec.
+Dr Dubplate is a garage and bass artist based in United Kingdom, with 157 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 37 more. Often billed alongside Bakey, Soul Mass Transit System and Yemz. Next up: Nitsa Club, Barcelona on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -29,4 +29,4 @@ Dr Dubplate is a garage and house artist based in United Kingdom, with 157 gigs 
 
 Bakey, Soul Mass Transit System, Yemz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drdubplate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drdubplate/)*

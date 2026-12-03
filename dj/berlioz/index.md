@@ -1,8 +1,8 @@
 # berlioz
 
-berlioz is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
+berlioz is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
 
-berlioz is a house and jazz artist based in United Kingdom, with 27 gigs on soundcheck across Amsterdam, Barcelona, Brussels and Dublin and 11 more. Often billed alongside Anetha, Aroop Roy and Ash Lauryn. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
+berlioz is a house and jazz artist based in United Kingdom, with 27 gigs on soundcheck across Amsterdam, Barcelona, Brussels and Dublin and 11 more. Often billed alongside Âme, Anetha and Aroop Roy. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ berlioz is a house and jazz artist based in United Kingdom, with 27 gigs on soun
 
 ## Shares bills with
 
-Anetha, Aroop Roy, Ash Lauryn
+Âme, Anetha, Aroop Roy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berlioz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berlioz/)*

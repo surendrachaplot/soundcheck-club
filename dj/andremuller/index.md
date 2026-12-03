@@ -1,8 +1,8 @@
 # André Müller
 
-André Müller is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
+André Müller is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spice Cellar, Sydney on Sat, 19 Dec 2026.
 
-André Müller is a tech house and house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Bali, Melbourne and Munich and 1 more. Often billed alongside Nick Reverse, Mixed Methods and BRAD WATTS. Next up: Spice Cellar, Sydney on Sat 19 Dec.
+André Müller is a tech house and house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Bali, Melbourne and Munich and 1 more. Often billed alongside Nick Reverse, Mixed Methods and Ben Nott. Next up: Spice Cellar, Sydney on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ André Müller is a tech house and house artist based in Germany, with 43 gigs o
 
 ## Shares bills with
 
-Nick Reverse, Mixed Methods, BRAD WATTS
+Nick Reverse, Mixed Methods, Ben Nott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andremuller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andremuller/)*

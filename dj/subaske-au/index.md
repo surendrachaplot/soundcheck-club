@@ -1,8 +1,8 @@
 # Subaske
 
-Subaske is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sun, 20 Dec 2026.
+Subaske is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sun, 20 Dec 2026.
 
-Subaske is a techno and house artist based in Australia, with 6 gigs on soundcheck across Sydney and Tokyo. Often billed alongside Air Max '97, Alec Sander and DJ GOANNA. Next up: TBA, Sydney on Sun 20 Dec.
+Subaske is a house and techno artist based in Australia, with 6 gigs on soundcheck across Sydney and Tokyo. Often billed alongside Air Max '97, Alec Sander and au4r33y. Next up: TBA, Sydney on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Subaske is a techno and house artist based in Australia, with 6 gigs on soundche
 
 ## Shares bills with
 
-Air Max '97, Alec Sander, DJ GOANNA
+Air Max '97, Alec Sander, au4r33y
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subaske-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subaske-au/)*

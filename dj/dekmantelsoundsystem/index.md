@@ -1,6 +1,6 @@
 # Dekmantel Soundsystem
 
-Dekmantel Soundsystem is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 29 Jan 2027.
+Dekmantel Soundsystem is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 29 Jan 2027.
 
 Dekmantel Soundsystem is a house and techno artist based in Netherlands, with 59 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 33 more. Often billed alongside Casper Tielrooij, Call Super and Interstellar Funk. Next up: gallery 1986, Vilnius on Fri 29 Jan.
 
@@ -26,4 +26,4 @@ Dekmantel Soundsystem is a house and techno artist based in Netherlands, with 59
 
 Casper Tielrooij, Call Super, Interstellar Funk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dekmantelsoundsystem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dekmantelsoundsystem/)*

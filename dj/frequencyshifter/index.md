@@ -1,6 +1,6 @@
 # Frequency Shifter
 
-Frequency Shifter is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
+Frequency Shifter is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KHIDI, Tbilisi on Thu, 31 Dec 2026.
 
 Frequency Shifter is a techno and house artist based in Georgia, with 89 gigs on soundcheck across Amsterdam, Berlin, Georgia and Strasbourg and 1 more. Often billed alongside Vulkanski, Boyd Schidt and Dual Pistols. Next up: KHIDI, Tbilisi on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Frequency Shifter is a techno and house artist based in Georgia, with 89 gigs on
 
 Vulkanski, Boyd Schidt, Dual Pistols
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frequencyshifter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frequencyshifter/)*

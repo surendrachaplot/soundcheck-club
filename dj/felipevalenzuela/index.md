@@ -1,6 +1,6 @@
 # Felipe Valenzuela
 
-Felipe Valenzuela is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 5 Dec 2026.
+Felipe Valenzuela is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 5 Dec 2026.
 
 Felipe Valenzuela is a house and tech house artist based in Chile, with 75 gigs on soundcheck across Barcelona, Berlin, Bogotá and Buenos Aires and 12 more. Often billed alongside Dani Casarano, Abscal and Pau Pérez. Next up: TBA - East Williamsburg, New York City on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Felipe Valenzuela is a house and tech house artist based in Chile, with 75 gigs 
 
 Dani Casarano, Abscal, Pau Pérez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felipevalenzuela/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felipevalenzuela/)*

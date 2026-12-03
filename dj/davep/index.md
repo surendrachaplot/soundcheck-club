@@ -1,6 +1,6 @@
 # Dave P
 
-Dave P is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri, 11 Dec 2026.
+Dave P is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri, 11 Dec 2026.
 
 Dave P is a techno and trance artist based in United States of America, with 68 gigs on soundcheck across Baltimore, Barcelona, Cologne and Glasgow and 7 more. Often billed alongside Zillas on Acid, Mario Cotto and Universal Cave. Next up: TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Dave P is a techno and trance artist based in United States of America, with 68 
 
 Zillas on Acid, Mario Cotto, Universal Cave
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davep/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davep/)*

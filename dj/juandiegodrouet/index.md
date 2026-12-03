@@ -1,8 +1,8 @@
 # Juan Diego Drouet
 
-Juan Diego Drouet is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Café Engels, Berlin on Wed, 9 Dec 2026.
+Juan Diego Drouet is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Café Engels, Berlin on Wed, 9 Dec 2026.
 
-Juan Diego Drouet is a house and acid artist based in Ecuador, with 19 gigs on soundcheck across Berlin and Madrid. Often billed alongside Sean Gonzalez, Baroma and Culo Sucio. Next up: Café Engels, Berlin on Wed 9 Dec.
+Juan Diego Drouet is an acid and house artist based in Ecuador, with 19 gigs on soundcheck across Berlin and Madrid. Often billed alongside Sean Gonzalez, Baroma and Culo Sucio. Next up: Café Engels, Berlin on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Juan Diego Drouet is a house and acid artist based in Ecuador, with 19 gigs on s
 
 Sean Gonzalez, Baroma, Culo Sucio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandiegodrouet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juandiegodrouet/)*

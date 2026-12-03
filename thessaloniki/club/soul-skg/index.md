@@ -1,6 +1,6 @@
 # Soul SKG
 
-Soul SKG is a music venue in Thessaloniki with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PRISM X OUTCAST W/ Alex Dima & Danae" on Sat, 5 Dec 2026.
+Soul SKG is a music venue in Thessaloniki with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PRISM X OUTCAST W/ Alex Dima & Danae" on Sat, 5 Dec 2026.
 
 Soul SKG is a music venue in Thessaloniki listed on soundcheck. 4 upcoming gigs, with line-ups including AEREA, Alex Dima, Claudio PRC and DANAE and 2 more. See dates, start times and who's playing. Thessaloniki, 54627,  26is Oktovriou 104, Greece.
 
@@ -17,4 +17,4 @@ Soul SKG is a music venue in Thessaloniki listed on soundcheck. 4 upcoming gigs,
 
 Thessaloniki, 54627,  26is Oktovriou 104, Greece, Thessaloniki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/thessaloniki/club/soul-skg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/thessaloniki/club/soul-skg/)*

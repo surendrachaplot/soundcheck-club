@@ -1,6 +1,6 @@
 # Korolova
 
-Korolova is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Foro Costanera Norte (FCN), Buenos Aires on Sun, 6 Dec 2026.
+Korolova is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Foro Costanera Norte (FCN), Buenos Aires on Sun, 6 Dec 2026.
 
 Korolova is a techno and house artist based in Portugal, with 149 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 51 more. Often billed alongside Artbat, Adam Beyer and Kasia (OFC). Next up: Foro Costanera Norte (FCN), Buenos Aires on Sun 6 Dec.
 
@@ -29,4 +29,4 @@ Korolova is a techno and house artist based in Portugal, with 149 gigs on soundc
 
 Artbat, Adam Beyer, Kasia (OFC)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/korolova/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/korolova/)*

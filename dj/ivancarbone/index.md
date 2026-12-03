@@ -1,13 +1,14 @@
 # Ivan Carbone
 
-Ivan Carbone is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gate Milano, Milan on Fri, 4 Dec 2026.
+Ivan Carbone is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gate Milano, Milan on Fri, 4 Dec 2026.
 
-Ivan Carbone is a techno and electronica artist based in Italy, with 33 gigs on soundcheck across Berlin, Milan, Naples and Paris. Often billed alongside AIN'T GEORGE, Damian_Church and Jesooria. Next up: Gate Milano, Milan on Fri 4 Dec.
+Ivan Carbone is a techno and electronica artist based in Italy, with 34 gigs on soundcheck across Berlin, Milan, Naples and Paris. Often billed alongside AIN'T GEORGE, Damian_Church and Jesooria. Next up: Gate Milano, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Gate Milano | Milan |
 | Fri, 4 Dec 2026 | Gate Milano | Milan |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ivan Carbone is a techno and electronica artist based in Italy, with 33 gigs on 
 
 AIN'T GEORGE, Damian_Church, Jesooria
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivancarbone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivancarbone/)*

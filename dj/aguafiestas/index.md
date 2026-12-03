@@ -1,8 +1,8 @@
 # Aguafiestas
 
-Aguafiestas is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
+Aguafiestas is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
 
-Aguafiestas is a club and techno artist, with 8 gigs on soundcheck across Bogotá. Often billed alongside Espitia, Amel Amaru and Bruno Anthony. Next up: Video Club, Bogotá on Sat 5 Dec.
+Aguafiestas is a club and electro artist, with 8 gigs on soundcheck across Bogotá. Often billed alongside Espitia, Amel Amaru and Bruno Anthony. Next up: Video Club, Bogotá on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Aguafiestas is a club and techno artist, with 8 gigs on soundcheck across Bogot�
 
 Espitia (2), Amel Amaru, Bruno Anthony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aguafiestas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aguafiestas/)*

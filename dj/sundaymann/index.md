@@ -1,8 +1,8 @@
 # Sundaymann
 
-Sundaymann is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat, 5 Dec 2026.
+Sundaymann is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat, 5 Dec 2026.
 
-Sundaymann is a house and techno artist based in United Kingdom, with 13 gigs on soundcheck across Glasgow. Often billed alongside Physix, Kairogen and Lewis Lowe. Next up: Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat 5 Dec.
+Sundaymann is a house and electronica artist based in United Kingdom, with 13 gigs on soundcheck across Glasgow. Often billed alongside Physix, Kairogen and Lewis Lowe. Next up: Argyll Arcade, Glasgow, G2 8BA, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Sundaymann is a house and techno artist based in United Kingdom, with 13 gigs on
 
 Physix, Kairogen, Lewis Lowe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sundaymann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sundaymann/)*

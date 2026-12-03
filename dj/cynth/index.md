@@ -1,15 +1,14 @@
 # Cynth
 
-Cynth is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Mon, 7 Dec 2026.
+Cynth is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Mon, 7 Dec 2026.
 
-Cynth is a techno and minimal techno artist based in Spain, with 35 gigs on soundcheck across Madrid. Often billed alongside Hector MAD, JALA and ADRI.G. Next up: Specka, Madrid on Mon 7 Dec.
+Cynth is a techno and electronica artist based in Spain, with 34 gigs on soundcheck across Madrid. Often billed alongside Hector MAD, JALA and Null Pointer. Next up: Specka, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Specka | Madrid |
-| Sun, 20 Dec 2026 | Sala Siroco | Madrid |
 
 ## Recently played
 
@@ -24,6 +23,6 @@ Cynth is a techno and minimal techno artist based in Spain, with 35 gigs on soun
 
 ## Shares bills with
 
-Hector MAD, JALA, ADRI.G
+Hector MAD, JALA, Null Pointer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynth/)*

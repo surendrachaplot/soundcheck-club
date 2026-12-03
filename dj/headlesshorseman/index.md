@@ -1,8 +1,8 @@
 # Headless Horseman
 
-Headless Horseman is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Roof Church, Montreal on Fri, 11 Dec 2026.
+Headless Horseman is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Roof Church, Montreal on Fri, 11 Dec 2026.
 
-Headless Horseman is a techno and industrial artist based in Germany, with 52 gigs on soundcheck across Amsterdam, Athens, Berlin and Birmingham and 23 more. Often billed alongside Flavia Laus, Metaraph and BLACK ANTHEM RESTORE. Next up: Red Roof Church, Montreal on Fri 11 Dec.
+Headless Horseman is a techno and industrial artist based in Germany, with 52 gigs on soundcheck across Amsterdam, Athens, Berlin and Birmingham and 23 more. Often billed alongside Flavia Laus, Metaraph and Baseck. Next up: Red Roof Church, Montreal on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Headless Horseman is a techno and industrial artist based in Germany, with 52 gi
 
 ## Shares bills with
 
-Flavia Laus, Metaraph, BLACK ANTHEM RESTORE
+Flavia Laus, Metaraph, Baseck
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/headlesshorseman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/headlesshorseman/)*

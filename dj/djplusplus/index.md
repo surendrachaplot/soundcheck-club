@@ -1,8 +1,8 @@
 # DJ PLUS PLUS
 
-DJ PLUS PLUS is a House and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Clubheim Olympia, Cologne on Sat, 5 Dec 2026.
+DJ PLUS PLUS is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Clubheim Olympia, Cologne on Sat, 5 Dec 2026.
 
-DJ PLUS PLUS is a house and trance artist, with 17 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Munich. Often billed alongside Arninho, HiHat and Annemalie. Next up: Clubheim Olympia, Cologne on Sat 5 Dec.
+DJ PLUS PLUS is a house and disco artist, with 17 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Munich. Often billed alongside Arninho, HiHat and Annemalie. Next up: Clubheim Olympia, Cologne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DJ PLUS PLUS is a house and trance artist, with 17 gigs on soundcheck across Ber
 
 Arninho, HiHat, Annemalie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djplusplus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djplusplus/)*

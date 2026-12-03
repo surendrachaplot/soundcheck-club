@@ -1,13 +1,14 @@
 # Nastya Muravyova
 
-Nastya Muravyova is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jènemar Passéjure, Prague on Fri, 11 Dec 2026.
+Nastya Muravyova is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Twist Bar, Prague on Sat, 5 Dec 2026.
 
-Nastya Muravyova is a techno and house artist based in Ukraine, with 112 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bologna and 12 more. Often billed alongside SJ yellow, Nina Farrina and Tweeman. Next up: Jènemar Passéjure, Prague on Fri 11 Dec.
+Nastya Muravyova is a techno and house artist based in Ukraine, with 113 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bologna and 12 more. Often billed alongside SJ yellow, Nina Farrina and Tweeman. Next up: Twist Bar, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Twist Bar | Prague |
 | Fri, 11 Dec 2026 | Jènemar Passéjure | Prague |
 | Sat, 12 Dec 2026 | Fuchs2 | Prague |
 | Thu, 31 Dec 2026 | Fuchs2 | Prague |
@@ -27,4 +28,4 @@ Nastya Muravyova is a techno and house artist based in Ukraine, with 112 gigs on
 
 SJ yellow, Nina Farrina, Tweeman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastyamuravyova/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastyamuravyova/)*

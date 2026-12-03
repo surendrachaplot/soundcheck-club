@@ -1,6 +1,6 @@
 # Sinéad
 
-Sinéad is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
+Sinéad is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
 
 Sinéad is a house and techno artist based in United States of America, with 82 gigs on soundcheck across Berlin, Chicago, Cork and Detroit and 22 more. Often billed alongside Shanti Celeste, Louiv and Galen. Next up: 93 Feet East, London on Tue 29 Dec.
 
@@ -26,4 +26,4 @@ Sinéad is a house and techno artist based in United States of America, with 82 
 
 Shanti Celeste, Louiv, Galen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinead/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinead/)*

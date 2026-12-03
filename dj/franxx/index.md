@@ -1,8 +1,8 @@
 # Franxx
 
-Franxx is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
+Franxx is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
 
-Franxx is a club and hardcore artist based in United States of America, with 76 gigs on soundcheck across Baltimore, London, New York City and Tokyo and 1 more. Often billed alongside znorthy, GET FACE and Gabberbitch69. Next up: Sinners and Saints, Washington DC on Sat 12 Dec.
+Franxx is a club and hardcore artist based in United States of America, with 76 gigs on soundcheck across Baltimore, London, New York City and Tokyo and 1 more. Often billed alongside znorthy, Gabberbitch69 and GET FACE. Next up: Sinners and Saints, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Franxx is a club and hardcore artist based in United States of America, with 76 
 
 ## Shares bills with
 
-znorthy, GET FACE, Gabberbitch69
+znorthy, Gabberbitch69, GET FACE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franxx/)*

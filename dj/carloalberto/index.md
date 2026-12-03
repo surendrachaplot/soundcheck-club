@@ -1,6 +1,6 @@
 # Carloalberto
 
-Carloalberto is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonfim, North on Sat, 19 Dec 2026.
+Carloalberto is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bonfim, North on Sat, 19 Dec 2026.
 
 Carloalberto is a house and tech house artist based in Italy, with 49 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bologna and 5 more. Often billed alongside KARBONI, Phill Prince and Coni. Next up: Bonfim, North on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Carloalberto is a house and tech house artist based in Italy, with 49 gigs on so
 
 KARBONI, Phill Prince, Coni (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carloalberto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carloalberto/)*

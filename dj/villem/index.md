@@ -1,8 +1,8 @@
 # Villem
 
-Villem is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Thu, 3 Dec 2026.
+Villem is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 5A, Lisbon on Thu, 3 Dec 2026.
 
-Villem is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on soundcheck across Boston, Bristol, Cleveland and Denver and 10 more. Often billed alongside MC Ridda, BCee and BRAIN. Next up: 5A, Lisbon on Thu 3 Dec.
+Villem is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on soundcheck across Boston, Bristol, Cleveland and Denver and 10 more. Often billed alongside MC Ridda, Bachelors Of Science and BCee. Next up: 5A, Lisbon on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Villem is a drum & bass and jungle artist based in United Kingdom, with 21 gigs 
 
 ## Shares bills with
 
-MC Ridda, BCee, BRAIN
+MC Ridda, Bachelors Of Science, BCee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villem/)*

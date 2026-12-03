@@ -1,13 +1,14 @@
 # Paloma (DJ)
 
-Paloma (DJ) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grow, London on Thu, 31 Dec 2026.
+Paloma (DJ) is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Frissón, Rome on Thu, 3 Dec 2026.
 
-Paloma (DJ) is a house and disco artist based in Bulgaria, with 19 gigs on soundcheck across Bristol, London and Rome. Often billed alongside Alfie Panaiotis, Liminal People and Mr Bongo. Next up: Grow, London on Thu 31 Dec.
+Paloma (DJ) is a disco and house artist based in Bulgaria, with 20 gigs on soundcheck across Bristol, London and Rome. Often billed alongside Alfie Panaiotis, Liminal People and Mr Bongo. Next up: Frissón, Rome on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Frissón | Rome |
 | Thu, 31 Dec 2026 | Grow | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Paloma (DJ) is a house and disco artist based in Bulgaria, with 19 gigs on sound
 
 Alfie Panaiotis, Liminal People, Mr Bongo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paloma-dj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paloma-dj/)*

@@ -1,6 +1,6 @@
 # Tina von Kugler
 
-Tina von Kugler is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
+Tina von Kugler is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Acud Macht NEU, Berlin on Fri, 11 Dec 2026.
 
 Tina von Kugler is a techno and house artist, with 53 gigs on soundcheck across Bangkok, Berlin, Hamburg and Lisbon and 1 more. Often billed alongside Gino Kampari, Aaronovsky and Berfu. Next up: Acud Macht NEU, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Tina von Kugler is a techno and house artist, with 53 gigs on soundcheck across 
 
 Gino Kampari, Aaronovsky, Berfu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tinavonkugler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tinavonkugler/)*

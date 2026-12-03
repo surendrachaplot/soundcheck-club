@@ -1,6 +1,6 @@
 # Morva
 
-Morva is a electronic artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 25 Dec 2026.
+Morva is a electronic artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 25 Dec 2026.
 
 Morva is an electronic artist, with 15 gigs on soundcheck across Milan. Often billed alongside SHŪ, Zenyee and ZHAZHA WANG. Next up: Tempio del Futuro Perduto, Milan on Fri 25 Dec.
 
@@ -27,4 +27,4 @@ Morva is an electronic artist, with 15 gigs on soundcheck across Milan. Often bi
 
 SHŪ (1), Zenyee, ZHAZHA WANG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morva/)*

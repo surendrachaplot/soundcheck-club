@@ -1,8 +1,8 @@
 # Fedor
 
-Fedor is a Minimal Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Bali on Sat, 20 Mar 2027.
+Fedor is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Bali on Sat, 20 Mar 2027.
 
-Fedor is a minimal techno and tech house artist based in Russia, with 7 gigs on soundcheck across Bali and Prague. Often billed alongside Dmitro, Latex and Nidlab. Next up: TBA - Secret Location, Bali on Sat 20 Mar.
+Fedor is a minimal and minimal techno artist based in Russia, with 7 gigs on soundcheck across Bali and Prague. Often billed alongside Dmitro, Latex and Nidlab. Next up: TBA - Secret Location, Bali on Sat 20 Mar.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Fedor is a minimal techno and tech house artist based in Russia, with 7 gigs on 
 
 Dmitro, Latex (1), Nidlab
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fedor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fedor/)*

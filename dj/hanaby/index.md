@@ -1,14 +1,15 @@
 # Hanaby
 
-Hanaby is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
+Hanaby is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
 
-Hanaby is a techno and house artist based in Germany, with 112 gigs on soundcheck across Antwerp, Athens, Berlin and Cologne and 13 more. Often billed alongside malengo, DJ Jewel and Nico Adomako. Next up: Fitzroy, Berlin on Sun 6 Dec.
+Hanaby is a house and techno artist based in Germany, with 113 gigs on soundcheck across Antwerp, Athens, Berlin and Cologne and 13 more. Often billed alongside malengo, DJ Jewel and Nico Adomako. Next up: Fitzroy, Berlin on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Fitzroy | Berlin |
+| Thu, 10 Dec 2026 | Kalle Live Neukölln | Berlin |
 | Sat, 19 Dec 2026 | Paloma | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Hanaby is a techno and house artist based in Germany, with 112 gigs on soundchec
 
 malengo, DJ Jewel, Nico Adomako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanaby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanaby/)*

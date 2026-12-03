@@ -1,8 +1,8 @@
 # Kōma
 
-Kōma is a Club and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRAUM, Antwerp on Fri, 4 Dec 2026.
+Kōma is a Club and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRAUM, Antwerp on Fri, 4 Dec 2026.
 
-Kōma is a club and breakbeat artist based in Belgium, with 3 gigs on soundcheck across Antwerp and Brussels. Often billed alongside Anz, BOY&GIRL and Conducta. Next up: TRAUM, Antwerp on Fri 4 Dec.
+Kōma is a club and bass artist based in Belgium, with 3 gigs on soundcheck across Antwerp and Brussels. Often billed alongside Anz, BOY&GIRL and Conducta. Next up: TRAUM, Antwerp on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Kōma is a club and breakbeat artist based in Belgium, with 3 gigs on soundcheck
 
 Anz, BOY&GIRL, Conducta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koma/)*

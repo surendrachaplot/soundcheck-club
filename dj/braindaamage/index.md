@@ -1,8 +1,8 @@
 # BRAINDAAMAGE
 
-BRAINDAAMAGE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kopfklang Club, Switzerland on Sat, 12 Dec 2026.
+BRAINDAAMAGE is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kopfklang Club, Switzerland on Sat, 12 Dec 2026.
 
-BRAINDAAMAGE is a techno and trance artist based in Switzerland, with 35 gigs on soundcheck across Berlin, Czech Republic, Freiburg and Rotterdam and 3 more. Often billed alongside Raxeller, andris and CAERMI. Next up: Kopfklang Club, Switzerland on Sat 12 Dec.
+BRAINDAAMAGE is a techno and hardcore artist based in Switzerland, with 35 gigs on soundcheck across Berlin, Czech Republic, Freiburg and Rotterdam and 3 more. Often billed alongside andris, Raxeller and CAERMI. Next up: Kopfklang Club, Switzerland on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ BRAINDAAMAGE is a techno and trance artist based in Switzerland, with 35 gigs on
 
 ## Shares bills with
 
-Raxeller, andris, CAERMI
+andris, Raxeller, CAERMI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/braindaamage/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/braindaamage/)*

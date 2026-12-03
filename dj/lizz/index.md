@@ -1,8 +1,8 @@
 # Lizz
 
-Lizz is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Sat, 12 Dec 2026.
+Lizz is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Sat, 12 Dec 2026.
 
-Lizz is a minimal and house artist based in Romania, with 89 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 34 more. Often billed alongside Cosmjn, Gescu and ELV/RA. Next up: Uebel & Gefährlich, Hamburg on Sat 12 Dec.
+Lizz is a minimal and house artist based in Romania, with 89 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 34 more. Often billed alongside Cosmjn, Gescu and caLLy. Next up: Uebel & Gefährlich, Hamburg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lizz is a minimal and house artist based in Romania, with 89 gigs on soundcheck 
 
 ## Shares bills with
 
-Cosmjn, Gescu, ELV/RA
+Cosmjn, Gescu, caLLy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lizz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lizz/)*

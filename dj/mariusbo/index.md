@@ -1,6 +1,6 @@
 # Marius Bø
 
-Marius Bø is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Backsteinboot, Berlin on Fri, 1 Jan 2027.
+Marius Bø is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Backsteinboot, Berlin on Fri, 1 Jan 2027.
 
 Marius Bø is a techno and trance artist based in Norway, with 70 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 23 more. Often billed alongside Ekkel, Mikkel Rev and Oprofessionell. Next up: Backsteinboot, Berlin on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Marius Bø is a techno and trance artist based in Norway, with 70 gigs on soundc
 
 Ekkel, Mikkel Rev, Oprofessionell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariusbo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariusbo/)*

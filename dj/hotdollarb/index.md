@@ -1,6 +1,6 @@
 # Hot Dollar B
 
-Hot Dollar B is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
+Hot Dollar B is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
 
 Hot Dollar B is a techno and trance artist based in Australia, with 12 gigs on soundcheck across Melbourne. Often billed alongside DJ Wise, Ageusic and SK4NK. Next up: TBA - Collingwood Warehouse, Melbourne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Hot Dollar B is a techno and trance artist based in Australia, with 12 gigs on s
 
 DJ Wise, Ageusic, SK4NK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotdollarb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotdollarb/)*

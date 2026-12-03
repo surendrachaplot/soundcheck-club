@@ -1,6 +1,6 @@
 # REO (UK)
 
-REO (UK) is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at A L P H A B E T, Brighton on Fri, 18 Dec 2026.
+REO (UK) is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at A L P H A B E T, Brighton on Fri, 18 Dec 2026.
 
 REO (UK) is a broken beat and house artist based in United Kingdom, with 5 gigs on soundcheck across Brighton, Leeds, London and San Francisco/Oakland. Often billed alongside CasuallyClued, Juno and Marvin Jupiter. Next up: A L P H A B E T, Brighton on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ REO (UK) is a broken beat and house artist based in United Kingdom, with 5 gigs 
 
 CasuallyClued, Juno (4), Marvin Jupiter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reo-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reo-uk/)*

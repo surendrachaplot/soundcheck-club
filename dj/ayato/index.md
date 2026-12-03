@@ -1,8 +1,8 @@
 # Ayato
 
-Ayato is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Forestlimit, Tokyo on Sun, 6 Dec 2026.
+Ayato is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Forestlimit, Tokyo on Sun, 6 Dec 2026.
 
-Ayato is a techno and house artist based in Japan, with 26 gigs on soundcheck across Osaka and Tokyo. Often billed alongside SASAKI Hiroaki, ALEXANDER M and CARTOON. Next up: Forestlimit, Tokyo on Sun 6 Dec.
+Ayato is a techno and house artist based in Japan, with 26 gigs on soundcheck across Osaka and Tokyo. Often billed alongside SASAKI Hiroaki, ALEXANDER M and bungo. Next up: Forestlimit, Tokyo on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ayato is a techno and house artist based in Japan, with 26 gigs on soundcheck ac
 
 ## Shares bills with
 
-SASAKI Hiroaki, ALEXANDER M, CARTOON
+SASAKI Hiroaki, ALEXANDER M, bungo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayato/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayato/)*

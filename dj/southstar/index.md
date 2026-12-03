@@ -1,6 +1,6 @@
 # southstar
 
-southstar is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
+southstar is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Coliseo Medplus, Bogot on Fri, 4 Dec 2026.
 
 southstar is a techno and house artist based in Germany, with 74 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belfast and 42 more. Often billed alongside Funk Tribu, DJ Heartstring and SPFDJ. Next up: Coliseo Medplus, Bogot on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ southstar is a techno and house artist based in Germany, with 74 gigs on soundch
 
 Funk Tribu, DJ Heartstring, SPFDJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/southstar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/southstar/)*

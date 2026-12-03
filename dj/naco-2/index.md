@@ -1,6 +1,6 @@
 # Naco (2)
 
-Naco (2) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Sun, 6 Dec 2026.
+Naco (2) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Sun, 6 Dec 2026.
 
 Naco is a techno and bass artist based in Japan, with 73 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Ryogo, sintaro fujita and Vís. Next up: West Harlem, Kyoto on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ Naco is a techno and bass artist based in Japan, with 73 gigs on soundcheck acro
 
 Ryogo, sintaro fujita (2), Vís (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naco-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naco-2/)*

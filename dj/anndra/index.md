@@ -1,8 +1,8 @@
 # ANNDRA
 
-ANNDRA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
+ANNDRA is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ääniwalli, Helsinki on Fri, 11 Dec 2026.
 
-ANNDRA is a techno and industrial artist based in Ukraine, with 9 gigs on soundcheck across Berlin, Helsinki, Riga and Tallinn. Often billed alongside NØSARA, RSKS and Discolisko. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
+ANNDRA is a techno and club artist based in Ukraine, with 9 gigs on soundcheck across Berlin, Helsinki, Riga and Tallinn. Often billed alongside NØSARA, RSKS and Discolisko. Next up: Ääniwalli, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ANNDRA is a techno and industrial artist based in Ukraine, with 9 gigs on soundc
 
 NØSARA, RSKS, Discolisko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anndra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anndra/)*

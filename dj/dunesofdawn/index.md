@@ -1,8 +1,8 @@
 # Dunes of Dawn
 
-Dunes of Dawn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smoke & Mirrors, Chicago on Thu, 31 Dec 2026.
+Dunes of Dawn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smoke & Mirrors, Chicago on Thu, 31 Dec 2026.
 
-Dunes of Dawn is a techno and house artist based in United States of America, with 26 gigs on soundcheck across Chicago. Often billed alongside Muffy, DJ Hyperactive and Moorhaus. Next up: Smoke & Mirrors, Chicago on Thu 31 Dec.
+Dunes of Dawn is a techno and house artist based in United States of America, with 26 gigs on soundcheck across Chicago. Often billed alongside Muffy, dirtymoney and DJ Hyperactive. Next up: Smoke & Mirrors, Chicago on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dunes of Dawn is a techno and house artist based in United States of America, wi
 
 ## Shares bills with
 
-Muffy, DJ Hyperactive, Moorhaus
+Muffy, dirtymoney, DJ Hyperactive
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dunesofdawn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dunesofdawn/)*

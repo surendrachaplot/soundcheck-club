@@ -1,13 +1,14 @@
 # clemi
 
-clemi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
+clemi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
 
-clemi is a house and techno artist based in Germany, with 3 gigs on soundcheck across Leipzig. Often billed alongside marengo, mp.ulle and DJ G1NA R.. Next up: Distillery, Leipzig on Sat 5 Dec.
+clemi is a house and techno artist based in Germany, with 4 gigs on soundcheck across Leipzig. Often billed alongside marengo, mp.ulle and Almedina. Next up: Distillery, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Distillery | Leipzig |
 | Sat, 5 Dec 2026 | Distillery | Leipzig |
 
 ## Recently played
@@ -17,6 +18,6 @@ clemi is a house and techno artist based in Germany, with 3 gigs on soundcheck a
 
 ## Shares bills with
 
-marengo (2), mp.ulle, DJ G1NA R.
+marengo (2), mp.ulle, Almedina (2)
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clemi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clemi/)*

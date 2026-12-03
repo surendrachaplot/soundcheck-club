@@ -1,6 +1,6 @@
 # elle xxo
 
-elle xxo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Newtown Radio, New York City on Fri, 4 Dec 2026.
+elle xxo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Newtown Radio, New York City on Fri, 4 Dec 2026.
 
 elle xxo is a techno and house artist based in United States of America, with 37 gigs on soundcheck across New York City. Often billed alongside Aleska, Crush Club and Cowgrrrl. Next up: Newtown Radio, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ elle xxo is a techno and house artist based in United States of America, with 37
 
 Aleska, Crush Club, Cowgrrrl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellexxo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellexxo/)*

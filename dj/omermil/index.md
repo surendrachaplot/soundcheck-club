@@ -1,14 +1,15 @@
 # Omer Mil
 
-Omer Mil is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 12 Dec 2026.
+Omer Mil is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - East Williamsburg, New York City on Sat, 12 Dec 2026.
 
-Omer Mil is a house and techno artist based in United States of America, with 84 gigs on soundcheck across Mexico City, Naples and New York City. Often billed alongside Morgan, Kiyoshi and Disgonuts. Next up: TBA - East Williamsburg, New York City on Sat 12 Dec.
+Omer Mil is a house and techno artist based in United States of America, with 85 gigs on soundcheck across Mexico City, Naples and New York City. Often billed alongside Morgan, Gui Machado and Kiyoshi. Next up: TBA - East Williamsburg, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA - East Williamsburg | New York City |
+| Thu, 31 Dec 2026 | TBA - East Williamsburg | New York City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Omer Mil is a house and techno artist based in United States of America, with 84
 
 ## Shares bills with
 
-Morgan, Kiyoshi, Disgonuts
+Morgan, Gui Machado, Kiyoshi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omermil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omermil/)*

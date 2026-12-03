@@ -1,8 +1,8 @@
 # Dark Matter
 
-Dark Matter is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fame Club, Finland on Sat, 5 Dec 2026.
+Dark Matter is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fame Club, Finland on Sat, 5 Dec 2026.
 
-Dark Matter is a techno and industrial artist based in United Kingdom, with 11 gigs on soundcheck across Chicago, Detroit, Finland and London and 4 more. Often billed alongside FØSS, Julia Kova and IGDA. Next up: Fame Club, Finland on Sat 5 Dec.
+Dark Matter is a techno and industrial artist based in United Kingdom, with 11 gigs on soundcheck across Chicago, Detroit, Finland and London and 4 more. Often billed alongside FØSS, Julia Kova and cybr.nova. Next up: Fame Club, Finland on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dark Matter is a techno and industrial artist based in United Kingdom, with 11 g
 
 ## Shares bills with
 
-FØSS, Julia Kova, IGDA
+FØSS, Julia Kova, cybr.nova
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmatter-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmatter-uk/)*

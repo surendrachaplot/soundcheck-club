@@ -1,6 +1,6 @@
 # Goutham
 
-Goutham is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
+Goutham is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
 
 Goutham is a house and techno artist based in United Kingdom, with 37 gigs on soundcheck across Copenhagen, Leeds, London and Manchester and 5 more. Often billed alongside Jon Brady, Boink and Charley. Next up: 93 Feet East, London on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ Goutham is a house and techno artist based in United Kingdom, with 37 gigs on so
 
 Jon Brady, Boink, Charley
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goutham/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goutham/)*

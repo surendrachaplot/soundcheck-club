@@ -1,6 +1,6 @@
 # Bajo Mundo
 
-Bajo Mundo is a music venue in Mexico City with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Veneno 7 AÑOS" on Fri, 4 Dec 2026.
+Bajo Mundo is a music venue in Mexico City with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Veneno 7 AÑOS" on Fri, 4 Dec 2026.
 
 Bajo Mundo is a music venue in Mexico City listed on soundcheck. 3 upcoming gigs, with line-ups including Cabe, Daan Cruz, Machinelove and Mistikvibe and 2 more. See dates, start times and who's playing. Saltillo 129, Hipódromo, Cuauhtémoc, 06100 Ciudad de México, CDMX.
 
@@ -16,4 +16,4 @@ Bajo Mundo is a music venue in Mexico City listed on soundcheck. 3 upcoming gigs
 
 Saltillo 129, Hipódromo, Cuauhtémoc, 06100 Ciudad de México, CDMX, Mexico City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/bajo-mundo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/bajo-mundo/)*

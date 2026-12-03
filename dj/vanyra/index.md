@@ -1,6 +1,6 @@
 # Vanyra
 
-Vanyra is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage 442, Barcelona on Fri, 4 Dec 2026.
+Vanyra is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage 442, Barcelona on Fri, 4 Dec 2026.
 
 Vanyra is a garage and house artist based in Argentina, with 8 gigs on soundcheck across Barcelona. Often billed alongside FREDDIESS, Agustin Bosco and Majo Alarcon. Next up: Garage 442, Barcelona on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ Vanyra is a garage and house artist based in Argentina, with 8 gigs on soundchec
 
 FREDDIESS, Agustin Bosco, Majo Alarcon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanyra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanyra/)*

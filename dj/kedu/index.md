@@ -1,8 +1,8 @@
 # Kédu
 
-Kédu is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Miscellania, Melbourne on Wed, 9 Dec 2026.
+Kédu is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Miscellania, Melbourne on Wed, 9 Dec 2026.
 
-Kédu is a house and club artist based in New Zealand, with 13 gigs on soundcheck across Auckland, Christchurch, Melbourne and Sydney. Often billed alongside Bertie, Borrowed CS and AJ Honeysuckle. Next up: Miscellania, Melbourne on Wed 9 Dec.
+Kédu is a house and club artist based in New Zealand, with 13 gigs on soundcheck across Auckland, Christchurch, Melbourne and Sydney. Often billed alongside Bertie, Borrowed CS and Aashofteh. Next up: Miscellania, Melbourne on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kédu is a house and club artist based in New Zealand, with 13 gigs on soundchec
 
 ## Shares bills with
 
-Bertie, Borrowed CS, AJ Honeysuckle
+Bertie, Borrowed CS, Aashofteh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kedu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kedu/)*

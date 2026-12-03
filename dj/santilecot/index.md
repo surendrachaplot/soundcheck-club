@@ -1,8 +1,8 @@
 # Santi Lecot
 
-Santi Lecot is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BORIS CLUB, Barcelona on Mon, 7 Dec 2026.
+Santi Lecot is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BORIS CLUB, Barcelona on Mon, 7 Dec 2026.
 
-Santi Lecot is a house and progressive house artist based in Argentina, with 11 gigs on soundcheck across Barcelona, Madrid and Zurich. Often billed alongside Shiver (AR), pr:mo and Babo. Next up: BORIS CLUB, Barcelona on Mon 7 Dec.
+Santi Lecot is a house and progressive house artist based in Argentina, with 11 gigs on soundcheck across Barcelona, Madrid and Zurich. Often billed alongside pr:mo, Shiver (AR) and Babo. Next up: BORIS CLUB, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Santi Lecot is a house and progressive house artist based in Argentina, with 11 
 
 ## Shares bills with
 
-Shiver (AR), pr:mo, Babo
+pr:mo, Shiver (AR), Babo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santilecot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santilecot/)*

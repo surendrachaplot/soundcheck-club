@@ -1,8 +1,8 @@
 # Marcus Worgull
 
-Marcus Worgull is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Thu, 31 Dec 2026.
+Marcus Worgull is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gewölbe, Cologne on Thu, 31 Dec 2026.
 
-Marcus Worgull is a techno and house artist based in Germany, with 38 gigs on soundcheck across Berlin, Cologne, Ibiza and Istanbul and 5 more. Often billed alongside Barnt, Recondite and Auggië. Next up: Gewölbe, Cologne on Thu 31 Dec.
+Marcus Worgull is a techno and house artist based in Germany, with 38 gigs on soundcheck across Berlin, Cologne, Ibiza and Istanbul and 5 more. Often billed alongside Barnt, Recondite and Âme. Next up: Gewölbe, Cologne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Marcus Worgull is a techno and house artist based in Germany, with 38 gigs on so
 
 ## Shares bills with
 
-Barnt, Recondite, Auggië
+Barnt, Recondite, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcusworgull/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcusworgull/)*

@@ -1,8 +1,8 @@
 # Darkstepper
 
-Darkstepper is a Bass and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
+Darkstepper is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
 
-Darkstepper is a bass and r&b artist based in United Kingdom, with 36 gigs on soundcheck across London. Often billed alongside Shadobeni, Chinese Daughter and H3L3NA. Next up: The Greyhound, London on Fri 11 Dec.
+Darkstepper is a bass and jungle artist based in United Kingdom, with 36 gigs on soundcheck across London. Often billed alongside Shadobeni, Chinese Daughter and H3L3NA. Next up: The Greyhound, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Darkstepper is a bass and r&b artist based in United Kingdom, with 36 gigs on so
 
 Shadobeni, Chinese Daughter, H3L3NA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkstepper-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkstepper-uk/)*

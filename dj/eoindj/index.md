@@ -1,6 +1,6 @@
 # Eoin DJ
 
-Eoin DJ is a House and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lot 2, 71–73 Brisbane Street, Hobart on Sat, 5 Dec 2026.
+Eoin DJ is a House and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lot 2, 71–73 Brisbane Street, Hobart on Sat, 5 Dec 2026.
 
 Eoin DJ is a house and trance artist based in Ireland, with 103 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 29 more. Often billed alongside Angel D'lite, Byron Yeates and Carly Zeng. Next up: Lot 2, 71–73 Brisbane Street, Hobart on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Eoin DJ is a house and trance artist based in Ireland, with 103 gigs on soundche
 
 Angel D'lite, Byron Yeates, Carly Zeng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eoindj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eoindj/)*

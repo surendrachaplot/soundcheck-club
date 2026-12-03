@@ -1,6 +1,6 @@
 # DJ SOURCE
 
-DJ SOURCE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
+DJ SOURCE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Südpol, Hamburg on Fri, 4 Dec 2026.
 
 DJ SOURCE is a techno and house artist based in Germany, with 122 gigs on soundcheck across Berlin, Dortmund / Essen, Hamburg and Hannover and 4 more. Often billed alongside EliaHaze, DJ Babyblade and Anton Jonathan. Next up: Südpol, Hamburg on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ SOURCE is a techno and house artist based in Germany, with 122 gigs on soundc
 
 EliaHaze, DJ Babyblade, Anton Jonathan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsource/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsource/)*

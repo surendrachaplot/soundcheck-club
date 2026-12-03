@@ -1,6 +1,6 @@
 # Nima Gorji
 
-Nima Gorji is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Esbirra Ibiza, Ibiza on Sat, 12 Dec 2026.
+Nima Gorji is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Esbirra Ibiza, Ibiza on Sat, 12 Dec 2026.
 
 Nima Gorji is a minimal and house artist based in Denmark, with 56 gigs on soundcheck across Bali, Barcelona, Berlin and Copenhagen and 8 more. Often billed alongside Manuel Parravicini, Piticu and Janina. Next up: Esbirra Ibiza, Ibiza on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Nima Gorji is a minimal and house artist based in Denmark, with 56 gigs on sound
 
 Manuel Parravicini, Piticu, Janina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nimagorji/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nimagorji/)*

@@ -1,13 +1,14 @@
 # Matias Aguayo
 
-Matias Aguayo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Elsewhere, New York City on Sat, 26 Dec 2026.
+Matias Aguayo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Mexico City on Sat, 12 Dec 2026.
 
-Matias Aguayo is a house and techno artist based in Germany, with 97 gigs on soundcheck across Austin, Barcelona, Basel and Belgrade and 36 more. Often billed alongside PAURRO, Justin Strauss and Magda. Next up: Elsewhere, New York City on Sat 26 Dec.
+Matias Aguayo is a house and techno artist based in Germany, with 98 gigs on soundcheck across Austin, Barcelona, Basel and Belgrade and 36 more. Often billed alongside PAURRO, Justin Strauss and Magda. Next up: TBA, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | TBA | Mexico City |
 | Sat, 26 Dec 2026 | Elsewhere | New York City |
 | Fri, 1 Jan 2027 | Hot Mass | Pittsburgh |
 
@@ -26,4 +27,4 @@ Matias Aguayo is a house and techno artist based in Germany, with 97 gigs on sou
 
 PAURRO, Justin Strauss, Magda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matiasaguayo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matiasaguayo/)*

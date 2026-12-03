@@ -1,6 +1,6 @@
 # RAJZ
 
-RAJZ is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at underiolo, Warsaw on Sat, 5 Dec 2026.
+RAJZ is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at underiolo, Warsaw on Sat, 5 Dec 2026.
 
 RAJZ is a techno and club artist based in Poland, with 45 gigs on soundcheck across Krakow, Vienna and Warsaw. Often billed alongside MRV, Aetha and C Razey. Next up: underiolo, Warsaw on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ RAJZ is a techno and club artist based in Poland, with 45 gigs on soundcheck acr
 
 MRV (1), Aetha, C Razey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rajz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rajz/)*

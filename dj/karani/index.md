@@ -1,14 +1,14 @@
 # Karani
 
-Karani is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at TBA - Budawangs, New-south-wales on Fri, 27 Nov 2026.
+Karani is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Baketown Berlin, Berlin on Sun, 13 Dec 2026.
 
-Karani is a house and techno artist based in Sweden, with 26 gigs on soundcheck across Berlin, Leipzig, London and Melbourne and 3 more. Often billed alongside Caesarr, Byron Yeates and DJ Nah Care. Next up: TBA - Budawangs, New South Wales on Fri 27 Nov.
+Karani is a house and electronica artist based in Sweden, with 27 gigs on soundcheck across Berlin, Leipzig, London and Melbourne and 3 more. Often billed alongside Caesarr, Byron Yeates and CBR (Berlin). Next up: Baketown Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | TBA - Budawangs | New-south-wales |
+| Sun, 13 Dec 2026 | Baketown Berlin | Berlin |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Karani is a house and techno artist based in Sweden, with 26 gigs on soundcheck 
 
 ## Shares bills with
 
-Caesarr, Byron Yeates, DJ Nah Care
+Caesarr, Byron Yeates, CBR (Berlin)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/karani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karani/)*

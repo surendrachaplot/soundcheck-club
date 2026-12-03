@@ -1,6 +1,6 @@
 # Acicular
 
-Acicular is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 12 Dec 2026.
+Acicular is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 12 Dec 2026.
 
 Acicular is a hardcore and techno artist, with 5 gigs on soundcheck across Ghent. Often billed alongside Cierk du Nuit, Drinko and Man Outta Space. Next up: Muziekcentrum Kinky Star, Ghent on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Acicular is a hardcore and techno artist, with 5 gigs on soundcheck across Ghent
 
 Cierk du Nuit, Drinko, Man Outta Space
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acicular/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acicular/)*

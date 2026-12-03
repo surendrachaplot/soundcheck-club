@@ -1,6 +1,6 @@
 # Isabel Soto
 
-Isabel Soto is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
+Isabel Soto is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soul SKG, Thessaloniki on Fri, 18 Dec 2026.
 
 Isabel Soto is a techno and house artist based in Venezuela, with 117 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 42 more. Often billed alongside Claudio PRC, Oscar Mulero and Mike Larry. Next up: Soul SKG, Thessaloniki on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Isabel Soto is a techno and house artist based in Venezuela, with 117 gigs on so
 
 Claudio PRC, Oscar Mulero, Mike Larry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isabelsoto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isabelsoto/)*

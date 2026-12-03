@@ -1,6 +1,6 @@
 # Matt FX
 
-Matt FX is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hart Bar, New York City on Fri, 11 Dec 2026.
+Matt FX is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hart Bar, New York City on Fri, 11 Dec 2026.
 
 Matt FX is a house and techno artist based in United States of America, with 64 gigs on soundcheck across Chengdu, Hanoi, Ho Chi Minh City and Mexico City and 4 more. Often billed alongside Mona Matsuoka, Tim Lucent and Vibeiana. Next up: Hart Bar, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Matt FX is a house and techno artist based in United States of America, with 64 
 
 Mona Matsuoka, Tim Lucent, Vibeiana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattfx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattfx/)*

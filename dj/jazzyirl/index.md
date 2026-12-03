@@ -1,6 +1,6 @@
 # Jazzy (IRL)
 
-Jazzy (IRL) is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Central Chapelle, Paris on Sat, 5 Dec 2026.
+Jazzy (IRL) is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Central Chapelle, Paris on Sat, 5 Dec 2026.
 
 Jazzy (IRL) is a house and tech house artist based in Ireland, with 23 gigs on soundcheck across Amsterdam, Austin, Belfast and Boston and 13 more. Often billed alongside RUZE, Badger (UK) and Chris Lorenzo. Next up: Central Chapelle, Paris on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Jazzy (IRL) is a house and tech house artist based in Ireland, with 23 gigs on s
 
 RUZE, Badger (UK), Chris Lorenzo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazzyirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazzyirl/)*

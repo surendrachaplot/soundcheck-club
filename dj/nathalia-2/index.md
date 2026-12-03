@@ -1,8 +1,8 @@
 # NATHALIA (2)
 
-NATHALIA (2) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
+NATHALIA (2) is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
 
-NATHALIA is a techno and club artist based in Brazil, with 13 gigs on soundcheck across London and San Francisco/Oakland. Often billed alongside BIIANCO, Elianne and Harry Gay. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
+NATHALIA is a club and techno artist based in Brazil, with 13 gigs on soundcheck across London and San Francisco/Oakland. Often billed alongside BIIANCO, Elianne and Harry Gay. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ NATHALIA is a techno and club artist based in Brazil, with 13 gigs on soundcheck
 
 BIIANCO, Elianne, Harry Gay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathalia-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathalia-2/)*

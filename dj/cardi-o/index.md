@@ -1,8 +1,8 @@
 # Cardi-O
 
-Cardi-O is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Cheek, London on Sat, 12 Dec 2026.
+Cardi-O is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Cheek, London on Sat, 12 Dec 2026.
 
-Cardi-O is a house and deep house artist based in Germany, with 29 gigs on soundcheck across Berlin, Hamburg, London and Tbilisi. Often billed alongside Mystigrix, crydebleich and Daniel Mata. Next up: Club Cheek, London on Sat 12 Dec.
+Cardi-O is a house and deep house artist based in Germany, with 29 gigs on soundcheck across Berlin, Hamburg, London and Tbilisi. Often billed alongside crydebleich, Mystigrix and Daniel Mata. Next up: Club Cheek, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cardi-O is a house and deep house artist based in Germany, with 29 gigs on sound
 
 ## Shares bills with
 
-Mystigrix, crydebleich, Daniel Mata
+crydebleich, Mystigrix, Daniel Mata
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cardi-o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cardi-o/)*

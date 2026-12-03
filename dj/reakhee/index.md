@@ -1,6 +1,6 @@
 # Reakhee
 
-Reakhee is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
+Reakhee is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
 
 Reakhee is a techno and trance artist based in Italy, with 5 gigs on soundcheck across Milan. Often billed alongside Re Pigi, AllaDerivaLontano and ARMANDO. Next up: Studionotte, Milan on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Reakhee is a techno and trance artist based in Italy, with 5 gigs on soundcheck 
 
 Re Pigi, AllaDerivaLontano, ARMANDO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reakhee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reakhee/)*

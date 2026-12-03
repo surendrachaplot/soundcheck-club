@@ -1,6 +1,6 @@
 # Joey Daniel
 
-Joey Daniel is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Groove, Madrid on Sat, 12 Dec 2026.
+Joey Daniel is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Groove, Madrid on Sat, 12 Dec 2026.
 
 Joey Daniel is a tech house and house artist based in Netherlands, with 143 gigs on soundcheck across Amsterdam, Barcelona, Bogotá and Budapest and 24 more. Often billed alongside Marco Carola, Franky Rizardo and Joëlla Jackson. Next up: Sala Groove, Madrid on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Joey Daniel is a tech house and house artist based in Netherlands, with 143 gigs
 
 Marco Carola, Franky Rizardo, Joëlla Jackson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeydaniel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeydaniel/)*

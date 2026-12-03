@@ -1,14 +1,15 @@
 # Honschu Lee
 
-Honschu Lee is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Fri, 18 Dec 2026.
+Honschu Lee is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Fri, 18 Dec 2026.
 
-Honschu Lee is a techno and drum & bass artist based in Germany, with 58 gigs on soundcheck across Berlin, Malta and Poznan. Often billed alongside Upzet, Anton Quasi and Mathias Birnbaum. Next up: Void Club, Berlin on Fri 18 Dec.
+Honschu Lee is a techno and drum & bass artist based in Germany, with 59 gigs on soundcheck across Berlin, Malta and Poznan. Often billed alongside Upzet, Anton Quasi and Mathias Birnbaum. Next up: Void Club, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Void Club | Berlin |
+| Thu, 31 Dec 2026 | Void Club | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Honschu Lee is a techno and drum & bass artist based in Germany, with 58 gigs on
 
 Upzet, Anton Quasi, Mathias Birnbaum
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honschulee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honschulee/)*

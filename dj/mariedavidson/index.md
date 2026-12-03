@@ -1,8 +1,8 @@
 # Marie Davidson
 
-Marie Davidson is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at H0L0, New York City on Fri, 11 Dec 2026.
+Marie Davidson is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at H0L0, New York City on Fri, 11 Dec 2026.
 
-Marie Davidson is a techno and house artist based in Canada, with 163 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 56 more. Often billed alongside Laurel Halo, TAYHANA and deBasement. Next up: H0L0, New York City on Fri 11 Dec.
+Marie Davidson is a techno and electro artist based in Canada, with 163 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 56 more. Often billed alongside Laurel Halo, TAYHANA and deBasement. Next up: H0L0, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Marie Davidson is a techno and house artist based in Canada, with 163 gigs on so
 
 Laurel Halo, TAYHANA, deBasement
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariedavidson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariedavidson/)*

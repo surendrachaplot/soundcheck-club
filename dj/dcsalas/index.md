@@ -1,8 +1,8 @@
 # DC Salas
 
-DC Salas is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Club, Buenos Aires on Sun, 6 Dec 2026.
+DC Salas is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Club, Buenos Aires on Sun, 6 Dec 2026.
 
-DC Salas is a house and techno artist based in Belgium, with 122 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 24 more. Often billed alongside Innershades, Sara Dziri and Phara. Next up: Under Club, Buenos Aires on Sun 6 Dec.
+DC Salas is a house and techno artist based in Belgium, with 122 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 24 more. Often billed alongside Innershades, Sara Dziri and bonpublic. Next up: Under Club, Buenos Aires on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ DC Salas is a house and techno artist based in Belgium, with 122 gigs on soundch
 
 ## Shares bills with
 
-Innershades, Sara Dziri, Phara
+Innershades, Sara Dziri, bonpublic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dcsalas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dcsalas/)*

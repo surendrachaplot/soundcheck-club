@@ -1,6 +1,6 @@
 # Selah
 
-Selah is a IDM and Drone artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
+Selah is a IDM and Drone artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
 
 Selah is an idm and drone artist, with 5 gigs on soundcheck across Bogotá and Denver. Often billed alongside DJ PurRpLeXeD, Fiat Luxx and Liza Spinnelli. Next up: TBA, Denver on Fri 18 Dec.
 
@@ -21,4 +21,4 @@ Selah is an idm and drone artist, with 5 gigs on soundcheck across Bogotá and D
 
 DJ PurRpLeXeD, Fiat Luxx, Liza Spinnelli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selah/)*

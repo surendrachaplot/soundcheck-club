@@ -1,8 +1,8 @@
 # Perel
 
-Perel is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 104 CENTQUATRE, Paris on Fri, 18 Dec 2026.
+Perel is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 104 CENTQUATRE, Paris on Fri, 18 Dec 2026.
 
-Perel is a house and techno artist based in Germany, with 112 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 39 more. Often billed alongside Gerd Janson, Tiga and Erol Alkan. Next up: 104 CENTQUATRE, Paris on Fri 18 Dec.
+Perel is a house and techno artist based in Germany, with 112 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 39 more. Often billed alongside Gerd Janson, Tiga and Âme. Next up: 104 CENTQUATRE, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Perel is a house and techno artist based in Germany, with 112 gigs on soundcheck
 
 ## Shares bills with
 
-Gerd Janson, Tiga, Erol Alkan
+Gerd Janson, Tiga, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perel-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perel-de/)*

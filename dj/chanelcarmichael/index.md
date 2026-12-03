@@ -1,8 +1,8 @@
 # Chanel Carmichael
 
-Chanel Carmichael is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Fri, 18 Dec 2026.
+Chanel Carmichael is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Fri, 18 Dec 2026.
 
-Chanel Carmichael is a house and tech house artist based in United Kingdom, with 24 gigs on soundcheck across Helsinki, Ibiza, Liverpool and London and 2 more. Often billed alongside Saffron Stone, AJ Christou and Adam Locke. Next up: Egg London, London on Fri 18 Dec.
+Chanel Carmichael is a house and tech house artist based in United Kingdom, with 24 gigs on soundcheck across Helsinki, Ibiza, Liverpool and London and 2 more. Often billed alongside Saffron Stone, Adam Locke and AJ Christou. Next up: Egg London, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Chanel Carmichael is a house and tech house artist based in United Kingdom, with
 
 ## Shares bills with
 
-Saffron Stone, AJ Christou, Adam Locke
+Saffron Stone, Adam Locke, AJ Christou
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chanelcarmichael/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chanelcarmichael/)*

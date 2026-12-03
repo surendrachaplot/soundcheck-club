@@ -1,6 +1,6 @@
 # The Ulster Sports Club
 
-The Ulster Sports Club is a music venue in Belfast with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SHINE -- Julian Anthony" on Fri, 4 Dec 2026.
+The Ulster Sports Club is a music venue in Belfast with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SHINE -- Julian Anthony" on Fri, 4 Dec 2026.
 
 The Ulster Sports Club is a music venue in Belfast listed on soundcheck. 11 upcoming gigs, with line-ups including Conor Schmtz, Cromby, DJ BORING and DJ Hype and 2 more. See dates, start times and who's playing. The Ulster Sports Club 98 High St, Belfast BT1 2BE, Northern Ireland, United Kingdom.
 
@@ -23,4 +23,4 @@ The Ulster Sports Club is a music venue in Belfast listed on soundcheck. 11 upco
 
 The Ulster Sports Club 98 High St, Belfast BT1 2BE, Northern Ireland, United Kingdom, Belfast
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belfast/club/the-ulster-sports-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belfast/club/the-ulster-sports-club/)*

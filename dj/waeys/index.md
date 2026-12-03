@@ -1,8 +1,8 @@
 # Waeys
 
-Waeys is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mia Mao, Paris on Sat, 5 Dec 2026.
+Waeys is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mia Mao, Paris on Sat, 5 Dec 2026.
 
-Waeys is a drum & bass and jungle artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brighton and 18 more. Often billed alongside Kasra, Enei and SMG (UK). Next up: Mia Mao, Paris on Sat 5 Dec.
+Waeys is a drum & bass and jungle artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brighton and 18 more. Often billed alongside Kasra, Enei and Simula. Next up: Mia Mao, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Waeys is a drum & bass and jungle artist based in Netherlands, with 40 gigs on s
 
 ## Shares bills with
 
-Kasra, Enei, SMG (UK)
+Kasra, Enei, Simula
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waeys/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waeys/)*

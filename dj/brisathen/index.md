@@ -1,8 +1,8 @@
 # Brisa Then
 
-Brisa Then is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EL SÓTANO, Madrid on Thu, 3 Dec 2026.
+Brisa Then is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EL SÓTANO, Madrid on Thu, 3 Dec 2026.
 
-Brisa Then is a house and techno artist based in Spain, with 52 gigs on soundcheck across Ibiza and Madrid. Often billed alongside Tucu (Tucu), Savanna and ALEX FÖX. Next up: EL SÓTANO, Madrid on Thu 3 Dec.
+Brisa Then is a house and afro house artist based in Spain, with 52 gigs on soundcheck across Ibiza and Madrid. Often billed alongside Tucu (Tucu), Savanna and ALEX FÖX. Next up: EL SÓTANO, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Brisa Then is a house and techno artist based in Spain, with 52 gigs on soundche
 
 Tucu (Tucu), Savanna, ALEX FÖX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brisathen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brisathen/)*

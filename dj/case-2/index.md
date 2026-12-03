@@ -1,8 +1,8 @@
 # Case (2)
 
-Case (2) is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at radial, London on Fri, 18 Dec 2026.
+Case (2) is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at radial, London on Fri, 18 Dec 2026.
 
-Case is an electro and techno artist based in United Kingdom, with 29 gigs on soundcheck across Bristol, Leeds, London and Manchester and 1 more. Often billed alongside Emerald, Klose One and D.N.S. Next up: radial, London on Fri 18 Dec.
+Case is an electro and techno artist based in United Kingdom, with 29 gigs on soundcheck across Bristol, Leeds, London and Manchester and 1 more. Often billed alongside Emerald, Klose One and bangus. Next up: radial, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Case is an electro and techno artist based in United Kingdom, with 29 gigs on so
 
 ## Shares bills with
 
-Emerald, Klose One, D.N.S
+Emerald, Klose One, bangus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/case-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/case-2/)*

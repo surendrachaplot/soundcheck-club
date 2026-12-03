@@ -1,6 +1,6 @@
 # 00rt
 
-00rt is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Groove Garden, Sri-lanka on Fri, 18 Dec 2026.
+00rt is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Groove Garden, Sri-lanka on Fri, 18 Dec 2026.
 
 00rt is a techno and acid artist based in Georgia, with 47 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 10 more. Often billed alongside Ancient Methods, Unhuman and Frequency Shifter. Next up: The Groove Garden, Sri Lanka on Fri 18 Dec.
 
@@ -26,4 +26,4 @@
 
 Ancient Methods, Unhuman, Frequency Shifter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/00rt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/00rt/)*

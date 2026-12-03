@@ -1,14 +1,13 @@
 # Noxe Barcelona
 
-Noxe Barcelona is a music venue in Barcelona with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FREE GUEST LIST * Housy at Noxe (26th floor W Barcelona)" on Wed, 2 Dec 2026.
+Noxe Barcelona is a music venue in Barcelona with 16 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "FREE GUEST LIST * HOPE at Noxe (26th floor W Barcelona)" on Thu, 3 Dec 2026.
 
-Noxe Barcelona is a music venue in Barcelona listed on soundcheck. 17 upcoming gigs, with line-ups including Alex Silva, GIVIO, Max Kion and Nesi and 2 more. See dates, start times and who's playing. Plaça Rosa Del Vents 1, Final, Pg. de Joan de Borbó, 08039 Barcelona.
+Noxe Barcelona is a music venue in Barcelona listed on soundcheck. 16 upcoming gigs, with line-ups including Alex Silva, GIVIO, Max Kion and Nesi and 2 more. See dates, start times and who's playing. Plaça Rosa Del Vents 1, Final, Pg. de Joan de Borbó, 08039 Barcelona.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | FREE GUEST LIST * Housy at Noxe (26th floor W Barcelona) | Nesi, Vikki |
 | Thu, 3 Dec 2026 | FREE GUEST LIST * HOPE at Noxe (26th floor W Barcelona) | Alex Silva |
 | Mon, 7 Dec 2026 | Skylab at Noxe (26th floor W Barcelona) |  |
 | Tue, 8 Dec 2026 | FREE GUEST LIST * Moods at Noxe (26th floor W Barcelona) | Max Kion, Sarah Andersson |
@@ -18,9 +17,10 @@ Noxe Barcelona is a music venue in Barcelona listed on soundcheck. 17 upcoming g
 | Tue, 15 Dec 2026 | FREE GUEST LIST * Moods at Noxe (26th floor W Barcelona) | GIVIO, Sarah Andersson |
 | Wed, 16 Dec 2026 | FREE GUEST LIST * Housy at Noxe (26th floor W Barcelona) | Nesi |
 | Thu, 17 Dec 2026 | FREE GUEST LIST * HOPE at Noxe (26th floor W Barcelona) | Alex Silva, Sarah Andersson |
+| Mon, 21 Dec 2026 | Skylab at Noxe (26th floor W Barcelona) |  |
 
 ## Address
 
 Plaça Rosa Del Vents 1, Final, Pg. de Joan de Borbó, 08039 Barcelona, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/noxe-barcelona/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/noxe-barcelona/)*

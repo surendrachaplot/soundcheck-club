@@ -1,8 +1,8 @@
 # BrassTooth
 
-BrassTooth is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brixton Jamm, London on Thu, 3 Dec 2026.
+BrassTooth is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Brixton Jamm, London on Thu, 3 Dec 2026.
 
-BrassTooth is a garage and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Mike ruff cut Lloyd, DJ Listener and Daniel Ward. Next up: Brixton Jamm, London on Thu 3 Dec.
+BrassTooth is a garage and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Mike ruff cut Lloyd, Daniel Ward and DJ Listener. Next up: Brixton Jamm, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ BrassTooth is a garage and house artist based in United Kingdom, with 7 gigs on 
 
 ## Shares bills with
 
-Mike ruff cut Lloyd, DJ Listener, Daniel Ward
+Mike ruff cut Lloyd, Daniel Ward, DJ Listener
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brasstooth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brasstooth/)*

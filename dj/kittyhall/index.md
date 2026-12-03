@@ -1,14 +1,15 @@
 # Kitty Hall
 
-Kitty Hall is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Nest, Nottingham on Sat, 5 Dec 2026.
+Kitty Hall is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Nest, Nottingham on Sat, 5 Dec 2026.
 
-Kitty Hall is a house and tech house artist based in United Kingdom, with 18 gigs on soundcheck across Brighton, Cardiff, Edinburgh and Glasgow and 6 more. Often billed alongside George Mensah, Sammy Porter and Benji King. Next up: The Nest, Nottingham on Sat 5 Dec.
+Kitty Hall is a house and tech house artist based in United Kingdom, with 19 gigs on soundcheck across Brighton, Cardiff, Edinburgh and Glasgow and 6 more. Often billed alongside George Mensah, Sammy Porter and Benji King. Next up: The Nest, Nottingham on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Nest | Nottingham |
+| Mon, 7 Dec 2026 | NX Newcastle | Newcastle |
 | Mon, 7 Dec 2026 | NX Newcastle | Newcastle |
 | Fri, 11 Dec 2026 | Cabaret Voltaire | Edinburgh |
 | Fri, 19 Feb 2027 | The Loft | Manchester |
@@ -28,4 +29,4 @@ Kitty Hall is a house and tech house artist based in United Kingdom, with 18 gig
 
 George Mensah, Sammy Porter, Benji King
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittyhall/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittyhall/)*

@@ -1,8 +1,8 @@
 # plattenpunani
 
-plattenpunani is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
+plattenpunani is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Thu, 31 Dec 2026.
 
-plattenpunani is a techno and house artist based in Germany, with 8 gigs on soundcheck across Berlin and Dresden. Often billed alongside Zehlendorfer Disco Squad, Moni von Pisani and 2HOT2PLAY. Next up: Kater, Berlin on Thu 31 Dec.
+plattenpunani is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Dresden. Often billed alongside Zehlendorfer Disco Squad, Moni von Pisani and 2HOT2PLAY. Next up: Kater, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ plattenpunani is a techno and house artist based in Germany, with 8 gigs on soun
 
 Zehlendorfer Disco Squad, Moni von Pisani, 2HOT2PLAY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plattenpunani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plattenpunani/)*

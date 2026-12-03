@@ -1,6 +1,6 @@
 # Lovin Duo
 
-Lovin Duo is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bluesquare, Milan on Sat, 12 Dec 2026.
+Lovin Duo is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bluesquare, Milan on Sat, 12 Dec 2026.
 
 Lovin Duo is an acid and house artist based in Italy, with 37 gigs on soundcheck across Milan and New York City. Often billed alongside Lvca, Erika Gueli and Sunrush. Next up: Bluesquare, Milan on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Lovin Duo is an acid and house artist based in Italy, with 37 gigs on soundcheck
 
 Lvca, Erika Gueli, Sunrush
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovinduo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovinduo/)*

@@ -1,14 +1,15 @@
 # KANCIAK
 
-KANCIAK is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Narocz 13, Warsaw on Fri, 4 Dec 2026.
+KANCIAK is a Bass and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Narocz 13, Warsaw on Fri, 4 Dec 2026.
 
-KANCIAK is a bass and breakbeat artist based in Poland, with 28 gigs on soundcheck across Tbilisi and Warsaw. Often billed alongside m0nagenda, Apostolov and aura (PL). Next up: Narocz 13, Warsaw on Fri 4 Dec.
+KANCIAK is a bass and breakbeat artist based in Poland, with 29 gigs on soundcheck across Tbilisi and Warsaw. Often billed alongside m0nagenda, Apostolov and aura (PL). Next up: Narocz 13, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Narocz 13 | Warsaw |
+| Fri, 11 Dec 2026 | Proxima | Warsaw |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ KANCIAK is a bass and breakbeat artist based in Poland, with 28 gigs on soundche
 
 m0nagenda, Apostolov, aura (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanciak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanciak/)*

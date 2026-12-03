@@ -1,6 +1,6 @@
 # Empro
 
-Empro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Fri, 1 Jan 2027.
+Empro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Fri, 1 Jan 2027.
 
 Empro is a techno and house artist based in Germany, with 66 gigs on soundcheck across Berlin, Lausanne, Leipzig and Munich and 1 more. Often billed alongside Coco, Leon Licht and Stan Starry. Next up: Hoppetosse, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Empro is a techno and house artist based in Germany, with 66 gigs on soundcheck 
 
 Coco, Leon Licht, Stan Starry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/empro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/empro/)*

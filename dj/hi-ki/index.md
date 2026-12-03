@@ -1,8 +1,8 @@
 # Hi-Ki
 
-Hi-Ki is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+Hi-Ki is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
-Hi-Ki is an electronic artist based in Spain, with 17 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Alvva, Drea and JUMER. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
+Hi-Ki is an electronic artist based in Spain, with 17 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Alvva, DJ2D2 and Drea. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hi-Ki is an electronic artist based in Spain, with 17 gigs on soundcheck across 
 
 ## Shares bills with
 
-Alvva, Drea, JUMER
+Alvva, DJ2D2, Drea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hi-ki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hi-ki/)*

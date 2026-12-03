@@ -1,8 +1,8 @@
 # SANA
 
-SANA is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+SANA is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
-SANA is a bass and jungle artist based in Spain, with 30 gigs on soundcheck across Amsterdam, Brighton, London and Marseille and 3 more. Often billed alongside MINÄ, Trae Joly and Nectax. Next up: The Cause, London on Fri 18 Dec.
+SANA is a bass and club artist based in Spain, with 30 gigs on soundcheck across Amsterdam, Brighton, London and Marseille and 3 more. Often billed alongside MINÄ, Trae Joly and Nectax. Next up: The Cause, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SANA is a bass and jungle artist based in Spain, with 30 gigs on soundcheck acro
 
 MINÄ, Trae Joly, Nectax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sana/)*

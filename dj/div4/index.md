@@ -1,8 +1,8 @@
 # DiV4
 
-DiV4 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
+DiV4 is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
 
-DiV4 is a bass and techno artist based in Poland, with 43 gigs on soundcheck across Berlin, Gdansk, Krakow and Poland and 4 more. Often billed alongside androgienia, KAROLINDA and monka. Next up: OCZKI, Warsaw on Sat 12 Dec.
+DiV4 is a bass and experimental artist based in Poland, with 43 gigs on soundcheck across Berlin, Gdansk, Krakow and Poland and 4 more. Often billed alongside androgienia, KAROLINDA and monka. Next up: OCZKI, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DiV4 is a bass and techno artist based in Poland, with 43 gigs on soundcheck acr
 
 androgienia, KAROLINDA, monka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/div4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/div4/)*

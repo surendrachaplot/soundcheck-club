@@ -1,8 +1,8 @@
 # mi.key
 
-mi.key is a Progressive House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+mi.key is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
-mi.key is a progressive house and techno artist based in Australia, with 15 gigs on soundcheck across Sydney. Often billed alongside Bouki, Lily FM and Rowhan. Next up: Loom Lounge, Sydney on Thu 3 Dec.
+mi.key is a progressive house and house artist based in Australia, with 15 gigs on soundcheck across Sydney. Often billed alongside Bouki, fuchsia and Lily FM. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ mi.key is a progressive house and techno artist based in Australia, with 15 gigs
 
 ## Shares bills with
 
-Bouki, Lily FM, Rowhan
+Bouki, fuchsia, Lily FM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mi.key/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mi.key/)*

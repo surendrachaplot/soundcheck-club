@@ -1,6 +1,6 @@
 # J-Lost
 
-J-Lost is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
+J-Lost is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
 
 J-Lost is a techno and electronica artist based in Bulgaria, with 49 gigs on soundcheck across Belgrade, Berlin and Sofia. Often billed alongside Stefan Alexandrov, BEZDAREN and Mira Ghazal. Next up: Backstage Sofia, Sofia on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ J-Lost is a techno and electronica artist based in Bulgaria, with 49 gigs on sou
 
 Stefan Alexandrov, BEZDAREN, Mira Ghazal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j-lost/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j-lost/)*

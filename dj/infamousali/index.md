@@ -1,8 +1,8 @@
 # Infamous Ali
 
-Infamous Ali is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Sat, 30 Jan 2027.
+Infamous Ali is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Sat, 30 Jan 2027.
 
-Infamous Ali is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin and Münster. Often billed alongside Kristin Velvet, Tom. and .VRIL. Next up: Paloma, Berlin on Sat 30 Jan.
+Infamous Ali is a house and deep house artist based in Germany, with 15 gigs on soundcheck across Berlin and Münster. Often billed alongside Kristin Velvet, Tom. and .VRIL. Next up: Paloma, Berlin on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Infamous Ali is a house and techno artist based in Germany, with 15 gigs on soun
 
 Kristin Velvet, Tom., .VRIL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infamousali/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infamousali/)*

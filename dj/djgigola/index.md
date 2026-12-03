@@ -1,6 +1,6 @@
 # DJ Gigola
 
-DJ Gigola is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Space Miami, Miami on Wed, 2 Dec 2026.
+DJ Gigola is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Space Miami, Miami on Wed, 2 Dec 2026.
 
 DJ Gigola is a techno and house artist based in Germany, with 288 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 78 more. Often billed alongside MCR-T, Anetha and KI/KI. Next up: Club Space Miami, Miami on Wed 2 Dec.
 
@@ -21,6 +21,7 @@ DJ Gigola is a techno and house artist based in Germany, with 288 gigs on soundc
 
 ## Recently played
 
+- Club Space Miami, Miami · Wed, 2 Dec 2026
 - Sektor 6D, Warsaw · Sat, 7 Nov 2026
 - Depot Mayfield, Manchester · Fri, 6 Nov 2026
 - Sugarfactory, Amsterdam · Sun, 25 Oct 2026
@@ -28,10 +29,9 @@ DJ Gigola is a techno and house artist based in Germany, with 288 gigs on soundc
 - Sonora Bordeaux, Bordeaux · Fri, 16 Oct 2026
 - Parc des Expositions de Bordeaux lac, Bordeaux · Fri, 16 Oct 2026
 - FVTVR, Paris · Sat, 3 Oct 2026
-- Depot Mayfield, Manchester · Sat, 26 Sept 2026
 
 ## Shares bills with
 
 MCR-T, Anetha, KI/KI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgigola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgigola/)*

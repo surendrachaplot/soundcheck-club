@@ -1,6 +1,6 @@
 # Quelza
 
-Quelza is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaiku, Helsinki on Fri, 4 Dec 2026.
+Quelza is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kaiku, Helsinki on Fri, 4 Dec 2026.
 
 Quelza is a techno and house artist based in France, with 253 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 77 more. Often billed alongside Freddy K, BASHKKA and Ogazón. Next up: Kaiku, Helsinki on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Quelza is a techno and house artist based in France, with 253 gigs on soundcheck
 
 Freddy K, BASHKKA, Ogazón
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quelza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quelza/)*

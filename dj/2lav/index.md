@@ -1,6 +1,6 @@
 # 2LAV
 
-2LAV is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
+2LAV is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
 
 2LAV is a techno and acid artist based in Poland, with 34 gigs on soundcheck across Krakow, Paris, Poznan and Warsaw and 1 more. Often billed alongside A.C., Mike Lopo and KRZ (PL). Next up: Noce KRK, Krakow on Thu 31 Dec.
 
@@ -25,4 +25,4 @@
 
 A.C., Mike Lopo, KRZ (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2lav/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2lav/)*

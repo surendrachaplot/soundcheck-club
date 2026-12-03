@@ -1,6 +1,6 @@
 # IO Music Academy LA
 
-IO Music Academy LA is a music venue in Los Angeles with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Intro to Music Production with Josh Wen" on Wed, 9 Dec 2026.
+IO Music Academy LA is a music venue in Los Angeles with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Intro to Music Production with Josh Wen" on Wed, 9 Dec 2026.
 
 IO Music Academy LA is a music venue in Los Angeles listed on soundcheck. 4 upcoming gigs. See dates, start times and who's playing. 1550 N Gower St.
 
@@ -17,4 +17,4 @@ IO Music Academy LA is a music venue in Los Angeles listed on soundcheck. 4 upco
 
 1550 N Gower St, Los Angeles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/io-music-academy-la/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/io-music-academy-la/)*

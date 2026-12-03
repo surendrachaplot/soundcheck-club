@@ -1,6 +1,6 @@
 # c00lm8
 
-c00lm8 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Sun, 20 Dec 2026.
+c00lm8 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gewölbe, Cologne on Sun, 20 Dec 2026.
 
 c00lm8 is a house and techno artist based in Germany, with 19 gigs on soundcheck across Berlin, Cologne and Düsseldorf. Often billed alongside Leon Hagen, AMSL and Elisen. Next up: Gewölbe, Cologne on Sun 20 Dec.
 
@@ -26,4 +26,4 @@ c00lm8 is a house and techno artist based in Germany, with 19 gigs on soundcheck
 
 Leon Hagen, AMSL, Elisen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c00lm8/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c00lm8/)*

@@ -1,8 +1,8 @@
 # RaVix
 
-RaVix is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+RaVix is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-RaVix is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Berlin and Dubai. Often billed alongside L.OST, Deltapeak and bbymeister. Next up: ÆDEN, Berlin on Fri 11 Dec.
+RaVix is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Berlin and Dubai. Often billed alongside L.OST, bbymeister and Deltapeak. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ RaVix is a techno and trance artist based in Germany, with 11 gigs on soundcheck
 
 ## Shares bills with
 
-L.OST, Deltapeak, bbymeister
+L.OST, bbymeister, Deltapeak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravix-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravix-2/)*

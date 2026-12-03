@@ -1,8 +1,8 @@
 # RUXI
 
-RUXI is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
+RUXI is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nitsa Club, Barcelona on Fri, 11 Dec 2026.
 
-RUXI is a house and tech house artist based in China, with 21 gigs on soundcheck across Barcelona, Madrid and Shanghai. Often billed alongside DJ2D2, Kanti and Dirti Larita. Next up: Nitsa Club, Barcelona on Fri 11 Dec.
+RUXI is a house and garage artist based in China, with 21 gigs on soundcheck across Barcelona, Madrid and Shanghai. Often billed alongside DJ2D2, Kanti and Dirti Larita. Next up: Nitsa Club, Barcelona on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ RUXI is a house and tech house artist based in China, with 21 gigs on soundcheck
 
 DJ2D2, Kanti, Dirti Larita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruxi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruxi/)*

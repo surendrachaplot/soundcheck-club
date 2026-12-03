@@ -1,6 +1,6 @@
 # Reitze
 
-Reitze is a Techno and EBM artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
+Reitze is a Techno and EBM artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
 
 Reitze is a techno and ebm artist based in Spain, with 258 gigs on soundcheck across Barcelona, Berlin, Lyon and Madrid and 1 more. Often billed alongside SAINT SINNER, Noot Noot and Dyans. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Reitze is a techno and ebm artist based in Spain, with 258 gigs on soundcheck ac
 
 SAINT SINNER, Noot Noot, Dyans
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reitze-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reitze-es/)*

@@ -1,8 +1,8 @@
 # Edele Andaya
 
-Edele Andaya is a Trance and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Fri, 1 Jan 2027.
+Edele Andaya is a Trance and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Fri, 1 Jan 2027.
 
-Edele Andaya is a trance and garage artist based in United Kingdom, with 24 gigs on soundcheck across Brighton, Bristol, Ibiza and London and 1 more. Often billed alongside Chris Bayne, Graham Gold and K-Klass. Next up: Phonox, London on Fri 1 Jan.
+Edele Andaya is a trance and club artist based in United Kingdom, with 24 gigs on soundcheck across Brighton, Bristol, Ibiza and London and 1 more. Often billed alongside Chris Bayne, Graham Gold and K-Klass. Next up: Phonox, London on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Edele Andaya is a trance and garage artist based in United Kingdom, with 24 gigs
 
 Chris Bayne, Graham Gold, K-Klass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edeleandaya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edeleandaya/)*

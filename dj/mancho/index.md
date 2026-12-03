@@ -1,8 +1,8 @@
 # Mancho
 
-Mancho is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Sat, 12 Dec 2026.
+Mancho is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bassiani, Tbilisi on Sat, 12 Dec 2026.
 
-Mancho is a techno and house artist based in Georgia, with 71 gigs on soundcheck across Tbilisi. Often billed alongside Kvanchi, Sophie Phare and skyra. Next up: Bassiani, Tbilisi on Sat 12 Dec.
+Mancho is a techno and breakbeat artist based in Georgia, with 71 gigs on soundcheck across Tbilisi. Often billed alongside Kvanchi, skyra and Sophie Phare. Next up: Bassiani, Tbilisi on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Mancho is a techno and house artist based in Georgia, with 71 gigs on soundcheck
 
 ## Shares bills with
 
-Kvanchi, Sophie Phare, skyra
+Kvanchi, skyra, Sophie Phare
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mancho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mancho/)*

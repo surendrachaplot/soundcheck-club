@@ -1,6 +1,6 @@
 # MBQT
 
-MBQT is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Worm, Rotterdam on Fri, 18 Dec 2026.
+MBQT is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Worm, Rotterdam on Fri, 18 Dec 2026.
 
 MBQT is a techno and breakbeat artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside GISZA, sausy and Candy Coup. Next up: Worm, Rotterdam on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ MBQT is a techno and breakbeat artist based in Netherlands, with 16 gigs on soun
 
 GISZA, sausy, Candy Coup
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mbqt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mbqt/)*

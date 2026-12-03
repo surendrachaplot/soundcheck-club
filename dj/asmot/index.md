@@ -1,8 +1,8 @@
 # ASMOT
 
-ASMOT is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Unveiled, New York City on Sat, 12 Dec 2026.
+ASMOT is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Unveiled, New York City on Sat, 12 Dec 2026.
 
-ASMOT is an afro house and afro tech artist based in United States of America, with 13 gigs on soundcheck across Amsterdam, Miami and New York City. Often billed alongside Tiffy Vera, ARYMÉ and AWEN. Next up: Unveiled, New York City on Sat 12 Dec.
+ASMOT is an afro house and afro tech artist based in United States of America, with 13 gigs on soundcheck across Amsterdam, Miami and New York City. Often billed alongside Tiffy Vera, Amanda Simpson and Ankhoï. Next up: Unveiled, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ASMOT is an afro house and afro tech artist based in United States of America, w
 
 ## Shares bills with
 
-Tiffy Vera, ARYMÉ, AWEN
+Tiffy Vera, Amanda Simpson, Ankhoï
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asmot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asmot/)*

@@ -1,8 +1,8 @@
 # Andyland
 
-Andyland is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Fri, 18 Dec 2026.
+Andyland is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Fri, 18 Dec 2026.
 
-Andyland is a techno and club artist based in United States of America, with 12 gigs on soundcheck across San Francisco/Oakland. Often billed alongside MALICIEL, felipe d and QUEENIE (US). Next up: Monarch, San Francisco/Oakland on Fri 18 Dec.
+Andyland is a techno and club artist based in United States of America, with 12 gigs on soundcheck across San Francisco/Oakland. Often billed alongside felipe d, MALICIEL and QUEENIE (US). Next up: Monarch, San Francisco/Oakland on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Andyland is a techno and club artist based in United States of America, with 12 
 
 ## Shares bills with
 
-MALICIEL, felipe d, QUEENIE (US)
+felipe d, MALICIEL, QUEENIE (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andyland/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andyland/)*

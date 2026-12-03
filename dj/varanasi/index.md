@@ -1,6 +1,6 @@
 # Varanasi
 
-Varanasi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Wed, 2 Dec 2026.
+Varanasi is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Wed, 2 Dec 2026.
 
 Varanasi is a techno and house artist based in United Kingdom, with 44 gigs on soundcheck across Berlin, Brighton, Hamburg and London and 1 more. Often billed alongside Himboy, RayRay and SBBS. Next up: ÆDEN, Berlin on Wed 2 Dec.
 
@@ -15,6 +15,7 @@ Varanasi is a techno and house artist based in United Kingdom, with 44 gigs on s
 
 ## Recently played
 
+- ÆDEN, Berlin · Wed, 2 Dec 2026
 - ÆDEN, Berlin · Wed, 4 Nov 2026
 - Eutopia Warehouse, London · Fri, 30 Oct 2026
 - Distillery N17, London · Sat, 24 Oct 2026
@@ -22,10 +23,9 @@ Varanasi is a techno and house artist based in United Kingdom, with 44 gigs on s
 - TBA - EAST LONDON - Announced to ticket holders on the day, London · Fri, 25 Sept 2026
 - Algha's Plantroom, London · Sat, 12 Sept 2026
 - The DBA, Manchester · Fri, 28 Aug 2026
-- TBA - EAST LONDON - Announced to ticket holders on the day, London · Fri, 7 Aug 2026
 
 ## Shares bills with
 
 Himboy, RayRay, SBBS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/varanasi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/varanasi/)*

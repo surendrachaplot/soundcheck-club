@@ -1,6 +1,6 @@
 # Erna (FR)
 
-Erna (FR) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 3 Dec 2026.
+Erna (FR) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 3 Dec 2026.
 
 Erna (FR) is a techno and bass artist, with 67 gigs on soundcheck across Antwerp, Berlin, Bordeaux and Brussels and 7 more. Often billed alongside Egna, Greg and MALAISE VAGAL. Next up: Le Poisson Volant, Paris on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Erna (FR) is a techno and bass artist, with 67 gigs on soundcheck across Antwerp
 
 Egna, Greg (2), MALAISE VAGAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erna-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erna-fr/)*

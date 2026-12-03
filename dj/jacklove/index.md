@@ -1,8 +1,8 @@
 # Jack Love
 
-Jack Love is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
+Jack Love is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 93 Feet East, London on Tue, 29 Dec 2026.
 
-Jack Love is a house and funk / soul artist, with 14 gigs on soundcheck across London and Sydney. Often billed alongside Lucy B, ADMNTi and Just Jam. Next up: 93 Feet East, London on Tue 29 Dec.
+Jack Love is a house and deep house artist, with 14 gigs on soundcheck across London and Sydney. Often billed alongside Lucy B, ADMNTi and Just Jam. Next up: 93 Feet East, London on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jack Love is a house and funk / soul artist, with 14 gigs on soundcheck across L
 
 Lucy B, ADMNTi, Just Jam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacklove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacklove/)*

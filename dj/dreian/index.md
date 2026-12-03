@@ -1,8 +1,8 @@
 # DREIAN
 
-DREIAN is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 26 Dec 2026.
+DREIAN is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Sat, 26 Dec 2026.
 
-DREIAN is a techno and progressive house artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, London and Munich. Often billed alongside BLILI, D.M.S and Will Lewis. Next up: Egg London, London on Sat 26 Dec.
+DREIAN is a techno and club artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, London and Munich. Often billed alongside BLILI, D.M.S and Will Lewis. Next up: Egg London, London on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DREIAN is a techno and progressive house artist based in United Kingdom, with 48
 
 BLILI, D.M.S, Will Lewis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreian/)*

@@ -1,6 +1,6 @@
 # Bricks
 
-Bricks is a music venue in London with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Loose Legs: All Night Long" on Fri, 4 Dec 2026.
+Bricks is a music venue in London with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Loose Legs: All Night Long" on Fri, 4 Dec 2026.
 
 Bricks is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Creano, Crumpler, DJ Jeff C and Jams and 2 more. See dates, start times and who's playing. 414 Coldharbour Lane, London, United Kingdom SW9 8LF.
 
@@ -17,4 +17,4 @@ Bricks is a music venue in London listed on soundcheck. 4 upcoming gigs, with li
 
 414 Coldharbour Lane, London, United Kingdom SW9 8LF, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/bricks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/bricks/)*

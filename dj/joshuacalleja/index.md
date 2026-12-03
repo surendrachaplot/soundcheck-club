@@ -1,6 +1,6 @@
 # Joshua Calleja
 
-Joshua Calleja is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
+Joshua Calleja is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Malta, Malta on Sat, 5 Dec 2026.
 
 Joshua Calleja is a techno and minimal techno artist based in Malta, with 29 gigs on soundcheck across Berlin and Malta. Often billed alongside OBLX, iNK MT and FIASKA. Next up: TBA - Malta, Malta on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Joshua Calleja is a techno and minimal techno artist based in Malta, with 29 gig
 
 OBLX, iNK MT, FIASKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshuacalleja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshuacalleja/)*

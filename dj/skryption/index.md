@@ -1,6 +1,6 @@
 # Skryption
 
-Skryption is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Magma, Tenerife, Canary-islands on Sat, 5 Dec 2026.
+Skryption is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Magma, Tenerife, Canary-islands on Sat, 5 Dec 2026.
 
 Skryption is a techno and industrial artist based in Argentina, with 86 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 36 more. Often billed alongside Dexphase, Bárbara Lago and Luciid. Next up: Magma, Tenerife, Canary Islands on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Skryption is a techno and industrial artist based in Argentina, with 86 gigs on 
 
 Dexphase, Bárbara Lago, Luciid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skryption/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skryption/)*

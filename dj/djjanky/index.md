@@ -1,8 +1,8 @@
 # DJ Janky
 
-DJ Janky is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Home Sweet Home, New York City on Thu, 10 Dec 2026.
+DJ Janky is a Club and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Home Sweet Home, New York City on Thu, 10 Dec 2026.
 
-DJ Janky is a club and house artist based in United States of America, with 29 gigs on soundcheck across New York City. Often billed alongside Pei Up, TO:NY and EAMMS. Next up: Home Sweet Home, New York City on Thu 10 Dec.
+DJ Janky is a club and garage artist based in United States of America, with 29 gigs on soundcheck across New York City. Often billed alongside Pei Up, TO:NY and EAMMS. Next up: Home Sweet Home, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Janky is a club and house artist based in United States of America, with 29 g
 
 Pei Up, TO:NY, EAMMS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjanky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjanky/)*

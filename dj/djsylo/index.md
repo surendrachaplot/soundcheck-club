@@ -1,6 +1,6 @@
 # DJ Sylo
 
-DJ Sylo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bastet, Philadelphia on Fri, 4 Dec 2026.
+DJ Sylo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bastet, Philadelphia on Fri, 4 Dec 2026.
 
 DJ Sylo is a house and techno artist based in United States of America, with 57 gigs on soundcheck across New York City, Philadelphia and Washington DC. Often billed alongside Joshua Lang, Rob Paine and Rebel Foster. Next up: Bastet, Philadelphia on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ Sylo is a house and techno artist based in United States of America, with 57 
 
 Joshua Lang, Rob Paine, Rebel Foster
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsylo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsylo/)*

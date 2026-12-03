@@ -1,6 +1,6 @@
 # Mario Angelo
 
-Mario Angelo is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Airport Würzburg, Nürnberg on Sat, 19 Dec 2026.
+Mario Angelo is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Airport Würzburg, Nürnberg on Sat, 19 Dec 2026.
 
 Mario Angelo is a techno and trance artist based in Germany, with 50 gigs on soundcheck across Frankfurt, Nürnberg and Paris. Often billed alongside Cassa Cristano, Mantraa and Klang der Nacht. Next up: Airport Würzburg, Nürnberg on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Mario Angelo is a techno and trance artist based in Germany, with 50 gigs on sou
 
 Cassa Cristano, Mantraa, Klang der Nacht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marioangelo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marioangelo/)*

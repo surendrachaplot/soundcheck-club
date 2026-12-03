@@ -1,6 +1,6 @@
 # MALAISE VAGAL
 
-MALAISE VAGAL is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 4 Dec 2026.
+MALAISE VAGAL is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Petit Bain, Paris on Fri, 4 Dec 2026.
 
 MALAISE VAGAL is a bass and club artist based in France, with 27 gigs on soundcheck across Nantes, Paris and Strasbourg. Often billed alongside Erna (FR), Kenzzza and Zhar. Next up: Petit Bain, Paris on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ MALAISE VAGAL is a bass and club artist based in France, with 27 gigs on soundch
 
 Erna (FR), Kenzzza, Zhar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaisevagal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaisevagal/)*

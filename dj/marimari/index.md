@@ -1,6 +1,6 @@
 # marimari
 
-marimari is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shibuya Club Ball, Tokyo on Sat, 19 Dec 2026.
+marimari is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shibuya Club Ball, Tokyo on Sat, 19 Dec 2026.
 
 marimari is a techno and industrial artist based in Japan, with 32 gigs on soundcheck across Liverpool, London and Tokyo. Often billed alongside Akiko Iwahara, Kaori Watt and Kiyoyuki Kanno. Next up: Shibuya Club Ball, Tokyo on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ marimari is a techno and industrial artist based in Japan, with 32 gigs on sound
 
 Akiko Iwahara, Kaori Watt, Kiyoyuki Kanno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marimari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marimari/)*

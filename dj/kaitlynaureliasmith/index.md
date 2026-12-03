@@ -1,8 +1,8 @@
 # Kaitlyn Aurelia Smith
 
-Kaitlyn Aurelia Smith is a Electro and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
+Kaitlyn Aurelia Smith is a Electro and Ambient artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
 
-Kaitlyn Aurelia Smith is an electro and experimental artist based in United States of America, with 24 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 12 more. Often billed alongside Aurora Halal, Ben UFO and Erika de Casier. Next up: TBA, Berlin on Fri 22 Jan.
+Kaitlyn Aurelia Smith is an electro and ambient artist based in United States of America, with 24 gigs on soundcheck across Barcelona, Berlin, Bristol and Brussels and 12 more. Often billed alongside Aurora Halal, aya and Ben UFO. Next up: TBA, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Kaitlyn Aurelia Smith is an electro and experimental artist based in United Stat
 
 ## Shares bills with
 
-Aurora Halal, Ben UFO, Erika de Casier
+Aurora Halal, aya, Ben UFO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaitlynaureliasmith/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaitlynaureliasmith/)*

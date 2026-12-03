@@ -1,8 +1,8 @@
 # Phasmid
 
-Phasmid is a Breakbeat and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BABY01, Berlin on Sat, 5 Dec 2026.
+Phasmid is a Breakbeat and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BABY01, Berlin on Sat, 5 Dec 2026.
 
-Phasmid is a breakbeat and garage artist based in United Kingdom, with 44 gigs on soundcheck across Auckland, Barcelona, Berlin and Bristol and 16 more. Often billed alongside Ari Kiko, Bouki and Genick. Next up: BABY01, Berlin on Sat 5 Dec.
+Phasmid is a breakbeat and bass artist based in United Kingdom, with 44 gigs on soundcheck across Auckland, Barcelona, Berlin and Bristol and 16 more. Often billed alongside Ari Kiko, Bouki and Genick. Next up: BABY01, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Phasmid is a breakbeat and garage artist based in United Kingdom, with 44 gigs o
 
 Ari Kiko, Bouki, Genick
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phasmid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phasmid/)*

@@ -1,6 +1,6 @@
 # Donnie Sunshine
 
-Donnie Sunshine is a House and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
+Donnie Sunshine is a House and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
 
 Donnie Sunshine is a house and dancehall artist based in United Kingdom, with 77 gigs on soundcheck across London, Manchester and Paris. Often billed alongside Mark-Ashley Dupé, AyChibs and Mayowa. Next up: Ministry Of Sound, London on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Donnie Sunshine is a house and dancehall artist based in United Kingdom, with 77
 
 Mark-Ashley Dupé, AyChibs, Mayowa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donniesunshine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donniesunshine/)*

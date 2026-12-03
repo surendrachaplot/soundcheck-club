@@ -1,8 +1,8 @@
 # WO.IZZY
 
-WO.IZZY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
+WO.IZZY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
 
-WO.IZZY is a techno and trance artist based in Austria, with 27 gigs on soundcheck across Vienna. Often billed alongside Aleta, Kat Ze and DJ Wolle. Next up: Das Werk, Vienna on Fri 4 Dec.
+WO.IZZY is a techno and trance artist based in Austria, with 27 gigs on soundcheck across Vienna. Often billed alongside Aleta, Kat Ze and Der Werther. Next up: Das Werk, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ WO.IZZY is a techno and trance artist based in Austria, with 27 gigs on soundche
 
 ## Shares bills with
 
-Aleta, Kat Ze, DJ Wolle
+Aleta, Kat Ze, Der Werther
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wo.izzy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wo.izzy/)*

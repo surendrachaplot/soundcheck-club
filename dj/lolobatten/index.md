@@ -1,8 +1,8 @@
 # Lolo Batten
 
-Lolo Batten is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at dubble, Amsterdam on Thu, 10 Dec 2026.
+Lolo Batten is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at dubble, Amsterdam on Thu, 10 Dec 2026.
 
-Lolo Batten is a bass and techno artist based in France, with 33 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Brussels and 9 more. Often billed alongside Bella Hall, Hyas and French II. Next up: dubble, Amsterdam on Thu 10 Dec.
+Lolo Batten is a bass and club artist based in France, with 33 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Brussels and 9 more. Often billed alongside Bella Hall, Hyas and French II. Next up: dubble, Amsterdam on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lolo Batten is a bass and techno artist based in France, with 33 gigs on soundch
 
 Bella Hall, Hyas, French II
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolobatten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lolobatten/)*

@@ -1,8 +1,8 @@
 # Elena Megi
 
-Elena Megi is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Thu, 31 Dec 2026.
+Elena Megi is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Thu, 31 Dec 2026.
 
-Elena Megi is a tech house and minimal artist based in Spain, with 5 gigs on soundcheck across Madrid and Valencia. Often billed alongside CAMMMMM, Pin and Ariezzz. Next up: Spook Club, Valencia on Thu 31 Dec.
+Elena Megi is a tech house and house artist based in Spain, with 5 gigs on soundcheck across Madrid and Valencia. Often billed alongside CAMMMMM, Pin and Ariezzz. Next up: Spook Club, Valencia on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Elena Megi is a tech house and minimal artist based in Spain, with 5 gigs on sou
 
 CAMMMMM, Pin, Ariezzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elenalamegi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elenalamegi/)*

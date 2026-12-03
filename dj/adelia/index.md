@@ -1,8 +1,8 @@
 # Adelia
 
-Adelia is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 12 Dec 2026.
+Adelia is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 12 Dec 2026.
 
-Adelia is a techno and dub techno artist based in Czech Republic, with 6 gigs on soundcheck across Barcelona, Budapest and Prague. Often billed alongside AMORAL, Alderaan and Anika Kunst. Next up: Ankali & Planeta Za, Prague on Sat 12 Dec.
+Adelia is a techno and dub techno artist based in Czech Republic, with 6 gigs on soundcheck across Barcelona, Budapest and Prague. Often billed alongside Alderaan, AMORAL and Anika Kunst. Next up: Ankali & Planeta Za, Prague on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Adelia is a techno and dub techno artist based in Czech Republic, with 6 gigs on
 
 ## Shares bills with
 
-AMORAL, Alderaan, Anika Kunst
+Alderaan, AMORAL, Anika Kunst
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adelia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adelia/)*

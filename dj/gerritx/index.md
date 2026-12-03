@@ -1,6 +1,6 @@
 # Gerrit X
 
-Gerrit X is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Wed, 9 Dec 2026.
+Gerrit X is a Techno and Minimal artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Wed, 9 Dec 2026.
 
 Gerrit X is a techno and minimal artist based in Germany, with 72 gigs on soundcheck across Berlin and Cologne. Often billed alongside DJ Jordan, Daora and monervo. Next up: KitKatClub, Berlin on Wed 9 Dec.
 
@@ -27,4 +27,4 @@ Gerrit X is a techno and minimal artist based in Germany, with 72 gigs on soundc
 
 DJ Jordan, Daora, monervo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gerritx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gerritx/)*

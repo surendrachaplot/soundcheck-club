@@ -1,6 +1,6 @@
 # MARCISM
 
-MARCISM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Amboss Rampe, Zurich on Fri, 4 Dec 2026.
+MARCISM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Amboss Rampe, Zurich on Fri, 4 Dec 2026.
 
 MARCISM is a techno and house artist based in Switzerland, with 96 gigs on soundcheck across Amsterdam, Bangkok, Basel and Berlin and 12 more. Often billed alongside kso12, Megix and Thomas Bianco. Next up: Amboss Rampe, Zurich on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ MARCISM is a techno and house artist based in Switzerland, with 96 gigs on sound
 
 kso12, Megix, Thomas Bianco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcism/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcism/)*

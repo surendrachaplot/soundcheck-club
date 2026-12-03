@@ -1,8 +1,8 @@
 # DJ Hockey
 
-DJ Hockey is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
+DJ Hockey is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - East Vancouver, Vancouver on Fri, 4 Dec 2026.
 
-DJ Hockey is a techno and house artist, with 49 gigs on soundcheck across Athens, Calgary, Chicago and Detroit and 3 more. Often billed alongside Kasey Riot, LVT and NOTEVENDOWN. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
+DJ Hockey is a techno and house artist, with 49 gigs on soundcheck across Athens, Calgary, Chicago and Detroit and 3 more. Often billed alongside Kasey Riot, LVT and cy.matic. Next up: TBA - East Vancouver, Vancouver on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ DJ Hockey is a techno and house artist, with 49 gigs on soundcheck across Athens
 
 ## Shares bills with
 
-Kasey Riot, LVT, NOTEVENDOWN
+Kasey Riot, LVT, cy.matic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhockey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhockey/)*

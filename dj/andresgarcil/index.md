@@ -1,6 +1,6 @@
 # ANDRÉS GARCIL
 
-ANDRÉS GARCIL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Refuge, New York City on Fri, 18 Dec 2026.
+ANDRÉS GARCIL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Refuge, New York City on Fri, 18 Dec 2026.
 
 ANDRÉS GARCIL is a techno and trance artist based in United States of America, with 23 gigs on soundcheck across Boston, New York City, Philadelphia and Washington DC. Often billed alongside Anna Eberg, Junkfile and The Consciousness. Next up: Refuge, New York City on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ ANDRÉS GARCIL is a techno and trance artist based in United States of America, 
 
 Anna Eberg, Junkfile, The Consciousness
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andresgarcil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andresgarcil/)*

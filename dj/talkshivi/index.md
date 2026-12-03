@@ -1,8 +1,8 @@
 # Talk Shivi
 
-Talk Shivi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Gaf Astoria, New York City on Fri, 4 Dec 2026.
+Talk Shivi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Gaf Astoria, New York City on Fri, 4 Dec 2026.
 
-Talk Shivi is a techno and house artist based in United States of America, with 22 gigs on soundcheck across New York City. Often billed alongside King Tutt, I's (US) and M33CH. Next up: The Gaf Astoria, New York City on Fri 4 Dec.
+Talk Shivi is a techno and house artist based in United States of America, with 22 gigs on soundcheck across New York City. Often billed alongside King Tutt, I's (US) and ellie rouge. Next up: The Gaf Astoria, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Talk Shivi is a techno and house artist based in United States of America, with 
 
 ## Shares bills with
 
-King Tutt, I's (US), M33CH
+King Tutt, I's (US), ellie rouge
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talkshivi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talkshivi/)*

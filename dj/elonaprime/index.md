@@ -1,8 +1,8 @@
 # Elona Prime
 
-Elona Prime is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chateau Ephémère, Paris on Sat, 12 Dec 2026.
+Elona Prime is a Ambient and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chateau Ephémère, Paris on Sat, 12 Dec 2026.
 
-Elona Prime is a techno and house artist based in France, with 13 gigs on soundcheck across Paris. Often billed alongside Gabbor, A-440 and Aasi. Next up: Chateau Ephémère, Paris on Sat 12 Dec.
+Elona Prime is an ambient and disco artist based in France, with 13 gigs on soundcheck across Paris. Often billed alongside Gabbor, A-440 and Aasi. Next up: Chateau Ephémère, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Elona Prime is a techno and house artist based in France, with 13 gigs on soundc
 
 Gabbor, A-440, Aasi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elonaprime/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elonaprime/)*

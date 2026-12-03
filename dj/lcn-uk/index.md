@@ -1,14 +1,15 @@
 # LCN
 
-LCN is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The DBA, Manchester on Sat, 19 Dec 2026.
+LCN is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The DBA, Manchester on Sat, 19 Dec 2026.
 
-LCN is a bass and techno artist based in United Kingdom, with 92 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 28 more. Often billed alongside Blawan, FAFF and DJ Stingray 313. Next up: The DBA, Manchester on Sat 19 Dec.
+LCN is a bass and techno artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 28 more. Often billed alongside Blawan, FAFF and DJ Stingray 313. Next up: The DBA, Manchester on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | The DBA | Manchester |
+| Wed, 30 Dec 2026 | H0L0 | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ LCN is a bass and techno artist based in United Kingdom, with 92 gigs on soundch
 
 Blawan, FAFF, DJ Stingray 313
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lcn-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lcn-uk/)*

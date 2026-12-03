@@ -1,8 +1,8 @@
 # Nancy
 
-Nancy is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Nancy is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
-Nancy is an electronica and techno artist, with 6 gigs on soundcheck across Barcelona, Chengdu, Melbourne and Prague and 1 more. Often billed alongside Aashofteh, Althoff and Boreas. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
+Nancy is an electronica and house artist based in Ireland, with 6 gigs on soundcheck across Barcelona, Chengdu, Melbourne and Prague and 1 more. Often billed alongside Aashofteh, Althoff and arnald. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Nancy is an electronica and techno artist, with 6 gigs on soundcheck across Barc
 
 ## Shares bills with
 
-Aashofteh, Althoff, Boreas
+Aashofteh, Althoff, arnald
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nancy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nancy/)*

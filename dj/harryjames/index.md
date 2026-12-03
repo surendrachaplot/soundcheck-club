@@ -1,6 +1,6 @@
 # Harry James
 
-Harry James is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Luu Bar, Ho Chi Minh City on Fri, 11 Dec 2026.
+Harry James is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Luu Bar, Ho Chi Minh City on Fri, 11 Dec 2026.
 
 Harry James is a house and acid artist based in United Kingdom, with 52 gigs on soundcheck across Hanoi, Ho Chi Minh City, Istanbul and London. Often billed alongside Rosie Ama, DJ Ouch! and babyschön. Next up: Luu Bar, Ho Chi Minh City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Harry James is a house and acid artist based in United Kingdom, with 52 gigs on 
 
 Rosie Ama, DJ Ouch!, babyschön
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harryjames/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harryjames/)*

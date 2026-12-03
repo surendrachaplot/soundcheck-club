@@ -1,8 +1,8 @@
 # onlytom
 
-onlytom is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Val’s Lesbian Bar, Philadelphia on Sat, 5 Dec 2026.
+onlytom is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Val’s Lesbian Bar, Philadelphia on Sat, 5 Dec 2026.
 
-onlytom is a club and bass artist based in United States of America, with 13 gigs on soundcheck across Los Angeles, New York City and Philadelphia. Often billed alongside Tromac, nextdimensional and Arielle Lana. Next up: Val’s Lesbian Bar, Philadelphia on Sat 5 Dec.
+onlytom is a club and bass artist based in United States of America, with 13 gigs on soundcheck across Los Angeles, New York City and Philadelphia. Often billed alongside nextdimensional, Tromac and Arielle Lana. Next up: Val’s Lesbian Bar, Philadelphia on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ onlytom is a club and bass artist based in United States of America, with 13 gig
 
 ## Shares bills with
 
-Tromac, nextdimensional, Arielle Lana
+nextdimensional, Tromac, Arielle Lana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onlytom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onlytom/)*

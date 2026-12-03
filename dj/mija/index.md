@@ -1,6 +1,6 @@
 # Mija
 
-Mija is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Foundry, San Francisco/Oakland on Thu, 3 Dec 2026.
+Mija is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Foundry, San Francisco/Oakland on Thu, 3 Dec 2026.
 
 Mija is a techno and trance artist based in United States of America, with 161 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 61 more. Often billed alongside Bad Boombox, Mischluft and Janis Zielinski. Next up: The Foundry, San Francisco/Oakland on Thu 3 Dec.
 
@@ -31,4 +31,4 @@ Mija is a techno and trance artist based in United States of America, with 161 g
 
 Bad Boombox, Mischluft, Janis Zielinski
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mija/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mija/)*

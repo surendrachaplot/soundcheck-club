@@ -1,8 +1,8 @@
 # Freak Out!
 
-Freak Out! is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sonder Bar, Portland on Sat, 5 Dec 2026.
+Freak Out! is a Disco and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sonder Bar, Portland on Sat, 5 Dec 2026.
 
-Freak Out! is a disco and house artist based in United States of America, with 6 gigs on soundcheck across Berlin, New York City and Portland. Often billed alongside Wormbox, Barbara Boeing and Break Mode. Next up: The Sonder Bar, Portland on Sat 5 Dec.
+Freak Out! is a disco and acid artist based in United States of America, with 6 gigs on soundcheck across Berlin, New York City and Portland. Often billed alongside Wormbox, Barbara Boeing and Break Mode. Next up: The Sonder Bar, Portland on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Freak Out! is a disco and house artist based in United States of America, with 6
 
 Wormbox, Barbara Boeing, Break Mode
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakout-usa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freakout-usa/)*

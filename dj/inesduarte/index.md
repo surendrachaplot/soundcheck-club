@@ -1,13 +1,14 @@
 # Inês Duarte
 
-Inês Duarte is a Acid and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Sat, 12 Dec 2026.
+Inês Duarte is a House and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Carmo Rooftop, Lisbon on Sat, 5 Dec 2026.
 
-Inês Duarte is an acid and house artist based in Portugal, with 124 gigs on soundcheck across Barcelona, Lisbon and Porto. Often billed alongside Ze Pedro Moura, Varela and Dexter Lux. Next up: Lux Fragil, Lisbon on Sat 12 Dec.
+Inês Duarte is a house and acid artist based in Portugal, with 125 gigs on soundcheck across Barcelona, Lisbon and Porto. Often billed alongside Ze Pedro Moura, Varela and Dexter Lux. Next up: Carmo Rooftop, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Carmo Rooftop | Lisbon |
 | Sat, 12 Dec 2026 | Lux Fragil | Lisbon |
 | Fri, 25 Dec 2026 | Lux Fragil | Lisbon |
 
@@ -26,4 +27,4 @@ Inês Duarte is an acid and house artist based in Portugal, with 124 gigs on sou
 
 Ze Pedro Moura, Varela, Dexter Lux
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inesduarte/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inesduarte/)*

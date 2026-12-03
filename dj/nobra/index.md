@@ -1,8 +1,8 @@
 # NO BRA
 
-NO BRA is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madame X, New York City on Thu, 10 Dec 2026.
+NO BRA is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Madame X, New York City on Thu, 10 Dec 2026.
 
-NO BRA is an experimental and electronica artist based in United Kingdom, with 5 gigs on soundcheck across Berlin, Glasgow, London and New York City. Often billed alongside NEW YORK, Kaitlin Simotics and Mike Levitt. Next up: Madame X, New York City on Thu 10 Dec.
+NO BRA is an electronica and experimental artist based in United Kingdom, with 5 gigs on soundcheck across Berlin, Glasgow, London and New York City. Often billed alongside NEW YORK, dj listen to ur heart and Kaitlin Simotics. Next up: Madame X, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ NO BRA is an experimental and electronica artist based in United Kingdom, with 5
 
 ## Shares bills with
 
-NEW YORK, Kaitlin Simotics, Mike Levitt
+NEW YORK, dj listen to ur heart, Kaitlin Simotics
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nobra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nobra/)*

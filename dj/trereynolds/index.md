@@ -1,6 +1,6 @@
 # Tre Reynolds
 
-Tre Reynolds is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Digital, Newcastle on Sat, 12 Dec 2026.
+Tre Reynolds is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Digital, Newcastle on Sat, 12 Dec 2026.
 
 Tre Reynolds is a tech house and house artist based in United Kingdom, with 59 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Birmingham and 15 more. Often billed alongside Danny Howard, Fatzo and Oden. Next up: Digital, Newcastle on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Tre Reynolds is a tech house and house artist based in United Kingdom, with 59 g
 
 Danny Howard, Fatzo, Oden
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trereynolds/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trereynolds/)*

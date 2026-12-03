@@ -1,6 +1,6 @@
 # Droom
 
-Droom is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
+Droom is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
 
 Droom is an italo disco and disco artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside I-F, Alden Tyrell and DD. Next up: Melkweg, Amsterdam on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Droom is an italo disco and disco artist based in Netherlands, with 5 gigs on so
 
 I-F, Alden Tyrell, DD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/droom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/droom/)*

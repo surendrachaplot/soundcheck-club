@@ -1,8 +1,8 @@
 # Lask
 
-Lask is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Howler, Melbourne on Sat, 12 Dec 2026.
+Lask is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Howler, Melbourne on Sat, 12 Dec 2026.
 
-Lask is a techno and house artist based in Australia, with 43 gigs on soundcheck across Adelaide, Barcelona, Berlin and Brussels and 4 more. Often billed alongside Balthazar Martinez, DJ GOANNA and Ebony Willis. Next up: Howler, Melbourne on Sat 12 Dec.
+Lask is a techno and house artist based in Australia, with 43 gigs on soundcheck across Adelaide, Barcelona, Berlin and Brussels and 4 more. Often billed alongside Balthazar Martinez, bbsanii and DJ GOANNA. Next up: Howler, Melbourne on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Lask is a techno and house artist based in Australia, with 43 gigs on soundcheck
 
 ## Shares bills with
 
-Balthazar Martinez, DJ GOANNA, Ebony Willis
+Balthazar Martinez, bbsanii, DJ GOANNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lask/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lask/)*

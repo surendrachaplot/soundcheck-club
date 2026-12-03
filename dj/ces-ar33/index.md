@@ -1,6 +1,6 @@
 # CES-AR33
 
-CES-AR33 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1201 Franklin St, Vancouver on Sat, 5 Dec 2026.
+CES-AR33 is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 1201 Franklin St, Vancouver on Sat, 5 Dec 2026.
 
 CES-AR33 is a techno and industrial artist based in Philippines, with 5 gigs on soundcheck across Vancouver. Often billed alongside MED!C, MiiiW and Wonderboi. Next up: 1201 Franklin St, Vancouver on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ CES-AR33 is a techno and industrial artist based in Philippines, with 5 gigs on 
 
 MED!C, MiiiW, Wonderboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ces-ar33/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ces-ar33/)*

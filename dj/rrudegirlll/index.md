@@ -1,6 +1,6 @@
 # RRUDEGIRLLL
 
-RRUDEGIRLLL is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Glove That Fits, London on Fri, 18 Dec 2026.
+RRUDEGIRLLL is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Glove That Fits, London on Fri, 18 Dec 2026.
 
 RRUDEGIRLLL is a techno and house artist based in United Kingdom, with 16 gigs on soundcheck across London. Often billed alongside LOVECAT, Nina Pixina and Sissy Cinnamon. Next up: The Glove That Fits, London on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ RRUDEGIRLLL is a techno and house artist based in United Kingdom, with 16 gigs o
 
 LOVECAT, Nina Pixina, Sissy Cinnamon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rrudegirlll/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rrudegirlll/)*

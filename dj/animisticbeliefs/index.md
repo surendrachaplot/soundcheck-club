@@ -1,8 +1,8 @@
 # Animistic Beliefs
 
-Animistic Beliefs is a Techno and Experimental artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 4 Dec 2026.
+Animistic Beliefs is a Techno and Experimental artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 4 Dec 2026.
 
-Animistic Beliefs is a techno and experimental artist based in Netherlands, with 101 gigs on soundcheck across Amsterdam, Armenia, Athens and Bali and 43 more. Often billed alongside Helena Hauff, Lee Gamble and bela. Next up: Oxford Art Factory, Sydney on Fri 4 Dec.
+Animistic Beliefs is a techno and experimental artist based in Netherlands, with 101 gigs on soundcheck across Amsterdam, Armenia, Athens and Bali and 43 more. Often billed alongside bela, Helena Hauff and Lee Gamble. Next up: Oxford Art Factory, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Animistic Beliefs is a techno and experimental artist based in Netherlands, with
 
 ## Shares bills with
 
-Helena Hauff, Lee Gamble, bela
+bela, Helena Hauff, Lee Gamble
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/animisticbeliefs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/animisticbeliefs/)*

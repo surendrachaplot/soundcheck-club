@@ -1,8 +1,8 @@
 # DJ Howard
 
-DJ Howard is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Patat BCN, Barcelona on Sat, 5 Dec 2026.
+DJ Howard is a House and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Patat BCN, Barcelona on Sat, 5 Dec 2026.
 
-DJ Howard is a house and tech house artist based in Spain, with 20 gigs on soundcheck across Barcelona. Often billed alongside DJ DMG, bankrow and ARGAN. Next up: Patat BCN, Barcelona on Sat 5 Dec.
+DJ Howard is a house and pop artist based in Spain, with 20 gigs on soundcheck across Barcelona. Often billed alongside DJ DMG, bankrow and Alex Sosa. Next up: Patat BCN, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Howard is a house and tech house artist based in Spain, with 20 gigs on sound
 
 ## Shares bills with
 
-DJ DMG, bankrow, ARGAN
+DJ DMG, bankrow, Alex Sosa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhoward/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhoward/)*

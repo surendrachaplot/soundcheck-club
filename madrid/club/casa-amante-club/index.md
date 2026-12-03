@@ -1,14 +1,13 @@
 # Casa Amante Club
 
-Casa Amante Club is a music venue in Madrid with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CA: Carly Sant" on Wed, 2 Dec 2026.
+Casa Amante Club is a music venue in Madrid with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "CA: Iker Lobo" on Thu, 3 Dec 2026.
 
-Casa Amante Club is a music venue in Madrid listed on soundcheck. 9 upcoming gigs, with line-ups including Alex Sosa, Arno Lamund, Bony Stuche and Daya Dadlani and 2 more. See dates, start times and who's playing. Calle de Santiago, 3, 28013 Madrid, España.
+Casa Amante Club is a music venue in Madrid listed on soundcheck. 8 upcoming gigs, with line-ups including Alex Sosa, Arno Lamund, Bony Stuche and Daya Dadlani and 2 more. See dates, start times and who's playing. Calle de Santiago, 3, 28013 Madrid, España.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | CA: Carly Sant |  |
 | Thu, 3 Dec 2026 | CA: Iker Lobo | Iker Lobo |
 | Fri, 4 Dec 2026 | CA: Maik Miroux + Lettman + Arno Lamund: BOHEMIA | Arno Lamund, Maik Miroux |
 | Sat, 5 Dec 2026 | CA: Maik Miroux + Daya Dadlani | Daya Dadlani, Maik Miroux |
@@ -22,4 +21,4 @@ Casa Amante Club is a music venue in Madrid listed on soundcheck. 9 upcoming gig
 
 Calle de Santiago, 3, 28013 Madrid, España, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/casa-amante-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/casa-amante-club/)*

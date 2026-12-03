@@ -1,8 +1,8 @@
 # Brown Excellence
 
-Brown Excellence is a Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Brown Excellence is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Brown Excellence is a bass and electro artist based in United Kingdom, with 40 gigs on soundcheck across Berlin, Brighton, Bristol and Dundee and 9 more. Often billed alongside Arabesque, Buggery Grips and Jay Carder. Next up: The Garden Tisno, London on Thu 22 Jul.
+Brown Excellence is a bass and breakbeat artist based in United Kingdom, with 40 gigs on soundcheck across Berlin, Brighton, Bristol and Dundee and 9 more. Often billed alongside Arabesque, Buggery Grips and Jay Carder. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Brown Excellence is a bass and electro artist based in United Kingdom, with 40 g
 
 Arabesque, Buggery Grips, Jay Carder
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brownexcellence/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brownexcellence/)*

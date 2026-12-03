@@ -1,6 +1,6 @@
 # rogue.wav
 
-rogue.wav is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Sat, 19 Dec 2026.
+rogue.wav is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Mondo, Baltimore on Sat, 19 Dec 2026.
 
 rogue.wav is a club and house artist based in United States of America, with 20 gigs on soundcheck across Baltimore, Manila, Mexico City and Miami and 3 more. Often billed alongside Castillonaire, Dwai and WILHELMINA. Next up: Le Mondo, Baltimore on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ rogue.wav is a club and house artist based in United States of America, with 20 
 
 Castillonaire, Dwai, WILHELMINA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rogue.wav/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rogue.wav/)*

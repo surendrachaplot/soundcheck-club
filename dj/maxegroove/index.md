@@ -1,8 +1,8 @@
 # Max E Groove
 
-Max E Groove is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crown Pier, London on Thu, 31 Dec 2026.
+Max E Groove is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crown Pier, London on Thu, 31 Dec 2026.
 
-Max E Groove is a house and club artist based in United Kingdom, with 22 gigs on soundcheck across London. Often billed alongside NYCity Soundz, Scot Mochan and Mr Fresh Official. Next up: Crown Pier, London on Thu 31 Dec.
+Max E Groove is a club and house artist based in United Kingdom, with 22 gigs on soundcheck across London. Often billed alongside NYCity Soundz, Scot Mochan and Mr Fresh Official. Next up: Crown Pier, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Max E Groove is a house and club artist based in United Kingdom, with 22 gigs on
 
 NYCity Soundz, Scot Mochan, Mr Fresh Official
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxegroove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxegroove/)*

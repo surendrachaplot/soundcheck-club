@@ -1,8 +1,8 @@
 # Hannie Phi
 
-Hannie Phi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
+Hannie Phi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
 
-Hannie Phi is a house and techno artist based in Germany, with 48 gigs on soundcheck across Berlin, Dresden, Hamburg and Hannover and 3 more. Often billed alongside jewelry, PAU PAU and karete bu. Next up: Kater, Berlin on Sat 19 Dec.
+Hannie Phi is a house and techno artist based in Germany, with 48 gigs on soundcheck across Berlin, Dresden, Hamburg and Hannover and 3 more. Often billed alongside jewelry, karete bu and PAU PAU. Next up: Kater, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hannie Phi is a house and techno artist based in Germany, with 48 gigs on soundc
 
 ## Shares bills with
 
-jewelry, PAU PAU, karete bu
+jewelry, karete bu, PAU PAU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanniephi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanniephi/)*

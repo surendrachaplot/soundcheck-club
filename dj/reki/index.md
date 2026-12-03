@@ -1,8 +1,8 @@
 # REKI
 
-REKI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Room, Tokyo on Sun, 6 Dec 2026.
+REKI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Room, Tokyo on Sun, 6 Dec 2026.
 
-REKI is a techno and house artist based in Japan, with 5 gigs on soundcheck across Tokyo. Often billed alongside AMARI, cosmolady and DJ Wada. Next up: The Room, Tokyo on Sun 6 Dec.
+REKI is a techno and house artist based in Japan, with 5 gigs on soundcheck across Tokyo. Often billed alongside AMARI, cosmolady and Da Yama. Next up: The Room, Tokyo on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ REKI is a techno and house artist based in Japan, with 5 gigs on soundcheck acro
 
 ## Shares bills with
 
-AMARI, cosmolady, DJ Wada
+AMARI, cosmolady, Da Yama
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reki/)*

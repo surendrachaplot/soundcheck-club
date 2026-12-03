@@ -1,6 +1,6 @@
 # VI TRO
 
-VI TRO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
+VI TRO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
 VI TRO is a techno and house artist based in Vietnam, with 26 gigs on soundcheck across Hanoi. Often billed alongside Emmytee, HDMI? and Kway. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ VI TRO is a techno and house artist based in Vietnam, with 26 gigs on soundcheck
 
 Emmytee, HDMI?, Kway
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vitro-vt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vitro-vt/)*

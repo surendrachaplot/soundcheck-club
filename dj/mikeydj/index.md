@@ -1,8 +1,8 @@
 # Mikey DJ
 
-Mikey DJ is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Horse & Groom, London on Sat, 30 Jan 2027.
+Mikey DJ is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Horse & Groom, London on Sat, 30 Jan 2027.
 
-Mikey DJ is a house and garage artist based in United Kingdom, with 12 gigs on soundcheck across Birmingham and London. Often billed alongside Jeremy Sylvester, DJ MJ and MC CKP. Next up: The Horse & Groom, London on Sat 30 Jan.
+Mikey DJ is a garage and house artist based in United Kingdom, with 12 gigs on soundcheck across Birmingham and London. Often billed alongside Jeremy Sylvester, DJ MJ and MC CKP. Next up: The Horse & Groom, London on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mikey DJ is a house and garage artist based in United Kingdom, with 12 gigs on s
 
 Jeremy Sylvester, DJ MJ, MC CKP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeydj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikeydj/)*

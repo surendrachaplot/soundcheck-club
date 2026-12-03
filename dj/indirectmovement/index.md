@@ -1,6 +1,6 @@
 # Indirect Movement
 
-Indirect Movement is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toldi Klub, Budapest on Fri, 4 Dec 2026.
+Indirect Movement is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Toldi Klub, Budapest on Fri, 4 Dec 2026.
 
 Indirect Movement is a techno and trance artist based in Hungary, with 71 gigs on soundcheck across Budapest and Vienna. Often billed alongside AGA2L, Cvrdwell and CRB. Next up: Toldi Klub, Budapest on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Indirect Movement is a techno and trance artist based in Hungary, with 71 gigs o
 
 AGA2L, Cvrdwell, CRB
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indirectmovement/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indirectmovement/)*

@@ -1,8 +1,8 @@
 # Saul Bliss
 
-Saul Bliss is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Ruby, Bali on Sat, 5 Dec 2026.
+Saul Bliss is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Ruby, Bali on Sat, 5 Dec 2026.
 
-Saul Bliss is a house and tech house artist based in Australia, with 31 gigs on soundcheck across Bali and Perth. Often billed alongside James Taylor (AU), Fran Tinez and Scotty Cal. Next up: Red Ruby, Bali on Sat 5 Dec.
+Saul Bliss is a house and progressive house artist based in Australia, with 31 gigs on soundcheck across Bali and Perth. Often billed alongside James Taylor (AU), Fran Tinez and Scotty Cal. Next up: Red Ruby, Bali on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Saul Bliss is a house and tech house artist based in Australia, with 31 gigs on 
 
 James Taylor (AU), Fran Tinez, Scotty Cal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saulbliss/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saulbliss/)*

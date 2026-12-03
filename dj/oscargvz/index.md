@@ -1,14 +1,15 @@
 # oscargvz
 
-oscargvz is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at YAAM Berlin, Berlin on Sat, 5 Dec 2026.
+oscargvz is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at YAAM Berlin, Berlin on Sat, 5 Dec 2026.
 
-oscargvz is a house and tech house artist based in Mexico, with 8 gigs on soundcheck across Berlin. Often billed alongside JefeDiego, Lo Stine and DJ TOTAL. Next up: YAAM Berlin, Berlin on Sat 5 Dec.
+oscargvz is a house and tech house artist based in Mexico, with 9 gigs on soundcheck across Berlin. Often billed alongside JefeDiego, Lo Stine and DJ TOTAL. Next up: YAAM Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | YAAM Berlin | Berlin |
+| Sat, 12 Dec 2026 | TBA - Berlin Kreuzberg | Berlin |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ oscargvz is a house and tech house artist based in Mexico, with 8 gigs on soundc
 
 JefeDiego, Lo Stine, DJ TOTAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oscargvz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oscargvz/)*

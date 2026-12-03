@@ -1,6 +1,6 @@
 # Dussmann
 
-Dussmann is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silbergold, Frankfurt on Sat, 5 Dec 2026.
+Dussmann is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Silbergold, Frankfurt on Sat, 5 Dec 2026.
 
 Dussmann is a techno artist based in Germany, with 7 gigs on soundcheck across Frankfurt. Often billed alongside Wigbert, Anna Hjalmarsson and Separation. Next up: Silbergold, Frankfurt on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Dussmann is a techno artist based in Germany, with 7 gigs on soundcheck across F
 
 Wigbert, Anna Hjalmarsson, Separation
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dussmann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dussmann/)*

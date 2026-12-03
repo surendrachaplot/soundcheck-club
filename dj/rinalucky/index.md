@@ -1,6 +1,6 @@
 # RINALUCKY
 
-RINALUCKY is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
+RINALUCKY is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
 
 RINALUCKY is a techno and house artist based in Japan, with 134 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside RYOHEI, Drunken Kong and ERIMIYA. Next up: 神田明神文化交流館, Tokyo on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ RINALUCKY is a techno and house artist based in Japan, with 134 gigs on soundche
 
 RYOHEI, Drunken Kong, ERIMIYA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rinalucky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rinalucky/)*

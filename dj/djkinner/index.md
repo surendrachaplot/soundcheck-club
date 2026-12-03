@@ -1,8 +1,8 @@
 # DJ KINNER
 
-DJ KINNER is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Octava, Bogotá on Fri, 4 Dec 2026.
+DJ KINNER is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Octava, Bogotá on Fri, 4 Dec 2026.
 
-DJ KINNER is a trance and techno artist based in Colombia, with 14 gigs on soundcheck across Berlin, Bogotá, Heidelberg and Medellin. Often billed alongside ØSLO, Adrian Mills and Fenrick. Next up: Octava, Bogotá on Fri 4 Dec.
+DJ KINNER is a trance and techno artist based in Colombia, with 14 gigs on soundcheck across Berlin, Bogotá, Heidelberg and Medellin. Often billed alongside ØSLO, Adrian Mills and davyboi. Next up: Octava, Bogotá on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ KINNER is a trance and techno artist based in Colombia, with 14 gigs on sound
 
 ## Shares bills with
 
-ØSLO, Adrian Mills, Fenrick
+ØSLO, Adrian Mills, davyboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkinner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkinner/)*

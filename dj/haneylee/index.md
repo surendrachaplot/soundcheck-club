@@ -1,6 +1,6 @@
 # Haney Lee
 
-Haney Lee is a Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
+Haney Lee is a Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
 
 Haney Lee is a bass and jungle artist based in United Kingdom, with 19 gigs on soundcheck across Hong Kong, Krakow and Seoul. Often billed alongside Shins, Hyejin and KING SHE. Next up: Seoul Community Radio, Seoul on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ Haney Lee is a bass and jungle artist based in United Kingdom, with 19 gigs on s
 
 Shins, Hyejin, KING SHE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haneylee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haneylee/)*

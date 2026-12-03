@@ -1,8 +1,8 @@
 # Mandidextrous
 
-Mandidextrous is a Drum & Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
+Mandidextrous is a Drum & Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
 
-Mandidextrous is a drum & bass and techno artist based in United Kingdom, with 96 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 36 more. Often billed alongside Samurai Breaks, Camo & Krooked and Fred V. Next up: Brussels Expo, Brussels on Wed 30 Dec.
+Mandidextrous is a drum & bass and techno artist based in United Kingdom, with 97 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Auckland and 36 more. Often billed alongside Samurai Breaks, Camo & Krooked and Hedex. Next up: Brussels Expo, Brussels on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Mandidextrous is a drum & bass and techno artist based in United Kingdom, with 9
 | --- | --- | --- |
 | Wed, 30 Dec 2026 | Brussels Expo | Brussels |
 | Sat, 6 Feb 2027 | Gloucester Ski & Snowboard Centre | Bristol |
+| Sat, 13 Feb 2027 | Blackstone Street Warehouse | Liverpool |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 
 ## Recently played
@@ -25,6 +26,6 @@ Mandidextrous is a drum & bass and techno artist based in United Kingdom, with 9
 
 ## Shares bills with
 
-Samurai Breaks, Camo & Krooked, Fred V
+Samurai Breaks, Camo & Krooked, Hedex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mandidextrous/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mandidextrous/)*

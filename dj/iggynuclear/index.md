@@ -1,6 +1,6 @@
 # Iggy Nuclear
 
-Iggy Nuclear is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Greenpoint, New York City on Sat, 5 Dec 2026.
+Iggy Nuclear is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Greenpoint, New York City on Sat, 5 Dec 2026.
 
 Iggy Nuclear is a techno and house artist based in United States of America, with 12 gigs on soundcheck across New York City and Philadelphia. Often billed alongside Kettle, Conduit and Rila. Next up: TBA - Greenpoint, New York City on Sat 5 Dec.
 
@@ -9,7 +9,7 @@ Iggy Nuclear is a techno and house artist based in United States of America, wit
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA - Greenpoint | New York City |
-| Sat, 19 Dec 2026 | public records | New York City |
+| Fri, 18 Dec 2026 | public records | New York City |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ Iggy Nuclear is a techno and house artist based in United States of America, wit
 
 Kettle, Conduit, Rila
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iggynuclear/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iggynuclear/)*

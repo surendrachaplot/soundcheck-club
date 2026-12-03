@@ -1,8 +1,8 @@
 # Punk Attack
 
-Punk Attack is a Ghetto Tech and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
+Punk Attack is a Ghetto Tech and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
 
-Punk Attack is a ghetto tech and hip-hop artist based in Georgia, with 20 gigs on soundcheck across Tbilisi. Often billed alongside borisluvv, Dual Pistols and Ash Scholem. Next up: Tbili Orgia, Tbilisi on Sat 5 Dec.
+Punk Attack is a ghetto tech and bass artist based in Georgia, with 20 gigs on soundcheck across Tbilisi. Often billed alongside borisluvv, Dual Pistols and Ash Scholem. Next up: Tbili Orgia, Tbilisi on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Punk Attack is a ghetto tech and hip-hop artist based in Georgia, with 20 gigs o
 
 borisluvv, Dual Pistols, Ash Scholem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkattack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkattack/)*

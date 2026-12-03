@@ -1,6 +1,6 @@
 # Jaebin
 
-Jaebin is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flac, Seoul on Fri, 4 Dec 2026.
+Jaebin is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Flac, Seoul on Fri, 4 Dec 2026.
 
 Jaebin is a house and tech house artist based in South Korea, with 23 gigs on soundcheck across London and Seoul. Often billed alongside Davico, Demuk and Departs. Next up: Flac, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Jaebin is a house and tech house artist based in South Korea, with 23 gigs on so
 
 Davico, Demuk, Departs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaebin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaebin/)*

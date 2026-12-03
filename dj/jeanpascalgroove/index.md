@@ -1,6 +1,6 @@
 # Jean Pascal Groove
 
-Jean Pascal Groove is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vino Disco, Montreal on Sat, 5 Dec 2026.
+Jean Pascal Groove is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vino Disco, Montreal on Sat, 5 Dec 2026.
 
 Jean Pascal Groove is a house and disco artist based in Canada, with 62 gigs on soundcheck across Montreal and Toronto. Often billed alongside Groovy Castle, Lia Plutonic and Sherifsound. Next up: Vino Disco, Montreal on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Jean Pascal Groove is a house and disco artist based in Canada, with 62 gigs on 
 
 Groovy Castle, Lia Plutonic, Sherifsound
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanpascalgroove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanpascalgroove/)*

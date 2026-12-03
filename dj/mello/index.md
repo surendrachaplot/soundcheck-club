@@ -1,8 +1,8 @@
 # Mello
 
-Mello is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Munich on Sat, 30 Jan 2027.
+Mello is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Munich on Sat, 30 Jan 2027.
 
-Mello is a house and techno artist based in Italy, with 18 gigs on soundcheck across Brussels, London, Madrid and Munich and 4 more. Often billed alongside ISAIAS, Coral Mambo (IT) and WO KEM. Next up: Ampere, Munich on Sat 30 Jan.
+Mello is a house and techno artist based in Italy, with 18 gigs on soundcheck across Brussels, London, Madrid and Munich and 4 more. Often billed alongside ISAIAS, Coral Mambo (IT) and findPeaks. Next up: Ampere, Munich on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mello is a house and techno artist based in Italy, with 18 gigs on soundcheck ac
 
 ## Shares bills with
 
-ISAIAS, Coral Mambo (IT), WO KEM
+ISAIAS, Coral Mambo (IT), findPeaks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mello/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mello/)*

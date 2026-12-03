@@ -1,8 +1,8 @@
 # Mash (2)
 
-Mash (2) is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Mash (2) is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Mash is a house and garage artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside Luke Alessi, Postponez and Willo. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+Mash is a house and club artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside Luke Alessi, Postponez and Willo. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Mash is a house and garage artist based in Australia, with 6 gigs on soundcheck 
 
 Luke Alessi, Postponez, Willo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mash-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mash-2/)*

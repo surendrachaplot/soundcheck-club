@@ -1,6 +1,6 @@
 # Jannis Maxim
 
-Jannis Maxim is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
+Jannis Maxim is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
 
 Jannis Maxim is a techno and house artist based in Germany, with 52 gigs on soundcheck across Berlin, Munich, Münster and Stuttgart. Often billed alongside AHURA, Nazz and SYMON. Next up: Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Jannis Maxim is a techno and house artist based in Germany, with 52 gigs on soun
 
 AHURA, Nazz, SYMON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jannismaxim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jannismaxim/)*

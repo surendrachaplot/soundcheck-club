@@ -1,8 +1,8 @@
 # SKEW KREW
 
-SKEW KREW is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+SKEW KREW is a Electro and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-SKEW KREW is a house and techno artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Camilla Rae, DJ CHICHI and Rill. Next up: Renate, Berlin on Thu 31 Dec.
+SKEW KREW is an electro and hip-hop artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Camilla Rae, DJ CHICHI and karete bu. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ SKEW KREW is a house and techno artist based in Germany, with 7 gigs on soundche
 
 ## Shares bills with
 
-Camilla Rae, DJ CHICHI, Rill
+Camilla Rae, DJ CHICHI, karete bu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skewkrew/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skewkrew/)*

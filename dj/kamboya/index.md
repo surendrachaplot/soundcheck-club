@@ -1,14 +1,15 @@
 # Kamboya
 
-Kamboya is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
+Kamboya is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
 
-Kamboya is a house and disco artist based in Spain, with 103 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Sarcophago, lebollet and Alvaro Cabana. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
+Kamboya is a house and disco artist based in Spain, with 104 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Sarcophago, lebollet and Alvaro Cabana. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Inklub Madrid | Madrid |
+| Sun, 20 Dec 2026 | Sala Siroco | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kamboya is a house and disco artist based in Spain, with 103 gigs on soundcheck 
 
 Sarcophago, lebollet, Alvaro Cabana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamboya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamboya/)*

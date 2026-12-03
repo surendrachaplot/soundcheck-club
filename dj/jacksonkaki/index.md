@@ -1,8 +1,8 @@
 # JACKSON kaki
 
-JACKSON kaki is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at acs,kr, Seoul on Sat, 12 Dec 2026.
+JACKSON kaki is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at acs,kr, Seoul on Sat, 12 Dec 2026.
 
-JACKSON kaki is an experimental and techno artist based in Japan, with 54 gigs on soundcheck across Denver, Kyoto, Seoul and Taipei and 1 more. Often billed alongside arow, MUNÉO and Mars89. Next up: acs,kr, Seoul on Sat 12 Dec.
+JACKSON kaki is an experimental and techno artist based in Japan, with 54 gigs on soundcheck across Denver, Kyoto, Seoul and Taipei and 1 more. Often billed alongside arow, MUNÉO and illequal. Next up: acs,kr, Seoul on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ JACKSON kaki is an experimental and techno artist based in Japan, with 54 gigs o
 
 ## Shares bills with
 
-arow, MUNÉO, Mars89
+arow, MUNÉO, illequal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacksonkaki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacksonkaki/)*

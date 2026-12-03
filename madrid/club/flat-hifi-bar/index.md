@@ -1,6 +1,6 @@
 # Flat HiFi Bar
 
-Flat HiFi Bar is a music venue in Madrid with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Flat: Mraj Nite" on Thu, 3 Dec 2026.
+Flat HiFi Bar is a music venue in Madrid with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "The Flat: Mraj Nite" on Thu, 3 Dec 2026.
 
 Flat HiFi Bar is a music venue in Madrid listed on soundcheck. 12 upcoming gigs, with line-ups including Daya Dadlani, Djoan, JoyBoy and Misla and 2 more. See dates, start times and who's playing. C. del Cardenal Cisneros, 10b, Chamberí, 28010, Madrid.
 
@@ -23,4 +23,4 @@ Flat HiFi Bar is a music venue in Madrid listed on soundcheck. 12 upcoming gigs,
 
 C. del Cardenal Cisneros, 10b, Chamberí, 28010, Madrid, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/flat-hifi-bar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/flat-hifi-bar/)*

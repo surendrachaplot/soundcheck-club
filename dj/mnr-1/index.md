@@ -1,6 +1,6 @@
 # MNR (1)
 
-MNR (1) is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Urban Spree, Berlin on Fri, 4 Dec 2026.
+MNR (1) is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Urban Spree, Berlin on Fri, 4 Dec 2026.
 
 MNR is a techno artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Navi., Albert Kraft and Aseptic. Next up: Urban Spree, Berlin on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ MNR is a techno artist based in Germany, with 7 gigs on soundcheck across Berlin
 
 Navi., Albert Kraft, Aseptic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnr-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnr-1/)*

@@ -1,6 +1,6 @@
 # REGALO
 
-REGALO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
+REGALO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
 
 REGALO is a techno and trance artist based in Australia, with 15 gigs on soundcheck across Melbourne, Sydney and Tokyo. Often billed alongside Zalina, DBBD and Emma Moon. Next up: TBA - Collingwood Warehouse, Melbourne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ REGALO is a techno and trance artist based in Australia, with 15 gigs on soundch
 
 Zalina, DBBD, Emma Moon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/regalo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/regalo/)*

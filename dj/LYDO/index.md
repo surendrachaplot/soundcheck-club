@@ -1,6 +1,6 @@
 # LYDO
 
-LYDO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+LYDO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 LYDO is a techno and house artist based in United States of America, with 135 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bogotá and 24 more. Often billed alongside Clarisa Kimskii, Matas and BASHKKA. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ LYDO is a techno and house artist based in United States of America, with 135 gi
 
 Clarisa Kimskii, Matas, BASHKKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/LYDO/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/LYDO/)*

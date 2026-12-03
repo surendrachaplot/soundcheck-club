@@ -1,8 +1,8 @@
 # Rick Wilhite
 
-Rick Wilhite is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiku Room, San Diego on Fri, 11 Dec 2026.
+Rick Wilhite is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kiku Room, San Diego on Fri, 11 Dec 2026.
 
-Rick Wilhite is a house and techno artist based in United States of America, with 68 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Chicago and 8 more. Often billed alongside Delano Smith, Bruce Bailey and Jesse Cory. Next up: Kiku Room, San Diego on Fri 11 Dec.
+Rick Wilhite is a house and techno artist based in United States of America, with 68 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Chicago and 8 more. Often billed alongside Delano Smith, Bruce Bailey and dej.y. Next up: Kiku Room, San Diego on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Rick Wilhite is a house and techno artist based in United States of America, wit
 
 ## Shares bills with
 
-Delano Smith, Bruce Bailey, Jesse Cory
+Delano Smith, Bruce Bailey, dej.y
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickwilhite/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickwilhite/)*

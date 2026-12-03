@@ -1,8 +1,8 @@
 # o0 (2)
 
-o0 (2) is a Hardcore and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Thu, 31 Dec 2026.
+o0 (2) is a Club and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Thu, 31 Dec 2026.
 
-o0 is a hardcore and experimental artist based in United States of America, with 3 gigs on soundcheck across Detroit and Shenzhen. Often billed alongside Aulphon Logistics, Beibeilon and DJ 86. Next up: OIL Club, Shenzhen on Thu 31 Dec.
+o0 is a club and experimental artist based in United States of America, with 3 gigs on soundcheck across Detroit and Shenzhen. Often billed alongside Aulphon Logistics, Beibeilon and DJ 86. Next up: OIL Club, Shenzhen on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ o0 is a hardcore and experimental artist based in United States of America, with
 
 Aulphon Logistics, Beibeilon, DJ 86
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o0-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/o0-2/)*

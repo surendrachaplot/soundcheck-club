@@ -1,6 +1,6 @@
 # Sarah Andersson
 
-Sarah Andersson is a House and Deep House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Noxe Barcelona, Barcelona on Tue, 8 Dec 2026.
+Sarah Andersson is a House and Deep House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Noxe Barcelona, Barcelona on Tue, 8 Dec 2026.
 
 Sarah Andersson is a house and deep house artist based in Sweden, with 83 gigs on soundcheck across Barcelona, Ibiza and Stockholm. Often billed alongside GIVIO, Vikki and Nesi. Next up: Noxe Barcelona, Barcelona on Tue 8 Dec.
 
@@ -30,4 +30,4 @@ Sarah Andersson is a house and deep house artist based in Sweden, with 83 gigs o
 
 GIVIO, Vikki, Nesi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahandersson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahandersson/)*

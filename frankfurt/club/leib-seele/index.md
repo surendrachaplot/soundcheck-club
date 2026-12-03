@@ -1,6 +1,6 @@
 # Leib & Seele
 
-Leib & Seele is a music venue in Frankfurt with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Brunch with Benefits with Julian Smith, Luzie, Bine Coppola" on Sat, 5 Dec 2026.
+Leib & Seele is a music venue in Frankfurt with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Brunch with Benefits with Julian Smith, Luzie, Bine Coppola" on Sat, 5 Dec 2026.
 
 Leib & Seele is a music venue in Frankfurt listed on soundcheck. 2 upcoming gigs, with line-ups including Bebetta, Chasing Kurt, Karibik Joe and Luzie. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ Leib & Seele is a music venue in Frankfurt listed on soundcheck. 2 upcoming gigs
 | Sat, 5 Dec 2026 | Brunch with Benefits with Julian Smith, Luzie, Bine Coppola | Luzie |
 | Sat, 12 Dec 2026 | Brunch with Benefits with Bebetta, Chasing Kurt, Karibik Joe b2b OKY | Bebetta, Chasing Kurt, Karibik Joe |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/leib-seele/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/leib-seele/)*

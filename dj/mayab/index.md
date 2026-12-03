@@ -1,6 +1,6 @@
 # Maya B
 
-Maya B is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tigullio, Malta on Sat, 12 Dec 2026.
+Maya B is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tigullio, Malta on Sat, 12 Dec 2026.
 
 Maya B is a techno and electronica artist based in Spain, with 41 gigs on soundcheck across Barcelona, Berlin, Lisbon and Madrid and 2 more. Often billed alongside Berenice, DISTORT (ES) and Baldman. Next up: Tigullio, Malta on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Maya B is a techno and electronica artist based in Spain, with 41 gigs on soundc
 
 Berenice, DISTORT (ES), Baldman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayab/)*

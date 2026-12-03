@@ -1,8 +1,8 @@
 # VLNRBLE
 
-VLNRBLE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Gaf Astoria, New York City on Fri, 4 Dec 2026.
+VLNRBLE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Gaf Astoria, New York City on Fri, 4 Dec 2026.
 
-VLNRBLE is a house and techno artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Talk Shivi, I's (US) and badapples. Next up: The Gaf Astoria, New York City on Fri 4 Dec.
+VLNRBLE is a house and techno artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Talk Shivi, badapples and I's (US). Next up: The Gaf Astoria, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ VLNRBLE is a house and techno artist based in United States of America, with 6 g
 
 ## Shares bills with
 
-Talk Shivi, I's (US), badapples
+Talk Shivi, badapples, I's (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vlnrble/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vlnrble/)*

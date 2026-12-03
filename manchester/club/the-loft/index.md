@@ -1,8 +1,8 @@
 # The Loft
 
-The Loft is a music venue in Manchester with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Swingers: Oldboy b2b DJ Cosworth (All Night Long)" on Thu, 3 Dec 2026.
+The Loft is a music venue in Manchester with 21 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Swingers: Oldboy b2b DJ Cosworth (All Night Long)" on Thu, 3 Dec 2026.
 
-The Loft is a music venue in Manchester listed on soundcheck. 20 upcoming gigs, with line-ups including b.lo, Baka G, BELLA (NL) and Cam Stockman and 2 more. See dates, start times and who's playing. Unit 1, New Street, Manchester, M40 8AW.
+The Loft is a music venue in Manchester listed on soundcheck. 21 upcoming gigs, with line-ups including b.lo, Baka G, BELLA (NL) and Cam Stockman and 2 more. See dates, start times and who's playing. Unit 1, New Street, Manchester, M40 8AW.
 
 ## What's on
 
@@ -23,4 +23,4 @@ The Loft is a music venue in Manchester listed on soundcheck. 20 upcoming gigs, 
 
 Unit 1, New Street, Manchester, M40 8AW, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-loft/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-loft/)*

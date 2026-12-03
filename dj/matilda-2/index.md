@@ -1,8 +1,8 @@
 # matilda (2)
 
-matilda (2) is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sat, 26 Dec 2026.
+matilda (2) is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sat, 26 Dec 2026.
 
-matilda is a trance and techno artist based in France, with 24 gigs on soundcheck across Nantes and Paris. Often billed alongside Arnaud Is Dancing, Combe and CO.KO. Next up: Macadam, Nantes on Sat 26 Dec.
+matilda is a trance and techno artist based in France, with 24 gigs on soundcheck across Nantes and Paris. Often billed alongside Arnaud Is Dancing, Combe and Club Devotion. Next up: Macadam, Nantes on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ matilda is a trance and techno artist based in France, with 24 gigs on soundchec
 
 ## Shares bills with
 
-Arnaud Is Dancing, Combe, CO.KO
+Arnaud Is Dancing, Combe, Club Devotion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matilda-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matilda-2/)*

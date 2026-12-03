@@ -1,8 +1,8 @@
 # NATTA (DE)
 
-NATTA (DE) is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
+NATTA (DE) is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
 
-NATTA (DE) is a techno and hardcore artist based in Germany, with 5 gigs on soundcheck across Hamburg. Often billed alongside Frank Rayo, Alina Viktoria and BREITBAND. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
+NATTA (DE) is a techno and hardcore artist based in Germany, with 5 gigs on soundcheck across Hamburg. Often billed alongside Frank Rayo, Alina Viktoria and Ben Parker 030. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ NATTA (DE) is a techno and hardcore artist based in Germany, with 5 gigs on soun
 
 ## Shares bills with
 
-Frank Rayo, Alina Viktoria, BREITBAND
+Frank Rayo, Alina Viktoria, Ben Parker 030
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nattade/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nattade/)*

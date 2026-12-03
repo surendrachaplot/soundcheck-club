@@ -1,8 +1,8 @@
 # Nikos
 
-Nikos is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 19 Dec 2026.
+Nikos is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UMI, Brussels on Sat, 19 Dec 2026.
 
-Nikos is a techno and house artist based in United Kingdom, with 14 gigs on soundcheck across Amsterdam, Berlin, Brussels and Munich and 2 more. Often billed alongside Spekki Webu, Woody92 and kimmah. Next up: UMI, Brussels on Sat 19 Dec.
+Nikos is a house and techno artist based in United Kingdom, with 14 gigs on soundcheck across Amsterdam, Berlin, Brussels and Munich and 2 more. Often billed alongside kimmah, Spekki Webu and Woody92. Next up: UMI, Brussels on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nikos is a techno and house artist based in United Kingdom, with 14 gigs on soun
 
 ## Shares bills with
 
-Spekki Webu, Woody92, kimmah
+kimmah, Spekki Webu, Woody92
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikos/)*

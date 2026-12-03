@@ -1,13 +1,14 @@
 # DISTORT (ES)
 
-DISTORT (ES) is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Magno, Madrid on Fri, 1 Jan 2027.
+DISTORT (ES) is a Electronica and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Fri, 11 Dec 2026.
 
-DISTORT (ES) is an electronica and techno artist based in Spain, with 39 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside MIQUELISSIMO, ANGEL and EMIR-B. Next up: Club Magno, Madrid on Fri 1 Jan.
+DISTORT (ES) is an electronica and techno artist based in Spain, with 40 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside MIQUELISSIMO, ANGEL and EMIR-B. Next up: Core, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Core | Madrid |
 | Fri, 1 Jan 2027 | Club Magno | Madrid |
 
 ## Recently played
@@ -25,4 +26,4 @@ DISTORT (ES) is an electronica and techno artist based in Spain, with 39 gigs on
 
 MIQUELISSIMO, ANGEL (3), EMIR-B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/distort-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/distort-es/)*

@@ -1,8 +1,8 @@
 # Nik Kastel
 
-Nik Kastel is a Techno and Psytrance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
+Nik Kastel is a Techno and Psytrance artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
 
-Nik Kastel is a techno and psytrance artist based in Australia, with 31 gigs on soundcheck across Adelaide, Brisbane, Melbourne and Paris and 4 more. Often billed alongside 6EJOU, ASLO and Adam Bartas. Next up: Arena Joondalup, Perth on Fri 15 Jan.
+Nik Kastel is a techno and psytrance artist based in Australia, with 31 gigs on soundcheck across Adelaide, Brisbane, Melbourne and Paris and 4 more. Often billed alongside 6EJOU, Adam Bartas and ASLO. Next up: Arena Joondalup, Perth on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Nik Kastel is a techno and psytrance artist based in Australia, with 31 gigs on 
 
 ## Shares bills with
 
-6EJOU, ASLO, Adam Bartas
+6EJOU, Adam Bartas, ASLO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkastel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikkastel/)*

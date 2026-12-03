@@ -1,6 +1,6 @@
 # LPV
 
-LPV is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 15 Jan 2027.
+LPV is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 15 Jan 2027.
 
 LPV is a techno and trance artist based in Italy, with 25 gigs on soundcheck across Athens, Atlanta, Bergen and Berlin and 11 more. Often billed alongside FENIM0RE, Lars Huismann and VEL (MA). Next up: fabric, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ LPV is a techno and trance artist based in Italy, with 25 gigs on soundcheck acr
 
 FENIM0RE, Lars Huismann, VEL (MA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpv/)*

@@ -1,6 +1,6 @@
 # InRemission
 
-InRemission is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 36th Floor · SKYY9, Rama 9, Bangkok, Bangkok on Thu, 31 Dec 2026.
+InRemission is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 36th Floor · SKYY9, Rama 9, Bangkok, Bangkok on Thu, 31 Dec 2026.
 
 InRemission is a techno and industrial artist based in Thailand, with 40 gigs on soundcheck across Bangkok and Singapore. Often billed alongside POKOLENIE MIKROZAYMOV, REIKS and NØSYNC. Next up: TBA - 36th Floor · SKYY9, Rama 9, Bangkok, Bangkok on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ InRemission is a techno and industrial artist based in Thailand, with 40 gigs on
 
 POKOLENIE MIKROZAYMOV, REIKS, NØSYNC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inremission/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inremission/)*

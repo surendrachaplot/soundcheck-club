@@ -1,6 +1,6 @@
 # H.U.D.L
 
-H.U.D.L is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+H.U.D.L is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
 H.U.D.L is a house and electronica artist based in United States of America, with 27 gigs on soundcheck across Birmingham, Brighton, London and Los Angeles and 3 more. Often billed alongside Hazy, Zoraya and Krane. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ H.U.D.L is a house and electronica artist based in United States of America, wit
 
 Hazy, Zoraya, Krane
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/h.u.d.l/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/h.u.d.l/)*

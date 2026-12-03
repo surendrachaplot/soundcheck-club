@@ -1,8 +1,8 @@
 # Jupiter Gatling
 
-Jupiter Gatling is a Pop and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+Jupiter Gatling is a Pop and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
-Jupiter Gatling is a pop and techno artist, with 19 gigs on soundcheck across Berlin, San Francisco/Oakland and Tokyo. Often billed alongside Adriana A, KEN (DE) and Juan Del Chambo. Next up: KitKatClub, Berlin on Fri 18 Dec.
+Jupiter Gatling is a pop and club artist, with 19 gigs on soundcheck across Berlin, San Francisco/Oakland and Tokyo. Often billed alongside Adriana A, KEN (DE) and Juan Del Chambo. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jupiter Gatling is a pop and techno artist, with 19 gigs on soundcheck across Be
 
 Adriana A, KEN (DE), Juan Del Chambo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jupitergatling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jupitergatling/)*

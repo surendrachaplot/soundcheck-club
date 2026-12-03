@@ -1,8 +1,8 @@
 # Green (IT)
 
-Green (IT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
+Green (IT) is a Dancehall and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
 
-Green (IT) is a techno and house artist based in Italy, with 9 gigs on soundcheck across Berlin, Bologna, Rome and Tokyo. Often billed alongside Fernando Costantini, Domenico Rosa and Inthenino. Next up: TBA, Rome on Sat 5 Dec.
+Green (IT) is a dancehall and house artist based in Italy, with 9 gigs on soundcheck across Berlin, Bologna, Rome and Tokyo. Often billed alongside Fernando Costantini, Domenico Rosa and Inthenino. Next up: TBA, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Green (IT) is a techno and house artist based in Italy, with 9 gigs on soundchec
 
 Fernando Costantini, Domenico Rosa, Inthenino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/green-it/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/green-it/)*

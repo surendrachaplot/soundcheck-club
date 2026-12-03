@@ -1,6 +1,6 @@
 # MENTA
 
-MENTA is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cadavra, Madrid on Fri, 4 Dec 2026.
+MENTA is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cadavra, Madrid on Fri, 4 Dec 2026.
 
 MENTA is a techno and electro artist based in Argentina, with 109 gigs on soundcheck across Barcelona, Berlin, Buenos Aires and Madrid and 2 more. Often billed alongside Intruso, J Bronsted and Roberta.Mikeila. Next up: Cadavra, Madrid on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ MENTA is a techno and electro artist based in Argentina, with 109 gigs on soundc
 
 Intruso, J Bronsted, Roberta.Mikeila
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/menta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/menta/)*

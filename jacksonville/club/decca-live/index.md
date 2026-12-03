@@ -1,6 +1,6 @@
 # Decca Live
 
-Decca Live is a music venue in Jacksonville with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Krewella" on Sat, 5 Dec 2026.
+Decca Live is a music venue in Jacksonville with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Krewella" on Sat, 5 Dec 2026.
 
 Decca Live is a music venue in Jacksonville listed on soundcheck. 7 upcoming gigs, with line-ups including bradeazy and Krewella. See dates, start times and who's playing. 323 E Bay St, Jacksonville, FL 32202.
 
@@ -20,4 +20,4 @@ Decca Live is a music venue in Jacksonville listed on soundcheck. 7 upcoming gig
 
 323 E Bay St, Jacksonville, FL 32202, Jacksonville
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/jacksonville/club/decca-live/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/jacksonville/club/decca-live/)*

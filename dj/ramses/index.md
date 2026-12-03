@@ -1,8 +1,8 @@
 # Ramses
 
-Ramses is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Ramses is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Ramses is a techno and house artist based in United States of America, with 24 gigs on soundcheck across Munich, New York City and Thailand. Often billed alongside Chocolate Chaos, Cosimoto and Love Higher. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Ramses is a techno and house artist based in United States of America, with 24 gigs on soundcheck across Munich, New York City and Thailand. Often billed alongside bossy boots, Chocolate Chaos and Cosimoto. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ramses is a techno and house artist based in United States of America, with 24 g
 
 ## Shares bills with
 
-Chocolate Chaos, Cosimoto, Love Higher
+bossy boots, Chocolate Chaos, Cosimoto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramses/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramses/)*

@@ -1,8 +1,8 @@
 # Sarah Mezentseva
 
-Sarah Mezentseva is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 12 Dec 2026.
+Sarah Mezentseva is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 12 Dec 2026.
 
-Sarah Mezentseva is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside eves120, hardi and Silberhauch. Next up: Louise / LOU-1, Dresden on Sat 12 Dec.
+Sarah Mezentseva is a techno and house artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside eves120, hardi and Silberhauch. Next up: Louise / LOU-1, Dresden on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Sarah Mezentseva is a techno and trance artist based in Germany, with 27 gigs on
 
 eves120, hardi, Silberhauch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahmezentseva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahmezentseva/)*

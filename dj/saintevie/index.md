@@ -1,6 +1,6 @@
 # Sainte Vie
 
-Sainte Vie is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion's Den, Miami on Wed, 2 Dec 2026.
+Sainte Vie is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lion's Den, Miami on Wed, 2 Dec 2026.
 
 Sainte Vie is a techno and house artist based in Mexico, with 93 gigs on soundcheck across Amsterdam, Bali, Basel and Berlin and 28 more. Often billed alongside Eli (US), Mateo (US) and MANTi. Next up: Lion's Den, Miami on Wed 2 Dec.
 
@@ -14,6 +14,7 @@ Sainte Vie is a techno and house artist based in Mexico, with 93 gigs on soundch
 
 ## Recently played
 
+- Lion's Den, Miami · Wed, 2 Dec 2026
 - ORIGIN, Los Angeles · Sat, 14 Nov 2026
 - Ex Hacienda de San Pablo de Enmedio, Mexico City · Fri, 30 Oct 2026
 - Hotel Via, San Francisco/Oakland · Sun, 20 Sept 2026
@@ -21,10 +22,9 @@ Sainte Vie is a techno and house artist based in Mexico, with 93 gigs on soundch
 - Future Nightlife, Toronto · Fri, 28 Aug 2026
 - Void Mykonos, Mykonos · Wed, 26 Aug 2026
 - Knockdown Center, New York City · Sat, 4 Jul 2026
-- Slakthuset, Stockholm · Fri, 26 Jun 2026
 
 ## Shares bills with
 
 Eli (US), Mateo (US), MANTi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saintevie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saintevie/)*

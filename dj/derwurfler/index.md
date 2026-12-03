@@ -1,6 +1,6 @@
 # Der Würfler
 
-Der Würfler is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
+Der Würfler is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
 
 Der Würfler is a techno and tech house artist based in Germany, with 42 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Tanith, WolleXDP and DJ Jauche. Next up: Der Weiße Hase, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Der Würfler is a techno and tech house artist based in Germany, with 42 gigs on
 
 Tanith, WolleXDP, DJ Jauche
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derwurfler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derwurfler/)*

@@ -1,6 +1,6 @@
 # Kuriboh
 
-Kuriboh is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The DBA, Manchester on Fri, 18 Dec 2026.
+Kuriboh is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The DBA, Manchester on Fri, 18 Dec 2026.
 
 Kuriboh is a techno and club artist based in United Kingdom, with 52 gigs on soundcheck across Leeds, Liverpool, London and Manchester. Often billed alongside Egui, KURLZ and sebastieN. Next up: The DBA, Manchester on Fri 18 Dec.
 
@@ -12,6 +12,7 @@ Kuriboh is a techno and club artist based in United Kingdom, with 52 gigs on sou
 
 ## Recently played
 
+- The DBA, Manchester · Wed, 2 Dec 2026
 - Wharf Chambers, Leeds · Fri, 6 Nov 2026
 - Sandbar Withington, Manchester · Sat, 10 Oct 2026
 - The DBA, Manchester · Sat, 3 Oct 2026
@@ -19,10 +20,9 @@ Kuriboh is a techno and club artist based in United Kingdom, with 52 gigs on sou
 - Soup, Manchester · Fri, 28 Aug 2026
 - West Indian Centre, Leeds · Fri, 10 Jul 2026
 - The DBA, Manchester · Sat, 4 Jul 2026
-- The DBA, Manchester · Sat, 27 Jun 2026
 
 ## Shares bills with
 
 Egui, KURLZ, sebastieN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuriboh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuriboh/)*

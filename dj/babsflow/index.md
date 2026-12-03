@@ -1,8 +1,8 @@
 # Babs Flow
 
-Babs Flow is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Port of Leith Distillery, Edinburgh on Thu, 31 Dec 2026.
+Babs Flow is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Port of Leith Distillery, Edinburgh on Thu, 31 Dec 2026.
 
-Babs Flow is a house and disco artist, with 12 gigs on soundcheck across Edinburgh. Often billed alongside Aston Evans, Craig Smith and Peacey. Next up: Port of Leith Distillery, Edinburgh on Thu 31 Dec.
+Babs Flow is a disco and house artist, with 12 gigs on soundcheck across Edinburgh. Often billed alongside Aston Evans, Craig Smith and Peacey. Next up: Port of Leith Distillery, Edinburgh on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Babs Flow is a house and disco artist, with 12 gigs on soundcheck across Edinbur
 
 Aston Evans, Craig Smith, Peacey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babsflow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babsflow/)*

@@ -1,6 +1,6 @@
 # Calcium Channel
 
-Calcium Channel is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
+Calcium Channel is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
 
 Calcium Channel is a techno and house artist based in Australia, with 29 gigs on soundcheck across Berlin. Often billed alongside Mister Willis, selo and Clarisse. Next up: TBA - TBA, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Calcium Channel is a techno and house artist based in Australia, with 29 gigs on
 
 Mister Willis, selo, Clarisse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calciumchannel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calciumchannel/)*

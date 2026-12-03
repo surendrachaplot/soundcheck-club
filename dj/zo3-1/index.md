@@ -1,14 +1,15 @@
 # ZO3 (1)
 
-ZO3 (1) is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 19 Dec 2026.
+ZO3 (1) is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 19 Dec 2026.
 
-ZO3 is a bass and dubstep artist based in United Kingdom, with 80 gigs on soundcheck across Dundee and Edinburgh. Often billed alongside Lara Sinclair, Casement and DV60. Next up: The Bongo Club, Edinburgh on Sat 19 Dec.
+ZO3 is a bass and dubstep artist based in United Kingdom, with 81 gigs on soundcheck across Dundee and Edinburgh. Often billed alongside Lara Sinclair, DV60 and JI_2001. Next up: The Bongo Club, Edinburgh on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | The Bongo Club | Edinburgh |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ ZO3 is a bass and dubstep artist based in United Kingdom, with 80 gigs on soundc
 
 ## Shares bills with
 
-Lara Sinclair, Casement, DV60
+Lara Sinclair, DV60, JI_2001
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zo3-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zo3-1/)*

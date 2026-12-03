@@ -1,14 +1,15 @@
 # Answer Code Request
 
-Answer Code Request is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cadavra, Madrid on Thu, 3 Dec 2026.
+Answer Code Request is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cadavra, Madrid on Thu, 3 Dec 2026.
 
-Answer Code Request is a techno and house artist based in Germany, with 155 gigs on soundcheck across Amsterdam, Athens, Bali and Bangkok and 53 more. Often billed alongside Amotik, Barker and Oracy. Next up: Cadavra, Madrid on Thu 3 Dec.
+Answer Code Request is a techno and house artist based in Germany, with 156 gigs on soundcheck across Amsterdam, Athens, Bali and Bangkok and 54 more. Often billed alongside Amotik, Barker and Oracy. Next up: Cadavra, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Cadavra | Madrid |
+| Fri, 4 Dec 2026 | Mogambo | Valencia |
 | Sun, 6 Dec 2026 | Studio Club Malaga | Malaga |
 | Wed, 16 Dec 2026 | Gorgeous George | Cape Town |
 | Sat, 19 Dec 2026 | Mødular. | Cape Town |
@@ -29,4 +30,4 @@ Answer Code Request is a techno and house artist based in Germany, with 155 gigs
 
 Amotik, Barker, Oracy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/answercoderequest/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/answercoderequest/)*

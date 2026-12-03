@@ -1,8 +1,8 @@
 # Chris Widman
 
-Chris Widman is a Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The California Clipper, Chicago on Tue, 8 Dec 2026.
+Chris Widman is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The California Clipper, Chicago on Tue, 8 Dec 2026.
 
-Chris Widman is a bass and electro artist based in United States of America, with 15 gigs on soundcheck across Chicago. Often billed alongside Whoa-B, Toyacoyah and Chrissy. Next up: The California Clipper, Chicago on Tue 8 Dec.
+Chris Widman is a bass and breakbeat artist based in United States of America, with 15 gigs on soundcheck across Chicago. Often billed alongside Whoa-B, Toyacoyah and Chrissy. Next up: The California Clipper, Chicago on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Chris Widman is a bass and electro artist based in United States of America, wit
 
 Whoa-B, Toyacoyah, Chrissy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chriswidman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chriswidman/)*

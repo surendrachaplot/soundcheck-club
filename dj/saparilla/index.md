@@ -1,8 +1,8 @@
 # saparilla
 
-saparilla is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
+saparilla is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
 
-saparilla is a club and techno artist based in United Kingdom, with 34 gigs on soundcheck across Edinburgh, Glasgow and London. Often billed alongside Kinz Luiz, SOFSOF and makaya. Next up: Stereo, Glasgow on Sun 13 Dec.
+saparilla is a club and techno artist based in United Kingdom, with 34 gigs on soundcheck across Edinburgh, Glasgow and London. Often billed alongside Kinz Luiz, makaya and SOFSOF. Next up: Stereo, Glasgow on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ saparilla is a club and techno artist based in United Kingdom, with 34 gigs on s
 
 ## Shares bills with
 
-Kinz Luiz, SOFSOF, makaya
+Kinz Luiz, makaya, SOFSOF
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saparilla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saparilla/)*

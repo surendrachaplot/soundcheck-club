@@ -1,8 +1,8 @@
 # Gueparda
 
-Gueparda is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at berlinClub, Madrid on Fri, 1 Jan 2027.
+Gueparda is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at berlinClub, Madrid on Fri, 1 Jan 2027.
 
-Gueparda is a techno and trance artist based in Spain, with 11 gigs on soundcheck across Madrid. Often billed alongside Vulker, Diego A-K and M3tamyth. Next up: berlinClub, Madrid on Fri 1 Jan.
+Gueparda is a techno and trance artist based in Spain, with 11 gigs on soundcheck across Madrid. Often billed alongside Vulker, Diego A-K and alguien. Next up: berlinClub, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Gueparda is a techno and trance artist based in Spain, with 11 gigs on soundchec
 
 ## Shares bills with
 
-Vulker, Diego A-K, M3tamyth
+Vulker, Diego A-K, alguien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gueparda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gueparda/)*

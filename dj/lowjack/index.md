@@ -1,8 +1,8 @@
 # Low Jack
 
-Low Jack is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 18 Dec 2026.
+Low Jack is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 18 Dec 2026.
 
-Low Jack is a club and experimental artist based in France, with 59 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 16 more. Often billed alongside Bamao Yendé, DJ Plead and Brodinski. Next up: Le Poisson Volant, Paris on Fri 18 Dec.
+Low Jack is a bass and club artist based in France, with 59 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 16 more. Often billed alongside Bamao Yendé, DJ Plead and Brodinski. Next up: Le Poisson Volant, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Low Jack is a club and experimental artist based in France, with 59 gigs on soun
 
 Bamao Yendé, DJ Plead, Brodinski
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowjack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lowjack/)*

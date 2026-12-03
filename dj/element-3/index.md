@@ -1,6 +1,6 @@
 # Element (3)
 
-Element (3) is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+Element (3) is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
 Element is a dub and bass artist based in Japan, with 37 gigs on soundcheck across Berlin, Cologne, Frankfurt and Glasgow and 6 more. Often billed alongside 1TA, Lil Mofo and pnnikin. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Element is a dub and bass artist based in Japan, with 37 gigs on soundcheck acro
 
 1TA (1), Lil Mofo, pnnikin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/element-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/element-3/)*

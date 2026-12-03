@@ -1,8 +1,8 @@
 # Meritz
 
-Meritz is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parallel 45, London on Fri, 4 Dec 2026.
+Meritz is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parallel 45, London on Fri, 4 Dec 2026.
 
-Meritz is a house and deep house artist based in United Kingdom, with 2 gigs on soundcheck across London. Often billed alongside Azire, MXT (UK) and Summer Ghemati. Next up: Parallel 45, London on Fri 4 Dec.
+Meritz is a deep house and house artist based in United Kingdom, with 2 gigs on soundcheck across London. Often billed alongside Azire, MXT (UK) and Summer Ghemati. Next up: Parallel 45, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Meritz is a house and deep house artist based in United Kingdom, with 2 gigs on 
 
 Azire, MXT (UK), Summer Ghemati
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meritz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meritz/)*

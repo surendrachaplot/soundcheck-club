@@ -1,8 +1,8 @@
 # YOYO (UK)
 
-YOYO (UK) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Glove That Fits, London on Sun, 20 Dec 2026.
+YOYO (UK) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Glove That Fits, London on Sun, 20 Dec 2026.
 
-YOYO (UK) is a techno and trance artist based in United Kingdom, with 7 gigs on soundcheck across Brighton and London. Often billed alongside Sissy Cinnamon, Amor Ante and Atoxyl. Next up: The Glove That Fits, London on Sun 20 Dec.
+YOYO (UK) is a techno and trance artist based in United Kingdom, with 7 gigs on soundcheck across Brighton and London. Often billed alongside Sissy Cinnamon, Amor Ante and arawzi. Next up: The Glove That Fits, London on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ YOYO (UK) is a techno and trance artist based in United Kingdom, with 7 gigs on 
 
 ## Shares bills with
 
-Sissy Cinnamon, Amor Ante, Atoxyl
+Sissy Cinnamon, Amor Ante, arawzi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoyo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoyo-2/)*

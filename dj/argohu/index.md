@@ -1,8 +1,8 @@
 # ARGO (HU)
 
-ARGO (HU) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kek Lo Budapest, Budapest on Sat, 5 Dec 2026.
+ARGO (HU) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kek Lo Budapest, Budapest on Sat, 5 Dec 2026.
 
-ARGO (HU) is a tech house and house artist based in Hungary, with 7 gigs on soundcheck across Budapest. Often billed alongside sqto, VMLAVT CAESAR and AIRKEY. Next up: Kek Lo Budapest, Budapest on Sat 5 Dec.
+ARGO (HU) is a house and tech house artist based in Hungary, with 7 gigs on soundcheck across Budapest. Often billed alongside sqto, VMLAVT CAESAR and AIRKEY. Next up: Kek Lo Budapest, Budapest on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ ARGO (HU) is a tech house and house artist based in Hungary, with 7 gigs on soun
 
 sqto, VMLAVT CAESAR, AIRKEY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/argohu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/argohu/)*

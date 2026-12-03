@@ -1,8 +1,8 @@
 # Jordan Walker
 
-Jordan Walker is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Brick Records, Manchester on Sat, 5 Dec 2026.
+Jordan Walker is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Brick Records, Manchester on Sat, 5 Dec 2026.
 
-Jordan Walker is a tech house and house artist, with 13 gigs on soundcheck across Leeds and Manchester. Often billed alongside BP, Eli Shaw and Luke Foulkes. Next up: Red Brick Records, Manchester on Sat 5 Dec.
+Jordan Walker is a house and tech house artist, with 13 gigs on soundcheck across Leeds and Manchester. Often billed alongside BP, Eli Shaw and Luke Foulkes. Next up: Red Brick Records, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jordan Walker is a tech house and house artist, with 13 gigs on soundcheck acros
 
 BP (1), Eli Shaw, Luke Foulkes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jordanwalker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jordanwalker/)*

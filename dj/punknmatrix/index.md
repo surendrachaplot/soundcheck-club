@@ -1,6 +1,6 @@
 # PUNK N MATRIX
 
-PUNK N MATRIX is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - XXI, Tokyo on Sat, 5 Dec 2026.
+PUNK N MATRIX is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - XXI, Tokyo on Sat, 5 Dec 2026.
 
 PUNK N MATRIX is a house and tech house artist based in Japan, with 97 gigs on soundcheck across Osaka, Seoul, Taipei and Tokyo. Often billed alongside Yamariki, ANZU and Chika Luna. Next up: TBA - XXI, Tokyo on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ PUNK N MATRIX is a house and tech house artist based in Japan, with 97 gigs on s
 
 Yamariki, ANZU, Chika Luna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punknmatrix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punknmatrix/)*

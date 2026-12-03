@@ -1,6 +1,6 @@
 # k.meower
 
-k.meower is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Thu, 31 Dec 2026.
+k.meower is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Prisma, Berlin on Thu, 31 Dec 2026.
 
 k.meower is a techno and tech house artist based in Germany, with 11 gigs on soundcheck across Berlin and Hamburg. Often billed alongside peak2soon, Vantavision and Ankit. Next up: Prisma, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ k.meower is a techno and tech house artist based in Germany, with 11 gigs on sou
 
 peak2soon, Vantavision, Ankit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k.meower/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/k.meower/)*

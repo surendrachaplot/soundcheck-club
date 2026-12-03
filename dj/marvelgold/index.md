@@ -1,6 +1,6 @@
 # Marvel Gold
 
-Marvel Gold is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Insomnia, Berlin on Fri, 11 Dec 2026.
+Marvel Gold is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Insomnia, Berlin on Fri, 11 Dec 2026.
 
 Marvel Gold is a techno and house artist based in Germany, with 69 gigs on soundcheck across Beijing and Berlin. Often billed alongside Nikklaas, Wiebe Roose and DAV3. Next up: Insomnia, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Marvel Gold is a techno and house artist based in Germany, with 69 gigs on sound
 
 Nikklaas, Wiebe Roose, DAV3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marvelgold/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marvelgold/)*

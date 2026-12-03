@@ -1,6 +1,6 @@
 # El Zárate
 
-El Zárate is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Sat, 26 Dec 2026.
+El Zárate is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fünk, Mexico City on Sat, 26 Dec 2026.
 
 El Zárate is a house and minimal artist based in United States of America, with 22 gigs on soundcheck across Austin, Barcelona, Berlin and Mexico City and 2 more. Often billed alongside Jacques-André, Mauricio Meade and Nimue. Next up: Fünk, Mexico City on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ El Zárate is a house and minimal artist based in United States of America, with
 
 Jacques-André, Mauricio Meade, Nimue
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elzarate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elzarate/)*

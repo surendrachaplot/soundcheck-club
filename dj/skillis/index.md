@@ -1,13 +1,14 @@
 # Skillis
 
-Skillis is a Bass and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Fri, 15 Jan 2027.
+Skillis is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Mash House, Edinburgh on Fri, 25 Dec 2026.
 
-Skillis is a bass and garage artist based in United Kingdom, with 142 gigs on soundcheck across Aberdeen, Bristol, Dundee and Edinburgh and 2 more. Often billed alongside Feena, Creep Woland and LWS. Next up: Sneaky Pete's, Edinburgh on Fri 15 Jan.
+Skillis is a bass and garage artist based in United Kingdom, with 143 gigs on soundcheck across Aberdeen, Bristol, Dundee and Edinburgh and 2 more. Often billed alongside Feena, Creep Woland and LWS. Next up: The Mash House, Edinburgh on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 | Fri, 15 Jan 2027 | Sneaky Pete's | Edinburgh |
 | Sat, 30 Jan 2027 | The Pitt Market | Edinburgh |
 
@@ -26,4 +27,4 @@ Skillis is a bass and garage artist based in United Kingdom, with 142 gigs on so
 
 Feena, Creep Woland, LWS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skillis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skillis/)*

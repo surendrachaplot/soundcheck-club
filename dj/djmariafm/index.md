@@ -1,8 +1,8 @@
 # MARIA FM
 
-MARIA FM is a Electronica and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Fri, 18 Dec 2026.
+MARIA FM is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at AMT, Berlin on Fri, 18 Dec 2026.
 
-MARIA FM is an electronica and psytrance artist based in Ukraine, with 8 gigs on soundcheck across Berlin. Often billed alongside MixB, Saint Popsy and 4BLISS#. Next up: AMT, Berlin on Fri 18 Dec.
+MARIA FM is a drum & bass and dubstep artist based in Ukraine, with 8 gigs on soundcheck across Berlin. Often billed alongside MixB, Saint Popsy and 4BLISS#. Next up: AMT, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ MARIA FM is an electronica and psytrance artist based in Ukraine, with 8 gigs on
 
 MixB, Saint Popsy, 4BLISS#
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmariafm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmariafm/)*

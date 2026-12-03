@@ -1,8 +1,8 @@
 # Pre Silent
 
-Pre Silent is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
+Pre Silent is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
 
-Pre Silent is a techno and industrial artist based in Italy, with 40 gigs on soundcheck across Berlin, London, Milan and Portugal and 1 more. Often billed alongside Antonio De Angelis, Gabriele Capponi and Laure Croft. Next up: E1, London on Sat 19 Dec.
+Pre Silent is a techno and house artist based in Italy, with 40 gigs on soundcheck across Berlin, London, Milan and Portugal and 1 more. Often billed alongside Antonio De Angelis, Gabriele Capponi and Laure Croft. Next up: E1, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Pre Silent is a techno and industrial artist based in Italy, with 40 gigs on sou
 
 Antonio De Angelis, Gabriele Capponi, Laure Croft
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/presilent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/presilent/)*

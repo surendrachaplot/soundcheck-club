@@ -1,6 +1,6 @@
 # Marc Monton
 
-Marc Monton is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Slow Club, Barcelona on Fri, 4 Dec 2026.
+Marc Monton is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Slow Club, Barcelona on Fri, 4 Dec 2026.
 
 Marc Monton is a tech house and techno artist based in Spain, with 18 gigs on soundcheck across Barcelona. Often billed alongside Sergio Blema, LawFish and Seba Ruiz. Next up: Slow Club, Barcelona on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Marc Monton is a tech house and techno artist based in Spain, with 18 gigs on so
 
 Sergio Blema, LawFish, Seba Ruiz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcmonton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcmonton/)*

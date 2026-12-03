@@ -1,6 +1,6 @@
 # Mr Shiver
 
-Mr Shiver is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Next Door Records, London on Sat, 12 Dec 2026.
+Mr Shiver is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Next Door Records, London on Sat, 12 Dec 2026.
 
 Mr Shiver is a house and disco artist based in United Kingdom, with 27 gigs on soundcheck across London. Often billed alongside Si Kurrage, Sancho Panza and Stuart Patterson. Next up: Next Door Records, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Mr Shiver is a house and disco artist based in United Kingdom, with 27 gigs on s
 
 Si Kurrage, Sancho Panza, Stuart Patterson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrshiver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrshiver/)*

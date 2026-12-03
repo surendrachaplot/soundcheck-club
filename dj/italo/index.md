@@ -1,6 +1,6 @@
 # Italo
 
-Italo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aunt Charlie's Lounge, San Francisco/Oakland on Thu, 3 Dec 2026.
+Italo is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aunt Charlie's Lounge, San Francisco/Oakland on Thu, 3 Dec 2026.
 
 Italo is a house and disco artist based in Italy, with 16 gigs on soundcheck across Leipzig and San Francisco/Oakland. Often billed alongside Moto Tembo. Next up: Aunt Charlie's Lounge, San Francisco/Oakland on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Italo is a house and disco artist based in Italy, with 16 gigs on soundcheck acr
 
 Moto Tembo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/italo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/italo/)*

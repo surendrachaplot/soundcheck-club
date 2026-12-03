@@ -1,8 +1,8 @@
-# TBA - Secret Warehouse
+# TBA - secret warehouse
 
-TBA - Secret Warehouse is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Just4Kicks: BORN AGAIN " on Fri, 4 Dec 2026.
+TBA - secret warehouse is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Just4Kicks: BORN AGAIN " on Fri, 4 Dec 2026.
 
-TBA - Secret Warehouse is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Anaïs Sasha, Backlogs, Bell Curve and Dast and 2 more. See dates, start times and who's playing.
+TBA - secret warehouse is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Anaïs Sasha, Backlogs, Bell Curve and Dast and 2 more. See dates, start times and who's playing.
 
 ## What's on
 
@@ -13,4 +13,4 @@ TBA - Secret Warehouse is a music venue in Paris listed on soundcheck. 4 upcomin
 | Sat, 19 Dec 2026 | Rebelskin Night | Backlogs, DJ Saunameister, Dast, Esterne Moog, Jeffrey (DE), Keeva G, Muriel, Xqte |
 | Thu, 31 Dec 2026 | NYE 26 with DJ Assault, Bell Curve, Mr. Bitch + more | Anaïs Sasha, Bell Curve, DJ Assault, DJ PurRpLeXeD, J BOLIVAR, Leenie, Mr. Bitch, Pounces, Tailspin, Taylor Bratches |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/tba-secret-warehouse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/tba-secret-warehouse/)*

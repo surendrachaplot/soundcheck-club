@@ -1,8 +1,8 @@
 # PARISI
 
-PARISI is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Outernet Live, London on Sat, 5 Dec 2026.
+PARISI is a Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Outernet Live, London on Sat, 5 Dec 2026.
 
-PARISI is a bass and house artist based in Italy, with 9 gigs on soundcheck across Brussels, Budapest, Copenhagen and London and 3 more. Often billed alongside okgiorgio, Alfred Anders and Alycia Bezgo. Next up: Outernet Live, London on Sat 5 Dec.
+PARISI is a bass and electronica artist based in Italy, with 9 gigs on soundcheck across Brussels, Budapest, Copenhagen and London and 3 more. Often billed alongside okgiorgio, ¥ØU$UK€ ¥UK1MAT$U and Alfred Anders. Next up: Outernet Live, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ PARISI is a bass and house artist based in Italy, with 9 gigs on soundcheck acro
 
 ## Shares bills with
 
-okgiorgio, Alfred Anders, Alycia Bezgo
+okgiorgio, ¥ØU$UK€ ¥UK1MAT$U, Alfred Anders
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parisi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parisi/)*

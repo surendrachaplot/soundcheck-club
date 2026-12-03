@@ -1,8 +1,8 @@
 # DJ Hotcue
 
-DJ Hotcue is a Trance and Pop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
+DJ Hotcue is a Trance and Pop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Fri, 4 Dec 2026.
 
-DJ Hotcue is a trance and pop artist based in Germany, with 3 gigs on soundcheck across Berlin. Often billed alongside TANZBAER, DJ Jetset and Megaira. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
+DJ Hotcue is a trance and pop artist based in Germany, with 3 gigs on soundcheck across Berlin. Often billed alongside TANZBAER, DJ Jetset and eZaY. Next up: Humboldthain Club, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ DJ Hotcue is a trance and pop artist based in Germany, with 3 gigs on soundcheck
 
 ## Shares bills with
 
-TANZBAER, DJ Jetset, Megaira
+TANZBAER, DJ Jetset, eZaY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhotcue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhotcue/)*

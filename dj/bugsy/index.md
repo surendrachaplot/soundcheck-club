@@ -1,17 +1,18 @@
 # Bugsy
 
-Bugsy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sat, 21 Nov 2026. Next at Arca, Milan on Sat, 21 Nov 2026.
+Bugsy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arca, Milan on Sat, 12 Dec 2026.
 
-Bugsy is a house and techno artist based in Italy, with 87 gigs on soundcheck across Bangkok, Beijing, Bologna and Bristol and 6 more. Often billed alongside DJLMP, Tayga and Dirty Channels. Next up: Arca, Milan on Sat 21 Nov.
+Bugsy is a house and techno artist based in Italy, with 88 gigs on soundcheck across Bangkok, Beijing, Bologna and Bristol and 6 more. Often billed alongside DJLMP, Tayga and Dirty Channels. Next up: Arca, Milan on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 21 Nov 2026 | Arca | Milan |
+| Sat, 12 Dec 2026 | Arca | Milan |
 
 ## Recently played
 
+- Arca, Milan · Sat, 21 Nov 2026
 - Arca, Milan · Sat, 14 Nov 2026
 - Arca, Milan · Sat, 31 Oct 2026
 - Arca, Milan · Sat, 3 Oct 2026
@@ -19,10 +20,9 @@ Bugsy is a house and techno artist based in Italy, with 87 gigs on soundcheck ac
 - Calatheabeachclub, Naples · Sat, 6 Jun 2026
 - BASE Milano, Milan · Sat, 6 Jun 2026
 - Arca, Milan · Sun, 10 May 2026
-- Elsewhere, Bangkok · Fri, 8 May 2026
 
 ## Shares bills with
 
 DJLMP, Tayga, Dirty Channels
 
-*Updated Sat, 21 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/bugsy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bugsy/)*

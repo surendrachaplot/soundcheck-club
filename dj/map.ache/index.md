@@ -1,8 +1,8 @@
 # Map.ache
 
-Map.ache is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
+Map.ache is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
 
-Map.ache is a house and techno artist based in Germany, with 107 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 28 more. Often billed alongside Konstantin, Leafar Legov and Edward. Next up: Neue Welle, Leipzig on Sat 12 Dec.
+Map.ache is a house and techno artist based in Germany, with 108 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 28 more. Often billed alongside Konstantin, Leafar Legov and Edward. Next up: Neue Welle, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Map.ache is a house and techno artist based in Germany, with 107 gigs on soundch
 | Sat, 12 Dec 2026 | Neue Welle | Leipzig |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 | Fri, 22 Jan 2027 | TBA | Cape Town |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ Map.ache is a house and techno artist based in Germany, with 107 gigs on soundch
 
 Konstantin, Leafar Legov, Edward
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/map.ache/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/map.ache/)*

@@ -1,8 +1,8 @@
 # MYKI
 
-MYKI is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Orangerie Neukölln, Berlin on Thu, 3 Dec 2026.
+MYKI is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Orangerie Neukölln, Berlin on Thu, 3 Dec 2026.
 
-MYKI is a progressive house and trance artist, with 9 gigs on soundcheck across Berlin, Hamburg, Lisbon and Munich. Often billed alongside Olsvangèr, Carmen Electro and DJ Hochzeit. Next up: Orangerie Neukölln, Berlin on Thu 3 Dec.
+MYKI is a progressive house and trance artist, with 9 gigs on soundcheck across Berlin, Hamburg, Lisbon and Munich. Often billed alongside Olsvangèr, Carmen Electro and chrismaxpaul. Next up: Orangerie Neukölln, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MYKI is a progressive house and trance artist, with 9 gigs on soundcheck across 
 
 ## Shares bills with
 
-Olsvangèr, Carmen Electro, DJ Hochzeit
+Olsvangèr, Carmen Electro, chrismaxpaul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myki/)*

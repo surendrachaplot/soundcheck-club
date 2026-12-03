@@ -1,6 +1,6 @@
 # Paixão
 
-Paixão is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Desterro, Lisbon on Thu, 10 Dec 2026.
+Paixão is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Desterro, Lisbon on Thu, 10 Dec 2026.
 
 Paixão is a techno and house artist based in Portugal, with 34 gigs on soundcheck across Berlin, Krakow and Lisbon. Often billed alongside João Melgueira, MESTIZANA and Caroline Lethô. Next up: Desterro, Lisbon on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Paixão is a techno and house artist based in Portugal, with 34 gigs on soundche
 
 João Melgueira, MESTIZANA, Caroline Lethô
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paixao/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paixao/)*

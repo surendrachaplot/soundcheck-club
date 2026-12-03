@@ -1,8 +1,8 @@
 # Boreichuk
 
-Boreichuk is a Minimal and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
+Boreichuk is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sekta Selekta, Krakow on Fri, 11 Dec 2026.
 
-Boreichuk is a minimal and electro artist based in Ukraine, with 33 gigs on soundcheck across Berlin, Krakow and Warsaw. Often billed alongside user228322, Nadezh No and Badalian. Next up: Sekta Selekta, Krakow on Fri 11 Dec.
+Boreichuk is an electro and minimal artist based in Ukraine, with 33 gigs on soundcheck across Berlin, Krakow and Warsaw. Often billed alongside user228322, Nadezh No and Badalian. Next up: Sekta Selekta, Krakow on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Boreichuk is a minimal and electro artist based in Ukraine, with 33 gigs on soun
 
 user228322, Nadezh No, Badalian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boreichuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boreichuk/)*

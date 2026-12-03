@@ -1,6 +1,6 @@
 # JACK ROOTS
 
-JACK ROOTS is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
+JACK ROOTS is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
 
 JACK ROOTS is a techno and psytrance artist based in Australia, with 18 gigs on soundcheck across Sydney. Often billed alongside Bryan Ro, Kurly and Michael Scheppert. Next up: Abercrombie Hotel, Sydney on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ JACK ROOTS is a techno and psytrance artist based in Australia, with 18 gigs on 
 
 Bryan Ro, Kurly, Michael Scheppert
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackroots/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackroots/)*

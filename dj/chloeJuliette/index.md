@@ -1,8 +1,8 @@
 # Chloé Juliette
 
-Chloé Juliette is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at R Lounge, Tokyo on Sat, 9 Jan 2027.
+Chloé Juliette is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at R Lounge, Tokyo on Sat, 9 Jan 2027.
 
-Chloé Juliette is a techno and house artist based in France, with 23 gigs on soundcheck across Paris and Tokyo. Often billed alongside Compuma, FrEaKyNoRiKy and KOTSU. Next up: R Lounge, Tokyo on Sat 9 Jan.
+Chloé Juliette is a techno and house artist based in France, with 23 gigs on soundcheck across Paris and Tokyo. Often billed alongside Compuma, FrEaKyNoRiKy and Kenji Takimi. Next up: R Lounge, Tokyo on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Chloé Juliette is a techno and house artist based in France, with 23 gigs on so
 
 ## Shares bills with
 
-Compuma, FrEaKyNoRiKy, KOTSU
+Compuma, FrEaKyNoRiKy, Kenji Takimi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloeJuliette/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloeJuliette/)*

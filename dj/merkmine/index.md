@@ -1,14 +1,15 @@
 # MerkMine
 
-MerkMine is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Main Club, Milan on Fri, 4 Dec 2026.
+MerkMine is a Psytrance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Main Club, Milan on Fri, 4 Dec 2026.
 
-MerkMine is a techno and psytrance artist, with 10 gigs on soundcheck across Milan. Often billed alongside ELNA, IRVØ and TUROTUNZ. Next up: Main Club, Milan on Fri 4 Dec.
+MerkMine is a psytrance and techno artist, with 11 gigs on soundcheck across Milan. Often billed alongside ELNA, IRVØ and TUROTUNZ. Next up: Main Club, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Main Club | Milan |
+| Sat, 19 Dec 2026 | Main Club | Milan |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ MerkMine is a techno and psytrance artist, with 10 gigs on soundcheck across Mil
 
 ELNA, IRVØ, TUROTUNZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merkmine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merkmine/)*

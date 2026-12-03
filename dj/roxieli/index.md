@@ -1,6 +1,6 @@
 # Roxie Li
 
-Roxie Li is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
+Roxie Li is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
 
 Roxie Li is a techno and house artist based in China, with 31 gigs on soundcheck across Amsterdam, Beijing, Copenhagen and Ibiza and 2 more. Often billed alongside Roxie, Redfreya and Innerstice. Next up: E1, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Roxie Li is a techno and house artist based in China, with 31 gigs on soundcheck
 
 Roxie, Redfreya, Innerstice
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roxieli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roxieli/)*

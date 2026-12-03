@@ -1,13 +1,14 @@
 # Kléo
 
-Kléo is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Thu, 10 Dec 2026.
+Kléo is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Akhnaton, Amsterdam on Mon, 7 Dec 2026.
 
-Kléo is a house and disco artist based in France, with 119 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 29 more. Often billed alongside Antal, Hunee and Lakuti. Next up: Radio Radio, Amsterdam on Thu 10 Dec.
+Kléo is a house and disco artist based in France, with 120 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 29 more. Often billed alongside Antal, Hunee and Lakuti. Next up: Akhnaton, Amsterdam on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Mon, 7 Dec 2026 | Akhnaton | Amsterdam |
 | Thu, 10 Dec 2026 | Radio Radio | Amsterdam |
 | Fri, 11 Dec 2026 | Doka | Amsterdam |
 | Sat, 12 Dec 2026 | Doka | Amsterdam |
@@ -29,4 +30,4 @@ Kléo is a house and disco artist based in France, with 119 gigs on soundcheck a
 
 Antal, Hunee, Lakuti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kleo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kleo/)*

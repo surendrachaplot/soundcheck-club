@@ -1,6 +1,6 @@
 # Radiice
 
-Radiice is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
+Radiice is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
 
 Radiice is a techno and trance artist based in Italy, with 7 gigs on soundcheck across Amsterdam and Milan. Often billed alongside Cianfo, ADHD GOLF CLUB and AllaDerivaLontano. Next up: Studionotte, Milan on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Radiice is a techno and trance artist based in Italy, with 7 gigs on soundcheck 
 
 Cianfo, ADHD GOLF CLUB, AllaDerivaLontano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radiice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radiice/)*

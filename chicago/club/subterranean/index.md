@@ -1,6 +1,6 @@
 # Subterranean
 
-Subterranean is a music venue in Chicago with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Daft Disko: NEW YEARS EVE [Chicago]" on Thu, 31 Dec 2026.
+Subterranean is a music venue in Chicago with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Daft Disko: NEW YEARS EVE [Chicago]" on Thu, 31 Dec 2026.
 
 Subterranean is a music venue in Chicago listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 2011 W North Ave, Chicago, IL 60622, USA.
 
@@ -14,4 +14,4 @@ Subterranean is a music venue in Chicago listed on soundcheck. 1 upcoming gig. S
 
 2011 W North Ave, Chicago, IL 60622, USA, Chicago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/subterranean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/subterranean/)*

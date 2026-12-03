@@ -1,6 +1,6 @@
 # KINTEL
 
-KINTEL is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+KINTEL is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 KINTEL is a house and techno artist based in Germany, with 20 gigs on soundcheck across Berlin and Milan. Often billed alongside cliff, BUTZ and Fletchy Boy. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ KINTEL is a house and techno artist based in Germany, with 20 gigs on soundcheck
 
 cliff, BUTZ, Fletchy Boy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kintel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kintel/)*

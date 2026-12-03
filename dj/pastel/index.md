@@ -1,6 +1,6 @@
 # Pastel
 
-Pastel is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Chapiteau - Marseille, Marseille on Sat, 5 Dec 2026.
+Pastel is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Chapiteau - Marseille, Marseille on Sat, 5 Dec 2026.
 
 Pastel is a house and electro artist based in France, with 36 gigs on soundcheck across Berlin, Budapest, Lyon and Marseille and 2 more. Often billed alongside ABI (FR), LAMALICE and Abn - P2z. Next up: Le Chapiteau - Marseille, Marseille on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Pastel is a house and electro artist based in France, with 36 gigs on soundcheck
 
 ABI (FR), LAMALICE, Abn - P2z
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pastel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pastel/)*

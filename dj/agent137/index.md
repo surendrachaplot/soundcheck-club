@@ -1,8 +1,8 @@
 # Agent 137
 
-Agent 137 is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phoenix Landing, Boston on Thu, 3 Dec 2026.
+Agent 137 is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phoenix Landing, Boston on Thu, 3 Dec 2026.
 
-Agent 137 is a drum & bass and jungle artist based in United States of America, with 29 gigs on soundcheck across Boston, New York City, Philadelphia and Toronto and 1 more. Often billed alongside Dave Shichman, DJ Strife and Dieselboy. Next up: Phoenix Landing, Boston on Thu 3 Dec.
+Agent 137 is a drum & bass and jungle artist based in United States of America, with 29 gigs on soundcheck across Boston, New York City, Philadelphia and Toronto and 1 more. Often billed alongside Dave Shichman, Dieselboy and DJ Strife. Next up: Phoenix Landing, Boston on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Agent 137 is a drum & bass and jungle artist based in United States of America, 
 
 ## Shares bills with
 
-Dave Shichman, DJ Strife, Dieselboy
+Dave Shichman, Dieselboy, DJ Strife
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agent137/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agent137/)*

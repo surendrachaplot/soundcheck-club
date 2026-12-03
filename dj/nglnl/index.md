@@ -1,8 +1,8 @@
 # NGL (NL)
 
-NGL (NL) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Vaag, Antwerp on Sat, 5 Dec 2026.
+NGL (NL) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Vaag, Antwerp on Sat, 5 Dec 2026.
 
-NGL (NL) is a techno and industrial artist, with 8 gigs on soundcheck across Antwerp, Belfast, Cologne and Glasgow and 3 more. Often billed alongside LOOKY, Andrew Cairns and Cassa Cristano. Next up: Club Vaag, Antwerp on Sat 5 Dec.
+NGL (NL) is a techno and hardcore artist, with 8 gigs on soundcheck across Antwerp, Belfast, Cologne and Glasgow and 3 more. Often billed alongside LOOKY, Andrew Cairns and Cassa Cristano. Next up: Club Vaag, Antwerp on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ NGL (NL) is a techno and industrial artist, with 8 gigs on soundcheck across Ant
 
 LOOKY, Andrew Cairns, Cassa Cristano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nglnl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nglnl/)*

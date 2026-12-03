@@ -1,8 +1,8 @@
 # Kweku
 
-Kweku is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Wed, 9 Dec 2026.
+Kweku is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Wed, 9 Dec 2026.
 
-Kweku is a club and techno artist based in United States of America, with 33 gigs on soundcheck across Milan, New York City and Rome. Often billed alongside Petal, Connector and Délé. Next up: Mood Ring, New York City on Wed 9 Dec.
+Kweku is a club and techno artist based in United States of America, with 33 gigs on soundcheck across Milan, New York City and Rome. Often billed alongside Petal, Connector and _bbyboi. Next up: Mood Ring, New York City on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Kweku is a club and techno artist based in United States of America, with 33 gig
 
 ## Shares bills with
 
-Petal, Connector, Délé
+Petal, Connector, _bbyboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kweku/)*

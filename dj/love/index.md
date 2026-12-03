@@ -1,8 +1,8 @@
 # LOVE
 
-LOVE is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Room, Montreal on Fri, 11 Dec 2026.
+LOVE is a Reggaeton and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Room, Montreal on Fri, 11 Dec 2026.
 
-LOVE is a reggaeton and neo perreo artist based in Panama, with 32 gigs on soundcheck across Amsterdam, Berlin, Brisbane and London and 4 more. Often billed alongside DINABN, VICTORIA MOURA and Cquestt. Next up: Blue Room, Montreal on Fri 11 Dec.
+LOVE is a reggaeton and baile funk artist based in Panama, with 32 gigs on soundcheck across Amsterdam, Berlin, Brisbane and London and 4 more. Often billed alongside DINABN, VICTORIA MOURA and Cquestt. Next up: Blue Room, Montreal on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ LOVE is a reggaeton and neo perreo artist based in Panama, with 32 gigs on sound
 
 DINABN, VICTORIA MOURA, Cquestt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/love/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/love/)*

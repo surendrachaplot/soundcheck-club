@@ -1,6 +1,6 @@
 # AARON GEHRIG
 
-AARON GEHRIG is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LA Rítmica Club, Valencia on Mon, 7 Dec 2026.
+AARON GEHRIG is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LA Rítmica Club, Valencia on Mon, 7 Dec 2026.
 
 AARON GEHRIG is a house and minimal artist based in Spain, with 24 gigs on soundcheck across Barcelona, Berlin and Valencia. Often billed alongside AAA+, Victor Polo and Pizzicatto. Next up: LA Rítmica Club, Valencia on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ AARON GEHRIG is a house and minimal artist based in Spain, with 24 gigs on sound
 
 AAA+, Victor Polo, Pizzicatto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aarongehrig/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aarongehrig/)*

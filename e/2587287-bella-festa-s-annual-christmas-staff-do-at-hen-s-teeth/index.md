@@ -1,6 +1,6 @@
 # Bella Festa's Annual Christmas Staff Do at Hen's Teeth
 
-Bella Festa's Annual Christmas Staff Do at Hen's Teeth on Wed 23 Dec, Dublin. 5 artists: Aidan, Bella Festa, Fhionn and Harisson and 1 more. House and Disco. See the line-up on soundcheck.
+Bella Festa's Annual Christmas Staff Do at Hen's Teeth on Wed 23 Dec, Dublin. 6 artists: Aidan, Bella Festa, David Diamond and Fhionn and 2 more. House and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,7 @@ Bella Festa's Annual Christmas Staff Do at Hen's Teeth on Wed 23 Dec, Dublin. 5 
 
 - Aidan
 - Bella Festa
+- David Diamond
 - Fhionn
 - Harisson
 - Vote4Pedro

@@ -1,6 +1,6 @@
 # Sarah Q
 
-Sarah Q is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 10 Dec 2026.
+Sarah Q is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 10 Dec 2026.
 
 Sarah Q is a bass and garage artist based in Germany, with 44 gigs on soundcheck across Hamburg and Hannover. Often billed alongside Usus, Freddy Kuno and DJ Babyblade. Next up: Golden Pudel Club, Hamburg on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Sarah Q is a bass and garage artist based in Germany, with 44 gigs on soundcheck
 
 Usus, Freddy Kuno, DJ Babyblade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarahq/)*

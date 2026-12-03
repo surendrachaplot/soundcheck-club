@@ -1,6 +1,6 @@
 # MNSA
 
-MNSA is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elsewhere, New York City on Fri, 4 Dec 2026.
+MNSA is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elsewhere, New York City on Fri, 4 Dec 2026.
 
 MNSA is an electro and pop artist based in Canada, with 55 gigs on soundcheck across Chicago, Detroit, London and Montreal and 3 more. Often billed alongside Nadim Maghzal, Saphe and Arianna Danae. Next up: Elsewhere, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ MNSA is an electro and pop artist based in Canada, with 55 gigs on soundcheck ac
 
 Nadim Maghzal, Saphe, Arianna Danae
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnsa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mnsa/)*

@@ -1,8 +1,8 @@
 # Marina George
 
-Marina George is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 30 Jan 2027.
+Marina George is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 30 Jan 2027.
 
-Marina George is a techno and house artist based in Greece, with 56 gigs on soundcheck across Amsterdam, Athens, Berlin and Hamburg and 6 more. Often billed alongside Vio PRG, tanteEMMA and Danya (DE). Next up: Tresor / Globus, Berlin on Sat 30 Jan.
+Marina George is a techno and house artist based in Greece, with 56 gigs on soundcheck across Amsterdam, Athens, Berlin and Hamburg and 6 more. Often billed alongside tanteEMMA, Vio PRG and Danya (DE). Next up: Tresor / Globus, Berlin on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Marina George is a techno and house artist based in Greece, with 56 gigs on soun
 
 ## Shares bills with
 
-Vio PRG, tanteEMMA, Danya (DE)
+tanteEMMA, Vio PRG, Danya (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinageorge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinageorge/)*

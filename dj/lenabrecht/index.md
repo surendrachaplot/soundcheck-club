@@ -1,8 +1,8 @@
 # Lena Brecht
 
-Lena Brecht is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+Lena Brecht is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
-Lena Brecht is a house and techno artist based in Germany, with 48 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Josiane, Kidcat and ilbroccolovolante. Next up: Renate, Berlin on Sat 26 Dec.
+Lena Brecht is a house and techno artist based in Germany, with 48 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Josiane, ilbroccolovolante and Kidcat. Next up: Renate, Berlin on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lena Brecht is a house and techno artist based in Germany, with 48 gigs on sound
 
 ## Shares bills with
 
-Josiane, Kidcat, ilbroccolovolante
+Josiane, ilbroccolovolante, Kidcat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenabrecht/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenabrecht/)*

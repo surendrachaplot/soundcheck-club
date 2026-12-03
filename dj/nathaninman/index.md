@@ -1,8 +1,8 @@
 # Nathan Inman
 
-Nathan Inman is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plant & Deck, Leeds on Fri, 18 Dec 2026.
+Nathan Inman is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Plant & Deck, Leeds on Fri, 18 Dec 2026.
 
-Nathan Inman is a tech house and house artist based in United Kingdom, with 8 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Mehlor, Cam Harrop and Charlotte Ord. Next up: Plant & Deck, Leeds on Fri 18 Dec.
+Nathan Inman is a house and tech house artist based in United Kingdom, with 8 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Mehlor, Cam Harrop and Charlotte Ord. Next up: Plant & Deck, Leeds on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Nathan Inman is a tech house and house artist based in United Kingdom, with 8 gi
 
 Mehlor, Cam Harrop, Charlotte Ord
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathaninman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathaninman/)*

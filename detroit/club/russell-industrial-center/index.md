@@ -1,6 +1,6 @@
 # Russell Industrial Center
 
-Russell Industrial Center is a music venue in Detroit with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SIDEPIECE‍" on Fri, 4 Dec 2026.
+Russell Industrial Center is a music venue in Detroit with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SIDEPIECE‍" on Fri, 4 Dec 2026.
 
 Russell Industrial Center is a music venue in Detroit listed on soundcheck. 5 upcoming gigs, with line-ups including Nora En Pure, SIDEPIECE, Swimming Paul and Wiley. See dates, start times and who's playing. 1600 Clay Street; Detroit; Michigan; 48211.
 
@@ -18,4 +18,4 @@ Russell Industrial Center is a music venue in Detroit listed on soundcheck. 5 up
 
 1600 Clay Street; Detroit; Michigan; 48211, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/russell-industrial-center/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/russell-industrial-center/)*

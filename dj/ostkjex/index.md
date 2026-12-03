@@ -1,8 +1,8 @@
 # Ost & Kjex
 
-Ost & Kjex is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Villa, Oslo on Sat, 12 Dec 2026.
+Ost & Kjex is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Villa, Oslo on Sat, 12 Dec 2026.
 
-Ost & Kjex are a techno and house duo based in Norway, with 14 gigs on soundcheck across Oslo. Often billed alongside Henrik Villard, Dunk and G-HA. Next up: The Villa, Oslo on Sat 12 Dec.
+Ost & Kjex are a house and techno duo based in Norway, with 14 gigs on soundcheck across Oslo. Often billed alongside Henrik Villard, Dunk and G-HA. Next up: The Villa, Oslo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ost & Kjex are a techno and house duo based in Norway, with 14 gigs on soundchec
 
 Henrik Villard, Dunk, G-HA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ostkjex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ostkjex/)*

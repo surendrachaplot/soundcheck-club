@@ -1,6 +1,6 @@
 # VIVUS
 
-VIVUS is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
+VIVUS is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
 
 VIVUS is a techno and trance artist based in Germany, with 96 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Hamburg and 1 more. Often billed alongside Melushka, 5euroGoldi and Arman John. Next up: Garage Nord, Hannover on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ VIVUS is a techno and trance artist based in Germany, with 96 gigs on soundcheck
 
 Melushka, 5euroGoldi, Arman John
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivus/)*

@@ -1,8 +1,8 @@
 # CYBER RUI
 
-CYBER RUI is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 19 Dec 2026.
+CYBER RUI is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 19 Dec 2026.
 
-CYBER RUI is a techno and hip-hop artist based in Japan, with 23 gigs on soundcheck across Osaka and Tokyo. Often billed alongside YUVIE, Samo and kengotaki. Next up: Circus Tokyo, Tokyo on Sat 19 Dec.
+CYBER RUI is a techno and hip-hop artist based in Japan, with 23 gigs on soundcheck across Osaka and Tokyo. Often billed alongside YUVIE, kengotaki and Samo. Next up: Circus Tokyo, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ CYBER RUI is a techno and hip-hop artist based in Japan, with 23 gigs on soundch
 
 ## Shares bills with
 
-YUVIE, Samo, kengotaki
+YUVIE, kengotaki, Samo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cyberrui/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cyberrui/)*

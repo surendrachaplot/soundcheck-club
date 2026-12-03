@@ -1,8 +1,8 @@
 # Captain Bubblegum
 
-Captain Bubblegum is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 1 Jan 2027.
+Captain Bubblegum is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 1 Jan 2027.
 
-Captain Bubblegum is a trance and techno artist based in Denmark, with 5 gigs on soundcheck across Copenhagen. Often billed alongside dj bootymagic, ALYOSHA and ASTA MARI. Next up: MODULE, Copenhagen on Fri 1 Jan.
+Captain Bubblegum is a trance and techno artist based in Denmark, with 5 gigs on soundcheck across Copenhagen. Often billed alongside dj bootymagic, ALYOSHA and Anders HP. Next up: MODULE, Copenhagen on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Captain Bubblegum is a trance and techno artist based in Denmark, with 5 gigs on
 
 ## Shares bills with
 
-dj bootymagic, ALYOSHA, ASTA MARI
+dj bootymagic, ALYOSHA, Anders HP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/captainbubblegum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/captainbubblegum/)*

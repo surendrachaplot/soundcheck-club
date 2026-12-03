@@ -1,6 +1,6 @@
 # Tyrel Williams
 
-Tyrel Williams is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Sat, 19 Dec 2026.
+Tyrel Williams is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Sat, 19 Dec 2026.
 
 Tyrel Williams is a house and acid artist based in United States of America, with 60 gigs on soundcheck across Berlin, Chicago, Dallas/Fort Worth and Denver and 7 more. Often billed alongside Solar, C.L.A.W.S. and Mozhgan. Next up: F8 1192 Folsom, San Francisco/Oakland on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Tyrel Williams is a house and acid artist based in United States of America, wit
 
 Solar, C.L.A.W.S., Mozhgan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tyrelwilliams/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tyrelwilliams/)*

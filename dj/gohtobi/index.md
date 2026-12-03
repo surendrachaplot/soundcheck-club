@@ -1,8 +1,8 @@
 # Gohtobi
 
-Gohtobi is a Techno and Reggaeton artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 11 Dec 2026.
+Gohtobi is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 11 Dec 2026.
 
-Gohtobi is a techno and reggaeton artist based in Mexico, with 20 gigs on soundcheck across Estado De M Xico, Guadalajara, Mexico City and Osaka. Often billed alongside Cabe, Ramiel II and Disorder44. Next up: nueve cero nueve, Mexico City on Fri 11 Dec.
+Gohtobi is a techno and acid artist based in Mexico, with 20 gigs on soundcheck across Estado De M Xico, Guadalajara, Mexico City and Osaka. Often billed alongside Cabe, Ramiel II and Disorder44. Next up: nueve cero nueve, Mexico City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Gohtobi is a techno and reggaeton artist based in Mexico, with 20 gigs on soundc
 
 Cabe, Ramiel II, Disorder44
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gohtobi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gohtobi/)*

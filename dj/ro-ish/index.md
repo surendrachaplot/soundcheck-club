@@ -1,8 +1,8 @@
 # RÓ-ish
 
-RÓ-ish is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
+RÓ-ish is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
 
-RÓ-ish is a dub and bass artist, with 14 gigs on soundcheck across Berlin. Often billed alongside Gościńska, ANDI A. and N ska. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
+RÓ-ish is a bass and breakbeat artist, with 14 gigs on soundcheck across Berlin. Often billed alongside Gościńska, ANDI A. and iarna. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ RÓ-ish is a dub and bass artist, with 14 gigs on soundcheck across Berlin. Ofte
 
 ## Shares bills with
 
-Gościńska, ANDI A., N ska
+Gościńska, ANDI A., iarna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ro-ish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ro-ish/)*

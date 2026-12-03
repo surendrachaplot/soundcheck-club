@@ -1,6 +1,6 @@
 # DU'DU (MX)
 
-DU'DU (MX) is a Baile Funk and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 12 Dec 2026.
+DU'DU (MX) is a Baile Funk and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Versalles 64, Mexico City on Sat, 12 Dec 2026.
 
 DU'DU (MX) is a baile funk and funk / soul artist based in Brazil, with 22 gigs on soundcheck across Mexico City. Often billed alongside Katarra, Black Daria and KRISTYA. Next up: Versalles 64, Mexico City on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ DU'DU (MX) is a baile funk and funk / soul artist based in Brazil, with 22 gigs 
 
 Katarra, Black Daria, KRISTYA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dudu-mx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dudu-mx/)*

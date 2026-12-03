@@ -1,8 +1,8 @@
 # Sama' Abdulhadi
 
-Sama' Abdulhadi is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cairo Jazz Club 610, Egypt on Thu, 3 Dec 2026.
+Sama' Abdulhadi is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cairo Jazz Club 610, Egypt on Thu, 3 Dec 2026.
 
-Sama' Abdulhadi is a techno and house artist based in Palestine, with 177 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beirut and 61 more. Often billed alongside Richie Hawtin, Ben Klock and Anfisa Letyago. Next up: Cairo Jazz Club 610, Egypt on Thu 3 Dec.
+Sama' Abdulhadi is a techno and house artist based in Palestine, with 178 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beirut and 61 more. Often billed alongside Richie Hawtin, Ben Klock and Anfisa Letyago. Next up: Cairo Jazz Club 610, Egypt on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Sama' Abdulhadi is a techno and house artist based in Palestine, with 177 gigs o
 | Sat, 5 Dec 2026 | Warehouse Beirut | Beirut |
 | Fri, 11 Dec 2026 | Magazzini Generali | Milan |
 | Fri, 25 Dec 2026 | Lux Fragil | Lisbon |
+| Sat, 26 Dec 2026 | Switch | Porto |
 | Sat, 13 Mar 2027 | FOLD | London |
 | Sat, 3 Apr 2027 | Maimarkthalle | Mannheim |
 
@@ -30,4 +31,4 @@ Sama' Abdulhadi is a techno and house artist based in Palestine, with 177 gigs o
 
 Richie Hawtin, Ben Klock, Anfisa Letyago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samaabdulhadi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samaabdulhadi/)*

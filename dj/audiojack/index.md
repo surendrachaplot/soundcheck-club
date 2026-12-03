@@ -1,8 +1,8 @@
 # Audiojack
 
-Audiojack is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
+Audiojack is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
 
-Audiojack is a house and tech house artist based in United Kingdom, with 25 gigs on soundcheck across Adelaide, Auckland, Barcelona and Berlin and 11 more. Often billed alongside Black Coffee, DJ Tennis and Damian Lazarus. Next up: Harbor Island, San Diego on Thu 31 Dec.
+Audiojack is a house and tech house artist based in United Kingdom, with 25 gigs on soundcheck across Adelaide, Auckland, Barcelona and Berlin and 11 more. Often billed alongside Black Coffee, Damian Lazarus and DJ Tennis. Next up: Harbor Island, San Diego on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Audiojack is a house and tech house artist based in United Kingdom, with 25 gigs
 
 ## Shares bills with
 
-Black Coffee, DJ Tennis, Damian Lazarus
+Black Coffee, Damian Lazarus, DJ Tennis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audiojack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audiojack/)*

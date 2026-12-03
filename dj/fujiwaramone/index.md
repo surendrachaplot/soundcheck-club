@@ -1,8 +1,8 @@
 # FUJIWARAMONE
 
-FUJIWARAMONE is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+FUJIWARAMONE is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
-FUJIWARAMONE is a techno and psytrance artist based in Japan, with 10 gigs on soundcheck across Tokyo. Often billed alongside AYANA KOSHIBA, AMG SAIMURA (TECHVANE) and AMIDAdrive. Next up: HVEN, Tokyo on Sat 5 Dec.
+FUJIWARAMONE is a techno and acid artist based in Japan, with 10 gigs on soundcheck across Tokyo. Often billed alongside AYANA KOSHIBA, AMG SAIMURA (TECHVANE) and AMIDAdrive. Next up: HVEN, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ FUJIWARAMONE is a techno and psytrance artist based in Japan, with 10 gigs on so
 
 AYANA KOSHIBA, AMG SAIMURA (TECHVANE), AMIDAdrive
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fujiwaramone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fujiwaramone/)*

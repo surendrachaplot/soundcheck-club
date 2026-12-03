@@ -1,6 +1,6 @@
 # ELOQ
 
-ELOQ is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Poolen, Copenhagen on Fri, 11 Dec 2026.
+ELOQ is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Poolen, Copenhagen on Fri, 11 Dec 2026.
 
 ELOQ is a garage and house artist based in Denmark, with 35 gigs on soundcheck across Antwerp, Brighton, Bristol and Copenhagen and 9 more. Often billed alongside Main Phase, Megan Wroe and Silva Bumpa. Next up: Poolen, Copenhagen on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ ELOQ is a garage and house artist based in Denmark, with 35 gigs on soundcheck a
 
 Main Phase, Megan Wroe, Silva Bumpa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eloq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eloq/)*

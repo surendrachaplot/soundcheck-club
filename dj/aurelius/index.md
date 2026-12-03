@@ -1,8 +1,8 @@
 # Aurelius
 
-Aurelius is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Doka, Amsterdam on Fri, 22 Jan 2027.
+Aurelius is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Doka, Amsterdam on Fri, 22 Jan 2027.
 
-Aurelius is a house and techno artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Stockholm. Often billed alongside ItsOk, Tsepo and charlie.pxls. Next up: Doka, Amsterdam on Fri 22 Jan.
+Aurelius is a house and bass artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Stockholm. Often billed alongside charlie.pxls, ItsOk and Tsepo. Next up: Doka, Amsterdam on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Aurelius is a house and techno artist based in Netherlands, with 29 gigs on soun
 
 ## Shares bills with
 
-ItsOk, Tsepo, charlie.pxls
+charlie.pxls, ItsOk, Tsepo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aurelius/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aurelius/)*

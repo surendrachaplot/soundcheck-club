@@ -1,8 +1,8 @@
 # VØID
 
-VØID is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
+VØID is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
 
-VØID is a techno and trance artist based in Georgia, with 7 gigs on soundcheck across Auckland, Ibiza, Melbourne and Paris and 1 more. Often billed alongside Aggro, Andwahn and Caspa. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
+VØID is a techno and bass artist based in Georgia, with 7 gigs on soundcheck across Auckland, Ibiza, Melbourne and Paris and 1 more. Often billed alongside Aggro, Andwahn and Caspa. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ VØID is a techno and trance artist based in Georgia, with 7 gigs on soundcheck 
 
 Aggro, Andwahn, Caspa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/void/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/void/)*

@@ -1,8 +1,8 @@
 # Industries
 
-Industries is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Liquidate, Manchester on Fri, 11 Dec 2026.
+Industries is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Liquidate, Manchester on Fri, 11 Dec 2026.
 
-Industries is a house and electro artist based in United Kingdom, with 7 gigs on soundcheck across Manchester. Often billed alongside Antoin KMA, David KMA and ISA (UK). Next up: Liquidate, Manchester on Fri 11 Dec.
+Industries is an electro and house artist based in United Kingdom, with 7 gigs on soundcheck across Manchester. Often billed alongside Antoin KMA, David KMA and ISA (UK). Next up: Liquidate, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Industries is a house and electro artist based in United Kingdom, with 7 gigs on
 
 Antoin KMA, David KMA, ISA (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/industries/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/industries/)*

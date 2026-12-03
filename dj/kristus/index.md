@@ -1,6 +1,6 @@
 # KRISTUS
 
-KRISTUS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
+KRISTUS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
 
 KRISTUS is a techno and industrial artist based in Austria, with 5 gigs on soundcheck across Vienna. Often billed alongside Dj Wifi, Anatol and Trugbild. Next up: Das Werk, Vienna on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ KRISTUS is a techno and industrial artist based in Austria, with 5 gigs on sound
 
 Dj Wifi (3), Anatol, Trugbild
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kristus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kristus/)*

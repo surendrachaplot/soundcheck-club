@@ -1,8 +1,8 @@
 # Scholar Tee
 
-Scholar Tee is a Amapiano and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brixton Mega Venue, London on Sat, 3 Apr 2027.
+Scholar Tee is a Amapiano and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Brixton Mega Venue, London on Sat, 3 Apr 2027.
 
-Scholar Tee is an amapiano and house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Pioneer, Jerome Kidman and DJ Bobby Digital. Next up: TBA - Brixton Mega Venue, London on Sat 3 Apr.
+Scholar Tee is an amapiano and house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Pioneer, Jerome Kidman and Danny Blaze. Next up: TBA - Brixton Mega Venue, London on Sat 3 Apr.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Scholar Tee is an amapiano and house artist based in United Kingdom, with 14 gig
 
 ## Shares bills with
 
-Pioneer, Jerome Kidman, DJ Bobby Digital
+Pioneer, Jerome Kidman, Danny Blaze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scholartee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scholartee/)*

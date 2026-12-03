@@ -1,8 +1,8 @@
 # Acidwork
 
-Acidwork is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Fri, 11 Dec 2026.
+Acidwork is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Faust, Seoul on Fri, 11 Dec 2026.
 
-Acidwork is a house and club artist based in South Korea, with 158 gigs on soundcheck across Seoul, Sydney and Tokyo. Often billed alongside Jesse You, Jucid and JNS. Next up: Faust, Seoul on Fri 11 Dec.
+Acidwork is a house and club artist based in South Korea, with 158 gigs on soundcheck across Seoul, Sydney and Tokyo. Often billed alongside Jesse You, Jucid and Jimin. Next up: Faust, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Acidwork is a house and club artist based in South Korea, with 158 gigs on sound
 
 ## Shares bills with
 
-Jesse You, Jucid, JNS
+Jesse You, Jucid, Jimin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidwork/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidwork/)*

@@ -1,6 +1,6 @@
 # Valeria Litvakov
 
-Valeria Litvakov is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Fri, 11 Dec 2026.
+Valeria Litvakov is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Fri, 11 Dec 2026.
 
 Valeria Litvakov is a club and experimental artist based in Germany, with 20 gigs on soundcheck across Barcelona, Berlin, Brussels and Copenhagen and 4 more. Often billed alongside 300SkullsAndCounting, Oli XL and 3LNA. Next up: Sensorium, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Valeria Litvakov is a club and experimental artist based in Germany, with 20 gig
 
 300SkullsAndCounting, Oli XL, 3LNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valerialitvakov/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valerialitvakov/)*

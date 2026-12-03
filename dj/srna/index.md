@@ -1,8 +1,8 @@
 # SRNA
 
-SRNA is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
+SRNA is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
 
-SRNA is a techno and electronica artist based in Serbia, with 11 gigs on soundcheck across Belgrade. Often billed alongside ANSHI, Cvayn and cmic.akk. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
+SRNA is a techno and electronica artist based in Serbia, with 11 gigs on soundcheck across Belgrade. Often billed alongside ANSHI, cmic.akk and Cvayn. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SRNA is a techno and electronica artist based in Serbia, with 11 gigs on soundch
 
 ## Shares bills with
 
-ANSHI, Cvayn, cmic.akk
+ANSHI, cmic.akk, Cvayn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/srna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/srna/)*

@@ -1,8 +1,8 @@
 # Genosidra
 
-Genosidra is a Latin Bass and Guaracha artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Sat, 12 Dec 2026.
+Genosidra is a Latin Bass and Guaracha artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Sat, 12 Dec 2026.
 
-Genosidra is a latin bass and guaracha artist based in Colombia, with 42 gigs on soundcheck across Barcelona, Berlin, Bogotá and Buenos Aires and 15 more. Often billed alongside Lechuga Zafiro, Gadutra and TAYHANA. Next up: Video Club, Bogotá on Sat 12 Dec.
+Genosidra is a latin bass and guaracha artist based in Colombia, with 42 gigs on soundcheck across Barcelona, Berlin, Bogotá and Buenos Aires and 15 more. Often billed alongside Lechuga Zafiro, fks and Gadutra. Next up: Video Club, Bogotá on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Genosidra is a latin bass and guaracha artist based in Colombia, with 42 gigs on
 
 ## Shares bills with
 
-Lechuga Zafiro, Gadutra, TAYHANA
+Lechuga Zafiro, fks, Gadutra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genosidra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genosidra/)*

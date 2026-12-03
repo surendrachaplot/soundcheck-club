@@ -1,6 +1,6 @@
 # Szunflower
 
-Szunflower is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fi, Cologne on Fri, 4 Dec 2026.
+Szunflower is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fi, Cologne on Fri, 4 Dec 2026.
 
 Szunflower is a techno and trance artist based in Germany, with 25 gigs on soundcheck across Cologne, Dortmund / Essen, Düsseldorf and Frankfurt. Often billed alongside Gutkind, Tschatsching and Shrff. Next up: fi, Cologne on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Szunflower is a techno and trance artist based in Germany, with 25 gigs on sound
 
 Gutkind, Tschatsching, Shrff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szunflower/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szunflower/)*

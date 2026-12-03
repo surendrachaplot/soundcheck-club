@@ -1,8 +1,8 @@
 # Femur
 
-Femur is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 5 Dec 2026.
+Femur is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 5 Dec 2026.
 
-Femur is a techno and house artist based in Germany, with 23 gigs on soundcheck across Barcelona, Berlin, Bordeaux and Lyon. Often billed alongside CHRANDY, Ina Vietha and elliephunk. Next up: Renate, Berlin on Sat 5 Dec.
+Femur is a techno and house artist based in Germany, with 23 gigs on soundcheck across Barcelona, Berlin, Bordeaux and Lyon. Often billed alongside CHRANDY, elliephunk and Ina Vietha. Next up: Renate, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Femur is a techno and house artist based in Germany, with 23 gigs on soundcheck 
 
 ## Shares bills with
 
-CHRANDY, Ina Vietha, elliephunk
+CHRANDY, elliephunk, Ina Vietha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femur/)*

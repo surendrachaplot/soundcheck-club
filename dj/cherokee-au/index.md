@@ -1,8 +1,8 @@
 # Cherokee (AU)
 
-Cherokee (AU) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
+Cherokee (AU) is a House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
 
-Cherokee (AU) is a house and techno artist based in Australia, with 9 gigs on soundcheck across Brussels, Detroit, Ghent and Melbourne and 1 more. Often billed alongside Ava Eva, Bruce Bailey and Chris NG. Next up: Charlatan, Ghent on Sat 30 Jan.
+Cherokee (AU) is a house and afro tech artist based in Australia, with 9 gigs on soundcheck across Brussels, Detroit, Ghent and Melbourne and 1 more. Often billed alongside Ava Eva, Bruce Bailey and Chris NG. Next up: Charlatan, Ghent on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Cherokee (AU) is a house and techno artist based in Australia, with 9 gigs on so
 
 Ava Eva, Bruce Bailey, Chris NG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherokee-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherokee-au/)*

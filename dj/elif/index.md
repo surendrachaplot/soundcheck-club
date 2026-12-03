@@ -1,6 +1,6 @@
 # ELIF
 
-ELIF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bikini Club, Barcelona on Fri, 4 Dec 2026.
+ELIF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bikini Club, Barcelona on Fri, 4 Dec 2026.
 
 ELIF is a house and techno artist based in Turkey, with 155 gigs on soundcheck across Amsterdam, Bali, Baltimore and Barcelona and 39 more. Often billed alongside Mira, Chris Schwarzwälder and Britta Arnold. Next up: Bikini Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ ELIF is a house and techno artist based in Turkey, with 155 gigs on soundcheck a
 
 Mira, Chris Schwarzwälder, Britta Arnold
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elif/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elif/)*

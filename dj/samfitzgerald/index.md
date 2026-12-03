@@ -1,6 +1,6 @@
 # Sam Fitzgerald
 
-Sam Fitzgerald is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
+Sam Fitzgerald is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
 
 Sam Fitzgerald is a house and techno artist based in Japan, with 26 gigs on soundcheck across Seoul and Tokyo. Often billed alongside Kenji Takimi, YOSHIROTTEN and Daichi. Next up: MIDNIGHT EAST, Tokyo on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Sam Fitzgerald is a house and techno artist based in Japan, with 26 gigs on soun
 
 Kenji Takimi, YOSHIROTTEN, Daichi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfitzgerald/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfitzgerald/)*

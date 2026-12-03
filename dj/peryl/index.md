@@ -1,8 +1,8 @@
 # Peryl
 
-Peryl is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Start.Bahn - Genezarethkirche, Berlin on Thu, 3 Dec 2026.
+Peryl is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Start.Bahn - Genezarethkirche, Berlin on Thu, 3 Dec 2026.
 
-Peryl is a techno and experimental artist based in Germany, with 32 gigs on soundcheck across Berlin, Brussels, Dortmund / Essen and Kanto and 6 more. Often billed alongside Rødhåd, Adriana Lopez and Ignez. Next up: Start.Bahn - Genezarethkirche, Berlin on Thu 3 Dec.
+Peryl is a techno and ambient artist based in Germany, with 32 gigs on soundcheck across Berlin, Brussels, Dortmund / Essen and Kanto and 6 more. Often billed alongside Rødhåd, Adriana Lopez and Ignez. Next up: Start.Bahn - Genezarethkirche, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Peryl is a techno and experimental artist based in Germany, with 32 gigs on soun
 
 Rødhåd, Adriana Lopez, Ignez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peryl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peryl/)*

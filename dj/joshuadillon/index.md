@@ -1,6 +1,6 @@
 # Joshua Dillon
 
-Joshua Dillon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mdlr, Singapore on Sat, 26 Dec 2026.
+Joshua Dillon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mdlr, Singapore on Sat, 26 Dec 2026.
 
 Joshua Dillon is a techno and house artist based in Singapore, with 58 gigs on soundcheck across Kuala Lumpur and Singapore. Often billed alongside Vinnie Stew, sho&tell and VAIBS. Next up: Mdlr, Singapore on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Joshua Dillon is a techno and house artist based in Singapore, with 58 gigs on s
 
 Vinnie Stew, sho&tell, VAIBS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshuadillon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshuadillon/)*

@@ -1,8 +1,8 @@
 # Roklem
 
-Roklem is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Sat, 19 Dec 2026.
+Roklem is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Sat, 19 Dec 2026.
 
-Roklem is a drum & bass and dubstep artist, with 14 gigs on soundcheck across Antwerp, Basel, Berlin and Cologne and 3 more. Often billed alongside Sebalo, BUKEZ FINEZT and Badlokk. Next up: Fuchs2, Prague on Sat 19 Dec.
+Roklem is a drum & bass and dubstep artist, with 14 gigs on soundcheck across Antwerp, Basel, Berlin and Cologne and 3 more. Often billed alongside Sebalo, Badlokk and BUKEZ FINEZT. Next up: Fuchs2, Prague on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Roklem is a drum & bass and dubstep artist, with 14 gigs on soundcheck across An
 
 ## Shares bills with
 
-Sebalo, BUKEZ FINEZT, Badlokk
+Sebalo, Badlokk, BUKEZ FINEZT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roklem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roklem/)*

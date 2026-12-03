@@ -1,8 +1,8 @@
 # rimi
 
-rimi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWWβ, Tokyo on Fri, 25 Dec 2026.
+rimi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WWWβ, Tokyo on Fri, 25 Dec 2026.
 
-rimi is a techno and house artist based in Japan, with 57 gigs on soundcheck across Bratislava, Kyoto, Osaka and Seoul and 1 more. Often billed alongside Vís, eijin and ntank. Next up: WWWβ, Tokyo on Fri 25 Dec.
+rimi is a techno and house artist based in Japan, with 57 gigs on soundcheck across Bratislava, Kyoto, Osaka and Seoul and 1 more. Often billed alongside eijin, Vís and ntank. Next up: WWWβ, Tokyo on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ rimi is a techno and house artist based in Japan, with 57 gigs on soundcheck acr
 
 ## Shares bills with
 
-Vís (1), eijin, ntank
+eijin, Vís (1), ntank
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rimi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rimi/)*

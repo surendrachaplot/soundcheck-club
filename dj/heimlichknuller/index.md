@@ -1,8 +1,8 @@
 # Heimlich Knüller
 
-Heimlich Knüller is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sun, 20 Dec 2026.
+Heimlich Knüller is a Downtempo and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Sun, 20 Dec 2026.
 
-Heimlich Knüller is a techno and downtempo artist based in Germany, with 86 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 17 more. Often billed alongside Mimi Love, Mira and Pauli Pocket. Next up: Beate Uwe, Berlin on Sun 20 Dec.
+Heimlich Knüller is a downtempo and techno artist based in Germany, with 86 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 17 more. Often billed alongside Mimi Love, Mira and Pauli Pocket. Next up: Beate Uwe, Berlin on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Heimlich Knüller is a techno and downtempo artist based in Germany, with 86 gig
 
 Mimi Love, Mira, Pauli Pocket
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heimlichknuller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heimlichknuller/)*

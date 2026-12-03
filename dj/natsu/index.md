@@ -1,8 +1,8 @@
 # Natsu
 
-Natsu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bulbul Berlin, Berlin on Thu, 17 Dec 2026.
+Natsu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bulbul Berlin, Berlin on Thu, 17 Dec 2026.
 
-Natsu is a house and techno artist based in Germany, with 27 gigs on soundcheck across Berlin, Hamburg, Los Angeles and Strasbourg and 1 more. Often billed alongside JØSH., Malvadisco and NOIA. Next up: Bulbul Berlin, Berlin on Thu 17 Dec.
+Natsu is a house and techno artist based in Germany, with 27 gigs on soundcheck across Berlin, Hamburg, Los Angeles and Strasbourg and 1 more. Often billed alongside JØSH., Malvadisco and materia hache. Next up: Bulbul Berlin, Berlin on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Natsu is a house and techno artist based in Germany, with 27 gigs on soundcheck 
 
 ## Shares bills with
 
-JØSH., Malvadisco, NOIA
+JØSH., Malvadisco, materia hache
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsu/)*

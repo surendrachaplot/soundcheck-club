@@ -1,8 +1,8 @@
 # Shutupgeorgia
 
-Shutupgeorgia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
+Shutupgeorgia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
 
-Shutupgeorgia is a house and techno artist based in Australia, with 12 gigs on soundcheck across Sydney. Often billed alongside Silly Lily, Jacqui Cunningham and Jane Decks. Next up: Chinese Laundry, Sydney on Sat 5 Dec.
+Shutupgeorgia is a house and disco artist based in Australia, with 12 gigs on soundcheck across Sydney. Often billed alongside Silly Lily, Jacqui Cunningham and Jane Decks. Next up: Chinese Laundry, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Shutupgeorgia is a house and techno artist based in Australia, with 12 gigs on s
 
 Silly Lily, Jacqui Cunningham, Jane Decks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shutupgeorgia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shutupgeorgia/)*

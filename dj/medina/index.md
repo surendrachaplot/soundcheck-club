@@ -1,8 +1,8 @@
 # MEDINA
 
-MEDINA is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Thu, 24 Dec 2026.
+MEDINA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at City Hall, Barcelona on Thu, 24 Dec 2026.
 
-MEDINA is a techno and minimal techno artist based in United States of America, with 24 gigs on soundcheck across Barcelona, New York City and Tallinn. Often billed alongside Adrian Hex, KRAVE and Katja Adrikova. Next up: City Hall, Barcelona on Thu 24 Dec.
+MEDINA is a techno and house artist based in United States of America, with 24 gigs on soundcheck across Barcelona, New York City and Tallinn. Often billed alongside Adrian Hex, Katja Adrikova and KRAVE. Next up: City Hall, Barcelona on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MEDINA is a techno and minimal techno artist based in United States of America, 
 
 ## Shares bills with
 
-Adrian Hex, KRAVE, Katja Adrikova
+Adrian Hex, Katja Adrikova, KRAVE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/medina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/medina/)*

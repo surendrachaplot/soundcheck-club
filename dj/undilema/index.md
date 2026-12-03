@@ -1,6 +1,6 @@
 # Un Dilema
 
-Un Dilema is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
+Un Dilema is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
 
 Un Dilema is a club and techno artist based in Mexico, with 59 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Bluecommand, 1OO1O and Basho. Next up: CHICO, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Un Dilema is a club and techno artist based in Mexico, with 59 gigs on soundchec
 
 Bluecommand, 1OO1O, Basho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/undilema/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/undilema/)*

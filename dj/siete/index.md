@@ -1,8 +1,8 @@
 # SIETE
 
-SIETE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
+SIETE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
 
-SIETE is a techno and house artist based in United States of America, with 30 gigs on soundcheck across Barcelona, Bogotá, Los Angeles and Mexico City and 5 more. Often billed alongside Siete Catorce, CUERPOS and Coyado. Next up: Club Rawhide, New York City on Fri 4 Dec.
+SIETE is a techno and house artist based in United States of America, with 30 gigs on soundcheck across Barcelona, Bogotá, Los Angeles and Mexico City and 5 more. Often billed alongside Siete Catorce, Coyado and CUERPOS. Next up: Club Rawhide, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SIETE is a techno and house artist based in United States of America, with 30 gi
 
 ## Shares bills with
 
-Siete Catorce, CUERPOS, Coyado
+Siete Catorce, Coyado, CUERPOS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siete/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siete/)*

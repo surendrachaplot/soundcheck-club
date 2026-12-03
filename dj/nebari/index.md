@@ -1,8 +1,8 @@
 # Nebari
 
-Nebari is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at berlinClub, Madrid on Sat, 19 Dec 2026.
+Nebari is a Club and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at berlinClub, Madrid on Sat, 19 Dec 2026.
 
-Nebari is a club and techno artist based in Spain, with 104 gigs on soundcheck across Madrid. Often billed alongside Gaskón, Raquel X and PERARNAU IV. Next up: berlinClub, Madrid on Sat 19 Dec.
+Nebari is a club and acid artist based in Spain, with 104 gigs on soundcheck across Madrid. Often billed alongside Gaskón, Raquel X and PERARNAU IV. Next up: berlinClub, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nebari is a club and techno artist based in Spain, with 104 gigs on soundcheck a
 
 Gaskón, Raquel X, PERARNAU IV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nebari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nebari/)*

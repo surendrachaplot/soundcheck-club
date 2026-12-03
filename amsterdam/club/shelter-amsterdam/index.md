@@ -1,6 +1,6 @@
 # Shelter Amsterdam
 
-Shelter Amsterdam is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sam Alfred (all night)" on Fri, 4 Dec 2026.
+Shelter Amsterdam is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sam Alfred (all night)" on Fri, 4 Dec 2026.
 
 Shelter Amsterdam is a music venue in Amsterdam listed on soundcheck. 21 upcoming gigs, with line-ups including A For Alpha, AJ Christou, Ammé and Automatic Writing and 2 more. See dates, start times and who's playing. Overhoeksplein 3, 1031KS, Amsterdam.
 
@@ -10,7 +10,7 @@ Shelter Amsterdam is a music venue in Amsterdam listed on soundcheck. 21 upcomin
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Sam Alfred (all night) |  |
 | Sat, 5 Dec 2026 | Hot Since 82, Juliana X, Kim April | Charlie Boon, Hot Since 82, Juliana X, Kim April, Seor |
-| Fri, 11 Dec 2026 | VBX x Automatic | Automatic Writing, Cap, E.LINA, Morgan, Noach, Sonja Moonear |
+| Fri, 11 Dec 2026 | VBX x Automatic | Automatic Writing, Cap, E.LINA, Morgan, Noach, Sonja Moonear, Voss |
 | Sat, 12 Dec 2026 | AJ Christou, James Poole, Sem Jacobs | AJ Christou, Ammé, James Poole, Ken Spieker |
 | Fri, 18 Dec 2026 | Dennis Quin B2B Job de Jong (all night) | Dennis Quin, Job de Jong |
 | Sat, 19 Dec 2026 | Shelter presents: CLUB.RECORD / S-candalo, DJ Spit, ESTRELLA, Vasco, Victor | DJ Spit, ESTRELLA, Kevin Lo, Pelanoir, S-candalo, Vasco, Victor (DE) |
@@ -23,4 +23,4 @@ Shelter Amsterdam is a music venue in Amsterdam listed on soundcheck. 21 upcomin
 
 Overhoeksplein 3, 1031KS, Amsterdam, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/shelter-amsterdam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/shelter-amsterdam/)*

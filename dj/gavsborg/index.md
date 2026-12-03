@@ -1,8 +1,8 @@
 # Gavsborg
 
-Gavsborg is a Dub and Dancehall artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 12 Dec 2026.
+Gavsborg is a Dub and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 12 Dec 2026.
 
-Gavsborg is a dub and dancehall artist based in Jamaica, with 47 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 11 more. Often billed alongside MBODJ, Baba Sy and Marylou. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 12 Dec.
+Gavsborg is a dub and bass artist based in Jamaica, with 47 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 11 more. Often billed alongside MBODJ, Baba Sy and Marylou. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Gavsborg is a dub and dancehall artist based in Jamaica, with 47 gigs on soundch
 
 MBODJ, Baba Sy, Marylou
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavsborg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavsborg/)*

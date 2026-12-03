@@ -1,8 +1,8 @@
 # Omar Souleyman
 
-Omar Souleyman is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at den Atelier, Luxembourg on Fri, 5 Mar 2027.
+Omar Souleyman is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at den Atelier, Luxembourg on Fri, 5 Mar 2027.
 
-Omar Souleyman is a house and electro artist, with 32 gigs on soundcheck across Athens, Bali, Barcelona and Brussels and 18 more. Often billed alongside Ben UFO, Ehua and Folamour. Next up: den Atelier, Luxembourg on Fri 5 Mar.
+Omar Souleyman is a house and club artist, with 32 gigs on soundcheck across Athens, Bali, Barcelona and Brussels and 18 more. Often billed alongside Ben UFO, Ehua and Folamour. Next up: den Atelier, Luxembourg on Fri 5 Mar.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Omar Souleyman is a house and electro artist, with 32 gigs on soundcheck across 
 
 Ben UFO, Ehua, Folamour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omarsouleyman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omarsouleyman/)*

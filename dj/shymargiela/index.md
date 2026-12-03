@@ -1,8 +1,8 @@
 # Shy Margiela
 
-Shy Margiela is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Afër, Houston on Fri, 18 Dec 2026.
+Shy Margiela is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Afër, Houston on Fri, 18 Dec 2026.
 
-Shy Margiela is a club and techno artist based in United States of America, with 14 gigs on soundcheck across Atlanta, Austin, Detroit and Houston and 3 more. Often billed alongside Amarji King, HYPERFEMME and Mexican Jihad. Next up: Afër, Houston on Fri 18 Dec.
+Shy Margiela is a club and techno artist based in United States of America, with 14 gigs on soundcheck across Atlanta, Austin, Detroit and Houston and 3 more. Often billed alongside Amarji King, HYPERFEMME and kuntress. Next up: Afër, Houston on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Shy Margiela is a club and techno artist based in United States of America, with
 
 ## Shares bills with
 
-Amarji King, HYPERFEMME, Mexican Jihad
+Amarji King, HYPERFEMME, kuntress
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shymargiela/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shymargiela/)*

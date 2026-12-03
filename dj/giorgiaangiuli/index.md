@@ -1,6 +1,6 @@
 # Giorgia Angiuli
 
-Giorgia Angiuli is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Octava, Bogotá on Fri, 11 Dec 2026.
+Giorgia Angiuli is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Octava, Bogotá on Fri, 11 Dec 2026.
 
 Giorgia Angiuli is a techno and house artist based in Italy, with 79 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 30 more. Often billed alongside Lino Fuso, Anfisa Letyago and Cambric. Next up: Octava, Bogotá on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Giorgia Angiuli is a techno and house artist based in Italy, with 79 gigs on sou
 
 Lino Fuso, Anfisa Letyago, Cambric
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiaangiuli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giorgiaangiuli/)*

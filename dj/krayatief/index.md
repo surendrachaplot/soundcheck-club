@@ -1,6 +1,6 @@
 # Kray Atief
 
-Kray Atief is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at murmur, Amsterdam on Sat, 5 Dec 2026.
+Kray Atief is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at murmur, Amsterdam on Sat, 5 Dec 2026.
 
 Kray Atief is a dub and experimental artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam. Often billed alongside SBS, Anna Randt and Annebel. Next up: murmur, Amsterdam on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kray Atief is a dub and experimental artist based in Netherlands, with 20 gigs o
 
 SBS (2), Anna Randt, Annebel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krayatief/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krayatief/)*

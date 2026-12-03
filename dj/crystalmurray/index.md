@@ -1,8 +1,8 @@
 # Crystal Murray
 
-Crystal Murray is a Hip-Hop and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SJQ, London on Tue, 8 Dec 2026.
+Crystal Murray is a Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SJQ, London on Tue, 8 Dec 2026.
 
-Crystal Murray is a hip-hop and pop artist based in France, with 13 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Hamburg and 3 more. Often billed alongside Ryoji Ikeda, Ahadadream and Amor Satyr. Next up: SJQ, London on Tue 8 Dec.
+Crystal Murray is a bass and electro artist based in France, with 13 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Hamburg and 3 more. Often billed alongside Ryoji Ikeda, Ahadadream and Âme. Next up: SJQ, London on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Crystal Murray is a hip-hop and pop artist based in France, with 13 gigs on soun
 
 ## Shares bills with
 
-Ryoji Ikeda, Ahadadream, Amor Satyr
+Ryoji Ikeda, Ahadadream, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crystalmurray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crystalmurray/)*

@@ -1,8 +1,8 @@
 # Hosca (2)
 
-Hosca (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Fri, 11 Dec 2026.
+Hosca (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Fri, 11 Dec 2026.
 
-Hosca is a techno and house artist, with 18 gigs on soundcheck across Barcelona, Osaka and Sydney. Often billed alongside Alex Albrecht, Bichue and Children of The Mist. Next up: TBA, Sydney on Fri 11 Dec.
+Hosca is a techno and house artist, with 18 gigs on soundcheck across Barcelona, Osaka and Sydney. Often billed alongside Alex Albrecht, artefacts and bacteria grl. Next up: TBA, Sydney on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Hosca is a techno and house artist, with 18 gigs on soundcheck across Barcelona,
 
 ## Shares bills with
 
-Alex Albrecht, Bichue, Children of The Mist
+Alex Albrecht, artefacts, bacteria grl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hosca-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hosca-2/)*

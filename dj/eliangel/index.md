@@ -1,8 +1,8 @@
 # Eliangel
 
-Eliangel is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at un club bonito, Mexico City on Thu, 3 Dec 2026.
+Eliangel is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at un club bonito, Mexico City on Thu, 3 Dec 2026.
 
-Eliangel is a house and techno artist based in Venezuela, with 63 gigs on soundcheck across Berlin, Bogotá, Guadalajara and Medellin and 1 more. Often billed alongside Ferraz, Miss Mara and daveh00d. Next up: un club bonito, Mexico City on Thu 3 Dec.
+Eliangel is a house and electronica artist based in Venezuela, with 63 gigs on soundcheck across Berlin, Bogotá, Guadalajara and Medellin and 1 more. Often billed alongside Ferraz, daveh00d and Miss Mara. Next up: un club bonito, Mexico City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Eliangel is a house and techno artist based in Venezuela, with 63 gigs on soundc
 
 ## Shares bills with
 
-Ferraz, Miss Mara, daveh00d
+Ferraz, daveh00d, Miss Mara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliangel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliangel/)*

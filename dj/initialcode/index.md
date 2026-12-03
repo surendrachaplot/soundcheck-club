@@ -1,6 +1,6 @@
 # Initial Code
 
-Initial Code is a Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuse, Brussels on Sat, 12 Dec 2026.
+Initial Code is a Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuse, Brussels on Sat, 12 Dec 2026.
 
 Initial Code is a techno artist, with 41 gigs on soundcheck across Antwerp, Berlin, Brussels and Dortmund / Essen and 2 more. Often billed alongside Clara D, Herton and Downside. Next up: Fuse, Brussels on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Initial Code is a techno artist, with 41 gigs on soundcheck across Antwerp, Berl
 
 Clara D, Herton, Downside
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/initialcode/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/initialcode/)*

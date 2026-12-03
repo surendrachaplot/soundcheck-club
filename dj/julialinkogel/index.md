@@ -1,8 +1,8 @@
 # Julia Linkogel
 
-Julia Linkogel is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Sat, 12 Dec 2026.
+Julia Linkogel is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Madam, Amsterdam on Sat, 12 Dec 2026.
 
-Julia Linkogel is a techno and progressive house artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 8 more. Often billed alongside Adriatique, Baime and Ae:ther. Next up: Madam, Amsterdam on Sat 12 Dec.
+Julia Linkogel is a techno and house artist based in Germany, with 34 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 8 more. Often billed alongside Adriatique, Baime and Ae:ther. Next up: Madam, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Julia Linkogel is a techno and progressive house artist based in Germany, with 3
 
 Adriatique, Baime, Ae:ther
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julialinkogel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julialinkogel/)*

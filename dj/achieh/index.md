@@ -1,8 +1,8 @@
 # Achieh
 
-Achieh is a Electronica and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BARDO, Milan on Sat, 5 Dec 2026.
+Achieh is a Disco and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BARDO, Milan on Sat, 5 Dec 2026.
 
-Achieh is an electronica and disco artist, with 21 gigs on soundcheck across Milan, Paris and Rome. Often billed alongside snesty, Pearl River Sound and Manifesto Disappunto. Next up: BARDO, Milan on Sat 5 Dec.
+Achieh is a disco and electronica artist, with 21 gigs on soundcheck across Milan, Paris and Rome. Often billed alongside snesty, Pearl River Sound and Manifesto Disappunto. Next up: BARDO, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Achieh is an electronica and disco artist, with 21 gigs on soundcheck across Mil
 
 snesty, Pearl River Sound, Manifesto Disappunto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achieh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achieh/)*

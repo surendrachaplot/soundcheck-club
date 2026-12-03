@@ -1,8 +1,8 @@
 # Efeewma
 
-Efeewma is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW X, Tokyo on Sat, 12 Dec 2026.
+Efeewma is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WWW X, Tokyo on Sat, 12 Dec 2026.
 
-Efeewma is a techno and hardcore artist based in Japan, with 22 gigs on soundcheck across Osaka and Tokyo. Often billed alongside EVE, egomania and DIV. Next up: WWW X, Tokyo on Sat 12 Dec.
+Efeewma is a techno and hardcore artist based in Japan, with 22 gigs on soundcheck across Osaka and Tokyo. Often billed alongside egomania, EVE and DIV. Next up: WWW X, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Efeewma is a techno and hardcore artist based in Japan, with 22 gigs on soundche
 
 ## Shares bills with
 
-EVE (1), egomania, DIV
+egomania, EVE (1), DIV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/efeewma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/efeewma/)*

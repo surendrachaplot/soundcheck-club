@@ -1,6 +1,6 @@
 # Saroor
 
-Saroor is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
+Saroor is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
 
 Saroor is a techno and trance artist based in United Kingdom, with 26 gigs on soundcheck across Brighton, Copenhagen and London. Often billed alongside Melati, WVRM POOL and Cosmic Caz. Next up: Electrowerkz, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Saroor is a techno and trance artist based in United Kingdom, with 26 gigs on so
 
 Melati, WVRM POOL, Cosmic Caz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saroor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saroor/)*

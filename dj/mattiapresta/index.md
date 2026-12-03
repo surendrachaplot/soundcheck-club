@@ -1,6 +1,6 @@
 # Mattia Presta
 
-Mattia Presta is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Main Club, Milan on Sat, 26 Dec 2026.
+Mattia Presta is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Main Club, Milan on Sat, 26 Dec 2026.
 
 Mattia Presta is a tech house and house artist, with 5 gigs on soundcheck across London and Milan. Often billed alongside Proudly People, Shaf Huse and Andrew Kay. Next up: Main Club, Milan on Sat 26 Dec.
 
@@ -21,4 +21,4 @@ Mattia Presta is a tech house and house artist, with 5 gigs on soundcheck across
 
 Proudly People, Shaf Huse, Andrew Kay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattiapresta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattiapresta/)*

@@ -1,6 +1,6 @@
 # Algorithm
 
-Algorithm is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tell Me, Sofia on Sat, 5 Dec 2026.
+Algorithm is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tell Me, Sofia on Sat, 5 Dec 2026.
 
 Algorithm is an electronica and house artist based in Bulgaria, with 21 gigs on soundcheck across Amsterdam, Barcelona and Sofia. Often billed alongside Vetomir, Milesh and Nicooly. Next up: Tell Me, Sofia on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Algorithm is an electronica and house artist based in Bulgaria, with 21 gigs on 
 
 Vetomir, Milesh, Nicooly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/algorithm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/algorithm/)*

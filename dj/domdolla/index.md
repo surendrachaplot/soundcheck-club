@@ -1,6 +1,6 @@
 # Dom Dolla
 
-Dom Dolla is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Rhythm Park, Thailand on Fri, 18 Dec 2026.
+Dom Dolla is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Rhythm Park, Thailand on Fri, 18 Dec 2026.
 
 Dom Dolla is a house and tech house artist based in Australia, with 120 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belfast and 34 more. Often billed alongside Patrick Topping, Ewan McVicar and Charlotte de Witte. Next up: TBA - Rhythm Park, Thailand on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Dom Dolla is a house and tech house artist based in Australia, with 120 gigs on 
 
 Patrick Topping, Ewan McVicar, Charlotte de Witte
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domdolla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domdolla/)*

@@ -1,6 +1,6 @@
 # JayJay
 
-JayJay is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 11 Dec 2026.
+JayJay is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 11 Dec 2026.
 
 JayJay is an electro and techno artist based in United Kingdom, with 44 gigs on soundcheck across Athens, Barcelona, Glasgow and Hannover and 6 more. Often billed alongside TRSSX, Alliyah Enyo and Brandon Lee Vear. Next up: EXIT Glasgow, Glasgow on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ JayJay is an electro and techno artist based in United Kingdom, with 44 gigs on 
 
 TRSSX, Alliyah Enyo, Brandon Lee Vear
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jay-jay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jay-jay/)*

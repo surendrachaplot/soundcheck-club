@@ -1,8 +1,8 @@
 # Grenouillette
 
-Grenouillette is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
+Grenouillette is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jonny Knüppel, Berlin on Fri, 11 Dec 2026.
 
-Grenouillette is a house and techno artist based in Germany, with 38 gigs on soundcheck across Berlin, Munich and Stuttgart. Often billed alongside Lealaetitia, DJ Glitterelli and HAMZA. Next up: Jonny Knüppel, Berlin on Fri 11 Dec.
+Grenouillette is a house and techno artist based in Germany, with 38 gigs on soundcheck across Berlin, Munich and Stuttgart. Often billed alongside Lealaetitia, DJ Glitterelli and gem.ini. Next up: Jonny Knüppel, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Grenouillette is a house and techno artist based in Germany, with 38 gigs on sou
 
 ## Shares bills with
 
-Lealaetitia, DJ Glitterelli, HAMZA
+Lealaetitia, DJ Glitterelli, gem.ini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grenouillette/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grenouillette/)*

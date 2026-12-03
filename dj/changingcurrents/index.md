@@ -1,8 +1,8 @@
 # Changing Currents
 
-Changing Currents is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NT's Loft, London on Fri, 22 Jan 2027.
+Changing Currents is a Baile Funk and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NT's Loft, London on Fri, 22 Jan 2027.
 
-Changing Currents is a house and baile funk artist based in United Kingdom, with 33 gigs on soundcheck across Bangkok, Barcelona, Brighton and Bristol and 6 more. Often billed alongside Tiffany Calver, Diego Armando and ELLADHC. Next up: NT's Loft, London on Fri 22 Jan.
+Changing Currents is a baile funk and garage artist based in United Kingdom, with 33 gigs on soundcheck across Bangkok, Barcelona, Brighton and Bristol and 6 more. Often billed alongside Tiffany Calver, Diego Armando and ELLADHC. Next up: NT's Loft, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Changing Currents is a house and baile funk artist based in United Kingdom, with
 
 Tiffany Calver, Diego Armando, ELLADHC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/changingcurrents/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/changingcurrents/)*

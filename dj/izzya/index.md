@@ -1,6 +1,6 @@
 # IZZYA
 
-IZZYA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lieberscholli, Munich on Fri, 25 Dec 2026.
+IZZYA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lieberscholli, Munich on Fri, 25 Dec 2026.
 
 IZZYA is a techno and house artist based in Germany, with 19 gigs on soundcheck across Berlin, Karlsruhe, Munich and Nürnberg. Often billed alongside Melchiorr, Nepōmuk and Punktmidi. Next up: Lieberscholli, Munich on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ IZZYA is a techno and house artist based in Germany, with 19 gigs on soundcheck 
 
 Melchiorr, Nepōmuk, Punktmidi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izzya/)*

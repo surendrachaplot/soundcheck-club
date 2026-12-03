@@ -1,6 +1,6 @@
 # Ronnie Spiteri
 
-Ronnie Spiteri is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 23 Jan 2027.
+Ronnie Spiteri is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 23 Jan 2027.
 
 Ronnie Spiteri is a house and tech house artist, with 11 gigs on soundcheck across London, Manchester, Medellin and Miami and 1 more. Often billed alongside Alan Fitzpatrick, Avesie and Jenn Getz. Next up: Ministry Of Sound, London on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Ronnie Spiteri is a house and tech house artist, with 11 gigs on soundcheck acro
 
 Alan Fitzpatrick, Avesie, Jenn Getz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronniespiteri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronniespiteri/)*

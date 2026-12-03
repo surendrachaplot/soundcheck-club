@@ -1,6 +1,6 @@
 # xxveneco
 
-xxveneco is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
+xxveneco is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 xxveneco is a techno and club artist based in United States of America, with 14 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Just Another Bitch, erika (SF) and jmo corleone. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ xxveneco is a techno and club artist based in United States of America, with 14 
 
 Just Another Bitch, erika (SF), jmo corleone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xxveneco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xxveneco/)*

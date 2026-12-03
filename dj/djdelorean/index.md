@@ -1,8 +1,8 @@
 # DJ Delorean
 
-DJ Delorean is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
+DJ Delorean is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
 
-DJ Delorean is a techno and house artist based in Georgia, with 64 gigs on soundcheck across Beijing, Berlin, Dubai and Georgia and 3 more. Often billed alongside Seqta, Gio Shengelia and Sevda. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
+DJ Delorean is a house and techno artist based in Georgia, with 64 gigs on soundcheck across Beijing, Berlin, Dubai and Georgia and 3 more. Often billed alongside Seqta, fjaartaf and Gio Shengelia. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Delorean is a techno and house artist based in Georgia, with 64 gigs on sound
 
 ## Shares bills with
 
-Seqta, Gio Shengelia, Sevda
+Seqta, fjaartaf, Gio Shengelia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdelorean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdelorean/)*

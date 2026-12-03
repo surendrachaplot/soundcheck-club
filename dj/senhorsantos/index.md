@@ -1,6 +1,6 @@
 # Senhor Santos
 
-Senhor Santos is a Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arroz Estúdios, Lisbon on Sat, 5 Dec 2026.
+Senhor Santos is a Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arroz Estúdios, Lisbon on Sat, 5 Dec 2026.
 
 Senhor Santos is a club artist, with 5 gigs on soundcheck across Lisbon. Often billed alongside Adam Purnell, Ana Pacheco and Bom Beijo. Next up: Arroz Estúdios, Lisbon on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Senhor Santos is a club artist, with 5 gigs on soundcheck across Lisbon. Often b
 
 Adam Purnell, Ana Pacheco, Bom Beijo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/senhorsantos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/senhorsantos/)*

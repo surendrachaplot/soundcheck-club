@@ -1,6 +1,6 @@
 # Nana Kohat
 
-Nana Kohat is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ephigenia, Sao Paulo on Fri, 18 Dec 2026.
+Nana Kohat is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ephigenia, Sao Paulo on Fri, 18 Dec 2026.
 
 Nana Kohat is a house and disco artist based in Brazil, with 46 gigs on soundcheck across Berlin, Brazil, Rio de Janeiro and Sao Paulo. Often billed alongside Eli Iwasa, Exequiel and From House to Disco. Next up: Ephigenia, Sao Paulo on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Nana Kohat is a house and disco artist based in Brazil, with 46 gigs on soundche
 
 Eli Iwasa, Exequiel, From House to Disco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nanakohat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nanakohat/)*

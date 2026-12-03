@@ -1,8 +1,8 @@
 # MikyCiL
 
-MikyCiL is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kindergarten Club, Bologna on Thu, 31 Dec 2026.
+MikyCiL is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kindergarten Club, Bologna on Thu, 31 Dec 2026.
 
-MikyCiL is a techno and drum & bass artist based in Italy, with 21 gigs on soundcheck across Berlin and Bologna. Often billed alongside Ric de Large, epcoraw and AMRTUM. Next up: Kindergarten Club, Bologna on Thu 31 Dec.
+MikyCiL is a techno and drum & bass artist based in Italy, with 21 gigs on soundcheck across Berlin and Bologna. Often billed alongside epcoraw, Ric de Large and AMRTUM. Next up: Kindergarten Club, Bologna on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MikyCiL is a techno and drum & bass artist based in Italy, with 21 gigs on sound
 
 ## Shares bills with
 
-Ric de Large, epcoraw, AMRTUM
+epcoraw, Ric de Large, AMRTUM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikycil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikycil/)*

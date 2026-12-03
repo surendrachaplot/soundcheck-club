@@ -1,6 +1,6 @@
 # Debora Kessler
 
-Debora Kessler is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Amboss Rampe, Zurich on Fri, 4 Dec 2026.
+Debora Kessler is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Amboss Rampe, Zurich on Fri, 4 Dec 2026.
 
 Debora Kessler is a house and electronica artist based in Spain, with 26 gigs on soundcheck across Barcelona and Zurich. Often billed alongside whereisvero, Ronny Grauer and Son of Son. Next up: Amboss Rampe, Zurich on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Debora Kessler is a house and electronica artist based in Spain, with 26 gigs on
 
 whereisvero, Ronny Grauer, Son of Son
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deborakessler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deborakessler/)*

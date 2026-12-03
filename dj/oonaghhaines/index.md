@@ -1,8 +1,8 @@
 # Oonagh Haines
 
-Oonagh Haines is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Oonagh Haines is a Electro and Krautrock artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Oonagh Haines is a techno and electro artist based in Belgium, with 10 gigs on soundcheck across Brussels, Lyon, Paris and Rennes. Often billed alongside Antilogic, 700 BLISS and Able Noise. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Oonagh Haines is an electro and krautrock artist based in Belgium, with 10 gigs on soundcheck across Brussels, Lyon, Paris and Rennes. Often billed alongside Antilogic, 700 BLISS and Able Noise. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Oonagh Haines is a techno and electro artist based in Belgium, with 10 gigs on s
 
 Antilogic, 700 BLISS, Able Noise
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oonaghhaines/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oonaghhaines/)*

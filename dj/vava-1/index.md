@@ -1,8 +1,8 @@
 # Vava (1)
 
-Vava (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atno, Budapest on Sat, 19 Dec 2026.
+Vava (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Atno, Budapest on Sat, 19 Dec 2026.
 
-Vava is a techno and house artist based in Hungary, with 13 gigs on soundcheck across Budapest. Often billed alongside Kiuz, Pizza Amore and ZSÁGER BALÁZS. Next up: Atno, Budapest on Sat 19 Dec.
+Vava is a techno and house artist based in Hungary, with 13 gigs on soundcheck across Budapest. Often billed alongside Kiuz, klpflrtpr and Pizza Amore. Next up: Atno, Budapest on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Vava is a techno and house artist based in Hungary, with 13 gigs on soundcheck a
 
 ## Shares bills with
 
-Kiuz, Pizza Amore, ZSÁGER BALÁZS
+Kiuz, klpflrtpr, Pizza Amore
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vava-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vava-1/)*

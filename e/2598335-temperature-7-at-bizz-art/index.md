@@ -1,6 +1,6 @@
 # TEMPERATURE #7 at Bizz'Art
 
-TEMPERATURE #7 at Bizz'Art on Sat 5 Dec, Paris. Hip-Hop and Afrobeat. See the line-up on soundcheck.
+TEMPERATURE #7 at Bizz'Art on Sat 5 Dec, Paris. Afrobeat and Hip-Hop. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

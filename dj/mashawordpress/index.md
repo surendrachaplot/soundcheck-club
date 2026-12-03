@@ -1,8 +1,8 @@
 # Masha Wordpress
 
-Masha Wordpress is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 8 Jan 2027.
+Masha Wordpress is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 8 Jan 2027.
 
-Masha Wordpress is a techno and electro artist based in Russia, with 24 gigs on soundcheck across Amsterdam, Brussels and Helsinki. Often billed alongside Lena Rigel, LAN the Wireless and Dj Serko. Next up: Toekomstmuziek, Amsterdam on Fri 8 Jan.
+Masha Wordpress is an electro and techno artist based in Russia, with 24 gigs on soundcheck across Amsterdam, Brussels and Helsinki. Often billed alongside Lena Rigel, LAN the Wireless and baby ganoush. Next up: Toekomstmuziek, Amsterdam on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Masha Wordpress is a techno and electro artist based in Russia, with 24 gigs on 
 
 ## Shares bills with
 
-Lena Rigel, LAN the Wireless, Dj Serko
+Lena Rigel, LAN the Wireless, baby ganoush
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mashawordpress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mashawordpress/)*

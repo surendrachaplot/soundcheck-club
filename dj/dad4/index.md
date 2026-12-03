@@ -1,6 +1,6 @@
 # DAD4
 
-DAD4 is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 20 Dec 2026.
+DAD4 is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 20 Dec 2026.
 
 DAD4 is a techno and club artist based in Serbia, with 19 gigs on soundcheck across Belgrade and Budapest. Often billed alongside Essio, aleksssa and Lollipop Janosz. Next up: Para Klub Beograd, Belgrade on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ DAD4 is a techno and club artist based in Serbia, with 19 gigs on soundcheck acr
 
 Essio, aleksssa, Lollipop Janosz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dad4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dad4/)*

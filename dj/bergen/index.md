@@ -1,8 +1,8 @@
 # Bergen
 
-Bergen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
+Bergen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
 
-Bergen is a house and techno artist based in Iceland, with 9 gigs on soundcheck across Cologne and Dortmund / Essen. Often billed alongside Eszter, ANNA and Cecilia Tosh. Next up: Odonien, Cologne on Sat 2 Oct.
+Bergen is a house and techno artist based in Iceland, with 9 gigs on soundcheck across Cologne and Dortmund / Essen. Often billed alongside Eszter, andré wiese and ANNA. Next up: Odonien, Cologne on Sat 2 Oct.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bergen is a house and techno artist based in Iceland, with 9 gigs on soundcheck 
 
 ## Shares bills with
 
-Eszter, ANNA, Cecilia Tosh
+Eszter, andré wiese, ANNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bergen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bergen/)*

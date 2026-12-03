@@ -1,6 +1,6 @@
 # Mary Yuzovskaya
 
-Mary Yuzovskaya is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 525 Se Pine st., Portland on Sat, 5 Dec 2026.
+Mary Yuzovskaya is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 525 Se Pine st., Portland on Sat, 5 Dec 2026.
 
 Mary Yuzovskaya is a techno and house artist, with 106 gigs on soundcheck across Adelaide, Amsterdam, Athens and Bali and 33 more. Often billed alongside Amotik, Delano Legito and Altinbas. Next up: TBA - 525 Se Pine st., Portland on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Mary Yuzovskaya is a techno and house artist, with 106 gigs on soundcheck across
 
 Amotik, Delano Legito, Altinbas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryyuzovskaya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryyuzovskaya/)*

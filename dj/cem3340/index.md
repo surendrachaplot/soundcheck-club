@@ -1,8 +1,8 @@
 # CEM3340
 
-CEM3340 is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala de Armas, North on Fri, 19 Feb 2027.
+CEM3340 is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala de Armas, North on Fri, 19 Feb 2027.
 
-CEM3340 is an electro and techno artist based in Italy, with 16 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Madrid and 6 more. Often billed alongside Psycho Mind Transmission, ARMANDO and Acida Dominga. Next up: Sala de Armas, North on Fri 19 Feb.
+CEM3340 is an electro and techno artist based in Italy, with 16 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Madrid and 6 more. Often billed alongside Psycho Mind Transmission, Acida Dominga and Afra. Next up: Sala de Armas, North on Fri 19 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ CEM3340 is an electro and techno artist based in Italy, with 16 gigs on soundche
 
 ## Shares bills with
 
-Psycho Mind Transmission, ARMANDO, Acida Dominga
+Psycho Mind Transmission, Acida Dominga, Afra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cem3340/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cem3340/)*

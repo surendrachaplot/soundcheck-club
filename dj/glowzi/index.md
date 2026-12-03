@@ -1,8 +1,8 @@
 # G L O W Z I
 
-G L O W Z I is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Thu, 3 Dec 2026.
+G L O W Z I is a House and Afrobeat artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Système, Montreal on Thu, 3 Dec 2026.
 
-G L O W Z I is a house and deep house artist based in Canada, with 40 gigs on soundcheck across London, Montreal and Toronto. Often billed alongside IAMNOTMYHISTORY, Alina (MTL) and Guthrie. Next up: Système, Montreal on Thu 3 Dec.
+G L O W Z I is a house and afrobeat artist based in Canada, with 40 gigs on soundcheck across London, Montreal and Toronto. Often billed alongside IAMNOTMYHISTORY, Alina (MTL) and Guthrie. Next up: Système, Montreal on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ G L O W Z I is a house and deep house artist based in Canada, with 40 gigs on so
 
 IAMNOTMYHISTORY, Alina (MTL), Guthrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glowzi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glowzi/)*

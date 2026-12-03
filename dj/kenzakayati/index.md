@@ -1,6 +1,6 @@
 # KENZA KAYATI
 
-KENZA KAYATI is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dojo Boutique Club, Budapest on Sat, 5 Dec 2026.
+KENZA KAYATI is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Dojo Boutique Club, Budapest on Sat, 5 Dec 2026.
 
 KENZA KAYATI is a house and techno artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Basel, Berlin and Budapest and 7 more. Often billed alongside Ede, John Bowtie and Paul Svenson. Next up: Dojo Boutique Club, Budapest on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ KENZA KAYATI is a house and techno artist based in Germany, with 35 gigs on soun
 
 Ede, John Bowtie, Paul Svenson (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzakayati/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenzakayati/)*

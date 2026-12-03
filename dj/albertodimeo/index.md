@@ -1,8 +1,8 @@
 # ALBERTO DIMEO
 
-ALBERTO DIMEO is a Tech House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NIX Barcelona, Barcelona on Thu, 24 Dec 2026.
+ALBERTO DIMEO is a Tech House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NIX Barcelona, Barcelona on Thu, 24 Dec 2026.
 
-ALBERTO DIMEO is a tech house and afro house artist, with 12 gigs on soundcheck across Barcelona, Bogotá, Ibiza and Madrid. Often billed alongside Freddy Bello, fajardo and jose fajardo. Next up: NIX Barcelona, Barcelona on Thu 24 Dec.
+ALBERTO DIMEO is a tech house and afro house artist based in Venezuela, with 12 gigs on soundcheck across Barcelona, Bogotá, Ibiza and Madrid. Often billed alongside fajardo, Freddy Bello and jose fajardo. Next up: NIX Barcelona, Barcelona on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ALBERTO DIMEO is a tech house and afro house artist, with 12 gigs on soundcheck 
 
 ## Shares bills with
 
-Freddy Bello, fajardo, jose fajardo
+fajardo, Freddy Bello, jose fajardo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albertodimeo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albertodimeo/)*

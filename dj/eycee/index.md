@@ -1,6 +1,6 @@
 # EYCEE
 
-EYCEE is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Fri, 4 Dec 2026.
+EYCEE is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Radio, Amsterdam on Fri, 4 Dec 2026.
 
 EYCEE is a house and garage artist based in Netherlands, with 67 gigs on soundcheck across Amsterdam, Brussels, Manchester and Rotterdam and 2 more. Often billed alongside Identified Patient, Jan Koster and Doppelgang. Next up: Radio Radio, Amsterdam on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ EYCEE is a house and garage artist based in Netherlands, with 67 gigs on soundch
 
 Identified Patient, Jan Koster, Doppelgang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eycee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eycee/)*

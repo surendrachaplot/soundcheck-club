@@ -1,6 +1,6 @@
 # Shinjuku Duusraa
 
-Shinjuku Duusraa is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ANDREW LOUNGE Vol.102 with S3R4PH & JORDAN" on Thu, 10 Dec 2026.
+Shinjuku Duusraa is a music venue in Tokyo with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "ANDREW LOUNGE Vol.102 with S3R4PH & JORDAN" on Thu, 10 Dec 2026.
 
 Shinjuku Duusraa is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs, with line-ups including Andrew (TREKKIE TRAX), DJ Strawberry, MEGURO and S3R4PH and 1 more. See dates, start times and who's playing. 3-35-1 Shinjuku, Shinjuku-ku, Tokyo, 160-0022 Japan.
 
@@ -15,4 +15,4 @@ Shinjuku Duusraa is a music venue in Tokyo listed on soundcheck. 2 upcoming gigs
 
 3-35-1 Shinjuku, Shinjuku-ku, Tokyo, 160-0022 Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/shinjuku-duusraa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/shinjuku-duusraa/)*

@@ -1,6 +1,6 @@
 # Desterro
 
-Desterro is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Psicosférico" on Thu, 10 Dec 2026.
+Desterro is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Psicosférico" on Thu, 10 Dec 2026.
 
 Desterro is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, with line-ups including 420@ôa, DEVANEE, DJ Privilégio and Dr. Bruits and 2 more. See dates, start times and who's playing. Calçada do Desterro nº7 1150-241 Lisbon, Portugal.
 
@@ -17,4 +17,4 @@ Desterro is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, with 
 
 Calçada do Desterro nº7 1150-241 Lisbon, Portugal, Lisbon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/desterro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/desterro/)*

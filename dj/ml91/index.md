@@ -1,8 +1,8 @@
 # ML91
 
-ML91 is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Very Small Club, Budapest on Sat, 5 Dec 2026.
+ML91 is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Very Small Club, Budapest on Sat, 5 Dec 2026.
 
-ML91 is a techno and minimal artist based in Slovakia, with 44 gigs on soundcheck across Budapest. Often billed alongside Maron, bxrnadetth and Acsa. Next up: Very Small Club, Budapest on Sat 5 Dec.
+ML91 is a techno and minimal artist based in Slovakia, with 44 gigs on soundcheck across Budapest. Often billed alongside bxrnadetth, Maron and Acsa. Next up: Very Small Club, Budapest on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ML91 is a techno and minimal artist based in Slovakia, with 44 gigs on soundchec
 
 ## Shares bills with
 
-Maron, bxrnadetth, Acsa
+bxrnadetth, Maron, Acsa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ml91/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ml91/)*

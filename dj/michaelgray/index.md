@@ -1,6 +1,6 @@
 # Michael Gray
 
-Michael Gray is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Night Tales, London on Sat, 5 Dec 2026.
+Michael Gray is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Night Tales, London on Sat, 5 Dec 2026.
 
 Michael Gray is a house and disco artist based in United Kingdom, with 52 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Brighton and 17 more. Often billed alongside Melvo Baptiste, Dave Lee and David Penn. Next up: Night Tales, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Michael Gray is a house and disco artist based in United Kingdom, with 52 gigs o
 
 Melvo Baptiste, Dave Lee, David Penn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelgray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelgray/)*

@@ -1,6 +1,6 @@
 # Lucas Croon
 
-Lucas Croon is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lift Beograd, Belgrade on Sat, 5 Dec 2026.
+Lucas Croon is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lift Beograd, Belgrade on Sat, 5 Dec 2026.
 
 Lucas Croon is a house and club artist based in Germany, with 11 gigs on soundcheck across Belgrade, Berlin, Bristol and Cologne and 3 more. Often billed alongside An-i, Andrea Zucca and Dream_E. Next up: Lift Beograd, Belgrade on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Lucas Croon is a house and club artist based in Germany, with 11 gigs on soundch
 
 An-i, Andrea Zucca, Dream_E
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucascroon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucascroon/)*

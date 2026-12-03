@@ -1,8 +1,8 @@
 # Eline
 
-Eline is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paradiso, Amsterdam on Thu, 3 Dec 2026.
+Eline is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paradiso, Amsterdam on Thu, 3 Dec 2026.
 
-Eline is a house and tech house artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Portente, Alec Dienaar and Amaliah. Next up: Paradiso, Amsterdam on Thu 3 Dec.
+Eline is a house and electro artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Portente, Alec Dienaar and Amaliah. Next up: Paradiso, Amsterdam on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Eline is a house and tech house artist based in Netherlands, with 8 gigs on soun
 
 Portente, Alec Dienaar, Amaliah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eline/)*

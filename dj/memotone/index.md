@@ -1,8 +1,8 @@
 # Memotone
 
-Memotone is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Péniche Adélaïde, Paris on Sat, 5 Dec 2026.
+Memotone is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Péniche Adélaïde, Paris on Sat, 5 Dec 2026.
 
-Memotone is an experimental and club artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Bristol, Cork and London and 2 more. Often billed alongside i-sha, Jabu and Dan Johnson. Next up: Péniche Adélaïde, Paris on Sat 5 Dec.
+Memotone is an experimental and ambient artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Bristol, Cork and London and 2 more. Often billed alongside i-sha, Jabu and Dan Johnson. Next up: Péniche Adélaïde, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Memotone is an experimental and club artist based in United Kingdom, with 21 gig
 
 i-sha, Jabu, Dan Johnson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memotone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memotone/)*

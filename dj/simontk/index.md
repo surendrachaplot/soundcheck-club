@@ -1,8 +1,8 @@
 # Simon TK
 
-Simon TK is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
+Simon TK is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
 
-Simon TK is a house and techno artist based in Australia, with 42 gigs on soundcheck across Bangkok, Berlin, Hobart and Hong Kong and 3 more. Often billed alongside Hannah D, Edd Fisher and Miki. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
+Simon TK is a house and tech house artist based in Australia, with 42 gigs on soundcheck across Bangkok, Berlin, Hobart and Hong Kong and 3 more. Often billed alongside Hannah D, Edd Fisher and Miki. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Simon TK is a house and techno artist based in Australia, with 42 gigs on soundc
 
 Hannah D, Edd Fisher, Miki (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simontk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simontk/)*

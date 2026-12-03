@@ -1,8 +1,8 @@
 # Who is Kiks
 
-Who is Kiks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Efímero Lab, Guadalajara on Sat, 5 Dec 2026.
+Who is Kiks is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Efímero Lab, Guadalajara on Sat, 5 Dec 2026.
 
-Who is Kiks is a techno and house artist based in Mexico, with 7 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Bostjan, Bruja de Mentira and Francia Oropeza. Next up: Efímero Lab, Guadalajara on Sat 5 Dec.
+Who is Kiks is a house and techno artist based in Mexico, with 7 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Bostjan, Bruja de Mentira and Francia Oropeza. Next up: Efímero Lab, Guadalajara on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Who is Kiks is a techno and house artist based in Mexico, with 7 gigs on soundch
 
 Bostjan, Bruja de Mentira, Francia Oropeza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whoiskiks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whoiskiks/)*

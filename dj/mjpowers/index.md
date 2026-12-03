@@ -1,8 +1,8 @@
 # mj.powers
 
-mj.powers is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 7 Jan 2027.
+mj.powers is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 7 Jan 2027.
 
-mj.powers is a techno and electro artist, with 6 gigs on soundcheck across Boston and New York City. Often billed alongside Battygyal, Lauren Flax and Surgery. Next up: Bossa Nova Civic Club, New York City on Thu 7 Jan.
+mj.powers is an electro and techno artist, with 6 gigs on soundcheck across Boston and New York City. Often billed alongside Battygyal, djei_are and Lauren Flax. Next up: Bossa Nova Civic Club, New York City on Thu 7 Jan.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ mj.powers is a techno and electro artist, with 6 gigs on soundcheck across Bosto
 
 ## Shares bills with
 
-Battygyal, Lauren Flax, Surgery
+Battygyal, djei_are, Lauren Flax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mjpowers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mjpowers/)*

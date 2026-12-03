@@ -1,8 +1,8 @@
 # DJ Meikee Magnetic
 
-DJ Meikee Magnetic is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bella, San Francisco/Oakland on Thu, 31 Dec 2026.
+DJ Meikee Magnetic is a Disco and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bella, San Francisco/Oakland on Thu, 31 Dec 2026.
 
-DJ Meikee Magnetic is a house and disco artist based in United States of America, with 5 gigs on soundcheck across San Jose and San Francisco/Oakland. Often billed alongside DJ PlayStation, DJ Garth and Donald Glaude. Next up: Bella, San Francisco/Oakland on Thu 31 Dec.
+DJ Meikee Magnetic is a disco and house artist based in United States of America, with 5 gigs on soundcheck across San Jose and San Francisco/Oakland. Often billed alongside DJ PlayStation, DJ Garth and Donald Glaude. Next up: Bella, San Francisco/Oakland on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ DJ Meikee Magnetic is a house and disco artist based in United States of America
 
 DJ PlayStation, DJ Garth, Donald Glaude
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeikeemagnetic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeikeemagnetic/)*

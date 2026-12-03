@@ -1,6 +1,6 @@
 # Krokakai
 
-Krokakai is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Otaqlab Bangkok, Bangkok on Fri, 4 Dec 2026.
+Krokakai is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Otaqlab Bangkok, Bangkok on Fri, 4 Dec 2026.
 
 Krokakai is an acid and techno artist based in United Kingdom, with 44 gigs on soundcheck across Bangkok, Glasgow, Ho Chi Minh City and Seoul. Often billed alongside DJ Krit Morton, Scott Hess and Keith Edward. Next up: Otaqlab Bangkok, Bangkok on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Krokakai is an acid and techno artist based in United Kingdom, with 44 gigs on s
 
 DJ Krit Morton, Scott Hess, Keith Edward
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krokakai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krokakai/)*

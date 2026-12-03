@@ -1,6 +1,6 @@
 # Nathan Godolphin
 
-Nathan Godolphin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hare & Hounds, Brighton on Thu, 31 Dec 2026.
+Nathan Godolphin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hare & Hounds, Brighton on Thu, 31 Dec 2026.
 
 Nathan Godolphin is a techno and house artist based in United Kingdom, with 46 gigs on soundcheck across Brighton and London. Often billed alongside Ross Harper, Gosia and Døra. Next up: Hare & Hounds, Brighton on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Nathan Godolphin is a techno and house artist based in United Kingdom, with 46 g
 
 Ross Harper, Gosia, Døra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathangodolphin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathangodolphin/)*

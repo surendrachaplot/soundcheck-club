@@ -1,6 +1,6 @@
 # Serenda
 
-Serenda is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais, London on Sat, 5 Dec 2026.
+Serenda is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Palais, London on Sat, 5 Dec 2026.
 
 Serenda is a house and techno artist based in United Kingdom, with 56 gigs on soundcheck across Barcelona, Berlin, Bristol and Dubai and 6 more. Often billed alongside &ME, Bradley Zero and Rampa. Next up: Palais, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Serenda is a house and techno artist based in United Kingdom, with 56 gigs on so
 
 &ME, Bradley Zero, Rampa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serenda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serenda/)*

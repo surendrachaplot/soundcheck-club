@@ -1,8 +1,8 @@
 # Justek
 
-Justek is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Amador, Medellin on Fri, 4 Dec 2026.
+Justek is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Amador, Medellin on Fri, 4 Dec 2026.
 
-Justek is a house and progressive house artist based in United States of America, with 7 gigs on soundcheck across Medellin. Often billed alongside Julian Millan, Crowd Controlol and DJ Mentiras. Next up: Salon Amador, Medellin on Fri 4 Dec.
+Justek is a house and progressive house artist based in United States of America, with 7 gigs on soundcheck across Medellin. Often billed alongside Julian Millan, Crowd Controlol and Danny Howells. Next up: Salon Amador, Medellin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Justek is a house and progressive house artist based in United States of America
 
 ## Shares bills with
 
-Julian Millan, Crowd Controlol, DJ Mentiras
+Julian Millan, Crowd Controlol, Danny Howells
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justek/)*

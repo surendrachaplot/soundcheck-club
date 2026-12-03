@@ -1,8 +1,8 @@
 # DJ Ebhardy
 
-DJ Ebhardy is a Dub and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Coco Bar Vienna, Vienna on Thu, 17 Dec 2026.
+DJ Ebhardy is a Bass and Dub artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Coco Bar Vienna, Vienna on Thu, 17 Dec 2026.
 
-DJ Ebhardy is a dub and experimental artist based in Austria, with 18 gigs on soundcheck across Austria, Berlin, Prague and Vienna. Often billed alongside MKCMLLN, ISI and Dorian Concept. Next up: Coco Bar Vienna, Vienna on Thu 17 Dec.
+DJ Ebhardy is a bass and dub artist based in Austria, with 18 gigs on soundcheck across Austria, Berlin, Prague and Vienna. Often billed alongside MKCMLLN, ISI and Dorian Concept. Next up: Coco Bar Vienna, Vienna on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DJ Ebhardy is a dub and experimental artist based in Austria, with 18 gigs on so
 
 MKCMLLN, ISI (2), Dorian Concept
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djebhardy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djebhardy/)*

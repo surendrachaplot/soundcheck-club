@@ -1,6 +1,6 @@
 # Roko (2)
 
-Roko (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Leipzig on Fri, 18 Dec 2026.
+Roko (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Leipzig on Fri, 18 Dec 2026.
 
 Roko is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin and Leipzig. Often billed alongside grandmalheur, 11:68PM and Candy Jones. Next up: TBA, Leipzig on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Roko is a house and techno artist based in Germany, with 15 gigs on soundcheck a
 
 grandmalheur, 11:68PM, Candy Jones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roko-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roko-2/)*

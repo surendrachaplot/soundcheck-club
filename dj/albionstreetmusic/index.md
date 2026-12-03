@@ -1,6 +1,6 @@
 # Albion Street Music
 
-Albion Street Music is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Veni Vidi Vici, San Francisco/Oakland on Sat, 12 Dec 2026.
+Albion Street Music is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Veni Vidi Vici, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 Albion Street Music is a deep house and house artist based in United States of America, with 15 gigs on soundcheck across Budapest, Croatia, London and San Francisco/Oakland. Often billed alongside Monoclick, A Guy Called Gerald and Admo. Next up: Veni Vidi Vici, San Francisco/Oakland on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Albion Street Music is a deep house and house artist based in United States of A
 
 Monoclick, A Guy Called Gerald, Admo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albionstreetmusic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albionstreetmusic/)*

@@ -1,8 +1,8 @@
 # Rolo (3)
 
-Rolo (3) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atno, Budapest on Sat, 5 Dec 2026.
+Rolo (3) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Atno, Budapest on Sat, 5 Dec 2026.
 
-Rolo is a house and minimal artist based in Hungary, with 21 gigs on soundcheck across Barcelona and Budapest. Often billed alongside Electric Boutique, Lost in Details and MöB. Next up: Atno, Budapest on Sat 5 Dec.
+Rolo is a house and deep house artist based in Hungary, with 21 gigs on soundcheck across Barcelona and Budapest. Often billed alongside Electric Boutique, Lost in Details and MöB. Next up: Atno, Budapest on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rolo is a house and minimal artist based in Hungary, with 21 gigs on soundcheck 
 
 Electric Boutique, Lost in Details, MöB (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolo-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolo-3/)*

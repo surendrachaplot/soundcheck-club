@@ -1,8 +1,8 @@
 # N.E.GIRL
 
-N.E.GIRL is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pumpehuset, Copenhagen on Fri, 5 Feb 2027.
+N.E.GIRL is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pumpehuset, Copenhagen on Fri, 5 Feb 2027.
 
-N.E.GIRL is a techno and bass artist based in United Kingdom, with 82 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Leipzig and 3 more. Often billed alongside Smokey, Gavnlig and Cynnamon. Next up: Pumpehuset, Copenhagen on Fri 5 Feb.
+N.E.GIRL is a bass and techno artist based in United Kingdom, with 82 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Leipzig and 3 more. Often billed alongside Smokey, Gavnlig and Cynnamon. Next up: Pumpehuset, Copenhagen on Fri 5 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ N.E.GIRL is a techno and bass artist based in United Kingdom, with 82 gigs on so
 
 Smokey, Gavnlig, Cynnamon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negirl/)*

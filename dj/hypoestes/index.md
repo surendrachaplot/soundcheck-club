@@ -1,6 +1,6 @@
 # Hypoestes
 
-Hypoestes is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
+Hypoestes is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
 
 Hypoestes is a house and techno artist based in South Africa, with 21 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Leipzig. Often billed alongside Kyle Russouw, GALLAGHER. and Josh.DLM. Next up: Evol, Cape Town on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Hypoestes is a house and techno artist based in South Africa, with 21 gigs on so
 
 Kyle Russouw, GALLAGHER., Josh.DLM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypoestes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypoestes/)*

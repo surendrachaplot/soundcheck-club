@@ -1,6 +1,6 @@
 # Drip KL
 
-Drip KL is a music venue in Kuala Lumpur with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Drip KL pres. Massano" on Thu, 10 Dec 2026.
+Drip KL is a music venue in Kuala Lumpur with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Drip KL pres. Massano" on Thu, 10 Dec 2026.
 
 Drip KL is a music venue in Kuala Lumpur listed on soundcheck. 1 upcoming gig, with line-ups including Massano. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Drip KL is a music venue in Kuala Lumpur listed on soundcheck. 1 upcoming gig, w
 | --- | --- | --- |
 | Thu, 10 Dec 2026 | Drip KL pres. Massano | Massano |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/kualalumpur/club/drip-kl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/kualalumpur/club/drip-kl/)*

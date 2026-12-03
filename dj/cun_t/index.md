@@ -1,8 +1,8 @@
 # cun_t
 
-cun_t is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 19 Dec 2026.
+cun_t is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 19 Dec 2026.
 
-cun_t is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Aimé You, HugoXL and LASC11. Next up: Humboldthain Club, Berlin on Sat 19 Dec.
+cun_t is a techno and house artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Aimé You, HugoXL and LASC11. Next up: Humboldthain Club, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ cun_t is a techno and trance artist based in Germany, with 7 gigs on soundcheck 
 
 Aimé You, HugoXL, LASC11
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cun_t/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cun_t/)*

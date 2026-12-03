@@ -1,6 +1,6 @@
 # Area51 / 17map Minami
 
-Area51 / 17map Minami is a music venue in Osaka with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "家音夜 -House Music Night-" on Fri, 4 Dec 2026.
+Area51 / 17map Minami is a music venue in Osaka with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "家音夜 -House Music Night-" on Fri, 4 Dec 2026.
 
 Area51 / 17map Minami is a music venue in Osaka listed on soundcheck. 1 upcoming gig, with line-ups including Cine and Ko Kimura. See dates, start times and who's playing. ROYAL KITAGAWA 2-3-7 Shinsaibashi-suji, Chuo-ku, Osaka-shi Osaka, 542-0085 Japan.
 
@@ -14,4 +14,4 @@ Area51 / 17map Minami is a music venue in Osaka listed on soundcheck. 1 upcoming
 
 ROYAL KITAGAWA 2-3-7 Shinsaibashi-suji, Chuo-ku, Osaka-shi Osaka, 542-0085 Japan, Osaka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/area51-17map-minami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/osaka/club/area51-17map-minami/)*

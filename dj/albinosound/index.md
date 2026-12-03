@@ -1,6 +1,6 @@
 # Albino Sound
 
-Albino Sound is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Fri, 18 Dec 2026.
+Albino Sound is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Fri, 18 Dec 2026.
 
 Albino Sound is a techno and bass artist based in Japan, with 64 gigs on soundcheck across Hong Kong, Kyoto and Tokyo. Often billed alongside Romy Mats, Pine and HIMAWARI. Next up: Daikanyama ORD., Tokyo on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Albino Sound is a techno and bass artist based in Japan, with 64 gigs on soundch
 
 Romy Mats, Pine, HIMAWARI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albinosound/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albinosound/)*

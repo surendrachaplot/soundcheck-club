@@ -1,6 +1,6 @@
 # Dolu
 
-Dolu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
+Dolu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
 
 Dolu is a techno and trance artist based in Ukraine, with 45 gigs on soundcheck across Berlin, Copenhagen, Krakow and Prague and 1 more. Often billed alongside Dima Kachan, Syrphin and SDS. Next up: Mastak, Warsaw on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Dolu is a techno and trance artist based in Ukraine, with 45 gigs on soundcheck 
 
 Dima Kachan, Syrphin, SDS (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dolu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dolu/)*

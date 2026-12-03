@@ -1,8 +1,8 @@
 # séa (BE)
 
-séa (BE) is a House and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
+séa (BE) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funke, Ghent on Fri, 4 Dec 2026.
 
-séa (BE) is a house and trance artist based in Belgium, with 37 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent. Often billed alongside Bibi Seck, BAVR and Kenny Montana. Next up: Funke, Ghent on Fri 4 Dec.
+séa (BE) is a house and techno artist based in Belgium, with 37 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent. Often billed alongside Bibi Seck, BAVR and Kenny Montana. Next up: Funke, Ghent on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ séa (BE) is a house and trance artist based in Belgium, with 37 gigs on soundch
 
 Bibi Seck, BAVR, Kenny Montana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sea-be/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sea-be/)*

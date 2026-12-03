@@ -1,6 +1,6 @@
 # SAIDAH
 
-SAIDAH is a House and Garage artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mondo, Madrid on Sun, 6 Dec 2026.
+SAIDAH is a House and Garage artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mondo, Madrid on Sun, 6 Dec 2026.
 
 SAIDAH is a house and garage artist based in Netherlands, with 130 gigs on soundcheck across Amsterdam, Antwerp, Austin and Australian Capital Territory and 26 more. Often billed alongside Diffrent, Benwal and Sam Alfred. Next up: Mondo, Madrid on Sun 6 Dec.
 
@@ -34,4 +34,4 @@ SAIDAH is a house and garage artist based in Netherlands, with 130 gigs on sound
 
 Diffrent, Benwal, Sam Alfred
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saidah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saidah/)*

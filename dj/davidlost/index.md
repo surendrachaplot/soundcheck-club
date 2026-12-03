@@ -1,8 +1,8 @@
 # DAVID LOST
 
-DAVID LOST is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
+DAVID LOST is a Acid and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
 
-DAVID LOST is a techno and electronica artist based in Spain, with 48 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Arildo, Deckard and Spacer. Next up: Freedonia, Barcelona on Mon 7 Dec.
+DAVID LOST is an acid and electronica artist based in Spain, with 48 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Arildo, Deckard and Spacer. Next up: Freedonia, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DAVID LOST is a techno and electronica artist based in Spain, with 48 gigs on so
 
 Arildo, Deckard, Spacer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidlost/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidlost/)*

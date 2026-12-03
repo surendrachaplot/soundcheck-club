@@ -1,6 +1,6 @@
 # Move D
 
-Move D is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fidelity Studio, Dublin on Fri, 4 Dec 2026.
+Move D is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fidelity Studio, Dublin on Fri, 4 Dec 2026.
 
 Move D is a house and techno artist based in Germany, with 166 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 49 more. Often billed alongside Robert Drewek, Prosumer and Discrete Circuit. Next up: Fidelity Studio, Dublin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Move D is a house and techno artist based in Germany, with 166 gigs on soundchec
 
 Robert Drewek, Prosumer, Discrete Circuit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moved/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moved/)*

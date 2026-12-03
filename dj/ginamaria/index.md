@@ -1,6 +1,6 @@
 # Gina Maria
 
-Gina Maria is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Magic Stick, Detroit on Sat, 20 Feb 2027.
+Gina Maria is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Magic Stick, Detroit on Sat, 20 Feb 2027.
 
 Gina Maria is a house and tech house artist based in United States of America, with 27 gigs on soundcheck across Detroit. Often billed alongside DISCOBOT, Chase Carter and Dillon Francis. Next up: Magic Stick, Detroit on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Gina Maria is a house and tech house artist based in United States of America, w
 
 DISCOBOT, Chase Carter, Dillon Francis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ginamaria/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ginamaria/)*

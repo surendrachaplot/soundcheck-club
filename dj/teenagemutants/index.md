@@ -1,6 +1,6 @@
 # Teenage Mutants
 
-Teenage Mutants is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WDM, Hannover on Fri, 18 Dec 2026.
+Teenage Mutants is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WDM, Hannover on Fri, 18 Dec 2026.
 
 Teenage Mutants is a techno and house artist based in Germany, with 157 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 43 more. Often billed alongside Techmo, Eric Wishes and Intaktogene. Next up: WDM, Hannover on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Teenage Mutants is a techno and house artist based in Germany, with 157 gigs on 
 
 Techmo, Eric Wishes, Intaktogene
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teenagemutants/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teenagemutants/)*

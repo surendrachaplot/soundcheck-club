@@ -1,6 +1,6 @@
 # pilif
 
-pilif is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depo Klub, Zagreb on Wed, 9 Dec 2026.
+pilif is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depo Klub, Zagreb on Wed, 9 Dec 2026.
 
 pilif is a drum & bass and bass artist based in Croatia, with 2 gigs on soundcheck across Zagreb. Often billed alongside Tim Reaper and Yesh. Next up: Depo Klub, Zagreb on Wed 9 Dec.
 
@@ -15,4 +15,4 @@ pilif is a drum & bass and bass artist based in Croatia, with 2 gigs on soundche
 
 Tim Reaper, Yesh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pilif/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pilif/)*

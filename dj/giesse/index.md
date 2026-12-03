@@ -1,8 +1,8 @@
 # Giesse
 
-Giesse is a Experimental and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
+Giesse is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
 
-Giesse is an experimental and dub techno artist based in Italy, with 32 gigs on soundcheck across Amsterdam, Berlin, Bologna and Florence and 6 more. Often billed alongside Flux By Uchiha, Hans Arsen and Katatonic Silentio. Next up: Arca, Milan on Fri 4 Dec.
+Giesse is an experimental and bass artist based in Italy, with 32 gigs on soundcheck across Amsterdam, Berlin, Bologna and Florence and 6 more. Often billed alongside Flux By Uchiha, Hans Arsen and Katatonic Silentio. Next up: Arca, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Giesse is an experimental and dub techno artist based in Italy, with 32 gigs on 
 
 Flux By Uchiha, Hans Arsen, Katatonic Silentio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giesse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giesse/)*

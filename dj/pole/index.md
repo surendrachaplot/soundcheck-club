@@ -1,8 +1,8 @@
 # Pole
 
-Pole is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Auditorium San Fedele, Milan on Mon, 14 Dec 2026.
+Pole is a Bass and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Auditorium San Fedele, Milan on Mon, 14 Dec 2026.
 
-Pole is a bass and techno artist based in Germany, with 13 gigs on soundcheck across Berlin, Brighton, London and Malta and 3 more. Often billed alongside Andrea, Ayesha and JakoJako. Next up: Auditorium San Fedele, Milan on Mon 14 Dec.
+Pole is a bass and dub techno artist based in Germany, with 13 gigs on soundcheck across Berlin, Brighton, London and Malta and 3 more. Often billed alongside Andrea, Ayesha and JakoJako. Next up: Auditorium San Fedele, Milan on Mon 14 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Pole is a bass and techno artist based in Germany, with 13 gigs on soundcheck ac
 
 Andrea, Ayesha, JakoJako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pole/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pole/)*

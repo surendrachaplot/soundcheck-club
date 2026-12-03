@@ -1,8 +1,8 @@
 # Jean Dean
 
-Jean Dean is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Berlin on Sat, 30 Jan 2027.
+Jean Dean is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Berlin on Sat, 30 Jan 2027.
 
-Jean Dean is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside Bokaric, Mattone and Mike G. Next up: TBA - Secret Location, Berlin on Sat 30 Jan.
+Jean Dean is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside Bokaric, Mattone and Mike G. Next up: TBA - Secret Location, Berlin on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Jean Dean is a house and techno artist based in Germany, with 8 gigs on soundche
 
 Bokaric, Mattone, Mike G
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeandean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeandean/)*

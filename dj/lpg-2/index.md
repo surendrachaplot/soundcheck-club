@@ -1,6 +1,6 @@
 # LPG (2)
 
-LPG (2) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
+LPG (2) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Купе / Kupe, Sofia on Thu, 31 Dec 2026.
 
 LPG is a techno and hardcore artist based in Bulgaria, with 10 gigs on soundcheck across Calgary and Sofia. Often billed alongside Royal Flush, ANSY and AMY (BG). Next up: Купе / Kupe, Sofia on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ LPG is a techno and hardcore artist based in Bulgaria, with 10 gigs on soundchec
 
 Royal Flush, ANSY, AMY (BG)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpg-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lpg-2/)*

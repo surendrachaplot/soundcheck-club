@@ -1,8 +1,8 @@
 # DJ PHATS
 
-DJ PHATS is a Footwork and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 18 Dec 2026.
+DJ PHATS is a Footwork and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lincoln Factory, Detroit on Fri, 18 Dec 2026.
 
-DJ PHATS is a footwork and house artist based in United States of America, with 8 gigs on soundcheck across Chicago and Detroit. Often billed alongside DJ Slugo, Traxman and DJ Clent. Next up: Lincoln Factory, Detroit on Fri 18 Dec.
+DJ PHATS is a footwork and ghetto tech artist based in United States of America, with 8 gigs on soundcheck across Chicago and Detroit. Often billed alongside DJ Slugo, Traxman and DJ Clent. Next up: Lincoln Factory, Detroit on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ DJ PHATS is a footwork and house artist based in United States of America, with 
 
 DJ Slugo, Traxman, DJ Clent
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djphats/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djphats/)*

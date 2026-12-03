@@ -1,6 +1,6 @@
 # AUREJA
 
-AUREJA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
+AUREJA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
 
 AUREJA is a house and disco artist based in Lithuania, with 23 gigs on soundcheck across Lithuania and Vilnius. Often billed alongside Senkala, Black Feeling and Roe Deers. Next up: Techzity Vilnius, Lithuania on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ AUREJA is a house and disco artist based in Lithuania, with 23 gigs on soundchec
 
 Senkala, Black Feeling, Roe Deers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aureja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aureja/)*

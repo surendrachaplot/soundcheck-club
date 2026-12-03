@@ -1,6 +1,6 @@
 # Oriol Calvo
 
-Oriol Calvo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Thu, 31 Dec 2026.
+Oriol Calvo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Thu, 31 Dec 2026.
 
 Oriol Calvo is a house and deep house artist based in Spain, with 45 gigs on soundcheck across Barcelona, Ibiza, Lisbon and Madrid and 5 more. Often billed alongside Viktor Olle, Igor Marijuan and Mike Gannu. Next up: Akasha Las Dalias Club - Ibiza, Ibiza on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Oriol Calvo is a house and deep house artist based in Spain, with 45 gigs on sou
 
 Viktor Olle, Igor Marijuan, Mike Gannu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oriolcalvo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oriolcalvo/)*

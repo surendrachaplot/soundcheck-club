@@ -1,6 +1,6 @@
 # Pinch
 
-Pinch is a Dubstep and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
+Pinch is a Dubstep and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
 
 Pinch is a dubstep and techno artist based in United Kingdom, with 59 gigs on soundcheck across Amsterdam, Berlin, Bristol and Bucharest and 15 more. Often billed alongside SGT Pokes, Beatrice M. and Yushh. Next up: Cu, London on Wed 9 Dec.
 
@@ -27,4 +27,4 @@ Pinch is a dubstep and techno artist based in United Kingdom, with 59 gigs on so
 
 SGT Pokes, Beatrice M., Yushh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinch/)*

@@ -1,8 +1,8 @@
 # jamadam
 
-jamadam is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sigurdsgade 39, Copenhagen on Thu, 10 Dec 2026.
+jamadam is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sigurdsgade 39, Copenhagen on Thu, 10 Dec 2026.
 
-jamadam is a techno and house artist based in Slovakia, with 5 gigs on soundcheck across Bratislava and Copenhagen. Often billed alongside Zayac, hoelub and charlii. Next up: Sigurdsgade 39, Copenhagen on Thu 10 Dec.
+jamadam is a techno and house artist based in Slovakia, with 5 gigs on soundcheck across Bratislava and Copenhagen. Often billed alongside hoelub, Zayac and charlii. Next up: Sigurdsgade 39, Copenhagen on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ jamadam is a techno and house artist based in Slovakia, with 5 gigs on soundchec
 
 ## Shares bills with
 
-Zayac, hoelub, charlii
+hoelub, Zayac, charlii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamadam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamadam/)*

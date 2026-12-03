@@ -1,6 +1,6 @@
 # Wednesday
 
-Wednesday is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stelplaats, Belgium on Thu, 31 Dec 2026.
+Wednesday is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stelplaats, Belgium on Thu, 31 Dec 2026.
 
 Wednesday is a techno and trance artist based in United Kingdom, with 46 gigs on soundcheck across Amsterdam, Belgium, Berlin and Bristol and 6 more. Often billed alongside Sybil, ANNX and Aquamarine. Next up: Stelplaats, Belgium on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Wednesday is a techno and trance artist based in United Kingdom, with 46 gigs on
 
 Sybil, ANNX, Aquamarine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wednesday/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wednesday/)*

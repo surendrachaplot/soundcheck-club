@@ -1,6 +1,6 @@
 # Pamela Club
 
-Pamela Club is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Studio B - Nightchou, Jim Nights, Annabella" on Fri, 4 Dec 2026.
+Pamela Club is a music venue in Paris with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Studio B - Nightchou, Jim Nights, Annabella" on Fri, 4 Dec 2026.
 
 Pamela Club is a music venue in Paris listed on soundcheck. 7 upcoming gigs, with line-ups including Aleqs Notal, Alex From Tokyo, Elsa Bernini and Jim Nights and 2 more. See dates, start times and who's playing. 62 Rue Mazarine, 75006 Paris, France.
 
@@ -20,4 +20,4 @@ Pamela Club is a music venue in Paris listed on soundcheck. 7 upcoming gigs, wit
 
 62 Rue Mazarine, 75006 Paris, France, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/pamela-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/pamela-club/)*

@@ -1,8 +1,8 @@
 # EDGSND
 
-EDGSND is a House and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Corona Seoul, Seoul on Fri, 4 Dec 2026.
+EDGSND is a House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Corona Seoul, Seoul on Fri, 4 Dec 2026.
 
-EDGSND is a house and drum & bass artist based in South Korea, with 6 gigs on soundcheck across Seoul and South Korea. Often billed alongside Better, PIERRE BLANCHE and Bagagee Viphex13. Next up: Casa Corona Seoul, Seoul on Fri 4 Dec.
+EDGSND is a house and afro tech artist based in South Korea, with 6 gigs on soundcheck across Seoul and South Korea. Often billed alongside Better, PIERRE BLANCHE and Bagagee Viphex13. Next up: Casa Corona Seoul, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ EDGSND is a house and drum & bass artist based in South Korea, with 6 gigs on so
 
 Better, PIERRE BLANCHE, Bagagee Viphex13
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgsnd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgsnd/)*

@@ -1,8 +1,8 @@
 # Ms Carrie Stacks
 
-Ms Carrie Stacks is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Fri, 11 Dec 2026.
+Ms Carrie Stacks is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Fri, 11 Dec 2026.
 
-Ms Carrie Stacks is a techno and experimental artist based in United Kingdom, with 14 gigs on soundcheck across New York City. Often billed alongside DJ Sour, SEXINCHURCH and Actress. Next up: Good Room, New York City on Fri 11 Dec.
+Ms Carrie Stacks is a techno and club artist based in United Kingdom, with 14 gigs on soundcheck across New York City. Often billed alongside DJ Sour, SEXINCHURCH and Actress. Next up: Good Room, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ms Carrie Stacks is a techno and experimental artist based in United Kingdom, wi
 
 DJ Sour, SEXINCHURCH, Actress
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mscarriestacks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mscarriestacks/)*

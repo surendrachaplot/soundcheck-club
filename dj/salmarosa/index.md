@@ -1,8 +1,8 @@
 # Salma Rosa
 
-Salma Rosa is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Salma Rosa is a Techno and Afrobeats artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-Salma Rosa is a techno and electro artist based in Italy, with 39 gigs on soundcheck across Antwerp, Basel, Berlin and Lyon and 3 more. Often billed alongside Jonnnah, Farah and Lisa More. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+Salma Rosa is a techno and afrobeats artist based in Italy, with 39 gigs on soundcheck across Antwerp, Basel, Berlin and Lyon and 3 more. Often billed alongside Jonnnah, Farah and gboi. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Salma Rosa is a techno and electro artist based in Italy, with 39 gigs on soundc
 
 ## Shares bills with
 
-Jonnnah, Farah (2), Lisa More
+Jonnnah, Farah (2), gboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salmarosa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salmarosa/)*

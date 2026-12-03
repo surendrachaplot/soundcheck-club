@@ -1,8 +1,8 @@
 # Bridget Small (2)
 
-Bridget Small (2) is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collingwood Children's Farm, Melbourne on Sat, 30 Jan 2027.
+Bridget Small (2) is a Electronica and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Collingwood Children's Farm, Melbourne on Sat, 30 Jan 2027.
 
-Bridget Small is an electronica and house artist based in Australia, with 20 gigs on soundcheck across Athens, Melbourne, New South Wales and Perth and 1 more. Often billed alongside Nick Ure, Elsie and Sofay. Next up: Collingwood Children's Farm, Melbourne on Sat 30 Jan.
+Bridget Small is an electronica and downtempo artist based in Australia, with 20 gigs on soundcheck across Athens, Melbourne, New South Wales and Perth and 1 more. Often billed alongside Nick Ure, Elsie and Sofay. Next up: Collingwood Children's Farm, Melbourne on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bridget Small is an electronica and house artist based in Australia, with 20 gig
 
 Nick Ure, Elsie, Sofay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bridgetsmall-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bridgetsmall-2/)*

@@ -1,8 +1,8 @@
 # Sterac Electronics
 
-Sterac Electronics is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
+Sterac Electronics is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
 
-Sterac Electronics is a techno and house artist based in Netherlands, with 2 gigs on soundcheck across Auckland and Croatia. Often billed alongside Parallel 9, ADRIATIC COASTING and AROHA. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
+Sterac Electronics is a house and techno artist based in Netherlands, with 2 gigs on soundcheck across Auckland and Croatia. Often billed alongside Parallel 9, ADRIATIC COASTING and Amz. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Sterac Electronics is a techno and house artist based in Netherlands, with 2 gig
 
 ## Shares bills with
 
-Parallel 9, ADRIATIC COASTING, AROHA
+Parallel 9, ADRIATIC COASTING, Amz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steracelectronics/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steracelectronics/)*

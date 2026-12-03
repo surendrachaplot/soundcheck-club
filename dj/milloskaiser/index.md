@@ -1,13 +1,14 @@
 # Millos Kaiser
 
-Millos Kaiser is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mercado Livre Arena Pacaembu, Sao-paulo on Fri, 9 Apr 2027.
+Millos Kaiser is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Mexico City on Sat, 12 Dec 2026.
 
-Millos Kaiser is a house and balearic artist based in Brazil, with 101 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Edinburgh and 14 more. Often billed alongside Craig Ouar, Giu Nunez and Gop Tun DJs. Next up: Mercado Livre Arena Pacaembu, Sao Paulo on Fri 9 Apr.
+Millos Kaiser is a house and balearic artist based in Brazil, with 102 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Edinburgh and 15 more. Often billed alongside Craig Ouar, Giu Nunez and Gop Tun DJs. Next up: TBA, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | TBA | Mexico City |
 | Fri, 9 Apr 2027 | Mercado Livre Arena Pacaembu | Sao-paulo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Millos Kaiser is a house and balearic artist based in Brazil, with 101 gigs on s
 
 Craig Ouar, Giu Nunez, Gop Tun DJs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milloskaiser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milloskaiser/)*

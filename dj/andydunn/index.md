@@ -1,8 +1,8 @@
 # Andy Dunn
 
-Andy Dunn is a Disco and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
+Andy Dunn is a Balearic and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Social, London on Sat, 6 Feb 2027.
 
-Andy Dunn is a disco and balearic artist based in United Kingdom, with 5 gigs on soundcheck across London and Newcastle. Often billed alongside Mick Jarmain, Tony Heslop and Bradley Circles. Next up: The Social, London on Sat 6 Feb.
+Andy Dunn is a balearic and disco artist based in United Kingdom, with 5 gigs on soundcheck across London and Newcastle. Often billed alongside Mick Jarmain, Tony Heslop and Bradley Circles. Next up: The Social, London on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Andy Dunn is a disco and balearic artist based in United Kingdom, with 5 gigs on
 
 Mick Jarmain, Tony Heslop, Bradley Circles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andydunn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andydunn/)*

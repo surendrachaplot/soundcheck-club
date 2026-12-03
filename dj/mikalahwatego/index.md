@@ -1,6 +1,6 @@
 # Mikalah Watego
 
-Mikalah Watego is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
+Mikalah Watego is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
 
 Mikalah Watego is a house and techno artist based in Australia, with 46 gigs on soundcheck across Brisbane, Byron Bay, Melbourne and Sydney. Often billed alongside Moopie, DAWS and Hasvat Informant. Next up: The Night Cat, Melbourne on Thu 3 Dec.
 
@@ -32,4 +32,4 @@ Mikalah Watego is a house and techno artist based in Australia, with 46 gigs on 
 
 Moopie, DAWS, Hasvat Informant
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikalahwatego/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikalahwatego/)*

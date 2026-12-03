@@ -1,8 +1,8 @@
 # ACID HARRY
 
-ACID HARRY is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
+ACID HARRY is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
 
-ACID HARRY is a tech house and house artist, with 24 gigs on soundcheck across London. Often billed alongside Thomas Galbardi, Dhez and Dj Cash Only. Next up: UNLOCKED, London on Thu 3 Dec.
+ACID HARRY is a house and tech house artist, with 24 gigs on soundcheck across London. Often billed alongside Thomas Galbardi, Dhez and Dj Cash Only. Next up: UNLOCKED, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ACID HARRY is a tech house and house artist, with 24 gigs on soundcheck across L
 
 Thomas Galbardi, Dhez, Dj Cash Only
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidharry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidharry/)*

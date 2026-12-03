@@ -1,6 +1,6 @@
 # Bar Oriente
 
-Bar Oriente is a music venue in Mexico City with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MUCHA DISCOTECA" on Wed, 2 Dec 2026.
+Bar Oriente is a music venue in Mexico City with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MUCHA DISCOTECA" on Wed, 2 Dec 2026.
 
 Bar Oriente is a music venue in Mexico City listed on soundcheck. 8 upcoming gigs, with line-ups including Alatriste, Baltra, Efi (RO) and Motel Flamingo and 2 more. See dates, start times and who's playing. Calle de Durango 181, Roma Nte., 06700 Ciudad de MÃ©xico, CDMX.
 
@@ -21,4 +21,4 @@ Bar Oriente is a music venue in Mexico City listed on soundcheck. 8 upcoming gig
 
 Calle de Durango 181, Roma Nte., 06700 Ciudad de MÃ©xico, CDMX, Mexico City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/bar-oriente/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/bar-oriente/)*

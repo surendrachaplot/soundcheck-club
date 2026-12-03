@@ -1,6 +1,6 @@
 # Not For Sale Gallery
 
-Not For Sale Gallery is a music venue in London with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Night People's 10th Birthday" on Sat, 5 Dec 2026.
+Not For Sale Gallery is a music venue in London with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Night People's 10th Birthday" on Sat, 5 Dec 2026.
 
 Not For Sale Gallery is a music venue in London listed on soundcheck. 8 upcoming gigs, with line-ups including Adriana Honey, Atlants, Braden and DJ Hexxen and 2 more. See dates, start times and who's playing. 83 Smeed Road, Hackney Wick, E3 2NR.
 
@@ -21,4 +21,4 @@ Not For Sale Gallery is a music venue in London listed on soundcheck. 8 upcoming
 
 83 Smeed Road, Hackney Wick, E3 2NR, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/not-for-sale-gallery/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/not-for-sale-gallery/)*

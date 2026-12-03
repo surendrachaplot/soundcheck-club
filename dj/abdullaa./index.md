@@ -1,8 +1,8 @@
 # Abdulla A.
 
-Abdulla A. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Sat, 26 Dec 2026.
+Abdulla A. is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LAUT, Barcelona on Sat, 26 Dec 2026.
 
-Abdulla A. is a house and techno artist based in Spain, with 13 gigs on soundcheck across Barcelona, Lisbon and Madrid. Often billed alongside Avo (ES), Cesc (ES) and Mari.te. Next up: LAUT, Barcelona on Sat 26 Dec.
+Abdulla A. is a house and electronica artist based in Spain, with 13 gigs on soundcheck across Barcelona, Lisbon and Madrid. Often billed alongside Avo (ES), Cesc (ES) and Mari.te. Next up: LAUT, Barcelona on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Abdulla A. is a house and techno artist based in Spain, with 13 gigs on soundche
 
 Avo (ES), Cesc (ES), Mari.te
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abdullaa./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abdullaa./)*

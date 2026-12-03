@@ -1,8 +1,8 @@
 # Youknow
 
-Youknow is a Breakbeat and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OT301, Amsterdam on Sat, 12 Dec 2026.
+Youknow is a Bass and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OT301, Amsterdam on Sat, 12 Dec 2026.
 
-Youknow is a breakbeat and bass artist based in Belgium, with 6 gigs on soundcheck across Amsterdam, Helsinki and Seoul. Often billed alongside Antoinette, BADSISTA and Caldera. Next up: OT301, Amsterdam on Sat 12 Dec.
+Youknow is a bass and breakbeat artist based in Belgium, with 6 gigs on soundcheck across Amsterdam, Helsinki and Seoul. Often billed alongside Antoinette, BADSISTA and Caldera. Next up: OT301, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Youknow is a breakbeat and bass artist based in Belgium, with 6 gigs on soundche
 
 Antoinette, BADSISTA, Caldera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youknow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youknow/)*

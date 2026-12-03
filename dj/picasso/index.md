@@ -1,6 +1,6 @@
 # Picasso
 
-Picasso is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
+Picasso is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
 
 Picasso is a house and techno artist based in United Kingdom, with 42 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 12 more. Often billed alongside Bowyer, Kian OK and Duowe. Next up: The Garden Tisno, Croatia on Thu 26 Aug.
 
@@ -25,4 +25,4 @@ Picasso is a house and techno artist based in United Kingdom, with 42 gigs on so
 
 Bowyer, Kian OK, Duowe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picasso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picasso/)*

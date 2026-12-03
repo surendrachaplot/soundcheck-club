@@ -1,8 +1,8 @@
 # Polar Inertia
 
-Polar Inertia is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 13 Feb 2027.
+Polar Inertia is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 13 Feb 2027.
 
-Polar Inertia is a techno and breakbeat artist based in France, with 35 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 15 more. Often billed alongside Priori, A Strange Wedding and Anthony Linell. Next up: Razzmatazz, Barcelona on Sat 13 Feb.
+Polar Inertia is a techno and bass artist based in France, with 35 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 15 more. Often billed alongside Priori, A Strange Wedding and Anthony Linell. Next up: Razzmatazz, Barcelona on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Polar Inertia is a techno and breakbeat artist based in France, with 35 gigs on 
 
 Priori, A Strange Wedding, Anthony Linell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/polarinertia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/polarinertia/)*

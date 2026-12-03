@@ -1,6 +1,6 @@
 # BALA (3)
 
-BALA (3) is a Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Dresden, Barcelona on Fri, 5 Mar 2027.
+BALA (3) is a Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Dresden, Barcelona on Fri, 5 Mar 2027.
 
 BALA is a drum & bass artist based in Spain, with 23 gigs on soundcheck across Amsterdam, Barcelona, London and Madrid and 1 more. Often billed alongside Insmniak, PEAK and CAPITANA. Next up: Sala Dresden, Barcelona on Fri 5 Mar.
 
@@ -25,4 +25,4 @@ BALA is a drum & bass artist based in Spain, with 23 gigs on soundcheck across A
 
 Insmniak, PEAK (2), CAPITANA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bala-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bala-3/)*

@@ -1,6 +1,6 @@
 # JIHEE KIM
 
-JIHEE KIM is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pistil, Seoul on Fri, 18 Dec 2026.
+JIHEE KIM is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pistil, Seoul on Fri, 18 Dec 2026.
 
 JIHEE KIM is a club and bass artist based in South Korea, with 20 gigs on soundcheck across Seoul. Often billed alongside pa de haan., Dabin and KoiKoi. Next up: Pistil, Seoul on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ JIHEE KIM is a club and bass artist based in South Korea, with 20 gigs on soundc
 
 pa de haan., Dabin, KoiKoi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jiheekim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jiheekim/)*

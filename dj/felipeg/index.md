@@ -1,8 +1,8 @@
 # Felipe G
 
-Felipe G is a Minimal Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Minimal Bar, Berlin on Wed, 17 Feb 2027.
+Felipe G is a Disco and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Minimal Bar, Berlin on Wed, 17 Feb 2027.
 
-Felipe G is a minimal techno and electronica artist based in Chile, with 9 gigs on soundcheck across Berlin. Often billed alongside Juan Ferreyra, Alison Swing and Ariel (DE). Next up: Minimal Bar, Berlin on Wed 17 Feb.
+Felipe G is a disco and electronica artist based in Chile, with 9 gigs on soundcheck across Berlin. Often billed alongside Juan Ferreyra, Alison Swing and Ariel (DE). Next up: Minimal Bar, Berlin on Wed 17 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Felipe G is a minimal techno and electronica artist based in Chile, with 9 gigs 
 
 Juan Ferreyra, Alison Swing, Ariel (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felipeg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felipeg/)*

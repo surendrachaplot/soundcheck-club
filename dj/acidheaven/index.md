@@ -1,6 +1,6 @@
 # acidheaven
 
-acidheaven is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
+acidheaven is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
 
 acidheaven is a house and techno artist based in Spain, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 7 more. Often billed alongside ISAbella, Chico Blanco and Albal. Next up: BRET, Amsterdam on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ acidheaven is a house and techno artist based in Spain, with 90 gigs on soundche
 
 ISAbella, Chico Blanco, Albal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidheaven/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidheaven/)*

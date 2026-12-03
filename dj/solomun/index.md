@@ -1,8 +1,8 @@
 # Solomun
 
-Solomun is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Solomun is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Solomun is a techno and house artist based in Portugal, with 205 gigs on soundcheck across Amsterdam, Argentina, Athens and Bali and 44 more. Often billed alongside Chloé Caillet, Seth Troxler and Âme. Next up: Factory Town, Miami on Wed 2 Dec.
+Solomun is a techno and house artist based in Portugal, with 205 gigs on soundcheck across Amsterdam, Argentina, Athens and Bali and 44 more. Often billed alongside Chloé Caillet, Âme and Seth Troxler. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Solomun is a techno and house artist based in Portugal, with 205 gigs on soundch
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Espacio Riesco Expo Centre, Santiago · Fri, 30 Oct 2026
 - TBA - La Estacion, Cordoba, Argentina · Fri, 23 Oct 2026
 - Pacha Ibiza, Ibiza · Sun, 4 Oct 2026
@@ -22,10 +23,9 @@ Solomun is a techno and house artist based in Portugal, with 205 gigs on soundch
 - Ex Macello, Milan · Sat, 26 Sept 2026
 - Depot Mayfield, Manchester · Fri, 25 Sept 2026
 - Pacha Ibiza, Ibiza · Sun, 20 Sept 2026
-- TBA - Palace of Justice , Brussels · Sat, 19 Sept 2026
 
 ## Shares bills with
 
-Chloé Caillet, Seth Troxler, Âme
+Chloé Caillet, Âme, Seth Troxler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solomun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solomun/)*

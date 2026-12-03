@@ -1,8 +1,8 @@
 # Yo Eva
 
-Yo Eva is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
+Yo Eva is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
 
-Yo Eva is a techno and house artist based in Czech Republic, with 15 gigs on soundcheck across Brno and Prague. Often billed alongside Ark3r, Lucas Hulan and Nina Farrina. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
+Yo Eva is a house and techno artist based in Czech Republic, with 15 gigs on soundcheck across Brno and Prague. Often billed alongside Ark3r, duboisi and Lucas Hulan. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Yo Eva is a techno and house artist based in Czech Republic, with 15 gigs on sou
 
 ## Shares bills with
 
-Ark3r, Lucas Hulan, Nina Farrina
+Ark3r, duboisi, Lucas Hulan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoeva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoeva/)*

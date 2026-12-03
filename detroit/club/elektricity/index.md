@@ -1,8 +1,8 @@
 # Elektricity
 
-Elektricity is a music venue in Detroit with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "LAYZ with KOZMOZ" on Fri, 4 Dec 2026.
+Elektricity is a music venue in Detroit with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "LAYZ with KOZMOZ" on Fri, 4 Dec 2026.
 
-Elektricity is a music venue in Detroit listed on soundcheck. 11 upcoming gigs, with line-ups including Atlas, Ghoztbomb, Hi I'm Ghost and Krewella and 2 more. See dates, start times and who's playing. 15 South Saginaw Street; Pontiac, MI 48342; United States.
+Elektricity is a music venue in Detroit listed on soundcheck. 12 upcoming gigs, with line-ups including Atlas, Ghoztbomb, Hi I'm Ghost and Krewella and 2 more. See dates, start times and who's playing. 15 South Saginaw Street; Pontiac, MI 48342; United States.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Elektricity is a music venue in Detroit listed on soundcheck. 11 upcoming gigs, 
 
 15 South Saginaw Street; Pontiac, MI 48342; United States, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/elektricity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/elektricity/)*

@@ -1,8 +1,8 @@
 # Michalec
 
-Michalec is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
+Michalec is a EBM and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
 
-Michalec is an electro and techno artist based in Poland, with 14 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Kovvalsky, TAMTEN and PAWEL (PL). Next up: K-Bar Powiśle, Warsaw on Fri 11 Dec.
+Michalec is an ebm and electro artist based in Poland, with 14 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Kovvalsky, TAMTEN and PAWEL (PL). Next up: K-Bar Powiśle, Warsaw on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Michalec is an electro and techno artist based in Poland, with 14 gigs on soundc
 
 Kovvalsky, TAMTEN, PAWEL (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michalec/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michalec/)*

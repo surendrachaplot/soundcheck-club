@@ -1,8 +1,8 @@
 # Deep Futuristic
 
-Deep Futuristic is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basic Club, Naples on Fri, 11 Dec 2026.
+Deep Futuristic is a Disco and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Basic Club, Naples on Fri, 11 Dec 2026.
 
-Deep Futuristic is a disco and house artist based in Italy, with 18 gigs on soundcheck across Manchester, Naples and Rome. Often billed alongside Alfonso Mauro, Nicola Mazzetti and Arianna Ferrara. Next up: Basic Club, Naples on Fri 11 Dec.
+Deep Futuristic is a disco and deep house artist based in Italy, with 18 gigs on soundcheck across Manchester, Naples and Rome. Often billed alongside Alfonso Mauro, Nicola Mazzetti and Arianna Ferrara. Next up: Basic Club, Naples on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Deep Futuristic is a disco and house artist based in Italy, with 18 gigs on soun
 
 Alfonso Mauro, Nicola Mazzetti, Arianna Ferrara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepfuturistic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepfuturistic/)*

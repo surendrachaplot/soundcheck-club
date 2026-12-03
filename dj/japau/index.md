@@ -1,6 +1,6 @@
 # JAPAU
 
-JAPAU is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
+JAPAU is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
 
 JAPAU is a techno and industrial artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Antwerp, Belgrade and Berlin and 12 more. Often billed alongside Raxeller, Aphøtic and Stan Christ. Next up: Arzenal, Budapest on Thu 31 Dec.
 
@@ -28,4 +28,4 @@ JAPAU is a techno and industrial artist based in Germany, with 43 gigs on soundc
 
 Raxeller, Aphøtic, Stan Christ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/japau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/japau/)*

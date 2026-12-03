@@ -1,8 +1,8 @@
 # Bliss Kiss
 
-Bliss Kiss is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Sat, 5 Dec 2026.
+Bliss Kiss is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Sat, 5 Dec 2026.
 
-Bliss Kiss is a house and trance artist based in Poland, with 15 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside AGILY, Aexhy and Aftersunday. Next up: Ciało, Wroclaw on Sat 5 Dec.
+Bliss Kiss is a house and trance artist based in Poland, with 15 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Aexhy, Aftersunday and AGILY. Next up: Ciało, Wroclaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bliss Kiss is a house and trance artist based in Poland, with 15 gigs on soundch
 
 ## Shares bills with
 
-AGILY, Aexhy, Aftersunday
+Aexhy, Aftersunday, AGILY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blisskiss/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blisskiss/)*

@@ -1,8 +1,8 @@
 # Rowant
 
-Rowant is a Minimal and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 17 Dec 2026.
+Rowant is a Acid and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 17 Dec 2026.
 
-Rowant is a minimal and acid artist, with 11 gigs on soundcheck across London. Often billed alongside No Work, Kitsta and Manual Smiles. Next up: The Greyhound, London on Thu 17 Dec.
+Rowant is an acid and minimal artist, with 11 gigs on soundcheck across London. Often billed alongside No Work, dj meanit. and Kitsta. Next up: The Greyhound, London on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rowant is a minimal and acid artist, with 11 gigs on soundcheck across London. O
 
 ## Shares bills with
 
-No Work, Kitsta, Manual Smiles
+No Work, dj meanit., Kitsta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rowant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rowant/)*

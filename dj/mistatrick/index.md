@@ -1,8 +1,8 @@
 # Mista Trick
 
-Mista Trick is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lower Third, London on Fri, 12 Feb 2027.
+Mista Trick is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lower Third, London on Fri, 12 Feb 2027.
 
-Mista Trick is a drum & bass and bass artist based in United Kingdom, with 14 gigs on soundcheck across Birmingham, Bristol, London and Manchester and 3 more. Often billed alongside Ben Suff Donk, Benny L and CICELY. Next up: The Lower Third, London on Fri 12 Feb.
+Mista Trick is a drum & bass and bass artist based in United Kingdom, with 14 gigs on soundcheck across Birmingham, Bristol, London and Manchester and 3 more. Often billed alongside Ben Suff Donk, Benny L and Carasel. Next up: The Lower Third, London on Fri 12 Feb.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Mista Trick is a drum & bass and bass artist based in United Kingdom, with 14 gi
 
 ## Shares bills with
 
-Ben Suff Donk, Benny L, CICELY
+Ben Suff Donk, Benny L, Carasel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mistatrick/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mistatrick/)*

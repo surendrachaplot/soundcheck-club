@@ -1,6 +1,6 @@
 # Botanique
 
-Botanique is a music venue in Brussels with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Pongo" on Thu, 3 Dec 2026.
+Botanique is a music venue in Brussels with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Pongo" on Thu, 3 Dec 2026.
 
 Botanique is a music venue in Brussels listed on soundcheck. 12 upcoming gigs, with line-ups including Baba Stiltz, Bona Léa, BOW and Janus Rasmussen and 2 more. See dates, start times and who's playing. Koningsstraat 236, 1210 Brussels, Belgium.
 
@@ -23,4 +23,4 @@ Botanique is a music venue in Brussels listed on soundcheck. 12 upcoming gigs, w
 
 Koningsstraat 236, 1210 Brussels, Belgium, Brussels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/botanique/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/botanique/)*

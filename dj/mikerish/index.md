@@ -1,8 +1,8 @@
 # Mike Rish
 
-Mike Rish is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat, 5 Dec 2026.
+Mike Rish is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat, 5 Dec 2026.
 
-Mike Rish is a progressive house and house artist based in Australia, with 3 gigs on soundcheck across Melbourne and Sao Paulo. Often billed alongside Adnan Sharif, Catching Flies and Dosem. Next up: Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat 5 Dec.
+Mike Rish is a house and progressive house artist based in Australia, with 3 gigs on soundcheck across Melbourne and Sao Paulo. Often billed alongside Adnan Sharif, Catching Flies and Dosem. Next up: Pica (Port Melbourne Industrial Centre for the Arts), Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Mike Rish is a progressive house and house artist based in Australia, with 3 gig
 
 Adnan Sharif, Catching Flies, Dosem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikerish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikerish/)*

@@ -1,6 +1,6 @@
 # LUN★
 
-LUN★ is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DIY GREENPOINT, New York City on Thu, 7 Jan 2027.
+LUN★ is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DIY GREENPOINT, New York City on Thu, 7 Jan 2027.
 
 LUN★ is a techno and club artist based in United States of America, with 14 gigs on soundcheck across New York City. Often billed alongside Xana 101, ARCHANGEL (US) and L4RV4. Next up: TBA - DIY GREENPOINT, New York City on Thu 7 Jan.
 
@@ -25,4 +25,4 @@ LUN★ is a techno and club artist based in United States of America, with 14 gi
 
 Xana 101, ARCHANGEL (US), L4RV4
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luna-usa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luna-usa/)*

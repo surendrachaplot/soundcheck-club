@@ -1,6 +1,6 @@
 # BEQA
 
-BEQA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pas Berlin, Berlin on Sun, 20 Dec 2026.
+BEQA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pas Berlin, Berlin on Sun, 20 Dec 2026.
 
 BEQA is a house and tech house artist based in Georgia, with 52 gigs on soundcheck across Berlin, Hamburg, Tbilisi and Valencia. Often billed alongside SUMO, IKAKO and Rati. Next up: Pas Berlin, Berlin on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ BEQA is a house and tech house artist based in Georgia, with 52 gigs on soundche
 
 SUMO, IKAKO, Rati
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beqa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beqa/)*

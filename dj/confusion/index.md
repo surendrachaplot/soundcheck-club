@@ -1,6 +1,6 @@
 # Confusion
 
-Confusion is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
+Confusion is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
 
 Confusion is a techno and house artist based in Germany, with 63 gigs on soundcheck across Amsterdam, Berlin, Budapest and Düsseldorf and 9 more. Often billed alongside Nastaran, Nortsch and Arok. Next up: Arzenal, Budapest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Confusion is a techno and house artist based in Germany, with 63 gigs on soundch
 
 Nastaran, Nortsch, Arok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/confusion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/confusion/)*

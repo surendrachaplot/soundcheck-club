@@ -1,8 +1,8 @@
 # San Nicola
 
-San Nicola is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
+San Nicola is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
 
-San Nicola is a house and techno artist based in Italy, with 28 gigs on soundcheck across Naples, Rome and Sicily. Often billed alongside Kodacci, Joe Rosh and lōrenzo. Next up: TBA, Rome on Sat 5 Dec.
+San Nicola is a house and minimal techno artist based in Italy, with 28 gigs on soundcheck across Naples, Rome and Sicily. Often billed alongside Kodacci, Joe Rosh and lōrenzo. Next up: TBA, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ San Nicola is a house and techno artist based in Italy, with 28 gigs on soundche
 
 Kodacci, Joe Rosh, lōrenzo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sannicola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sannicola/)*

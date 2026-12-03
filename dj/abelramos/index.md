@@ -1,8 +1,8 @@
 # Abel Ramos
 
-Abel Ramos is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Groove, Madrid on Mon, 7 Dec 2026.
+Abel Ramos is a Minimal Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Groove, Madrid on Mon, 7 Dec 2026.
 
-Abel Ramos is a techno and tech house artist based in Spain, with 13 gigs on soundcheck across Amsterdam, Barcelona and Madrid. Often billed alongside Cristian Varela, Dj Pepo and Brenda Serna. Next up: Sala Groove, Madrid on Mon 7 Dec.
+Abel Ramos is a minimal techno and tech house artist based in Spain, with 13 gigs on soundcheck across Amsterdam, Barcelona and Madrid. Often billed alongside Cristian Varela, Dj Pepo and Brenda Serna. Next up: Sala Groove, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Abel Ramos is a techno and tech house artist based in Spain, with 13 gigs on sou
 
 Cristian Varela, Dj Pepo, Brenda Serna (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abelramos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abelramos/)*

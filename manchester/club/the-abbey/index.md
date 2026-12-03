@@ -1,6 +1,6 @@
 # The Abbey
 
-The Abbey is a music venue in Manchester with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Karatee Boogaloo" on Sun, 7 Feb 2027.
+The Abbey is a music venue in Manchester with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Karatee Boogaloo" on Sun, 7 Feb 2027.
 
 The Abbey is a music venue in Manchester listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. The Abbey, Guildhall Cl, Manchester, M15 6SY.
 
@@ -14,4 +14,4 @@ The Abbey is a music venue in Manchester listed on soundcheck. 1 upcoming gig. S
 
 The Abbey, Guildhall Cl, Manchester, M15 6SY, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-abbey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-abbey/)*

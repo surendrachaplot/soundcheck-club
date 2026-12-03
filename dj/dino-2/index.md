@@ -1,8 +1,8 @@
 # Dino (2)
 
-Dino (2) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Rome on Sat, 12 Dec 2026.
+Dino (2) is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Rome on Sat, 12 Dec 2026.
 
-Dino is a techno and electronica artist based in Italy, with 22 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 8 more. Often billed alongside Denise Luzzi, Aton and Ivan Iacobucci. Next up: TBA - Secret Location, Rome on Sat 12 Dec.
+Dino is a techno and drum & bass artist based in Italy, with 22 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 8 more. Often billed alongside Denise Luzzi, Aton and Ivan Iacobucci. Next up: TBA - Secret Location, Rome on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dino is a techno and electronica artist based in Italy, with 22 gigs on soundche
 
 Denise Luzzi, Aton, Ivan Iacobucci
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dino-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dino-2/)*

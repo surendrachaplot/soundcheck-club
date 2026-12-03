@@ -1,8 +1,8 @@
 # Dimibo
 
-Dimibo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
+Dimibo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
 
-Dimibo is a techno and house artist based in United States of America, with 3 gigs on soundcheck across Miami and Seattle. Often billed alongside AMPRS&ND, Adam Beyer and Alley Kay. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
+Dimibo is a house and techno artist based in United States of America, with 3 gigs on soundcheck across Miami and Seattle. Often billed alongside Adam Beyer, Alley Kay and AMPRS&ND. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Dimibo is a techno and house artist based in United States of America, with 3 gi
 
 ## Shares bills with
 
-AMPRS&ND, Adam Beyer, Alley Kay
+Adam Beyer, Alley Kay, AMPRS&ND
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimibo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimibo/)*

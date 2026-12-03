@@ -1,8 +1,8 @@
 # Martha - DJ
 
-Martha - DJ is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Martha - DJ is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Martha - DJ is a techno and garage artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and New York City. Often billed alongside Beatrice M., Sharnie and Soa420. Next up: The Garden Tisno, London on Thu 22 Jul.
+Martha - DJ is a techno and club artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and New York City. Often billed alongside Beatrice M., Sharnie and Soa420. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Martha - DJ is a techno and garage artist based in United Kingdom, with 15 gigs 
 
 Beatrice M., Sharnie, Soa420
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martha-dj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martha-dj/)*

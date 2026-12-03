@@ -1,6 +1,6 @@
 # Animam
 
-Animam is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 5 Dec 2026.
+Animam is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Versalles 64, Mexico City on Sat, 5 Dec 2026.
 
 Animam is a house and electronica artist based in Mexico, with 11 gigs on soundcheck across Mexico City. Often billed alongside Phanta, TRR and EM2K. Next up: Versalles 64, Mexico City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Animam is a house and electronica artist based in Mexico, with 11 gigs on soundc
 
 Phanta, TRR, EM2K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/animam-mx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/animam-mx/)*

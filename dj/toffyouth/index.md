@@ -1,8 +1,8 @@
 # Toff Youth
 
-Toff Youth is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
+Toff Youth is a Dancehall and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Twiske, Amsterdam on Sat, 15 May 2027.
 
-Toff Youth is a dub and dancehall artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Brussels, Rotterdam and The Hague. Often billed alongside Jo FLM, Rozaly and Chinnamasta. Next up: Het Twiske, Amsterdam on Sat 15 May.
+Toff Youth is a dancehall and dub artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Brussels, Rotterdam and The Hague. Often billed alongside Jo FLM, Rozaly and baby ganoush. Next up: Het Twiske, Amsterdam on Sat 15 May.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Toff Youth is a dub and dancehall artist based in Netherlands, with 21 gigs on s
 
 ## Shares bills with
 
-Jo FLM, Rozaly, Chinnamasta
+Jo FLM, Rozaly, baby ganoush
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toffyouth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toffyouth/)*

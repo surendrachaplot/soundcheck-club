@@ -1,8 +1,8 @@
 # Liam Bailey
 
-Liam Bailey is a Dancehall and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fox and Firkin, London on Fri, 11 Dec 2026.
+Liam Bailey is a Dancehall and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fox and Firkin, London on Fri, 11 Dec 2026.
 
-Liam Bailey is a dancehall and dub artist based in United Kingdom, with 16 gigs on soundcheck across Bristol, Gdansk, London and Manchester and 2 more. Often billed alongside Izco, Capo Lee and DRS. Next up: The Fox and Firkin, London on Fri 11 Dec.
+Liam Bailey is a dancehall and dub artist based in United Kingdom, with 16 gigs on soundcheck across Bristol, Gdansk, London and Manchester and 2 more. Often billed alongside Izco, Capo Lee and dogger. Next up: The Fox and Firkin, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Liam Bailey is a dancehall and dub artist based in United Kingdom, with 16 gigs 
 
 ## Shares bills with
 
-Izco, Capo Lee, DRS
+Izco, Capo Lee, dogger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liambailey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liambailey/)*

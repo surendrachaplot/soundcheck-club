@@ -1,6 +1,6 @@
 # Black Feeling
 
-Black Feeling is a Italo Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
+Black Feeling is a Italo Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
 
 Black Feeling is an italo disco and house artist based in Lithuania, with 14 gigs on soundcheck across Berlin, Lithuania and Vilnius. Often billed alongside AUREJA, HADES (LT) and Daniel Ocean [LT]. Next up: Techzity Vilnius, Lithuania on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Black Feeling is an italo disco and house artist based in Lithuania, with 14 gig
 
 AUREJA, HADES (LT), Daniel Ocean [LT]
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackfeeling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackfeeling/)*

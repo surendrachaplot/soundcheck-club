@@ -1,17 +1,17 @@
 # System Olympia
 
-System Olympia is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gretchen, Berlin on Sun, 6 Dec 2026.
+System Olympia is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Port Beach Brewery, Perth on Sun, 27 Dec 2026.
 
-System Olympia is a house and disco artist based in United Kingdom, with 85 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 23 more. Often billed alongside Marcellus Pittman, Move D and Attila. Next up: Gretchen, Berlin on Sun 6 Dec.
+System Olympia is a house and disco artist based in United Kingdom, with 85 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 23 more. Often billed alongside Marcellus Pittman, Move D and Attila. Next up: Port Beach Brewery, Perth on Sun 27 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 6 Dec 2026 | Gretchen | Berlin |
 | Sun, 27 Dec 2026 | Port Beach Brewery | Perth |
 | Thu, 31 Dec 2026 | Northcote Theatre | Melbourne |
 | Fri, 1 Jan 2027 | Torquay Hotel | Melbourne |
+| Tue, 2 Feb 2027 | Gretchen | Berlin |
 | Sat, 27 Feb 2027 | Oslo Hackney | London |
 
 ## Recently played
@@ -29,4 +29,4 @@ System Olympia is a house and disco artist based in United Kingdom, with 85 gigs
 
 Marcellus Pittman, Move D, Attila
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/systemolympia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/systemolympia/)*

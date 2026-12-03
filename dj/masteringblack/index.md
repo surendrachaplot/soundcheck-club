@@ -1,8 +1,8 @@
 # Mastering Black
 
-Mastering Black is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
+Mastering Black is a Acid and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Thu, 31 Dec 2026.
 
-Mastering Black is a techno and ambient artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Antwerp and London. Often billed alongside Richie Hawtin, ANNĒ and APRS. Next up: Ampere, Antwerp on Thu 31 Dec.
+Mastering Black is an acid and ambient artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Antwerp and London. Often billed alongside Richie Hawtin, Altinbas and Am Nil. Next up: Ampere, Antwerp on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Mastering Black is a techno and ambient artist based in Netherlands, with 5 gigs
 
 ## Shares bills with
 
-Richie Hawtin, ANNĒ, APRS
+Richie Hawtin, Altinbas, Am Nil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masteringblack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masteringblack/)*

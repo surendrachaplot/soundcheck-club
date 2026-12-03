@@ -1,6 +1,6 @@
 # Lake Chalco
 
-Lake Chalco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Sat, 5 Dec 2026.
+Lake Chalco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Versalles 64, Mexico City on Sat, 5 Dec 2026.
 
 Lake Chalco is a house and disco artist based in Mexico, with 52 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Duke Skylocker (Disco Dust), Miss Voltaghe and Pablo Miya. Next up: Versalles 64, Mexico City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Lake Chalco is a house and disco artist based in Mexico, with 52 gigs on soundch
 
 Duke Skylocker (Disco Dust), Miss Voltaghe, Pablo Miya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lakechalco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lakechalco/)*

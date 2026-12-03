@@ -1,8 +1,8 @@
 # Rubina
 
-Rubina is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quartiere Intelligente, Naples on Sat, 5 Dec 2026.
+Rubina is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Quartiere Intelligente, Naples on Sat, 5 Dec 2026.
 
-Rubina is a techno and electronica artist based in Italy, with 11 gigs on soundcheck across Berlin, Bologna, Milan and Naples and 1 more. Often billed alongside Fizya, AIN'T GEORGE and Agostino Casillo. Next up: Quartiere Intelligente, Naples on Sat 5 Dec.
+Rubina is a techno and electronica artist based in Italy, with 11 gigs on soundcheck across Berlin, Bologna, Milan and Naples and 1 more. Often billed alongside Fizya, Agostino Casillo and AIN'T GEORGE. Next up: Quartiere Intelligente, Naples on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rubina is a techno and electronica artist based in Italy, with 11 gigs on soundc
 
 ## Shares bills with
 
-Fizya, AIN'T GEORGE, Agostino Casillo
+Fizya, Agostino Casillo, AIN'T GEORGE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubina/)*

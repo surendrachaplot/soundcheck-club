@@ -1,6 +1,6 @@
 # Oceanvs Orientalis
 
-Oceanvs Orientalis is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zorlu Performans Sanatları Merkezi, Istanbul on Wed, 9 Dec 2026.
+Oceanvs Orientalis is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zorlu Performans Sanatları Merkezi, Istanbul on Wed, 9 Dec 2026.
 
 Oceanvs Orientalis is a house and techno artist based in Turkey, with 48 gigs on soundcheck across Amsterdam, Austin, Berlin and Budapest and 22 more. Often billed alongside Damian Lazarus, Deer Jade and John Woods. Next up: Zorlu Performans Sanatları Merkezi, Istanbul on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Oceanvs Orientalis is a house and techno artist based in Turkey, with 48 gigs on
 
 Damian Lazarus, Deer Jade, John Woods
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oceanvsorientalis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oceanvsorientalis/)*

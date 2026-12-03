@@ -1,8 +1,8 @@
 # Tekkida
 
-Tekkida is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
+Tekkida is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
 
-Tekkida is a trance and techno artist based in Austria, with 8 gigs on soundcheck across Vienna. Often billed alongside Fredda, Bobbery and Natalox. Next up: FLUCC, Vienna on Sat 5 Dec.
+Tekkida is a techno and trance artist based in Austria, with 8 gigs on soundcheck across Vienna. Often billed alongside Fredda, Bobbery and Natalox. Next up: FLUCC, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Tekkida is a trance and techno artist based in Austria, with 8 gigs on soundchec
 
 Fredda, Bobbery, Natalox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekkida/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekkida/)*

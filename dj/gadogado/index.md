@@ -1,8 +1,8 @@
 # Gado Gado
 
-Gado Gado is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
+Gado Gado is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
 
-Gado Gado is a techno and house artist based in Germany, with 5 gigs on soundcheck across Cologne, Dresden and Leipzig. Often billed alongside Carlo Bonanza, :MUMM and AMRTUM. Next up: Distillery, Leipzig on Sat 16 Jan.
+Gado Gado is a techno and house artist based in Germany, with 5 gigs on soundcheck across Cologne, Dresden and Leipzig. Often billed alongside Carlo Bonanza, :MUMM and Alarico. Next up: Distillery, Leipzig on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Gado Gado is a techno and house artist based in Germany, with 5 gigs on soundche
 
 ## Shares bills with
 
-Carlo Bonanza, :MUMM, AMRTUM
+Carlo Bonanza, :MUMM, Alarico
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gadogado/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gadogado/)*

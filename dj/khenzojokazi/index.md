@@ -1,6 +1,6 @@
 # Khenzo Jökazi
 
-Khenzo Jökazi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
+Khenzo Jökazi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
 
 Khenzo Jökazi is a house and techno artist based in South Africa, with 7 gigs on soundcheck across Cape Town. Often billed alongside JED (ZA), Deano and Thor Rixon. Next up: TBA - HARRINGTON STREET, CBD, Cape Town on Thu 31 Dec.
 
@@ -23,4 +23,4 @@ Khenzo Jökazi is a house and techno artist based in South Africa, with 7 gigs o
 
 JED (ZA), Deano, Thor Rixon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khenzojokazi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khenzojokazi/)*

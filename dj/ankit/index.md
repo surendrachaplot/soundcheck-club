@@ -1,8 +1,8 @@
 # Ankit
 
-Ankit is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 23 Dec 2026.
+Ankit is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 23 Dec 2026.
 
-Ankit is a techno and tech house artist based in India, with 8 gigs on soundcheck across Berlin. Often billed alongside EVYA, LA BITCHENCIO and VEGANICECREAM. Next up: Sensorium, Berlin on Wed 23 Dec.
+Ankit is a techno and tech house artist based in India, with 8 gigs on soundcheck across Berlin. Often billed alongside d4ia, EVYA and LA BITCHENCIO. Next up: Sensorium, Berlin on Wed 23 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Ankit is a techno and tech house artist based in India, with 8 gigs on soundchec
 
 ## Shares bills with
 
-EVYA, LA BITCHENCIO, VEGANICECREAM
+d4ia, EVYA, LA BITCHENCIO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ankit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ankit/)*

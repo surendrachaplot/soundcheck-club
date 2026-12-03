@@ -1,8 +1,8 @@
 # Reshio
 
-Reshio is a Tech House and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
+Reshio is a Deep House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
 
-Reshio is a tech house and trance artist based in Georgia, with 52 gigs on soundcheck across Athens, Barcelona, Berlin and Krakow and 1 more. Often billed alongside Trotsky, Gio Shengelia and Mtvare. Next up: Left Bank, Tbilisi on Fri 4 Dec.
+Reshio is a deep house and house artist based in Georgia, with 52 gigs on soundcheck across Athens, Barcelona, Berlin and Krakow and 1 more. Often billed alongside Trotsky, Gio Shengelia and Mtvare. Next up: Left Bank, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Reshio is a tech house and trance artist based in Georgia, with 52 gigs on sound
 
 Trotsky, Gio Shengelia, Mtvare
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reshio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reshio/)*

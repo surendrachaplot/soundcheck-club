@@ -1,8 +1,8 @@
 # Kaishi
 
-Kaishi is a Psytrance and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
+Kaishi is a Acid and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
 
-Kaishi is a psytrance and progressive house artist based in Italy, with 8 gigs on soundcheck across Milan and Tokyo. Often billed alongside Y-DAPT, AY and BERLINER KINDL. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
+Kaishi is an acid and club artist based in Italy, with 8 gigs on soundcheck across Milan and Tokyo. Often billed alongside Y-DAPT, AY and BERLINER KINDL. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Kaishi is a psytrance and progressive house artist based in Italy, with 8 gigs o
 
 Y-DAPT, AY (10), BERLINER KINDL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaishi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaishi/)*

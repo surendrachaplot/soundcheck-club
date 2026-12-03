@@ -1,8 +1,8 @@
 # Jalo
 
-Jalo is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Room 2 Glasgow, Glasgow on Fri, 4 Dec 2026.
+Jalo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Room 2 Glasgow, Glasgow on Fri, 4 Dec 2026.
 
-Jalo is a techno and minimal artist based in Turkey, with 12 gigs on soundcheck across Amsterdam, Antwerp, Budapest and Cardiff and 5 more. Often billed alongside Baban, Jemmi and Merem. Next up: Room 2 Glasgow, Glasgow on Fri 4 Dec.
+Jalo is a techno and house artist based in Turkey, with 12 gigs on soundcheck across Amsterdam, Antwerp, Budapest and Cardiff and 5 more. Often billed alongside Baban, Jemmi and Merem. Next up: Room 2 Glasgow, Glasgow on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jalo is a techno and minimal artist based in Turkey, with 12 gigs on soundcheck 
 
 Baban, Jemmi, Merem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jalo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jalo/)*

@@ -1,6 +1,6 @@
 # Praslea
 
-Praslea is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 5 Dec 2026.
+Praslea is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 5 Dec 2026.
 
 Praslea is a minimal and house artist based in Romania, with 107 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Raresh, CEZAR and Traumer. Next up: Les Enfants Brillants, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Praslea is a minimal and house artist based in Romania, with 107 gigs on soundch
 
 Raresh, CEZAR, Traumer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/praslea/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/praslea/)*

@@ -1,6 +1,6 @@
 # S FLY
 
-S FLY is a Afro House and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
+S FLY is a Afro House and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
 
 S FLY is an afro house and drum & bass artist based in United Kingdom, with 42 gigs on soundcheck across Hong Kong, London, Melbourne and New York City and 2 more. Often billed alongside Beezo, Shenin Amara and Supa D. Next up: Ministry Of Sound, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ S FLY is an afro house and drum & bass artist based in United Kingdom, with 42 g
 
 Beezo, Shenin Amara, Supa D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sfly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sfly/)*

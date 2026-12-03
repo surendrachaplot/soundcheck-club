@@ -1,6 +1,6 @@
 # Mr. Ho
 
-Mr. Ho is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 5 Dec 2026.
+Mr. Ho is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 5 Dec 2026.
 
 Mr. Ho is a house and techno artist based in China, with 152 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 51 more. Often billed alongside Luca Lozano, Wada Yosuke and Satoshi Otsuki. Next up: 宀 Club, Hong Kong on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Mr. Ho is a house and techno artist based in China, with 152 gigs on soundcheck 
 
 Luca Lozano, Wada Yosuke, Satoshi Otsuki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.ho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.ho/)*

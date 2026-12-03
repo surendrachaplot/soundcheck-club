@@ -1,8 +1,8 @@
 # Marina Trench
 
-Marina Trench is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Opéra de Lyon, Lyon on Thu, 31 Dec 2026.
+Marina Trench is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Opéra de Lyon, Lyon on Thu, 31 Dec 2026.
 
-Marina Trench is a house and techno artist, with 65 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 16 more. Often billed alongside Dylan Dylan, Kapote and DJ Gregory. Next up: Opéra de Lyon, Lyon on Thu 31 Dec.
+Marina Trench is a house and techno artist, with 65 gigs on soundcheck across Bangkok, Barcelona, Beijing and Berlin and 16 more. Often billed alongside Dylan Dylan, Kapote and Demuja. Next up: Opéra de Lyon, Lyon on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Marina Trench is a house and techno artist, with 65 gigs on soundcheck across Ba
 
 ## Shares bills with
 
-Dylan Dylan, Kapote, DJ Gregory
+Dylan Dylan, Kapote, Demuja
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinatrench/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marinatrench/)*

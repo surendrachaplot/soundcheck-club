@@ -1,8 +1,8 @@
 # Ketacaos
 
-Ketacaos is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
+Ketacaos is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gabriel Loci, Prague on Thu, 31 Dec 2026.
 
-Ketacaos is a techno and house artist based in Cyprus, with 11 gigs on soundcheck across Prague. Often billed alongside Flakka, RiVid and Big Lil. Next up: Gabriel Loci, Prague on Thu 31 Dec.
+Ketacaos is a techno and gabber artist based in Cyprus, with 11 gigs on soundcheck across Prague. Often billed alongside Flakka, RiVid and Big Lil. Next up: Gabriel Loci, Prague on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ketacaos is a techno and house artist based in Cyprus, with 11 gigs on soundchec
 
 Flakka, RiVid, Big Lil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketacaos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketacaos/)*

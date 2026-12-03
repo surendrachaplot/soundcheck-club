@@ -1,14 +1,15 @@
 # Risky Medicine
 
-Risky Medicine is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Piston, Toronto on Thu, 3 Dec 2026.
+Risky Medicine is a Techno and Afro Tech artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Piston, Toronto on Thu, 3 Dec 2026.
 
-Risky Medicine is a techno and afro tech artist based in Canada, with 8 gigs on soundcheck across Toronto. Often billed alongside Miss Kleio, SouthPawBrown and 'PAVV'. Next up: The Piston, Toronto on Thu 3 Dec.
+Risky Medicine is a techno and afro tech artist based in Canada, with 9 gigs on soundcheck across Toronto. Often billed alongside Miss Kleio, Hiroki and SouthPawBrown. Next up: The Piston, Toronto on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Piston | Toronto |
+| Sat, 5 Dec 2026 | The Piston | Toronto |
 
 ## Recently played
 
@@ -22,6 +23,6 @@ Risky Medicine is a techno and afro tech artist based in Canada, with 8 gigs on 
 
 ## Shares bills with
 
-Miss Kleio, SouthPawBrown, 'PAVV'
+Miss Kleio, Hiroki, SouthPawBrown
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riskymedicine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riskymedicine/)*

@@ -1,6 +1,6 @@
 # Davide D'Amico
 
-Davide D'Amico is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 11 Dec 2026.
+Davide D'Amico is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 11 Dec 2026.
 
 Davide D'Amico is a disco and house artist based in Italy, with 66 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Florence and 10 more. Often billed alongside Gigi Testa, Danilo Plessow and Napoli Segreta. Next up: Funkhaus Wien, Vienna on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Davide D'Amico is a disco and house artist based in Italy, with 66 gigs on sound
 
 Gigi Testa, Danilo Plessow, Napoli Segreta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidedamico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidedamico/)*

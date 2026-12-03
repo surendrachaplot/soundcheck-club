@@ -1,8 +1,8 @@
 # Khotin
 
-Khotin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Biltmore Cabaret, Vancouver on Sun, 6 Dec 2026.
+Khotin is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Biltmore Cabaret, Vancouver on Sun, 6 Dec 2026.
 
-Khotin is a house and techno artist, with 32 gigs on soundcheck across Calgary, Los Angeles, Montreal and New York City and 7 more. Often billed alongside DJ D.Dee, Dane and Patrick Holland. Next up: Biltmore Cabaret, Vancouver on Sun 6 Dec.
+Khotin is a house and electronica artist, with 32 gigs on soundcheck across Calgary, Los Angeles, Montreal and New York City and 7 more. Often billed alongside Dane, DJ D.Dee and Patrick Holland. Next up: Biltmore Cabaret, Vancouver on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Khotin is a house and techno artist, with 32 gigs on soundcheck across Calgary, 
 
 ## Shares bills with
 
-DJ D.Dee, Dane, Patrick Holland
+Dane, DJ D.Dee, Patrick Holland
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khotin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khotin/)*

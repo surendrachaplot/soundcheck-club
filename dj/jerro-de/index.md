@@ -1,8 +1,8 @@
 # JERRO
 
-JERRO is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bauhaus, Houston on Fri, 12 Feb 2027.
+JERRO is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bauhaus, Houston on Fri, 12 Feb 2027.
 
-JERRO is a trance and techno artist based in Germany, with 6 gigs on soundcheck across Amsterdam, Berlin, Houston and Munich and 1 more. Often billed alongside valera, DIGGADENZ and E.T.. Next up: Bauhaus, Houston on Fri 12 Feb.
+JERRO is a house and techno artist based in Germany, with 6 gigs on soundcheck across Amsterdam, Berlin, Houston and Munich and 1 more. Often billed alongside valera, DIGGADENZ and cun_t. Next up: Bauhaus, Houston on Fri 12 Feb.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ JERRO is a trance and techno artist based in Germany, with 6 gigs on soundcheck 
 
 ## Shares bills with
 
-valera, DIGGADENZ, E.T.
+valera, DIGGADENZ, cun_t
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jerro-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jerro-de/)*

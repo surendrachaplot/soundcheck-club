@@ -1,6 +1,6 @@
 # elfie
 
-elfie is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
+elfie is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
 
 elfie is a trance and techno artist based in Germany, with 21 gigs on soundcheck across Berlin. Often billed alongside Tiefklang, DJ Bumski and DJ Frechdachs. Next up: Humboldthain Club, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ elfie is a trance and techno artist based in Germany, with 21 gigs on soundcheck
 
 Tiefklang, DJ Bumski, DJ Frechdachs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elfie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elfie/)*

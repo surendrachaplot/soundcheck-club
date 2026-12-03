@@ -1,8 +1,8 @@
 # Traumer
 
-Traumer is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Traumer is a House and Tech House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Traumer is a house and techno artist based in France, with 351 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 86 more. Often billed alongside Enzo Siragusa, Shonky and Rossi. Next up: Factory Town, Miami on Thu 3 Dec.
+Traumer is a house and tech house artist based in France, with 352 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 86 more. Often billed alongside Enzo Siragusa, Shonky and Rossi. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Traumer is a house and techno artist based in France, with 351 gigs on soundchec
 | Thu, 3 Dec 2026 | Factory Town | Miami |
 | Fri, 4 Dec 2026 | Formation Brewery | Phoenix |
 | Sat, 5 Dec 2026 | TBA - East Williamsburg | New York City |
+| Fri, 11 Dec 2026 | Switch | Porto |
 | Sat, 12 Dec 2026 | Club Guesthouse | Bucharest |
 | Fri, 18 Dec 2026 | TivoliVredenburg | Utrecht |
 | Tue, 5 Jan 2027 | TBA - TULUM, DEEP IN THE JUNGLE | Tulum |
@@ -33,4 +34,4 @@ Traumer is a house and techno artist based in France, with 351 gigs on soundchec
 
 Enzo Siragusa, Shonky, Rossi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/traumer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/traumer/)*

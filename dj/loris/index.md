@@ -1,6 +1,6 @@
 # Loris
 
-Loris is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nowadays, New York City on Thu, 10 Dec 2026.
+Loris is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nowadays, New York City on Thu, 10 Dec 2026.
 
 Loris is a techno and club artist based in Mexico, with 74 gigs on soundcheck across Amsterdam, Armenia, Berlin and Bogotá and 15 more. Often billed alongside 1OO1O, Kodemul and PAURRO. Next up: Nowadays, New York City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Loris is a techno and club artist based in Mexico, with 74 gigs on soundcheck ac
 
 1OO1O, Kodemul, PAURRO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loris/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loris/)*

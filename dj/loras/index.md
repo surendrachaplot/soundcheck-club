@@ -1,8 +1,8 @@
 # LORA S
 
-LORA S is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jago, London on Fri, 11 Dec 2026.
+LORA S is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jago, London on Fri, 11 Dec 2026.
 
-LORA S is a house and club artist based in United Kingdom, with 57 gigs on soundcheck across Hannover and London. Often billed alongside Mr. Redley, Kojay and dOnüt. Next up: The Jago, London on Fri 11 Dec.
+LORA S is a house and club artist based in United Kingdom, with 57 gigs on soundcheck across Hannover and London. Often billed alongside Mr. Redley, dOnüt and joey manzi. Next up: The Jago, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ LORA S is a house and club artist based in United Kingdom, with 57 gigs on sound
 
 ## Shares bills with
 
-Mr. Redley, Kojay, dOnüt
+Mr. Redley, dOnüt, joey manzi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loras/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loras/)*

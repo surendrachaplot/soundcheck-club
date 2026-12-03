@@ -1,6 +1,6 @@
 # Anna Hjalmarsson
 
-Anna Hjalmarsson is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
+Anna Hjalmarsson is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
 
 Anna Hjalmarsson is a techno and house artist based in Sweden, with 25 gigs on soundcheck across Berlin, Frankfurt, Hannover and Leipzig and 2 more. Often billed alongside JANEIN, Stigmatique and Wigbert. Next up: Tokonoma Club, Frankfurt on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Anna Hjalmarsson is a techno and house artist based in Sweden, with 25 gigs on s
 
 JANEIN, Stigmatique, Wigbert
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annahjalmarsson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annahjalmarsson/)*

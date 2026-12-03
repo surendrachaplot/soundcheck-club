@@ -1,6 +1,6 @@
 # Kindergarten Club
 
-Kindergarten Club is a music venue in Bologna with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Much Much Bass pres. Tantron" on Sat, 5 Dec 2026.
+Kindergarten Club is a music venue in Bologna with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Much Much Bass pres. Tantron" on Sat, 5 Dec 2026.
 
 Kindergarten Club is a music venue in Bologna listed on soundcheck. 6 upcoming gigs, with line-ups including Aann Hopp, AnDe Trois, Axiver and Doumu and 2 more. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ Kindergarten Club is a music venue in Bologna listed on soundcheck. 6 upcoming g
 | Fri, 18 Dec 2026 | Hertz pres. Proudly People | Proudly People |
 | Thu, 31 Dec 2026 | NYE: Hard Bounce VS Hard Techno | Axiver, MikyCiL |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bologna/club/kindergarten-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bologna/club/kindergarten-club/)*

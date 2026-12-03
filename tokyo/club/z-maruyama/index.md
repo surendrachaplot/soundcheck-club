@@ -1,8 +1,8 @@
 # Z Maruyama
 
-Z Maruyama is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PENPAL (HOUSE)" on Thu, 3 Dec 2026.
+Z Maruyama is a music venue in Tokyo with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PENPAL (HOUSE)" on Thu, 3 Dec 2026.
 
-Z Maruyama is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-ups including AHREUM, Casas, Chihoshi and CKRN303 and 2 more. See dates, start times and who's playing. 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044.
+Z Maruyama is a music venue in Tokyo listed on soundcheck. 8 upcoming gigs, with line-ups including AHREUM, Casas, Chihoshi and CKRN303 and 2 more. See dates, start times and who's playing. 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044.
 
 ## What's on
 
@@ -15,9 +15,10 @@ Z Maruyama is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with
 | Fri, 11 Dec 2026 | Spiller JAPAN TOUR IN TOKYO -Z Maruyama 1ST ANNIVERSARY FT HOUSE SESSION- (HOUSE) | Spiller, Yamariki, dj yumi-cco |
 | Sat, 12 Dec 2026 | Z Maruyama 1ST ANNIVERSARY (TECHNO / MELODIC TECHNO / PROGRESSIVE HOUSE) | AHREUM, Ken Ishii, Kulage, Osamu M, Shogo Ito |
 | Fri, 18 Dec 2026 | DAITOKAI 1ST ANNIVERSARY | CLESENT, Casas, Daitto, Nicola Calbi |
+| Sat, 19 Dec 2026 | ASPIRE | Osamu M, RYOHEI, SUETSUGU |
 
 ## Address
 
 1F 2-4 Maruyamacho Shibuya-ku Tokyo 150-0044, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/z-maruyama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/z-maruyama/)*

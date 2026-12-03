@@ -1,8 +1,8 @@
 # Yiota
 
-Yiota is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Patterns, Brighton on Sat, 12 Dec 2026.
+Yiota is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Patterns, Brighton on Sat, 12 Dec 2026.
 
-Yiota is a techno and trance artist based in United Kingdom, with 46 gigs on soundcheck across Athens, Birmingham, Brighton and Edinburgh and 2 more. Often billed alongside Spinks, ona:v and Atoxyl. Next up: Patterns, Brighton on Sat 12 Dec.
+Yiota is a techno and trance artist based in United Kingdom, with 46 gigs on soundcheck across Athens, Birmingham, Brighton and Edinburgh and 2 more. Often billed alongside ona:v, Spinks and Atoxyl. Next up: Patterns, Brighton on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Yiota is a techno and trance artist based in United Kingdom, with 46 gigs on sou
 
 ## Shares bills with
 
-Spinks, ona:v, Atoxyl
+ona:v, Spinks, Atoxyl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yiota/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yiota/)*

@@ -1,6 +1,6 @@
 # Tim Reaper
 
-Tim Reaper is a Jungle and Drum & Bass artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
+Tim Reaper is a Jungle and Drum & Bass artist with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depot Mayfield, Manchester on Thu, 10 Dec 2026.
 
 Tim Reaper is a jungle and drum & bass artist based in United Kingdom, with 267 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Austria and 53 more. Often billed alongside Dwarde, Sully and Mantra. Next up: Depot Mayfield, Manchester on Thu 10 Dec.
 
@@ -36,4 +36,4 @@ Tim Reaper is a jungle and drum & bass artist based in United Kingdom, with 267 
 
 Dwarde, Sully, Mantra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timreaper/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timreaper/)*

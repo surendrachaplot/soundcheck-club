@@ -1,8 +1,8 @@
 # MICK (2)
 
-MICK (2) is a Tech House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
+MICK (2) is a Breakbeat and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
 
-MICK is a tech house and breakbeat artist, with 8 gigs on soundcheck across Bristol, Dublin, New York City and Rotterdam and 2 more. Often billed alongside 2step.png, Frame Shift and Sharpson. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
+MICK is a breakbeat and garage artist, with 8 gigs on soundcheck across Bristol, Dublin, New York City and Rotterdam and 2 more. Often billed alongside 2step.png, Frame Shift and Sharpson. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ MICK is a tech house and breakbeat artist, with 8 gigs on soundcheck across Bris
 
 2step.png, Frame Shift, Sharpson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mick-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mick-2/)*

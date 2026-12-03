@@ -1,8 +1,8 @@
 # Ruff (ES)
 
-Ruff (ES) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Mon, 7 Dec 2026.
+Ruff (ES) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Siroco, Madrid on Mon, 7 Dec 2026.
 
-Ruff (ES) is a techno and house artist based in Spain, with 8 gigs on soundcheck across Madrid. Often billed alongside Guest, ALONSO (ES) and MEANA. Next up: Sala Siroco, Madrid on Mon 7 Dec.
+Ruff (ES) is a techno and electronica artist based in Spain, with 8 gigs on soundcheck across Madrid. Often billed alongside Guest, ALONSO (ES) and MEANA. Next up: Sala Siroco, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Ruff (ES) is a techno and house artist based in Spain, with 8 gigs on soundcheck
 
 Guest, ALONSO (ES), MEANA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruff-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruff-es/)*

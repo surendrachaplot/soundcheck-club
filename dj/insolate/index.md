@@ -1,14 +1,14 @@
 # Insolate
 
-Insolate is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 19 Dec 2026.
+Insolate is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Fri, 18 Dec 2026.
 
-Insolate is a techno and house artist based in Croatia, with 62 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 18 more. Often billed alongside GLIA, Asarri and Lady Starlight. Next up: public records, New York City on Sat 19 Dec.
+Insolate is a techno and house artist based in Croatia, with 62 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Berlin and 18 more. Often billed alongside GLIA, Asarri and Lady Starlight. Next up: public records, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 19 Dec 2026 | public records | New York City |
+| Fri, 18 Dec 2026 | public records | New York City |
 | Thu, 31 Dec 2026 | Depo Klub | Zagreb |
 
 ## Recently played
@@ -26,4 +26,4 @@ Insolate is a techno and house artist based in Croatia, with 62 gigs on soundche
 
 GLIA, Asarri, Lady Starlight
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/insolate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/insolate/)*

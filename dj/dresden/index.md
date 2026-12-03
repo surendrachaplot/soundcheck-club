@@ -1,6 +1,6 @@
 # Dresden
 
-Dresden is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais, London on Fri, 5 Feb 2027.
+Dresden is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Palais, London on Fri, 5 Feb 2027.
 
 Dresden is a techno and electro artist based in Spain, with 29 gigs on soundcheck across Amsterdam, Berlin, Brussels and Bucharest and 11 more. Often billed alongside Ivan Smagghe, Manfredas and Gabrielle Kwarteng. Next up: Palais, London on Fri 5 Feb.
 
@@ -29,4 +29,4 @@ Dresden is a techno and electro artist based in Spain, with 29 gigs on soundchec
 
 Ivan Smagghe, Manfredas, Gabrielle Kwarteng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dresden/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dresden/)*

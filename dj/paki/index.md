@@ -1,8 +1,8 @@
 # Paki
 
-Paki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flat HiFi Bar, Madrid on Fri, 18 Dec 2026.
+Paki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Flat HiFi Bar, Madrid on Fri, 18 Dec 2026.
 
-Paki is a house and techno artist based in Italy, with 16 gigs on soundcheck across Hong Kong, Madrid, Osaka and Turin. Often billed alongside Saint Bernard, Palimpseste and DJ Anthony2. Next up: Flat HiFi Bar, Madrid on Fri 18 Dec.
+Paki is a house and techno artist based in Italy, with 16 gigs on soundcheck across Hong Kong, Madrid, Osaka and Turin. Often billed alongside Saint Bernard, Palimpseste and crespox. Next up: Flat HiFi Bar, Madrid on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Paki is a house and techno artist based in Italy, with 16 gigs on soundcheck acr
 
 ## Shares bills with
 
-Saint Bernard, Palimpseste, DJ Anthony2
+Saint Bernard, Palimpseste, crespox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paki/)*

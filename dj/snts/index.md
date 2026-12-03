@@ -1,6 +1,6 @@
 # SNTS
 
-SNTS is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+SNTS is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 SNTS is a techno and industrial artist based in Germany, with 205 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 65 more. Often billed alongside Charlie Sparks, 999999999 and DYEN. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ SNTS is a techno and industrial artist based in Germany, with 205 gigs on soundc
 
 Charlie Sparks, 999999999, DYEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snts/)*

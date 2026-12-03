@@ -1,8 +1,8 @@
 # Nive
 
-Nive is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Fri, 11 Dec 2026.
+Nive is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Fri, 11 Dec 2026.
 
-Nive is a techno and trance artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Austria, Basel and Berlin and 6 more. Often billed alongside Dominik André, Luka (CH) and Rearte. Next up: Sameheads, Berlin on Fri 11 Dec.
+Nive is a techno and house artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Austria, Basel and Berlin and 6 more. Often billed alongside Dominik André, Luka (CH) and fabulus. Next up: Sameheads, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nive is a techno and trance artist based in Switzerland, with 42 gigs on soundch
 
 ## Shares bills with
 
-Dominik André, Luka (CH), Rearte
+Dominik André, Luka (CH), fabulus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nive/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nive/)*

@@ -1,8 +1,8 @@
 # Kira Loxx
 
-Kira Loxx is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Society Clubhouse, Toronto on Sun, 27 Dec 2026.
+Kira Loxx is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Society Clubhouse, Toronto on Sun, 27 Dec 2026.
 
-Kira Loxx is a hardcore and gabber artist based in Canada, with 11 gigs on soundcheck across Toronto. Often billed alongside GRRLCRRSH, 666.pastel and Pauliexoxoxo. Next up: Society Clubhouse, Toronto on Sun 27 Dec.
+Kira Loxx is a hardcore and gabber artist based in Canada, with 11 gigs on soundcheck across Toronto. Often billed alongside GRRLCRRSH, 666.pastel and dyspony. Next up: Society Clubhouse, Toronto on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kira Loxx is a hardcore and gabber artist based in Canada, with 11 gigs on sound
 
 ## Shares bills with
 
-GRRLCRRSH, 666.pastel, Pauliexoxoxo
+GRRLCRRSH, 666.pastel, dyspony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiraloxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiraloxx/)*

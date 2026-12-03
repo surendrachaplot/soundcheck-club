@@ -1,6 +1,6 @@
 # Diana NC
 
-Diana NC is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
+Diana NC is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
 
 Diana NC is a house and minimal artist based in Colombia, with 37 gigs on soundcheck across Miami, New York City, Orlando and Tampa Bay and 1 more. Often billed alongside Felis Beātus, David Zapata and Hugh Malo. Next up: T Bag Records, Miami on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Diana NC is a house and minimal artist based in Colombia, with 37 gigs on soundc
 
 Felis Beātus, David Zapata, Hugh Malo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diananc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diananc/)*

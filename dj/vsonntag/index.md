@@ -1,8 +1,8 @@
 # V:SONNTAG
 
-V:SONNTAG is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
+V:SONNTAG is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
 
-V:SONNTAG is a techno and house artist based in Germany, with 68 gigs on soundcheck across Amsterdam, Basel, Berlin and Dresden and 8 more. Often billed alongside karete bu, Hanna Baertig and Reka Zalan. Next up: Distillery, Leipzig on Sat 19 Dec.
+V:SONNTAG is a techno and house artist based in Germany, with 68 gigs on soundcheck across Amsterdam, Basel, Berlin and Dresden and 8 more. Often billed alongside karete bu, fr. JPLA and Hanna Baertig. Next up: Distillery, Leipzig on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ V:SONNTAG is a techno and house artist based in Germany, with 68 gigs on soundch
 
 ## Shares bills with
 
-karete bu, Hanna Baertig, Reka Zalan
+karete bu, fr. JPLA, Hanna Baertig
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vsonntag/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vsonntag/)*

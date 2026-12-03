@@ -1,6 +1,6 @@
 # Sakiko Nagai
 
-Sakiko Nagai is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 915 Dupont, Toronto on Sat, 5 Dec 2026.
+Sakiko Nagai is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 915 Dupont, Toronto on Sat, 5 Dec 2026.
 
 Sakiko Nagai is a disco and house artist based in Canada, with 57 gigs on soundcheck across Montreal, Tokyo, Toronto and Vancouver. Often billed alongside Roland Gonzales, Jodie D and Janina Marie. Next up: 915 Dupont, Toronto on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Sakiko Nagai is a disco and house artist based in Canada, with 57 gigs on soundc
 
 Roland Gonzales, Jodie D, Janina Marie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakikonagai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakikonagai/)*

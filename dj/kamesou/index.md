@@ -1,6 +1,6 @@
 # kamesou
 
-kamesou is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
+kamesou is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
 
 kamesou is a techno and psytrance artist based in Japan, with 13 gigs on soundcheck across Osaka. Often billed alongside ZAGUN, dyn (JP) and LIZA. Next up: Triangle, Osaka on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ kamesou is a techno and psytrance artist based in Japan, with 13 gigs on soundch
 
 ZAGUN, dyn (JP), LIZA (6)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamesou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamesou/)*

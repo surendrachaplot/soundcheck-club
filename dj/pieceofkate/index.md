@@ -1,8 +1,8 @@
 # Piece of Kate
 
-Piece of Kate is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Sat, 19 Dec 2026.
+Piece of Kate is a Electro and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Astron Club, Athens on Sat, 19 Dec 2026.
 
-Piece of Kate is an electro and techno artist based in Greece, with 30 gigs on soundcheck across Athens. Often billed alongside Yorz, IMPVLSIV and SuperCub90. Next up: Astron Club, Athens on Sat 19 Dec.
+Piece of Kate is an electro and breakbeat artist based in Greece, with 30 gigs on soundcheck across Athens. Often billed alongside Yorz, IMPVLSIV and SuperCub90. Next up: Astron Club, Athens on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Piece of Kate is an electro and techno artist based in Greece, with 30 gigs on s
 
 Yorz, IMPVLSIV, SuperCub90
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pieceofkate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pieceofkate/)*

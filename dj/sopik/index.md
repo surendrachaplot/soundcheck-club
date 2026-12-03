@@ -1,6 +1,6 @@
 # Sopik
 
-Sopik is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Sat, 12 Dec 2026.
+Sopik is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M7 Club, Barcelona on Sat, 12 Dec 2026.
 
 Sopik is a techno and industrial artist based in Ukraine, with 65 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 28 more. Often billed alongside X&trick, DXPE (ES) and ALOKIN. Next up: M7 Club, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Sopik is a techno and industrial artist based in Ukraine, with 65 gigs on soundc
 
 X&trick, DXPE (ES), ALOKIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopik/)*

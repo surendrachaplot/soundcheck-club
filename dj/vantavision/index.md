@@ -1,8 +1,8 @@
 # Vantavision
 
-Vantavision is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
+Vantavision is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
 
-Vantavision is a techno and tech house artist based in Germany, with 10 gigs on soundcheck across Berlin and Cologne. Often billed alongside EVYA, Noxumi and b.e.n.m. Next up: Sensorium, Berlin on Wed 16 Dec.
+Vantavision is a techno and tech house artist based in Germany, with 10 gigs on soundcheck across Berlin and Cologne. Often billed alongside b.e.n.m, EVYA and k.meower. Next up: Sensorium, Berlin on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Vantavision is a techno and tech house artist based in Germany, with 10 gigs on 
 
 ## Shares bills with
 
-EVYA, Noxumi, b.e.n.m
+b.e.n.m, EVYA, k.meower
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vantavision/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vantavision/)*

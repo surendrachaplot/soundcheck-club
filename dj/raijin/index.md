@@ -1,6 +1,6 @@
 # Raijin
 
-Raijin is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Palazzo Permanens, Budapest on Tue, 29 Dec 2026.
+Raijin is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Palazzo Permanens, Budapest on Tue, 29 Dec 2026.
 
 Raijin is a techno and trance artist based in Hungary, with 5 gigs on soundcheck across Budapest. Often billed alongside Paralich, schraeder and 96zen. Next up: Palazzo Permanens, Budapest on Tue 29 Dec.
 
@@ -21,4 +21,4 @@ Raijin is a techno and trance artist based in Hungary, with 5 gigs on soundcheck
 
 Paralich, schraeder, 96zen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raijin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raijin/)*

@@ -1,8 +1,8 @@
 # Angel Alanis
 
-Angel Alanis is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zhora Darling, Minneapolis/St Paul on Sat, 5 Dec 2026.
+Angel Alanis is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zhora Darling, Minneapolis/St Paul on Sat, 5 Dec 2026.
 
-Angel Alanis is a techno and house artist based in United States of America, with 5 gigs on soundcheck across Chicago, Los Angeles, Mexico City and Minneapolis/St Paul. Often billed alongside Truncate, Alice Longyu Gao and Axkan. Next up: Zhora Darling, Minneapolis/St Paul on Sat 5 Dec.
+Angel Alanis is a techno and club artist based in United States of America, with 5 gigs on soundcheck across Chicago, Los Angeles, Mexico City and Minneapolis/St Paul. Often billed alongside Truncate, Alice Longyu Gao and Axkan. Next up: Zhora Darling, Minneapolis/St Paul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Angel Alanis is a techno and house artist based in United States of America, wit
 
 Truncate, Alice Longyu Gao, Axkan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelalanis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelalanis/)*

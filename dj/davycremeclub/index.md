@@ -1,14 +1,14 @@
 # Davy (Crème Club)
 
-Davy (Crème Club) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 15 Nov 2026. Next at Distillery, Leipzig on Sat, 14 Nov 2026.
+Davy (Crème Club) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 5 Dec 2026.
 
-Davy (Crème Club) is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin, Leipzig, Munich and Vienna. Often billed alongside boris (creme club), Lulu & Nell and Monti1one. Next up: Distillery, Leipzig on Sat 14 Nov.
+Davy (Crème Club) is a house and techno artist based in Germany, with 9 gigs on soundcheck across Berlin, Leipzig, Munich and Vienna. Often billed alongside boris (creme club), Lulu & Nell and Almedina. Next up: Distillery, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 14 Nov 2026 | Distillery | Leipzig |
+| Sat, 5 Dec 2026 | Distillery | Leipzig |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ Davy (Crème Club) is a house and techno artist based in Germany, with 8 gigs on
 
 ## Shares bills with
 
-boris (creme club), Lulu & Nell, Monti1one
+boris (creme club), Lulu & Nell, Almedina (2)
 
-*Updated Sun, 15 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/davycremeclub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davycremeclub/)*

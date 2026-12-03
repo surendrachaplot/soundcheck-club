@@ -1,8 +1,8 @@
 # RARRI
 
-RARRI is a Bass and Footwork artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 4 Dec 2026.
+RARRI is a Bass and Footwork artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 4 Dec 2026.
 
-RARRI is a bass and footwork artist based in Germany, with 18 gigs on soundcheck across Berlin, Cape Town, Johannesburg and Leipzig. Often billed alongside Bephål, Janthe and Ostbam. Next up: The Ostrich Farm, Cape Town on Fri 4 Dec.
+RARRI is a bass and footwork artist based in Germany, with 18 gigs on soundcheck across Berlin, Cape Town, Johannesburg and Leipzig. Often billed alongside Bephål, Janthe and karete bu. Next up: The Ostrich Farm, Cape Town on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ RARRI is a bass and footwork artist based in Germany, with 18 gigs on soundcheck
 
 ## Shares bills with
 
-Bephål, Janthe, Ostbam
+Bephål, Janthe, karete bu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rarri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rarri/)*

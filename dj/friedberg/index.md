@@ -1,6 +1,6 @@
 # Friedberg
 
-Friedberg is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
+Friedberg is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
 
 Friedberg is a techno and experimental artist based in United States of America, with 14 gigs on soundcheck across New York City. Often billed alongside DREAMINSLOW, Megan Rosengarten and Zach Davis. Next up: Bossa Nova Civic Club, New York City on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Friedberg is a techno and experimental artist based in United States of America,
 
 DREAMINSLOW, Megan Rosengarten, Zach Davis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friedberg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friedberg/)*

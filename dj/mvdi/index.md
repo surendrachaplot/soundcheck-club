@@ -1,8 +1,8 @@
 # mvdi
 
-mvdi is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Sat, 2 Jan 2027.
+mvdi is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Sat, 2 Jan 2027.
 
-mvdi is a techno and acid artist based in Switzerland, with 30 gigs on soundcheck across Bern and Zurich. Often billed alongside Patrik Widmer, Meraki and AREA ØNE. Next up: Supermarket, Zurich on Sat 2 Jan.
+mvdi is a techno and acid artist based in Switzerland, with 30 gigs on soundcheck across Bern and Zurich. Often billed alongside Patrik Widmer, Meraki and Andy Katz. Next up: Supermarket, Zurich on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ mvdi is a techno and acid artist based in Switzerland, with 30 gigs on soundchec
 
 ## Shares bills with
 
-Patrik Widmer, Meraki (3), AREA ØNE
+Patrik Widmer, Meraki (3), Andy Katz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mvdi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mvdi/)*

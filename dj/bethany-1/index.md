@@ -1,6 +1,6 @@
 # Bethany (1)
 
-Bethany (1) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smith St Hotel, Melbourne on Sun, 6 Dec 2026.
+Bethany (1) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smith St Hotel, Melbourne on Sun, 6 Dec 2026.
 
 Bethany is a house and techno artist based in Australia, with 30 gigs on soundcheck across Melbourne and Tokyo. Often billed alongside HAUSWiFE, JOVE and Auramatic. Next up: Smith St Hotel, Melbourne on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Bethany is a house and techno artist based in Australia, with 30 gigs on soundch
 
 HAUSWiFE, JOVE, Auramatic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bethany-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bethany-1/)*

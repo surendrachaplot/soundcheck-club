@@ -1,8 +1,8 @@
 # DUCK
 
-DUCK is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
+DUCK is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
 
-DUCK is a bass and techno artist based in Japan, with 13 gigs on soundcheck across Prague and Tokyo. Often billed alongside ovrrride, 反核機動隊 and BLUEMEW. Next up: Live Haus, Tokyo on Fri 4 Dec.
+DUCK is a bass and techno artist based in Japan, with 13 gigs on soundcheck across Prague and Tokyo. Often billed alongside ovrrride, 反核機動隊 and akii. Next up: Live Haus, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DUCK is a bass and techno artist based in Japan, with 13 gigs on soundcheck acro
 
 ## Shares bills with
 
-ovrrride, 反核機動隊, BLUEMEW
+ovrrride, 反核機動隊, akii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duck/)*

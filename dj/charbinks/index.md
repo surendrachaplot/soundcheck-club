@@ -1,13 +1,14 @@
 # CHARBINKS
 
-CHARBINKS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Second Story Studios, Melbourne on Sat, 26 Dec 2026.
+CHARBINKS is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Prince Bandroom, Melbourne on Sat, 5 Dec 2026.
 
-CHARBINKS is a house and techno artist based in France, with 26 gigs on soundcheck across Melbourne. Often billed alongside Andrew88, Caleb Jay and Andrea Guadalupi. Next up: Second Story Studios, Melbourne on Sat 26 Dec.
+CHARBINKS is a house and techno artist based in France, with 27 gigs on soundcheck across Melbourne. Often billed alongside Andrew88, Caleb Jay and Andrea Guadalupi. Next up: Prince Bandroom, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Prince Bandroom | Melbourne |
 | Sat, 26 Dec 2026 | Second Story Studios | Melbourne |
 
 ## Recently played
@@ -25,4 +26,4 @@ CHARBINKS is a house and techno artist based in France, with 26 gigs on soundche
 
 Andrew88, Caleb Jay, Andrea Guadalupi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charbinks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charbinks/)*

@@ -1,6 +1,6 @@
 # Mojo
 
-Mojo is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HAYAT.SOUNDS - The Grand Closing CLUB" on Sat, 12 Dec 2026.
+Mojo is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HAYAT.SOUNDS - The Grand Closing CLUB" on Sat, 12 Dec 2026.
 
 Mojo is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with line-ups including Aldonna, breakdnz, Carluschka and charli/e and 2 more. See dates, start times and who's playing. Reeperbahn 1, 20359 Hamburg.
 
@@ -16,4 +16,4 @@ Mojo is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with lin
 
 Reeperbahn 1, 20359 Hamburg, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/mojo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/mojo/)*

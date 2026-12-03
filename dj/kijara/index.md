@@ -1,6 +1,6 @@
 # Kijara
 
-Kijara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Art und Seele, Berlin on Thu, 31 Dec 2026.
+Kijara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Art und Seele, Berlin on Thu, 31 Dec 2026.
 
 Kijara is a house and techno artist based in Germany, with 16 gigs on soundcheck across Berlin. Often billed alongside CEEE, Danny Subsonic and Otto Forda. Next up: Art und Seele, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Kijara is a house and techno artist based in Germany, with 16 gigs on soundcheck
 
 CEEE, Danny Subsonic, Otto Forda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kijara/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kijara/)*

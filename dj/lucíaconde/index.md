@@ -1,8 +1,8 @@
 # Lucía Conde
 
-Lucía Conde is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treehouse NDSM, Amsterdam on Sun, 20 Dec 2026.
+Lucía Conde is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treehouse NDSM, Amsterdam on Sun, 20 Dec 2026.
 
-Lucía Conde is a house and club artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, New York City and Utrecht. Often billed alongside AAlva, Not Yet and Pedro da Mata. Next up: Treehouse NDSM, Amsterdam on Sun 20 Dec.
+Lucía Conde is a house and bass artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, New York City and Utrecht. Often billed alongside AAlva, Not Yet and Pedro da Mata. Next up: Treehouse NDSM, Amsterdam on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Lucía Conde is a house and club artist based in Netherlands, with 5 gigs on sou
 
 AAlva, Not Yet (2), Pedro da Mata
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucíaconde/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucíaconde/)*

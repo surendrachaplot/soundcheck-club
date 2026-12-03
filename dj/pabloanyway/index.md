@@ -1,6 +1,6 @@
 # PABLOANYWAY
 
-PABLOANYWAY is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Thu, 10 Dec 2026.
+PABLOANYWAY is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Subcero Club, Madrid on Thu, 10 Dec 2026.
 
 PABLOANYWAY is an electronica and house artist based in Spain, with 7 gigs on soundcheck across Madrid. Often billed alongside Foie Gras, Antoine. and DELORE. Next up: Subcero Club, Madrid on Thu 10 Dec.
 
@@ -23,4 +23,4 @@ PABLOANYWAY is an electronica and house artist based in Spain, with 7 gigs on so
 
 Foie Gras, Antoine., DELORE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pabloanyway/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pabloanyway/)*

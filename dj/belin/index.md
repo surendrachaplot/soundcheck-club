@@ -1,8 +1,8 @@
 # Belin
 
-Belin is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zorlu Performans Sanatları Merkezi, Istanbul on Wed, 9 Dec 2026.
+Belin is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zorlu Performans Sanatları Merkezi, Istanbul on Wed, 9 Dec 2026.
 
-Belin is a techno and industrial artist based in Turkey, with 31 gigs on soundcheck across Buenos Aires, Istanbul, London and Osaka. Often billed alongside Jehra, Brojski and MATT.. Next up: Zorlu Performans Sanatları Merkezi, Istanbul on Wed 9 Dec.
+Belin is a techno and industrial artist based in Turkey, with 31 gigs on soundcheck across Buenos Aires, Istanbul, London and Osaka. Often billed alongside Jehra, Brojski and guru'w. Next up: Zorlu Performans Sanatları Merkezi, Istanbul on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Belin is a techno and industrial artist based in Turkey, with 31 gigs on soundch
 
 ## Shares bills with
 
-Jehra, Brojski, MATT.
+Jehra, Brojski, guru'w
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belin/)*

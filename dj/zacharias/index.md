@@ -1,8 +1,8 @@
 # Zacharias
 
-Zacharias is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
+Zacharias is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
 
-Zacharias is a techno and house artist based in Germany, with 16 gigs on soundcheck across Dubai, Leipzig and London. Often billed alongside Zischko, Nienein and Siggi Petrol. Next up: Distillery, Leipzig on Sat 16 Jan.
+Zacharias is a house and techno artist based in Germany, with 16 gigs on soundcheck across Dubai, Leipzig and London. Often billed alongside Zischko, Nienein and Siggi Petrol. Next up: Distillery, Leipzig on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Zacharias is a techno and house artist based in Germany, with 16 gigs on soundch
 
 Zischko, Nienein, Siggi Petrol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zacharias/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zacharias/)*

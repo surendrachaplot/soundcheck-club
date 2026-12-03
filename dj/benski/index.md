@@ -1,8 +1,8 @@
 # Benski
 
-Benski is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
+Benski is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Tue, 29 Dec 2026.
 
-Benski is a drum & bass and jungle artist based in Germany, with 25 gigs on soundcheck across Berlin, Bremen, Hamburg and Hannover and 4 more. Often billed alongside Upzet, Coco Cobra and Eightball. Next up: Distillery, Leipzig on Tue 29 Dec.
+Benski is a drum & bass and jungle artist based in Germany, with 25 gigs on soundcheck across Berlin, Bremen, Hamburg and Hannover and 4 more. Often billed alongside Upzet, arpxp and audite. Next up: Distillery, Leipzig on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Benski is a drum & bass and jungle artist based in Germany, with 25 gigs on soun
 
 ## Shares bills with
 
-Upzet, Coco Cobra, Eightball
+Upzet, arpxp, audite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benski/)*

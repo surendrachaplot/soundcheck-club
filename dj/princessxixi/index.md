@@ -1,8 +1,8 @@
 # Princess Xixi
 
-Princess Xixi is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The DBA, Manchester on Sat, 5 Dec 2026.
+Princess Xixi is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The DBA, Manchester on Sat, 5 Dec 2026.
 
-Princess Xixi is a bass and techno artist based in United Kingdom, with 60 gigs on soundcheck across Beijing, Berlin, Brighton and Bristol and 7 more. Often billed alongside THEMPRESS, CHEZA LUCINA and LOVECAT. Next up: The DBA, Manchester on Sat 5 Dec.
+Princess Xixi is a bass and club artist based in United Kingdom, with 60 gigs on soundcheck across Beijing, Berlin, Brighton and Bristol and 7 more. Often billed alongside THEMPRESS, CHEZA LUCINA and Lewis G. Burton. Next up: The DBA, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Princess Xixi is a bass and techno artist based in United Kingdom, with 60 gigs 
 
 ## Shares bills with
 
-THEMPRESS, CHEZA LUCINA, LOVECAT
+THEMPRESS, CHEZA LUCINA, Lewis G. Burton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princessxixi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princessxixi/)*

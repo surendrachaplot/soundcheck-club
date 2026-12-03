@@ -1,8 +1,8 @@
 # Anahita Shamsaei
 
-Anahita Shamsaei is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
+Anahita Shamsaei is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
 
-Anahita Shamsaei is a techno and electro artist based in Iran, with 60 gigs on soundcheck across Berlin, Copenhagen, Istanbul and Karlsruhe and 3 more. Often billed alongside ANAHITA, Tafkanik and Milli. Next up: ÆDEN, Berlin on Sat 19 Dec.
+Anahita Shamsaei is a techno and disco artist based in Iran, with 60 gigs on soundcheck across Berlin, Copenhagen, Istanbul and Karlsruhe and 3 more. Often billed alongside ANAHITA, Tafkanik and Milli. Next up: ÆDEN, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Anahita Shamsaei is a techno and electro artist based in Iran, with 60 gigs on s
 
 ANAHITA, Tafkanik, Milli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anahitashamsaei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anahitashamsaei/)*

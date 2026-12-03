@@ -1,6 +1,6 @@
 # DJ ZBB
 
-DJ ZBB is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
+DJ ZBB is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
 
 DJ ZBB is a house and techno artist based in Australia, with 22 gigs on soundcheck across Bangkok, Barcelona, Berlin and Budapest and 4 more. Often billed alongside Pierre Vice, Britta Arnold and Chris Schwarzwälder. Next up: TBA - Secret Location, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DJ ZBB is a house and techno artist based in Australia, with 22 gigs on soundche
 
 Pierre Vice, Britta Arnold, Chris Schwarzwälder
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djzbb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djzbb/)*

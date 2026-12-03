@@ -1,6 +1,6 @@
 # Grotesk
 
-Grotesk is a music venue in Helsinki with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "MEMO" on Fri, 15 Jan 2027.
+Grotesk is a music venue in Helsinki with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "MEMO" on Fri, 15 Jan 2027.
 
 Grotesk is a music venue in Helsinki listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Grotesk is a music venue in Helsinki listed on soundcheck. 1 upcoming gig. See d
 | --- | --- | --- |
 | Fri, 15 Jan 2027 | MEMO |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/grotesk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/grotesk/)*

@@ -1,6 +1,6 @@
 # ALDAVE
 
-ALDAVE is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Volt Club Milano, Milan on Thu, 10 Dec 2026.
+ALDAVE is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Volt Club Milano, Milan on Thu, 10 Dec 2026.
 
 ALDAVE is a house and tech house artist based in Argentina, with 73 gigs on soundcheck across Amsterdam, Barcelona, Cape Town and Madrid and 4 more. Often billed alongside ETNA, Massi Rocket and SOLE DOSI. Next up: Volt Club Milano, Milan on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ ALDAVE is a house and tech house artist based in Argentina, with 73 gigs on soun
 
 ETNA, Massi Rocket, SOLE DOSI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aldave/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aldave/)*

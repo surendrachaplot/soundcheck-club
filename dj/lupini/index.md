@@ -1,8 +1,8 @@
 # Lupini
 
-Lupini is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 24 Kitchen Street, Liverpool on Fri, 4 Dec 2026.
+Lupini is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 24 Kitchen Street, Liverpool on Fri, 4 Dec 2026.
 
-Lupini is a house and techno artist based in United Kingdom, with 59 gigs on soundcheck across Berlin, Bristol, Copenhagen and Dublin and 7 more. Often billed alongside Cowper, Annabel Fraser and Chez de Milo. Next up: 24 Kitchen Street, Liverpool on Fri 4 Dec.
+Lupini is a house and techno artist based in United Kingdom, with 60 gigs on soundcheck across Berlin, Bristol, Copenhagen and Dublin and 7 more. Often billed alongside Cowper, Annabel Fraser and Chez de Milo. Next up: 24 Kitchen Street, Liverpool on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Lupini is a house and techno artist based in United Kingdom, with 59 gigs on sou
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | 24 Kitchen Street | Liverpool |
 | Sat, 5 Dec 2026 | Soup | Manchester |
+| Fri, 1 Jan 2027 | EXIT Glasgow | Glasgow |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Lupini is a house and techno artist based in United Kingdom, with 59 gigs on sou
 
 Cowper, Annabel Fraser, Chez de Milo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lupini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lupini/)*

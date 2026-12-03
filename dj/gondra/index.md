@@ -1,6 +1,6 @@
 # Gondra
 
-Gondra is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at XuXa, Austin on Thu, 31 Dec 2026.
+Gondra is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at XuXa, Austin on Thu, 31 Dec 2026.
 
 Gondra is a techno and hardcore artist based in United States of America, with 10 gigs on soundcheck across Austin. Often billed alongside Natch Nadjafi, R3NEGADE and AMANDA KOONTZ. Next up: XuXa, Austin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Gondra is a techno and hardcore artist based in United States of America, with 1
 
 Natch Nadjafi, R3NEGADE, AMANDA KOONTZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gondra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gondra/)*

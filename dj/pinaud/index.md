@@ -1,14 +1,15 @@
 # Pinaud
 
-Pinaud is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
+Pinaud is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
 
-Pinaud is a house and tech house artist based in Brazil, with 10 gigs on soundcheck across Rio de Janeiro. Often billed alongside Beranger, Dj Chance da Silva and Gadas. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
+Pinaud is a house and balearic artist based in Brazil, with 11 gigs on soundcheck across Rio de Janeiro. Often billed alongside Dj Chance da Silva, Beranger and Gadas. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250 | Rio de Janeiro |
+| Sat, 19 Dec 2026 | TBA - Praça Nilo Peçanha, Ingá, Niteroi | Rio de Janeiro |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Pinaud is a house and tech house artist based in Brazil, with 10 gigs on soundch
 
 ## Shares bills with
 
-Beranger, Dj Chance da Silva, Gadas (2)
+Dj Chance da Silva, Beranger, Gadas (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinaud/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinaud/)*

@@ -1,6 +1,6 @@
 # Midori Aoyama
 
-Midori Aoyama is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Sat, 26 Dec 2026.
+Midori Aoyama is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Sat, 26 Dec 2026.
 
 Midori Aoyama is a house and jazz artist based in Japan, with 46 gigs on soundcheck across Kyoto, Melbourne, Osaka and Seoul and 2 more. Often billed alongside FU (JP), MINAMI and AMANE. Next up: VENT, Tokyo on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Midori Aoyama is a house and jazz artist based in Japan, with 46 gigs on soundch
 
 FU (JP), MINAMI, AMANE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midoriaoyama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midoriaoyama/)*

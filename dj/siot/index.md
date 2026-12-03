@@ -1,6 +1,6 @@
 # Siot
 
-Siot is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Fri, 4 Dec 2026.
+Siot is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Volnost, Seoul on Fri, 4 Dec 2026.
 
 Siot is a techno and experimental artist based in South Korea, with 129 gigs on soundcheck across Seoul and Tokyo. Often billed alongside ComaRobot, DJ SIN and mizae lim. Next up: Volnost, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Siot is a techno and experimental artist based in South Korea, with 129 gigs on 
 
 ComaRobot, DJ SIN, mizae lim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siot/)*

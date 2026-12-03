@@ -1,6 +1,6 @@
 # Jepe
 
-Jepe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
+Jepe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Fri, 4 Dec 2026.
 
 Jepe is a house and techno artist based in Germany, with 45 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cyprus and 10 more. Often billed alongside Alexander Maier, Berny and Manu Strasse. Next up: Kater, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Jepe is a house and techno artist based in Germany, with 45 gigs on soundcheck a
 
 Alexander Maier, Berny, Manu Strasse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jepe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jepe/)*

@@ -1,8 +1,8 @@
 # Kaiena
 
-Kaiena is a House and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
+Kaiena is a House and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
 
-Kaiena is a house and dancehall artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Boris Coelman, Beau Zwart and Boogie Mind. Next up: SISSI'S Amsterdam, Amsterdam on Sat 12 Dec.
+Kaiena is a house and dancehall artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Boris Coelman, Beau Zwart and bebe bad. Next up: SISSI'S Amsterdam, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Kaiena is a house and dancehall artist based in Netherlands, with 8 gigs on soun
 
 ## Shares bills with
 
-Boris Coelman, Beau Zwart, Boogie Mind
+Boris Coelman, Beau Zwart, bebe bad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaiena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaiena/)*

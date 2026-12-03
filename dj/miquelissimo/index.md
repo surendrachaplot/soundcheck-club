@@ -1,8 +1,8 @@
 # MIQUELISSIMO
 
-MIQUELISSIMO is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Magno, Madrid on Fri, 1 Jan 2027.
+MIQUELISSIMO is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Magno, Madrid on Fri, 1 Jan 2027.
 
-MIQUELISSIMO is a techno and tech house artist based in Spain, with 12 gigs on soundcheck across Madrid. Often billed alongside DISTORT (ES), Rubén Secaduras and Maya B. Next up: Club Magno, Madrid on Fri 1 Jan.
+MIQUELISSIMO is a techno and club artist based in Spain, with 12 gigs on soundcheck across Madrid. Often billed alongside DISTORT (ES), Rubén Secaduras and Maya B. Next up: Club Magno, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MIQUELISSIMO is a techno and tech house artist based in Spain, with 12 gigs on s
 
 DISTORT (ES), Rubén Secaduras, Maya B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miquelissimo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miquelissimo/)*

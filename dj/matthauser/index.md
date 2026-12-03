@@ -1,6 +1,6 @@
 # Matt Hauser
 
-Matt Hauser is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
+Matt Hauser is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
 
 Matt Hauser is a house and techno artist based in Romania, with 6 gigs on soundcheck across Bucharest and London. Often billed alongside Andrei Ciubuc, Cristi Cons and ELODIE. Next up: fabric, London on Sun 20 Dec.
 
@@ -22,4 +22,4 @@ Matt Hauser is a house and techno artist based in Romania, with 6 gigs on soundc
 
 Andrei Ciubuc, Cristi Cons, ELODIE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthauser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthauser/)*

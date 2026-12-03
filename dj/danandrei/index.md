@@ -1,6 +1,6 @@
 # Dan Andrei
 
-Dan Andrei is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Dan Andrei is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Dan Andrei is a house and minimal artist based in Romania, with 127 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 33 more. Often billed alongside Cap, Rhadoo and Sonja Moonear. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Dan Andrei is a house and minimal artist based in Romania, with 127 gigs on soun
 
 Cap, Rhadoo, Sonja Moonear
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danandrei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danandrei/)*

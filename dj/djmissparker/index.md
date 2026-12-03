@@ -1,8 +1,8 @@
 # DJ Miss Parker
 
-DJ Miss Parker is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
+DJ Miss Parker is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
 
-DJ Miss Parker is a techno and house artist based in United States of America, with 8 gigs on soundcheck across Berlin, Chicago, London and New York City. Often billed alongside Dj Warning, ābnamā and 131bpm. Next up: Club Rawhide, New York City on Fri 4 Dec.
+DJ Miss Parker is a techno and house artist based in United States of America, with 8 gigs on soundcheck across Berlin, Chicago, London and New York City. Often billed alongside ābnamā, Dj Warning and 131bpm. Next up: Club Rawhide, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ DJ Miss Parker is a techno and house artist based in United States of America, w
 
 ## Shares bills with
 
-Dj Warning, ābnamā, 131bpm
+ābnamā, Dj Warning, 131bpm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmissparker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmissparker/)*

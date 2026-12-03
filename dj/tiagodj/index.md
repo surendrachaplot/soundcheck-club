@@ -1,6 +1,6 @@
 # Tiago DJ
 
-Tiago DJ is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 4 Dec 2026.
+Tiago DJ is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 4 Dec 2026.
 
 Tiago DJ is a techno artist based in Portugal, with 34 gigs on soundcheck across Lisbon and New York City. Often billed alongside Inês Duarte, HNRQ and Rui Vargas. Next up: Lux Fragil, Lisbon on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Tiago DJ is a techno artist based in Portugal, with 34 gigs on soundcheck across
 
 Inês Duarte, HNRQ (2), Rui Vargas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagodj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagodj/)*

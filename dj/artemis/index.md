@@ -1,8 +1,8 @@
 # Artemis
 
-Artemis is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Document, Bristol on Sat, 5 Dec 2026.
+Artemis is a Drum & Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Document, Bristol on Sat, 5 Dec 2026.
 
-Artemis is a drum & bass and house artist based in Lebanon, with 22 gigs on soundcheck across Amsterdam, Barcelona, Bristol and Hamburg and 7 more. Often billed alongside Fred V, Hybrid Minds and Just Jane. Next up: Document, Bristol on Sat 5 Dec.
+Artemis is a drum & bass and electro artist based in Lebanon, with 22 gigs on soundcheck across Amsterdam, Barcelona, Bristol and Hamburg and 7 more. Often billed alongside Fred V, Hybrid Minds and Just Jane. Next up: Document, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Artemis is a drum & bass and house artist based in Lebanon, with 22 gigs on soun
 
 Fred V, Hybrid Minds, Just Jane
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artemis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artemis/)*

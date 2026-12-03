@@ -1,8 +1,8 @@
 # philomenah
 
-philomenah is a Post-Punk and New Wave artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Home Bar, Edinburgh on Sun, 27 Dec 2026.
+philomenah is a Post-Punk and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Home Bar, Edinburgh on Sun, 27 Dec 2026.
 
-philomenah is a post-punk and new wave artist based in United Kingdom, with 15 gigs on soundcheck across Edinburgh and London. Often billed alongside The Nightlark, Sacred Keys and Moth Girl. Next up: Home Bar, Edinburgh on Sun 27 Dec.
+philomenah is a post-punk and ebm artist based in United Kingdom, with 15 gigs on soundcheck across Edinburgh and London. Often billed alongside The Nightlark, Sacred Keys and Moth Girl. Next up: Home Bar, Edinburgh on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ philomenah is a post-punk and new wave artist based in United Kingdom, with 15 g
 
 The Nightlark, Sacred Keys, Moth Girl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philomenah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philomenah/)*

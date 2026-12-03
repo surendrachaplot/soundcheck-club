@@ -1,6 +1,6 @@
 # Urban Space Electronics
 
-Urban Space Electronics is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
+Urban Space Electronics is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Laak, The Hague on Fri, 18 Dec 2026.
 
 Urban Space Electronics is a techno and acid artist based in Netherlands, with 6 gigs on soundcheck across The Hague. Often billed alongside Cosmox, HyperLili and Jeans (NL). Next up: Laak, The Hague on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ Urban Space Electronics is a techno and acid artist based in Netherlands, with 6
 
 Cosmox, HyperLili, Jeans (NL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/urbanspaceelectronics/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/urbanspaceelectronics/)*

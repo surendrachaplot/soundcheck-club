@@ -1,13 +1,14 @@
 # Juliet Sikora
 
-Juliet Sikora is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Juliet Sikora is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Die Rakete, Nürnberg on Sat, 5 Dec 2026.
 
-Juliet Sikora is a house and tech house artist based in Germany, with 61 gigs on soundcheck across Amsterdam, Austria, Barcelona and Berlin and 12 more. Often billed alongside Tube & Berger, LOVRA and Simina Grigoriu. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
+Juliet Sikora is a house and tech house artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Austria, Barcelona and Berlin and 12 more. Often billed alongside Tube & Berger, LOVRA and Simina Grigoriu. Next up: Die Rakete, Nürnberg on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Die Rakete | Nürnberg |
 | Thu, 10 Dec 2026 | Saalbach-Hinterglemm | Austria |
 
 ## Recently played
@@ -25,4 +26,4 @@ Juliet Sikora is a house and tech house artist based in Germany, with 61 gigs on
 
 Tube & Berger, LOVRA, Simina Grigoriu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julietsikora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julietsikora/)*

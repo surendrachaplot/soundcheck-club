@@ -1,6 +1,6 @@
 # RAAUL
 
-RAAUL is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Chocolate Factory, New York City on Wed, 9 Dec 2026.
+RAAUL is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Chocolate Factory, New York City on Wed, 9 Dec 2026.
 
 RAAUL is a house and techno artist based in United States of America, with 46 gigs on soundcheck across Atlanta, Miami and New York City. Often billed alongside Miguel Gallardo, Raw Phonics and David Berrie. Next up: The Chocolate Factory, New York City on Wed 9 Dec.
 
@@ -27,4 +27,4 @@ RAAUL is a house and techno artist based in United States of America, with 46 gi
 
 Miguel Gallardo, Raw Phonics, David Berrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raaul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raaul/)*

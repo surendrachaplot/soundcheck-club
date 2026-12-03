@@ -1,6 +1,6 @@
 # Gaspar Antuña
 
-Gaspar Antuña is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at berlinClub, Madrid on Sat, 19 Dec 2026.
+Gaspar Antuña is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at berlinClub, Madrid on Sat, 19 Dec 2026.
 
 Gaspar Antuña is a house and disco artist based in Spain, with 88 gigs on soundcheck across Barcelona, Florence and Madrid. Often billed alongside Le Nomad, Pitaya Soundsystem and El cuerpo del Disco. Next up: berlinClub, Madrid on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Gaspar Antuña is a house and disco artist based in Spain, with 88 gigs on sound
 
 Le Nomad, Pitaya Soundsystem, El cuerpo del Disco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gasparantuna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gasparantuna/)*

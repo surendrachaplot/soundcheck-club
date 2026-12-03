@@ -1,8 +1,8 @@
 # Antilogic
 
-Antilogic is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
+Antilogic is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 5 Dec 2026.
 
-Antilogic is a bass and baile funk artist based in France, with 9 gigs on soundcheck across Amsterdam, Marseille, Nantes and Paris and 1 more. Often billed alongside Oonagh Haines, TTristana and ARTEM (FR). Next up: Garage Noord, Amsterdam on Sat 5 Dec.
+Antilogic is a bass and baile funk artist based in France, with 9 gigs on soundcheck across Amsterdam, Marseille, Nantes and Paris and 1 more. Often billed alongside Oonagh Haines, TTristana and Aidan. Next up: Garage Noord, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Antilogic is a bass and baile funk artist based in France, with 9 gigs on soundc
 
 ## Shares bills with
 
-Oonagh Haines, TTristana, ARTEM (FR)
+Oonagh Haines, TTristana, Aidan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antilogic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antilogic/)*

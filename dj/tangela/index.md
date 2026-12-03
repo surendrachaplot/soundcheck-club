@@ -1,6 +1,6 @@
 # Tangela
 
-Tangela is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Wed, 23 Dec 2026.
+Tangela is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Wed, 23 Dec 2026.
 
 Tangela is a techno and house artist based in Australia, with 129 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 15 more. Often billed alongside amuwa, Command D and Kia (AU). Next up: Club 77, Sydney on Wed 23 Dec.
 
@@ -26,4 +26,4 @@ Tangela is a techno and house artist based in Australia, with 129 gigs on soundc
 
 amuwa, Command D (1), Kia (AU)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tangela/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tangela/)*

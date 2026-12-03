@@ -1,6 +1,6 @@
 # Limestone Cowboy
 
-Limestone Cowboy is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Black Bear Lodge, Brisbane on Sat, 19 Dec 2026.
+Limestone Cowboy is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Black Bear Lodge, Brisbane on Sat, 19 Dec 2026.
 
 Limestone Cowboy is a house and disco artist based in Australia, with 6 gigs on soundcheck across Brisbane and Queensland. Often billed alongside WAHL, DJ JNETT and DJ rahaan. Next up: Black Bear Lodge, Brisbane on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Limestone Cowboy is a house and disco artist based in Australia, with 6 gigs on 
 
 WAHL, DJ JNETT, DJ rahaan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limestonecowboy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/limestonecowboy/)*

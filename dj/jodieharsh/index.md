@@ -1,8 +1,8 @@
 # Jodie Harsh
 
-Jodie Harsh is a House and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 4 Dec 2026.
+Jodie Harsh is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 4 Dec 2026.
 
-Jodie Harsh is a house and pop artist, with 30 gigs on soundcheck across Bristol, Copenhagen, Ibiza and Liverpool and 7 more. Often billed alongside Oscar Colorado, Joshua James and Robin Schulz. Next up: Ministry Of Sound, London on Fri 4 Dec.
+Jodie Harsh is a house and club artist, with 30 gigs on soundcheck across Bristol, Copenhagen, Ibiza and Liverpool and 7 more. Often billed alongside Oscar Colorado, Joshua James and Robin Schulz. Next up: Ministry Of Sound, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jodie Harsh is a house and pop artist, with 30 gigs on soundcheck across Bristol
 
 Oscar Colorado, Joshua James, Robin Schulz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jodieharsh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jodieharsh/)*

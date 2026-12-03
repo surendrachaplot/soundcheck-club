@@ -1,8 +1,8 @@
 # Tekk DJ'z
 
-Tekk DJ'z is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
+Tekk DJ'z is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
 
-Tekk DJ'z is a techno and hardcore artist based in United States of America, with 9 gigs on soundcheck across Berlin. Often billed alongside Techno Frühstück, Tekk and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
+Tekk DJ'z is a hardcore and techno artist based in United States of America, with 9 gigs on soundcheck across Berlin. Often billed alongside Techno Frühstück, Tekk and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Tekk DJ'z is a techno and hardcore artist based in United States of America, wit
 
 Techno Frühstück, Tekk, Bass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekkdjz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekkdjz/)*

@@ -1,8 +1,8 @@
 # COOK SWEET
 
-COOK SWEET is a Amapiano and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
+COOK SWEET is a Amapiano and Afro Tech artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
 
-COOK SWEET is an amapiano and bass artist based in United Kingdom, with 8 gigs on soundcheck across Seoul. Often billed alongside NW10, Unkelchubbz and Haney Lee. Next up: Seoul Community Radio, Seoul on Thu 17 Dec.
+COOK SWEET is an amapiano and afro tech artist based in United Kingdom, with 8 gigs on soundcheck across Seoul. Often billed alongside NW10, Unkelchubbz and bobowakeup. Next up: Seoul Community Radio, Seoul on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ COOK SWEET is an amapiano and bass artist based in United Kingdom, with 8 gigs o
 
 ## Shares bills with
 
-NW10, Unkelchubbz, Haney Lee
+NW10, Unkelchubbz, bobowakeup
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cooksweet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cooksweet/)*

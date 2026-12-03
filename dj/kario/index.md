@@ -1,6 +1,6 @@
 # KARI (Ø)
 
-KARI (Ø) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
+KARI (Ø) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
 
 KARI (Ø) is a techno and tech house artist based in Italy, with 7 gigs on soundcheck across Barcelona and Wroclaw. Often billed alongside BRU ON, NEONKOLA and Dave Clarke. Next up: 7833 Soundlab, Barcelona on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ KARI (Ø) is a techno and tech house artist based in Italy, with 7 gigs on sound
 
 BRU ON, NEONKOLA, Dave Clarke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kario/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kario/)*

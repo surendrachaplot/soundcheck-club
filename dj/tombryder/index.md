@@ -1,6 +1,6 @@
 # Tom Bryder
 
-Tom Bryder is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
+Tom Bryder is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kult, Belgrade on Wed, 9 Dec 2026.
 
 Tom Bryder is a progressive house and techno artist based in Serbia, with 7 gigs on soundcheck across Belgrade. Often billed alongside Lansky, Umique and 5AJAAK. Next up: Kult, Belgrade on Wed 9 Dec.
 
@@ -23,4 +23,4 @@ Tom Bryder is a progressive house and techno artist based in Serbia, with 7 gigs
 
 Lansky, Umique, 5AJAAK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tombryder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tombryder/)*

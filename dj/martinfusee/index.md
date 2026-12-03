@@ -1,8 +1,8 @@
 # Martin Fusée
 
-Martin Fusée is a Dub Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLIA, Paris on Fri, 4 Dec 2026.
+Martin Fusée is a Dub Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLIA, Paris on Fri, 4 Dec 2026.
 
-Martin Fusée is a dub techno and techno artist based in France, with 7 gigs on soundcheck across Paris. Often billed alongside Jan Decent, Lemon McWright and Céline Technorama. Next up: FOLIA, Paris on Fri 4 Dec.
+Martin Fusée is a dub techno and electro artist based in France, with 7 gigs on soundcheck across Paris. Often billed alongside Jan Decent, Lemon McWright and Céline Technorama. Next up: FOLIA, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Martin Fusée is a dub techno and techno artist based in France, with 7 gigs on 
 
 Jan Decent, Lemon McWright, Céline Technorama
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinfusee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinfusee/)*

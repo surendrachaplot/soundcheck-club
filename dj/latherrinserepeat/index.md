@@ -1,8 +1,8 @@
 # Lather Rinse Repeat
 
-Lather Rinse Repeat is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 2 Jan 2027.
+Lather Rinse Repeat is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 2 Jan 2027.
 
-Lather Rinse Repeat is a house and club artist based in United States of America, with 32 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside h1bou, Field Note and Pretty Privilege. Next up: Bossa Nova Civic Club, New York City on Sat 2 Jan.
+Lather Rinse Repeat is a house and bass artist based in United States of America, with 32 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside h1bou, Field Note and Pretty Privilege. Next up: Bossa Nova Civic Club, New York City on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lather Rinse Repeat is a house and club artist based in United States of America
 
 h1bou, Field Note, Pretty Privilege
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/latherrinserepeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/latherrinserepeat/)*

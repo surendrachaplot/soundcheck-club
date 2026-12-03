@@ -1,6 +1,6 @@
 # Emma Champagne Queen
 
-Emma Champagne Queen is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Fri, 25 Dec 2026.
+Emma Champagne Queen is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Madam, Amsterdam on Fri, 25 Dec 2026.
 
 Emma Champagne Queen is a house and disco artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, The Hague and Utrecht. Often billed alongside Kirilski, Heritage Listed and Pura Pachanga. Next up: Madam, Amsterdam on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Emma Champagne Queen is a house and disco artist based in Netherlands, with 43 g
 
 Kirilski, Heritage Listed, Pura Pachanga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmachampagnequeen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emmachampagnequeen/)*

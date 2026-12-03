@@ -1,8 +1,8 @@
 # AMAR (UK)
 
-AMAR (UK) is a Deep House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
+AMAR (UK) is a Deep House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
 
-AMAR (UK) is a deep house and techno artist based in United Kingdom, with 28 gigs on soundcheck across Bogotá and London. Often billed alongside Yazmin (UK), MUSICKLUNATIC and bubushko. Next up: Aaja Basement, London on Fri 11 Dec.
+AMAR (UK) is a deep house and techno artist based in United Kingdom, with 28 gigs on soundcheck across Bogotá and London. Often billed alongside Yazmin (UK), bubushko and MUSICKLUNATIC. Next up: Aaja Basement, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ AMAR (UK) is a deep house and techno artist based in United Kingdom, with 28 gig
 
 ## Shares bills with
 
-Yazmin (UK), MUSICKLUNATIC, bubushko
+Yazmin (UK), bubushko, MUSICKLUNATIC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amaruk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amaruk/)*

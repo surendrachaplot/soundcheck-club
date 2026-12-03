@@ -1,6 +1,6 @@
 # Grooverider
 
-Grooverider is a Drum & Bass and Jungle artist with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hare & Hounds, Birmingham on Sat, 26 Dec 2026.
+Grooverider is a Drum & Bass and Jungle artist with 20 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hare & Hounds, Birmingham on Sat, 26 Dec 2026.
 
 Grooverider is a drum & bass and jungle artist based in United Kingdom, with 159 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 30 more. Often billed alongside Fabio, Nicky Blackmarket and Doc Scott. Next up: Hare & Hounds, Birmingham on Sat 26 Dec.
 
@@ -36,4 +36,4 @@ Grooverider is a drum & bass and jungle artist based in United Kingdom, with 159
 
 Fabio, Nicky Blackmarket, Doc Scott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooverider/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooverider/)*

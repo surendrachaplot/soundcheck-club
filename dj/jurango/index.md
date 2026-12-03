@@ -1,8 +1,8 @@
 # Jurango
 
-Jurango is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Island, Bristol on Thu, 31 Dec 2026.
+Jurango is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Island, Bristol on Thu, 31 Dec 2026.
 
-Jurango is a bass and techno artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Belgrade and 13 more. Often billed alongside ALYA L, Laksa and Surgeon. Next up: The Island, Bristol on Thu 31 Dec.
+Jurango is a bass and techno artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Belgrade and 13 more. Often billed alongside ALYA L, k means and Laksa. Next up: The Island, Bristol on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jurango is a bass and techno artist based in United Kingdom, with 51 gigs on sou
 
 ## Shares bills with
 
-ALYA L, Laksa, Surgeon
+ALYA L, k means, Laksa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jurango/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jurango/)*

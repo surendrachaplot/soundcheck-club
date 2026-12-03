@@ -1,8 +1,8 @@
 # Calm Stiege
 
-Calm Stiege is a UK Funky and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tola, London on Fri, 11 Dec 2026.
+Calm Stiege is a UK Funky and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tola, London on Fri, 11 Dec 2026.
 
-Calm Stiege is an uk funky and garage artist based in United Kingdom, with 27 gigs on soundcheck across London, Nottingham and Poznan. Often billed alongside Latec0mer, Izzi and Sachana. Next up: Tola, London on Fri 11 Dec.
+Calm Stiege is an uk funky and bass artist based in United Kingdom, with 27 gigs on soundcheck across London, Nottingham and Poznan. Often billed alongside Latec0mer, Izzi and Sachana. Next up: Tola, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Calm Stiege is an uk funky and garage artist based in United Kingdom, with 27 gi
 
 Latec0mer, Izzi, Sachana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calmstiege/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calmstiege/)*

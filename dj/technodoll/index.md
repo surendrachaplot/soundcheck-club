@@ -1,8 +1,8 @@
 # TECHNODOLL
 
-TECHNODOLL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cruise Gallery, Minneapolis/St Paul on Fri, 11 Dec 2026.
+TECHNODOLL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cruise Gallery, Minneapolis/St Paul on Fri, 11 Dec 2026.
 
-TECHNODOLL is a techno and house artist based in United States of America, with 21 gigs on soundcheck across Minneapolis/St Paul. Often billed alongside Jamila, DJ Eve and Dazzle. Next up: Cruise Gallery, Minneapolis/St Paul on Fri 11 Dec.
+TECHNODOLL is a techno and house artist based in United States of America, with 21 gigs on soundcheck across Minneapolis/St Paul. Often billed alongside Jamila, Dazzle and DJ Eve. Next up: Cruise Gallery, Minneapolis/St Paul on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ TECHNODOLL is a techno and house artist based in United States of America, with 
 
 ## Shares bills with
 
-Jamila, DJ Eve, Dazzle
+Jamila, Dazzle, DJ Eve
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technodoll/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technodoll/)*

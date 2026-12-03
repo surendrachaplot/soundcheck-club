@@ -1,6 +1,6 @@
 # Jesper Dahlbäck
 
-Jesper Dahlbäck is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
+Jesper Dahlbäck is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
 
 Jesper Dahlbäck is a house and techno artist based in Sweden, with 10 gigs on soundcheck across Hamburg, Rotterdam and Stockholm. Often billed alongside Nima Khak, Alexi Delano and Joel Mull. Next up: Spice 99, Stockholm on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Jesper Dahlbäck is a house and techno artist based in Sweden, with 10 gigs on s
 
 Nima Khak, Alexi Delano, Joel Mull
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jesperdahlback/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jesperdahlback/)*

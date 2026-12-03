@@ -1,8 +1,8 @@
 # Cherry Chola
 
-Cherry Chola is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Civic Underground, Sydney on Sat, 5 Dec 2026.
+Cherry Chola is a Electronica and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Civic Underground, Sydney on Sat, 5 Dec 2026.
 
-Cherry Chola is an electronica and house artist based in Australia, with 5 gigs on soundcheck across Hobart, Melbourne, Mexico City and Sydney. Often billed alongside 1tbsp, 6 SENSE and Ahadadream. Next up: Civic Underground, Sydney on Sat 5 Dec.
+Cherry Chola is an electronica and club artist based in Australia, with 5 gigs on soundcheck across Hobart, Melbourne, Mexico City and Sydney. Often billed alongside 1tbsp, 6 SENSE and Ahadadream. Next up: Civic Underground, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Cherry Chola is an electronica and house artist based in Australia, with 5 gigs 
 
 1tbsp, 6 SENSE, Ahadadream
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherrychola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherrychola/)*

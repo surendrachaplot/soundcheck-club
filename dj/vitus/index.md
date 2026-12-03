@@ -1,8 +1,8 @@
 # Vitus
 
-Vitus is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
+Vitus is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
 
-Vitus is a techno and house artist based in Germany, with 2 gigs on soundcheck across Bielefeld and Hannover. Often billed alongside Anne-Lu, DJ Powerbank and MAHA. Next up: Garage Nord, Hannover on Sat 5 Dec.
+Vitus is a techno and house artist based in Germany, with 2 gigs on soundcheck across Bielefeld and Hannover. Often billed alongside Anne-Lu, DJ Powerbank and lenox. Next up: Garage Nord, Hannover on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Vitus is a techno and house artist based in Germany, with 2 gigs on soundcheck a
 
 ## Shares bills with
 
-Anne-Lu, DJ Powerbank, MAHA
+Anne-Lu, DJ Powerbank, lenox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vitus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vitus/)*

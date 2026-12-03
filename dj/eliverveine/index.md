@@ -1,6 +1,6 @@
 # Eli Verveine
 
-Eli Verveine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
+Eli Verveine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 26 Aug 2027.
 
 Eli Verveine is a house and techno artist based in Switzerland, with 95 gigs on soundcheck across Amsterdam, Antwerp, Bali and Bangkok and 20 more. Often billed alongside Gwenan, Vera and Mind Against. Next up: The Garden Tisno, Croatia on Thu 26 Aug.
 
@@ -25,4 +25,4 @@ Eli Verveine is a house and techno artist based in Switzerland, with 95 gigs on 
 
 Gwenan, Vera, Mind Against
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliverveine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliverveine/)*

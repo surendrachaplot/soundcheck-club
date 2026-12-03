@@ -1,8 +1,8 @@
 # Ivan Berko
 
-Ivan Berko is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jupiter Disco, New York City on Sat, 12 Dec 2026.
+Ivan Berko is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jupiter Disco, New York City on Sat, 12 Dec 2026.
 
-Ivan Berko is a house and disco artist based in United States of America, with 38 gigs on soundcheck across Athens, Berlin, Chicago and Dublin and 5 more. Often billed alongside Budino, JDH & Dave P and Dirty Dave. Next up: Jupiter Disco, New York City on Sat 12 Dec.
+Ivan Berko is a house and disco artist based in United States of America, with 38 gigs on soundcheck across Athens, Berlin, Chicago and Dublin and 5 more. Often billed alongside Budino, JDH & Dave P and beewack. Next up: Jupiter Disco, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Ivan Berko is a house and disco artist based in United States of America, with 3
 
 ## Shares bills with
 
-Budino, JDH & Dave P, Dirty Dave
+Budino, JDH & Dave P, beewack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivanberko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivanberko/)*

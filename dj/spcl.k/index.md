@@ -1,6 +1,6 @@
 # SPCL.K
 
-SPCL.K is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
+SPCL.K is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
 SPCL.K is a house and techno artist based in United States of America, with 127 gigs on soundcheck across Austin, Baltimore, Detroit and Miami and 4 more. Often billed alongside Eric Yaz, Cassia and Neko Berg. Next up: TBA, Washington DC on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SPCL.K is a house and techno artist based in United States of America, with 127 
 
 Eric Yaz, Cassia, Neko Berg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spcl.k/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spcl.k/)*

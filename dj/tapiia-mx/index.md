@@ -1,6 +1,6 @@
 # TAPIIA
 
-TAPIIA is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
+TAPIIA is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tunnel Club, Pereira on Sat, 12 Dec 2026.
 
 TAPIIA is a techno and electronica artist based in Mexico, with 28 gigs on soundcheck across Bogotá, Mexico City and Pereira. Often billed alongside Adrian Bluper, Madhouse and Dj Rankng. Next up: Tunnel Club, Pereira on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ TAPIIA is a techno and electronica artist based in Mexico, with 28 gigs on sound
 
 Adrian Bluper, Madhouse, Dj Rankng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tapiia-mx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tapiia-mx/)*

@@ -1,8 +1,8 @@
 # Grymek
 
-Grymek is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Cracow Old Town, Krakow on Fri, 4 Dec 2026.
+Grymek is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location Cracow Old Town, Krakow on Fri, 4 Dec 2026.
 
-Grymek is a techno and psytrance artist, with 15 gigs on soundcheck across Krakow. Often billed alongside A.C., 2LAV and Firefly. Next up: TBA - Secret Location Cracow Old Town, Krakow on Fri 4 Dec.
+Grymek is a techno and acid artist, with 15 gigs on soundcheck across Krakow. Often billed alongside A.C., 2LAV and Firefly. Next up: TBA - Secret Location Cracow Old Town, Krakow on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Grymek is a techno and psytrance artist, with 15 gigs on soundcheck across Krako
 
 A.C., 2LAV, Firefly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grymek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grymek/)*

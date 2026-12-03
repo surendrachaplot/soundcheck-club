@@ -1,6 +1,6 @@
 # okDUNC
 
-okDUNC is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
+okDUNC is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
 
 okDUNC is a house and techno artist based in United States of America, with 37 gigs on soundcheck across New York City. Often billed alongside tyben, S A M I and Manimogo. Next up: Bar  Milagro, New York City on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ okDUNC is a house and techno artist based in United States of America, with 37 g
 
 tyben, S A M I, Manimogo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okdunc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okdunc/)*

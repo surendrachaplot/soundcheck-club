@@ -1,6 +1,6 @@
 # Robinsound
 
-Robinsound is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NWHR, Montreal on Sat, 5 Dec 2026.
+Robinsound is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Sat, 5 Dec 2026.
 
 Robinsound is a techno and house artist based in France, with 17 gigs on soundcheck across Montreal. Often billed alongside Char.l.n, Don Pablo and Shango.. Next up: NWHR, Montreal on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Robinsound is a techno and house artist based in France, with 17 gigs on soundch
 
 Char.l.n, Don Pablo, Shango.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinsound/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinsound/)*

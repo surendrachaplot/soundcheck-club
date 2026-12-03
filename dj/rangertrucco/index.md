@@ -1,6 +1,6 @@
 # Ranger Trucco
 
-Ranger Trucco is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Sun, 6 Dec 2026.
+Ranger Trucco is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Sun, 6 Dec 2026.
 
 Ranger Trucco is a house and tech house artist based in United States of America, with 110 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Austin and 31 more. Often billed alongside Prunk, KETTAMA and Ms. Mada. Next up: Factory Town, Miami on Sun 6 Dec.
 
@@ -30,4 +30,4 @@ Ranger Trucco is a house and tech house artist based in United States of America
 
 Prunk, KETTAMA, Ms. Mada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rangertrucco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rangertrucco/)*

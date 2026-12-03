@@ -1,8 +1,8 @@
 # Røsenwasser
 
-Røsenwasser is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
+Røsenwasser is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 9 Dec 2026.
 
-Røsenwasser is a techno and tech house artist based in Latvia, with 5 gigs on soundcheck across Berlin and Riga. Often billed alongside Dudulina, Julka and KIVII. Next up: Sensorium, Berlin on Wed 9 Dec.
+Røsenwasser is a techno and tech house artist based in Latvia, with 5 gigs on soundcheck across Berlin and Riga. Often billed alongside d4ia, Dudulina and Julka. Next up: Sensorium, Berlin on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Røsenwasser is a techno and tech house artist based in Latvia, with 5 gigs on s
 
 ## Shares bills with
 
-Dudulina, Julka (2), KIVII
+d4ia, Dudulina, Julka (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosenwasser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosenwasser/)*

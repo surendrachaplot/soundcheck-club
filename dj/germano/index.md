@@ -1,8 +1,8 @@
 # Germano
 
-Germano is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TCQ, Buenos Aires on Fri, 18 Dec 2026.
+Germano is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TCQ, Buenos Aires on Fri, 18 Dec 2026.
 
-Germano is a techno and house artist based in Italy, with 10 gigs on soundcheck across Buenos Aires and Rome. Often billed alongside Massimo Picchioni, futuristant and Filippo Zeta. Next up: TCQ, Buenos Aires on Fri 18 Dec.
+Germano is a techno and house artist based in Italy, with 10 gigs on soundcheck across Buenos Aires and Rome. Often billed alongside futuristant, Massimo Picchioni and Filippo Zeta. Next up: TCQ, Buenos Aires on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Germano is a techno and house artist based in Italy, with 10 gigs on soundcheck 
 
 ## Shares bills with
 
-Massimo Picchioni, futuristant, Filippo Zeta
+futuristant, Massimo Picchioni, Filippo Zeta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/germano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/germano/)*

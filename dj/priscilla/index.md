@@ -1,8 +1,8 @@
 # Priscilla
 
-Priscilla is a House and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+Priscilla is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-Priscilla is a house and jungle artist based in Canada, with 15 gigs on soundcheck across London, New York City, San Francisco/Oakland and Zurich. Often billed alongside Chinese Daughter, Darkstepper and H3L3NA. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+Priscilla is a house and disco artist based in Canada, with 15 gigs on soundcheck across London, New York City, San Francisco/Oakland and Zurich. Often billed alongside Chinese Daughter, Darkstepper and H3L3NA. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Priscilla is a house and jungle artist based in Canada, with 15 gigs on soundche
 
 Chinese Daughter, Darkstepper, H3L3NA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/priscilla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/priscilla/)*

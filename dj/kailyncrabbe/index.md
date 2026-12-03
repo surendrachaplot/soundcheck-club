@@ -1,8 +1,8 @@
 # Kailyn Crabbe
 
-Kailyn Crabbe is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
+Kailyn Crabbe is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
 
-Kailyn Crabbe is a house and electronica artist based in Australia, with 45 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Slumdog, Prizefight and Sophie Forrest. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
+Kailyn Crabbe is a house and electronica artist based in Australia, with 45 gigs on soundcheck across Melbourne, Perth and Sydney. Often billed alongside Slumdog, dozie and Prizefight. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Kailyn Crabbe is a house and electronica artist based in Australia, with 45 gigs
 
 ## Shares bills with
 
-Slumdog, Prizefight, Sophie Forrest
+Slumdog, dozie, Prizefight
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kailyncrabbe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kailyncrabbe/)*

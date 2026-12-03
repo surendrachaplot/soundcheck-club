@@ -1,14 +1,13 @@
 # Phonox
 
-Phonox is a music venue in London with 37 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HEADACHE PRESENTS: OFFICIAL AFTER PARTY" on Wed, 2 Dec 2026.
+Phonox is a music venue in London with 36 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Insomnia: Denham Audio, Jungle George & Et Al" on Thu, 3 Dec 2026.
 
-Phonox is a music venue in London listed on soundcheck. 37 upcoming gigs, with line-ups including Aba Shanti-I, A LOVE FROM OUTER SPACE, Billy Daniel Bunter and Cesco and 2 more. See dates, start times and who's playing. 418 Brixton Road Brixton London SW9 7AY.
+Phonox is a music venue in London listed on soundcheck. 36 upcoming gigs, with line-ups including Aba Shanti-I, A LOVE FROM OUTER SPACE, Billy Daniel Bunter and Cesco and 2 more. See dates, start times and who's playing. 418 Brixton Road Brixton London SW9 7AY.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | HEADACHE PRESENTS: OFFICIAL AFTER PARTY | Headache, Vegyn |
 | Thu, 3 Dec 2026 | Insomnia: Denham Audio, Jungle George & Et Al | Denham Audio |
 | Fri, 4 Dec 2026 | Denis Sulta (All Night Long) [Opening party] | Denis Sulta |
 | Fri, 4 Dec 2026 | Denis Sulta December Residency | Denis Sulta |
@@ -18,9 +17,10 @@ Phonox is a music venue in London listed on soundcheck. 37 upcoming gigs, with l
 | Fri, 11 Dec 2026 | Denis Sulta B2B Robbie Doherty, SHEE | Denis Sulta, Robbie Doherty, SHEE |
 | Sat, 12 Dec 2026 | Phonox: Christian AB & Willow | Christian AB, Willow |
 | Sat, 12 Dec 2026 | A LOVE FROM OUTER SPACE (All Day Long) | A LOVE FROM OUTER SPACE, Sean Johnston |
+| Fri, 18 Dec 2026 | Denis Sulta, ** *****, Skyler Myler | Denis Sulta, SKYLERMYLER |
 
 ## Address
 
 418 Brixton Road Brixton London SW9 7AY, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/phonox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/phonox/)*

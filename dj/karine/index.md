@@ -1,6 +1,6 @@
 # Karine
 
-Karine is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 11 Dec 2026.
+Karine is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 11 Dec 2026.
 
 Karine is a house and techno artist based in Ukraine, with 115 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 34 more. Often billed alongside Shakolin, Noizar and Timur Basha. Next up: gallery 1986, Vilnius on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Karine is a house and techno artist based in Ukraine, with 115 gigs on soundchec
 
 Shakolin, Noizar, Timur Basha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karine/)*

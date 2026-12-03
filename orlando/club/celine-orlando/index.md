@@ -1,6 +1,6 @@
 # Celine Orlando
 
-Celine Orlando is a music venue in Orlando with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "GorillaT presents: THE INNER MIND TOUR" on Thu, 10 Dec 2026.
+Celine Orlando is a music venue in Orlando with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "GorillaT presents: THE INNER MIND TOUR" on Thu, 10 Dec 2026.
 
 Celine Orlando is a music venue in Orlando listed on soundcheck. 3 upcoming gigs, with line-ups including bradeazy. See dates, start times and who's playing. 22 S Magnolia Ave. Orlando, FL, 32801, USA.
 
@@ -16,4 +16,4 @@ Celine Orlando is a music venue in Orlando listed on soundcheck. 3 upcoming gigs
 
 22 S Magnolia Ave. Orlando, FL, 32801, USA, Orlando
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/orlando/club/celine-orlando/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/orlando/club/celine-orlando/)*

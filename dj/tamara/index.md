@@ -1,8 +1,8 @@
 # Tamara
 
-Tamara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
+Tamara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
 
-Tamara is a house and techno artist based in Denmark, with 17 gigs on soundcheck across Copenhagen and Los Angeles. Often billed alongside Harrison Heat, Danilo Plessow and Johannes Astrup. Next up: MODULE, Copenhagen on Fri 18 Dec.
+Tamara is a house and techno artist based in Denmark, with 17 gigs on soundcheck across Copenhagen and Los Angeles. Often billed alongside Harrison Heat, avoN and Danilo Plessow. Next up: MODULE, Copenhagen on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tamara is a house and techno artist based in Denmark, with 17 gigs on soundcheck
 
 ## Shares bills with
 
-Harrison Heat, Danilo Plessow, Johannes Astrup
+Harrison Heat, avoN, Danilo Plessow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamara/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamara/)*

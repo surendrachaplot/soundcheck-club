@@ -1,8 +1,8 @@
 # Magical Cloud
 
-Magical Cloud is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
+Magical Cloud is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Triangle, Osaka on Sat, 5 Dec 2026.
 
-Magical Cloud is a techno and psytrance artist based in Japan, with 14 gigs on soundcheck across Osaka. Often billed alongside Pinky_c2, |_UDWIG and Goodrug. Next up: Triangle, Osaka on Sat 5 Dec.
+Magical Cloud is a techno and psytrance artist based in Japan, with 14 gigs on soundcheck across Osaka. Often billed alongside |_UDWIG, Pinky_c2 and Goodrug. Next up: Triangle, Osaka on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Magical Cloud is a techno and psytrance artist based in Japan, with 14 gigs on s
 
 ## Shares bills with
 
-Pinky_c2, |_UDWIG, Goodrug
+|_UDWIG, Pinky_c2, Goodrug
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magicalcloud/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magicalcloud/)*

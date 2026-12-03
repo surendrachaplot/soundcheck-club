@@ -1,6 +1,6 @@
 # MiNNA
 
-MiNNA is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
+MiNNA is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
 
 MiNNA is a house and disco artist based in United Kingdom, with 168 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 31 more. Often billed alongside Kirollus, Dan Shake and Melvo Baptiste. Next up: Daikanyama ORD., Tokyo on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ MiNNA is a house and disco artist based in United Kingdom, with 168 gigs on soun
 
 Kirollus, Dan Shake, Melvo Baptiste
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minna-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minna-2/)*

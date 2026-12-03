@@ -1,6 +1,6 @@
 # Bijei
 
-Bijei is a Hip-Hop and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Audioteca, Naples on Wed, 30 Dec 2026.
+Bijei is a Hip-Hop and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Audioteca, Naples on Wed, 30 Dec 2026.
 
 Bijei is a hip-hop and afrobeats artist based in Italy, with 36 gigs on soundcheck across Naples. Next up: Audioteca, Naples on Wed 30 Dec.
 
@@ -21,4 +21,4 @@ Bijei is a hip-hop and afrobeats artist based in Italy, with 36 gigs on soundche
 - Audioteca, Naples · Wed, 25 Feb 2026
 - Audioteca, Naples · Wed, 4 Feb 2026
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bijei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bijei/)*

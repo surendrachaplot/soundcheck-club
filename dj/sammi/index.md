@@ -1,8 +1,8 @@
 # SAMMI
 
-SAMMI is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
+SAMMI is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-SAMMI is a techno and club artist based in United States of America, with 13 gigs on soundcheck across Chicago, Los Angeles and San Francisco/Oakland. Often billed alongside RITCHRD, KIMOSABE and QUEENIE (US). Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 4 Dec.
+SAMMI is a bass and club artist based in United States of America, with 13 gigs on soundcheck across Chicago, Los Angeles and San Francisco/Oakland. Often billed alongside RITCHRD, KIMOSABE and QUEENIE (US). Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SAMMI is a techno and club artist based in United States of America, with 13 gig
 
 RITCHRD, KIMOSABE, QUEENIE (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammi/)*

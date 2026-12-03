@@ -1,6 +1,6 @@
 # Wendy Bkz
 
-Wendy Bkz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - LFO, Madrid on Fri, 15 Jan 2027.
+Wendy Bkz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - LFO, Madrid on Fri, 15 Jan 2027.
 
 Wendy Bkz is a house and techno artist based in France, with 63 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 15 more. Often billed alongside Amau, Burchan Acar and Guillermo Jamas. Next up: TBA - LFO, Madrid on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Wendy Bkz is a house and techno artist based in France, with 63 gigs on soundche
 
 Amau, Burchan Acar, Guillermo Jamas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wendybkz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wendybkz/)*

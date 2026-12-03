@@ -1,8 +1,8 @@
 # Drysdale
 
-Drysdale is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Clock Factory, Bristol on Fri, 11 Dec 2026.
+Drysdale is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Clock Factory, Bristol on Fri, 11 Dec 2026.
 
-Drysdale is a house and electro artist based in United Kingdom, with 7 gigs on soundcheck across Bristol and London. Often billed alongside Joe Seymour, ANNX and Aiden Francis. Next up: Clock Factory, Bristol on Fri 11 Dec.
+Drysdale is a house and acid artist based in United Kingdom, with 7 gigs on soundcheck across Bristol and London. Often billed alongside Joe Seymour, Aiden Francis and Aika Mal. Next up: Clock Factory, Bristol on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Drysdale is a house and electro artist based in United Kingdom, with 7 gigs on s
 
 ## Shares bills with
 
-Joe Seymour, ANNX, Aiden Francis
+Joe Seymour, Aiden Francis, Aika Mal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drysdale/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drysdale/)*

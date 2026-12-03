@@ -1,6 +1,6 @@
 # SNAXX
 
-SNAXX is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Preston Warehouse, Melbourne on Sat, 30 Jan 2027.
+SNAXX is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Preston Warehouse, Melbourne on Sat, 30 Jan 2027.
 
 SNAXX is a house and techno artist based in Australia, with 45 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Gumm, Andrew88 and Steve Bleas. Next up: Preston Warehouse, Melbourne on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ SNAXX is a house and techno artist based in Australia, with 45 gigs on soundchec
 
 Gumm, Andrew88, Steve Bleas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snaxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snaxx/)*

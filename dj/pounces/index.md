@@ -1,6 +1,6 @@
 # Pounces
 
-Pounces is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
+Pounces is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
 
 Pounces is a house and techno artist based in United States of America, with 21 gigs on soundcheck across Denver. Often billed alongside DJ PurRpLeXeD, Tailspin and Haus Catz. Next up: TBA - secret warehouse, Denver on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Pounces is a house and techno artist based in United States of America, with 21 
 
 DJ PurRpLeXeD, Tailspin, Haus Catz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pounces/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pounces/)*

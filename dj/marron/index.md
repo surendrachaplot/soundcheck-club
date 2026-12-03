@@ -1,8 +1,8 @@
 # MARRØN
 
-MARRØN is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Domicile, Miami on Thu, 3 Dec 2026.
+MARRØN is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Domicile, Miami on Thu, 3 Dec 2026.
 
-MARRØN is a techno and house artist based in Netherlands, with 321 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 87 more. Often billed alongside Blasha & Allatt, AMORAL and Ben Klock. Next up: Domicile, Miami on Thu 3 Dec.
+MARRØN is a techno and house artist based in Netherlands, with 322 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 87 more. Often billed alongside Blasha & Allatt, AMORAL and Ben Klock. Next up: Domicile, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ MARRØN is a techno and house artist based in Netherlands, with 321 gigs on soun
 
 Blasha & Allatt, AMORAL, Ben Klock
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marron/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marron/)*

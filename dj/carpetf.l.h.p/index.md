@@ -1,8 +1,8 @@
 # Carpet (F.L.H.P)
 
-Carpet (F.L.H.P) is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Outer Heaven, New York City on Fri, 18 Dec 2026.
+Carpet (F.L.H.P) is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Outer Heaven, New York City on Fri, 18 Dec 2026.
 
-Carpet (F.L.H.P) is an experimental and electronica artist based in United States of America, with 18 gigs on soundcheck across Mexico City and New York City. Often billed alongside MARBLE RYE, Second Contact and Concret. Next up: Outer Heaven, New York City on Fri 18 Dec.
+Carpet (F.L.H.P) is an experimental and ambient artist based in United States of America, with 18 gigs on soundcheck across Mexico City and New York City. Often billed alongside MARBLE RYE, Second Contact and Concret. Next up: Outer Heaven, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Carpet (F.L.H.P) is an experimental and electronica artist based in United State
 
 MARBLE RYE, Second Contact, Concret
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carpetf.l.h.p/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carpetf.l.h.p/)*

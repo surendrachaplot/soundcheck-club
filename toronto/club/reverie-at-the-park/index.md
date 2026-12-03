@@ -1,6 +1,6 @@
 # Reverie at the Park
 
-Reverie at the Park is a music venue in Toronto with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Running Late: Club Cass" on Sat, 5 Dec 2026.
+Reverie at the Park is a music venue in Toronto with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Running Late: Club Cass" on Sat, 5 Dec 2026.
 
 Reverie at the Park is a music venue in Toronto listed on soundcheck. 3 upcoming gigs, with line-ups including Batiste, Blaise Bracic, Hep (CA) and LockEight and 2 more. See dates, start times and who's playing. 569 College St, Toronto, ON M6G 1B2.
 
@@ -16,4 +16,4 @@ Reverie at the Park is a music venue in Toronto listed on soundcheck. 3 upcoming
 
 569 College St, Toronto, ON M6G 1B2, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/reverie-at-the-park/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/reverie-at-the-park/)*

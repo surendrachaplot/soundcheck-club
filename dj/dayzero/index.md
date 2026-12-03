@@ -1,8 +1,8 @@
 # Dayzero
 
-Dayzero is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
+Dayzero is a Bass and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 神田明神文化交流館, Tokyo on Sat, 12 Dec 2026.
 
-Dayzero is a bass and techno artist based in Japan, with 51 gigs on soundcheck across Bristol, Guadalajara, Kyoto and London and 3 more. Often billed alongside Herbalistek, Oyubi and Romy Mats. Next up: 神田明神文化交流館, Tokyo on Sat 12 Dec.
+Dayzero is a bass and dubstep artist based in Japan, with 51 gigs on soundcheck across Bristol, Guadalajara, Kyoto and London and 3 more. Often billed alongside Herbalistek, Oyubi and Romy Mats. Next up: 神田明神文化交流館, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Dayzero is a bass and techno artist based in Japan, with 51 gigs on soundcheck a
 
 Herbalistek, Oyubi, Romy Mats
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dayzero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dayzero/)*

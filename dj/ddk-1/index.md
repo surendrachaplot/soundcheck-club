@@ -1,13 +1,14 @@
 # DDK (1)
 
-DDK (1) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jènemar Passéjure, Prague on Fri, 11 Dec 2026.
+DDK (1) is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Twist Bar, Prague on Sat, 5 Dec 2026.
 
-DDK is a techno and tech house artist based in Czech Republic, with 66 gigs on soundcheck across Berlin, Bratislava, Paris and Prague and 2 more. Often billed alongside zazitech, RADYK and SJ yellow. Next up: Jènemar Passéjure, Prague on Fri 11 Dec.
+DDK is a techno and tech house artist based in Czech Republic, with 67 gigs on soundcheck across Berlin, Bratislava, Paris and Prague and 2 more. Often billed alongside zazitech, RADYK and SJ yellow. Next up: Twist Bar, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Twist Bar | Prague |
 | Fri, 11 Dec 2026 | Jènemar Passéjure | Prague |
 
 ## Recently played
@@ -25,4 +26,4 @@ DDK is a techno and tech house artist based in Czech Republic, with 66 gigs on s
 
 zazitech, RADYK, SJ yellow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ddk-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ddk-1/)*

@@ -1,6 +1,6 @@
 # Alec Dienaar
 
-Alec Dienaar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yellow House, Amsterdam on Thu, 31 Dec 2026.
+Alec Dienaar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yellow House, Amsterdam on Thu, 31 Dec 2026.
 
 Alec Dienaar is a house and techno artist based in Netherlands, with 49 gigs on soundcheck across Amsterdam, Berlin, Dortmund / Essen and Dublin and 9 more. Often billed alongside Genex, STIPP and Lasse Top. Next up: Yellow House, Amsterdam on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Alec Dienaar is a house and techno artist based in Netherlands, with 49 gigs on 
 
 Genex, STIPP, Lasse Top
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alecdienaar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alecdienaar/)*

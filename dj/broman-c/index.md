@@ -1,6 +1,6 @@
 # BROMAN-C
 
-BROMAN-C is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
+BROMAN-C is a Tech House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 16 Dec 2026.
 
 BROMAN-C is a tech house and techno artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside jaynetics, Ankit and ChéRebel. Next up: Sensorium, Berlin on Wed 16 Dec.
 
@@ -21,4 +21,4 @@ BROMAN-C is a tech house and techno artist based in Germany, with 5 gigs on soun
 
 jaynetics, Ankit, ChéRebel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/broman-c/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/broman-c/)*

@@ -1,6 +1,6 @@
 # Schrotty
 
-Schrotty is a music venue in Cologne with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Connected x Radio Jahresabschluss @Schrotty" on Sat, 5 Dec 2026.
+Schrotty is a music venue in Cologne with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Connected x Radio Jahresabschluss @Schrotty" on Sat, 5 Dec 2026.
 
 Schrotty is a music venue in Cologne listed on soundcheck. 7 upcoming gigs, with line-ups including AMBAM, Bouncy Bitch, BOVSKI and Danilo Filipe and 2 more. See dates, start times and who's playing. Vogelsanger Straße 406, 50827 Köln.
 
@@ -20,4 +20,4 @@ Schrotty is a music venue in Cologne listed on soundcheck. 7 upcoming gigs, with
 
 Vogelsanger Straße 406, 50827 Köln, Cologne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/schrotty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/schrotty/)*

@@ -1,8 +1,8 @@
 # Dreimal T
 
-Dreimal T is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 18 Dec 2026.
+Dreimal T is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 18 Dec 2026.
 
-Dreimal T is a techno and house artist based in Germany, with 43 gigs on soundcheck across Berlin, Leipzig, Munich and Warsaw. Often billed alongside degen, Leone Knight and mole. Next up: Tresor / Globus, Berlin on Fri 18 Dec.
+Dreimal T is a house and techno artist based in Germany, with 43 gigs on soundcheck across Berlin, Leipzig, Munich and Warsaw. Often billed alongside degen, Leone Knight and mole. Next up: Tresor / Globus, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Dreimal T is a techno and house artist based in Germany, with 43 gigs on soundch
 
 degen, Leone Knight, mole (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreimalt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreimalt/)*

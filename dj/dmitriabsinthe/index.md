@@ -1,6 +1,6 @@
 # DMITRI ABSINTHE
 
-DMITRI ABSINTHE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at W Osaka, Osaka on Fri, 25 Dec 2026.
+DMITRI ABSINTHE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at W Osaka, Osaka on Fri, 25 Dec 2026.
 
 DMITRI ABSINTHE is a house and techno artist based in Japan, with 111 gigs on soundcheck across Kansai, Kyoto, Osaka and Rome. Often billed alongside MAX PELA, Nao Nomura and YUUKI YOSHIYAMA. Next up: W Osaka, Osaka on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ DMITRI ABSINTHE is a house and techno artist based in Japan, with 111 gigs on so
 
 MAX PELA, Nao Nomura, YUUKI YOSHIYAMA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmitriabsinthe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmitriabsinthe/)*

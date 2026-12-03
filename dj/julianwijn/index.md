@@ -1,8 +1,8 @@
 # Julian Wijn
 
-Julian Wijn is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Sun, 20 Dec 2026.
+Julian Wijn is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Radio, Amsterdam on Sun, 20 Dec 2026.
 
-Julian Wijn is a house and tech house artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Paris and Utrecht. Often billed alongside Ive Lovers, Lasse Top and Laura Meester. Next up: Radio Radio, Amsterdam on Sun 20 Dec.
+Julian Wijn is a house and deep house artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Paris and Utrecht. Often billed alongside Ive Lovers, Lasse Top and Laura Meester. Next up: Radio Radio, Amsterdam on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Julian Wijn is a house and tech house artist based in Netherlands, with 34 gigs 
 
 Ive Lovers, Lasse Top, Laura Meester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianwijn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianwijn/)*

@@ -1,8 +1,8 @@
 # Showtek
 
-Showtek is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ergo Arena, Gdansk on Sat, 13 Feb 2027.
+Showtek is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ergo Arena, Gdansk on Sat, 13 Feb 2027.
 
-Showtek is a techno and hardcore artist based in Netherlands, with 21 gigs on soundcheck across Chicago, Denver, Düsseldorf and Gdansk and 13 more. Often billed alongside Coone, Darren Styles and Afrojack. Next up: Ergo Arena, Gdansk on Sat 13 Feb.
+Showtek is a techno and bass artist based in Netherlands, with 21 gigs on soundcheck across Chicago, Denver, Düsseldorf and Gdansk and 13 more. Often billed alongside Coone, Darren Styles and Afrojack. Next up: Ergo Arena, Gdansk on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Showtek is a techno and hardcore artist based in Netherlands, with 21 gigs on so
 
 Coone, Darren Styles, Afrojack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/showtek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/showtek/)*

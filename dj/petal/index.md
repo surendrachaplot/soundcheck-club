@@ -1,6 +1,6 @@
 # Petal
 
-Petal is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Wed, 9 Dec 2026.
+Petal is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Wed, 9 Dec 2026.
 
 Petal is a club and techno artist based in United States of America, with 102 gigs on soundcheck across Athens and New York City. Often billed alongside CMD+JAZMINE, BEYBLADE SHAWTY and EEVEE. Next up: Mood Ring, New York City on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Petal is a club and techno artist based in United States of America, with 102 gi
 
 CMD+JAZMINE, BEYBLADE SHAWTY, EEVEE (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petal/)*

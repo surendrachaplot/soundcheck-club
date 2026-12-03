@@ -1,6 +1,6 @@
 # Ana Mi
 
-Ana Mi is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 19 Dec 2026.
+Ana Mi is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 19 Dec 2026.
 
 Ana Mi is a techno and acid artist, with 18 gigs on soundcheck across Czech Republic and Prague. Often billed alongside NCOL, phil in a maze and Exhausted Modern. Next up: Ankali & Planeta Za, Prague on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ana Mi is a techno and acid artist, with 18 gigs on soundcheck across Czech Repu
 
 NCOL, phil in a maze, Exhausted Modern
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anami-cz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anami-cz/)*

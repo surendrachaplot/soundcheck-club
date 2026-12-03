@@ -1,8 +1,8 @@
 # Asa Ray
 
-Asa Ray is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Patterns, Brighton on Fri, 11 Dec 2026.
+Asa Ray is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Patterns, Brighton on Fri, 11 Dec 2026.
 
-Asa Ray is a house and progressive house artist based in United Kingdom, with 5 gigs on soundcheck across Brighton, Cardiff and London. Often billed alongside IZP, DJBran and Esspee. Next up: Patterns, Brighton on Fri 11 Dec.
+Asa Ray is an electro and house artist based in United Kingdom, with 5 gigs on soundcheck across Brighton, Cardiff and London. Often billed alongside IZP, DJBran and Esspee. Next up: Patterns, Brighton on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Asa Ray is a house and progressive house artist based in United Kingdom, with 5 
 
 IZP (1), DJBran, Esspee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asaray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asaray/)*

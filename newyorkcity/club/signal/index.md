@@ -1,6 +1,6 @@
 # Signal
 
-Signal is a music venue in New York City with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Night & Day: Lena Willikens, Byron Yeates, Kurilo, Mariposa, Omar Ludwig, AG" on Fri, 4 Dec 2026.
+Signal is a music venue in New York City with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Night & Day: Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa, Omar Ludwig, AG" on Fri, 4 Dec 2026.
 
 Signal is a music venue in New York City listed on soundcheck. 11 upcoming gigs, with line-ups including 98dots, AG (NYC), Alien Communications and Amba and 2 more. See dates, start times and who's playing. 175 Morgan Ave, Brooklyn, NY 11237.
 
@@ -8,7 +8,7 @@ Signal is a music venue in New York City listed on soundcheck. 11 upcoming gigs,
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 4 Dec 2026 | Night & Day: Lena Willikens, Byron Yeates, Kurilo, Mariposa, Omar Ludwig, AG | AG (NYC), Byron Yeates, Kurilo, Lena Willikens, Mariposa, Omar Ludwig |
+| Fri, 4 Dec 2026 | Night & Day: Lena Willikens, Byron Yeates, Noizar, Kurilo, Mariposa, Omar Ludwig, AG | AG (NYC), Byron Yeates, Kurilo, Lena Willikens, Mariposa, Noizar, Omar Ludwig |
 | Sat, 5 Dec 2026 | Oshana, Maxime dB, Hugo Martinez, Bella Mutino, Clovis b2b Matt Foley | Bella Mutino, Clovis, Matt Foley, Maxime dB, Oshana |
 | Sun, 6 Dec 2026 | Spaghetti Strap: Shyboi, Tommy Hart, Sevyn Love, Josh Steers, The Baptist, SPRKLBB | Josh Steers, SPRKLBB, Sevyn Love, Shyboi, The Baptist, Tommy Hart |
 | Thu, 10 Dec 2026 | Chuwee B2B Dylan Payne All night long | Chuwee, Dylan Payne |
@@ -23,4 +23,4 @@ Signal is a music venue in New York City listed on soundcheck. 11 upcoming gigs,
 
 175 Morgan Ave, Brooklyn, NY 11237, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/signal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/signal/)*

@@ -1,6 +1,6 @@
 # Alphanova
 
-Alphanova is a Italo Disco and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Fri, 8 Jan 2027.
+Alphanova is a Italo Disco and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Freedonia, Barcelona on Fri, 8 Jan 2027.
 
 Alphanova is an italo disco and ebm artist based in Spain, with 25 gigs on soundcheck across Barcelona, Ljubljana, Madrid and Nantes and 1 more. Often billed alongside Jo Kazan, SORIANO and Nabil Saffouri DJ. Next up: Freedonia, Barcelona on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Alphanova is an italo disco and ebm artist based in Spain, with 25 gigs on sound
 
 Jo Kazan, SORIANO, Nabil Saffouri DJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alphanova/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alphanova/)*

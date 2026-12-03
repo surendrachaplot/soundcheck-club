@@ -1,6 +1,6 @@
 # Pavilhão Carlos Lopes
 
-Pavilhão Carlos Lopes is a music venue in Lisbon with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sound Waves XMAS EDITION XL" on Sat, 19 Dec 2026.
+Pavilhão Carlos Lopes is a music venue in Lisbon with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sound Waves XMAS EDITION XL" on Sat, 19 Dec 2026.
 
 Pavilhão Carlos Lopes is a music venue in Lisbon listed on soundcheck. 1 upcoming gig, with line-ups including Azyr, BLNK, BØĘRY and Fatima Hajji and 2 more. See dates, start times and who's playing. Pavilhão Carlos Lopes, 1070-051 Lisboa, Portugal.
 
@@ -14,4 +14,4 @@ Pavilhão Carlos Lopes is a music venue in Lisbon listed on soundcheck. 1 upcomi
 
 Pavilhão Carlos Lopes, 1070-051 Lisboa, Portugal, Lisbon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/pavilh-o-carlos-lopes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/pavilh-o-carlos-lopes/)*

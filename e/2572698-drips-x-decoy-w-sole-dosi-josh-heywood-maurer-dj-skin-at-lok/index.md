@@ -1,6 +1,6 @@
-# DRIPS X DECOY w/SOLE DOSI, Josh Heywood, MAURER, DJ SKIN at Lokschuppen Berlin
+# DRIPS X DECOY w/ SOLE DOSI, Josh Heywood, MAURER, DJ SKIN at Lokschuppen Berlin
 
-DRIPS X DECOY w/SOLE DOSI, Josh Heywood, MAURER, DJ SKIN at Lokschuppen Berlin on Fri 18 Dec, Berlin. 8 artists: DJ SKIN, Iguana, Josh Heywood and MAURER and 4 more. Techno. See the line-up on soundcheck.
+DRIPS X DECOY w/ SOLE DOSI, Josh Heywood, MAURER, DJ SKIN at Lokschuppen Berlin on Fri 18 Dec, Berlin. 8 artists: DJ SKIN, Iguana, Josh Heywood and MAURER and 4 more. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

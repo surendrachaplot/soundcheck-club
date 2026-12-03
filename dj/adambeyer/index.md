@@ -1,6 +1,6 @@
 # Adam Beyer
 
-Adam Beyer is a Techno and Tech House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Audio Club, Geneva on Fri, 18 Dec 2026.
+Adam Beyer is a Techno and Tech House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Audio Club, Geneva on Fri, 18 Dec 2026.
 
 Adam Beyer is a techno and tech house artist based in Sweden, with 225 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Athens and 63 more. Often billed alongside Bart Skils, Eric Prydz and Patrick Topping. Next up: Audio Club, Geneva on Fri 18 Dec.
 
@@ -32,4 +32,4 @@ Adam Beyer is a techno and tech house artist based in Sweden, with 225 gigs on s
 
 Bart Skils, Eric Prydz, Patrick Topping
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adambeyer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adambeyer/)*

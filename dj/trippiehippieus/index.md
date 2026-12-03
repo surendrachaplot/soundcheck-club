@@ -1,6 +1,6 @@
 # Trippie Hippie (US)
 
-Trippie Hippie (US) is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
+Trippie Hippie (US) is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
 
 Trippie Hippie (US) is a reggaeton and neo perreo artist based in United States of America, with 21 gigs on soundcheck across Miami and Tampa Bay. Often billed alongside DJ SABI, HAZÓN and Ale Acosta. Next up: Over Under, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Trippie Hippie (US) is a reggaeton and neo perreo artist based in United States 
 
 DJ SABI, HAZÓN, Ale Acosta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trippiehippieus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trippiehippieus/)*

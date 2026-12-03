@@ -1,6 +1,6 @@
 # Glass Guts
 
-Glass Guts is a Club and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cloud & Spirits, Boston on Fri, 18 Dec 2026.
+Glass Guts is a Club and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cloud & Spirits, Boston on Fri, 18 Dec 2026.
 
 Glass Guts is a club and garage artist, with 7 gigs on soundcheck across Boston. Often billed alongside Louie Lanka, HypeLies and Sankta T. Next up: Cloud & Spirits, Boston on Fri 18 Dec.
 
@@ -23,4 +23,4 @@ Glass Guts is a club and garage artist, with 7 gigs on soundcheck across Boston.
 
 Louie Lanka, HypeLies, Sankta T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glassguts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glassguts/)*

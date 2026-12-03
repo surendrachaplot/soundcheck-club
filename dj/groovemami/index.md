@@ -1,13 +1,14 @@
 # Groovemami
 
-Groovemami is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - LFO, Madrid on Mon, 7 Dec 2026.
+Groovemami is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Sat, 5 Dec 2026.
 
-Groovemami is a techno and house artist based in Spain, with 30 gigs on soundcheck across Barcelona and Madrid. Often billed alongside CH3LO, Rozzer and Amphia. Next up: TBA - LFO, Madrid on Mon 7 Dec.
+Groovemami is a techno and house artist based in Spain, with 31 gigs on soundcheck across Barcelona and Madrid. Often billed alongside CH3LO, Rozzer and Amphia. Next up: Core, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Core | Madrid |
 | Mon, 7 Dec 2026 | TBA - LFO | Madrid |
 | Fri, 11 Dec 2026 | TBA - LFO.exp | Madrid |
 
@@ -26,4 +27,4 @@ Groovemami is a techno and house artist based in Spain, with 30 gigs on soundche
 
 CH3LO, Rozzer, Amphia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/groovemami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/groovemami/)*

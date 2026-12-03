@@ -1,8 +1,8 @@
 # Paydro
 
-Paydro is a House and UK Funky artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jago, London on Fri, 18 Dec 2026.
+Paydro is a House and UK Funky artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jago, London on Fri, 18 Dec 2026.
 
-Paydro is a house and uk funky artist based in United Kingdom, with 12 gigs on soundcheck across London. Often billed alongside Sonny Lee, KAZIA and chrs apula. Next up: The Jago, London on Fri 18 Dec.
+Paydro is a house and uk funky artist based in United Kingdom, with 12 gigs on soundcheck across London. Often billed alongside Sonny Lee, chrs apula and KAZIA. Next up: The Jago, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Paydro is a house and uk funky artist based in United Kingdom, with 12 gigs on s
 
 ## Shares bills with
 
-Sonny Lee, KAZIA, chrs apula
+Sonny Lee, chrs apula, KAZIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paydro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paydro/)*

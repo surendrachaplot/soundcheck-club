@@ -1,8 +1,8 @@
 # Mameron
 
-Mameron is a Dubstep and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at G.R Cafe Terrace, Osaka on Sun, 6 Dec 2026.
+Mameron is a Drum & Bass and Dubstep artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at G.R Cafe Terrace, Osaka on Sun, 6 Dec 2026.
 
-Mameron is a dubstep and drum & bass artist based in Japan, with 4 gigs on soundcheck across Osaka. Often billed alongside LEiCA and DJ GEKI. Next up: G.R Cafe Terrace, Osaka on Sun 6 Dec.
+Mameron is a drum & bass and dubstep artist based in Japan, with 4 gigs on soundcheck across Osaka. Often billed alongside LEiCA and DJ GEKI. Next up: G.R Cafe Terrace, Osaka on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ Mameron is a dubstep and drum & bass artist based in Japan, with 4 gigs on sound
 
 LEiCA, DJ GEKI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mameron/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mameron/)*

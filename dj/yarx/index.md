@@ -1,8 +1,8 @@
 # yarx
 
-yarx is a Dubstep and Footwork artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Lucia, Vienna on Sat, 6 Feb 2027.
+yarx is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Lucia, Vienna on Sat, 6 Feb 2027.
 
-yarx is a dubstep and footwork artist based in Turkey, with 21 gigs on soundcheck across Austria, Hamburg and Vienna. Often billed alongside neon.kotze, Antonia XM and Peter Puenktlich. Next up: Club Lucia, Vienna on Sat 6 Feb.
+yarx is a bass and dubstep artist based in Turkey, with 21 gigs on soundcheck across Austria, Hamburg and Vienna. Often billed alongside neon.kotze, Antonia XM and esti.d. Next up: Club Lucia, Vienna on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ yarx is a dubstep and footwork artist based in Turkey, with 21 gigs on soundchec
 
 ## Shares bills with
 
-neon.kotze, Antonia XM, Peter Puenktlich (2)
+neon.kotze, Antonia XM, esti.d
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yarx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yarx/)*

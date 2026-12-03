@@ -1,8 +1,8 @@
 # HTRX
 
-HTRX is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET PORTAL WAREHOUSE RAVE, Berlin on Sat, 20 Mar 2027.
+HTRX is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET PORTAL WAREHOUSE RAVE, Berlin on Sat, 20 Mar 2027.
 
-HTRX is an industrial and techno artist based in Germany, with 5 gigs on soundcheck across Berlin and Hannover. Often billed alongside DELlRlUM, Dunkle Verdammnis and Aslan. Next up: TBA - SECRET PORTAL WAREHOUSE RAVE, Berlin on Sat 20 Mar.
+HTRX is an industrial and techno artist based in Germany, with 5 gigs on soundcheck across Berlin and Hannover. Often billed alongside DELlRlUM, Dunkle Verdammnis and ÆCSEDI. Next up: TBA - SECRET PORTAL WAREHOUSE RAVE, Berlin on Sat 20 Mar.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ HTRX is an industrial and techno artist based in Germany, with 5 gigs on soundch
 
 ## Shares bills with
 
-DELlRlUM, Dunkle Verdammnis, Aslan (3)
+DELlRlUM, Dunkle Verdammnis, ÆCSEDI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/htrx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/htrx/)*

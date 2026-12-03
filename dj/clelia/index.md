@@ -1,8 +1,8 @@
 # CLELIA
 
-CLELIA is a Minimal and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel, Milan on Fri, 11 Dec 2026.
+CLELIA is a Acid and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tunnel, Milan on Fri, 11 Dec 2026.
 
-CLELIA is a minimal and acid artist based in Italy, with 16 gigs on soundcheck across Brussels, Geneva, Milan and Sheffield. Often billed alongside Massi Rocket, ABYSS 369 and Alessandro Reale. Next up: Tunnel, Milan on Fri 11 Dec.
+CLELIA is an acid and hardcore artist based in Italy, with 16 gigs on soundcheck across Brussels, Geneva, Milan and Sheffield. Often billed alongside Massi Rocket, ABYSS 369 and Alessandro Reale. Next up: Tunnel, Milan on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ CLELIA is a minimal and acid artist based in Italy, with 16 gigs on soundcheck a
 
 Massi Rocket, ABYSS 369, Alessandro Reale
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clelia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clelia/)*

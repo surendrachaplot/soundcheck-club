@@ -1,8 +1,8 @@
 # Nefeli
 
-Nefeli is a Minimal and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
+Nefeli is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
 
-Nefeli is a minimal and trance artist based in Belgium, with 29 gigs on soundcheck across Antwerp, Athens, Brussels and Ghent and 2 more. Often billed alongside STDJ, OTON and DJ Rino. Next up: Buda BXL, Brussels on Thu 31 Dec.
+Nefeli is a minimal and techno artist based in Belgium, with 29 gigs on soundcheck across Antwerp, Athens, Brussels and Ghent and 2 more. Often billed alongside STDJ, OTON and DJ Rino. Next up: Buda BXL, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nefeli is a minimal and trance artist based in Belgium, with 29 gigs on soundche
 
 STDJ, OTON, DJ Rino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nefeli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nefeli/)*

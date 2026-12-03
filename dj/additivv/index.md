@@ -1,6 +1,6 @@
 # Additivv
 
-Additivv is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
+Additivv is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cafe-Gallery, Tbilisi on Sat, 19 Dec 2026.
 
 Additivv is a psytrance and trance artist, with 7 gigs on soundcheck across Tbilisi. Often billed alongside Obri, Elene and Holo (GE). Next up: Cafe-Gallery, Tbilisi on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Additivv is a psytrance and trance artist, with 7 gigs on soundcheck across Tbil
 
 Obri, Elene, Holo (GE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/additivv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/additivv/)*

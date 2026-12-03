@@ -1,8 +1,8 @@
 # Juliana Huxtable
 
-Juliana Huxtable is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
+Juliana Huxtable is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
 
-Juliana Huxtable is a techno and house artist based in United States of America, with 219 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 45 more. Often billed alongside JASSS, Via App and Shyboi. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
+Juliana Huxtable is a techno and house artist based in United States of America, with 220 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 45 more. Often billed alongside JASSS, Via App and Shyboi. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Juliana Huxtable is a techno and house artist based in United States of America,
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA - Brooklyn | New York City |
 | Sat, 19 Dec 2026 | BASEMENT | New York City |
+| Wed, 30 Dec 2026 | H0L0 | New York City |
 | Wed, 27 Jan 2027 | TBA - Brooklyn | New York City |
 
 ## Recently played
@@ -27,4 +28,4 @@ Juliana Huxtable is a techno and house artist based in United States of America,
 
 JASSS, Via App, Shyboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianahuxtable/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianahuxtable/)*

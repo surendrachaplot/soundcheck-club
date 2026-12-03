@@ -1,8 +1,8 @@
 # PIØTR
 
-PIØTR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sun, 13 Dec 2026.
+PIØTR is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sun, 13 Dec 2026.
 
-PIØTR is a techno and house artist based in Poland, with 10 gigs on soundcheck across Warsaw. Often billed alongside TAMIRISS, BBN and BarTech. Next up: Mastak, Warsaw on Sun 13 Dec.
+PIØTR is a house and techno artist based in Poland, with 10 gigs on soundcheck across Warsaw. Often billed alongside TAMIRISS, Âme and BarTech. Next up: Mastak, Warsaw on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ PIØTR is a techno and house artist based in Poland, with 10 gigs on soundcheck 
 
 ## Shares bills with
 
-TAMIRISS, BBN (1), BarTech
+TAMIRISS, Âme, BarTech
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piotr-pl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piotr-pl/)*

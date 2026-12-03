@@ -1,6 +1,6 @@
 # Carnero
 
-Carnero is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Masters, Zagreb on Fri, 11 Dec 2026.
+Carnero is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Masters, Zagreb on Fri, 11 Dec 2026.
 
 Carnero is an electronica and techno artist based in Croatia, with 27 gigs on soundcheck across The Hague and Zagreb. Often billed alongside Allan, DJ Labud and IGZ (HR). Next up: Masters, Zagreb on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Carnero is an electronica and techno artist based in Croatia, with 27 gigs on so
 
 Allan, DJ Labud, IGZ (HR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carnero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carnero/)*

@@ -1,6 +1,6 @@
 # Edson César
 
-Edson César is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hal 4 aan de Maas, Rotterdam on Fri, 4 Dec 2026.
+Edson César is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hal 4 aan de Maas, Rotterdam on Fri, 4 Dec 2026.
 
 Edson César is a tech house and house artist based in Netherlands, with 4 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Chico Rose, Maqossa and Divine. Next up: Hal 4 aan de Maas, Rotterdam on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ Edson César is a tech house and house artist based in Netherlands, with 4 gigs 
 
 Chico Rose, Maqossa, Divine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edsoncesar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edsoncesar/)*

@@ -1,8 +1,8 @@
 # Majandra
 
-Majandra is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beat Boutique, Hamburg on Fri, 11 Dec 2026.
+Majandra is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beat Boutique, Hamburg on Fri, 11 Dec 2026.
 
-Majandra is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden, Hamburg and Münster. Often billed alongside Mergence, DAIVER and Oliver Eich. Next up: Beat Boutique, Hamburg on Fri 11 Dec.
+Majandra is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Berlin, Dresden, Hamburg and Münster. Often billed alongside Mergence, DAIVER and maniaclina. Next up: Beat Boutique, Hamburg on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Majandra is a techno and trance artist based in Germany, with 27 gigs on soundch
 
 ## Shares bills with
 
-Mergence, DAIVER, Oliver Eich
+Mergence, DAIVER, maniaclina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majandra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majandra/)*

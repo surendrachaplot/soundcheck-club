@@ -1,8 +1,8 @@
 # Rafa Navajas
 
-Rafa Navajas is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.N.Roy, Mexico City on Fri, 4 Dec 2026.
+Rafa Navajas is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.N.Roy, Mexico City on Fri, 4 Dec 2026.
 
-Rafa Navajas is a deep house and house artist, with 6 gigs on soundcheck across Mexico City. Often billed alongside Alma Linda, Cynhagui and DJ Gamba. Next up: M.N.Roy, Mexico City on Fri 4 Dec.
+Rafa Navajas is a deep house and house artist, with 6 gigs on soundcheck across Mexico City. Often billed alongside Alma Linda, Cynhagui and Danesholme. Next up: M.N.Roy, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Rafa Navajas is a deep house and house artist, with 6 gigs on soundcheck across 
 
 ## Shares bills with
 
-Alma Linda, Cynhagui, DJ Gamba
+Alma Linda, Cynhagui, Danesholme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafanavajas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafanavajas/)*

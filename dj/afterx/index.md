@@ -1,8 +1,8 @@
 # After X
 
-After X is a Techno and Noise artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
+After X is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
-After X is a techno and noise artist based in Ecuador, with 11 gigs on soundcheck across Berlin, Los Angeles, Osaka and Paris and 2 more. Often billed alongside PARIS (AU), TBA and AKEYLAH. Next up: Barunah Plains, Victoria on Mon 28 Dec.
+After X is a techno and acid artist based in Ecuador, with 11 gigs on soundcheck across Berlin, Los Angeles, Osaka and Paris and 2 more. Often billed alongside PARIS (AU), TBA and Afrodisiac. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ After X is a techno and noise artist based in Ecuador, with 11 gigs on soundchec
 
 ## Shares bills with
 
-PARIS (AU), TBA, AKEYLAH
+PARIS (AU), TBA, Afrodisiac
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afterx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afterx/)*

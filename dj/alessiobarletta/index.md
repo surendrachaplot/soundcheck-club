@@ -1,6 +1,6 @@
 # Alessio Barletta
 
-Alessio Barletta is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Altrove, Milan on Sun, 20 Dec 2026.
+Alessio Barletta is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Altrove, Milan on Sun, 20 Dec 2026.
 
 Alessio Barletta is an electro and electronica artist based in Italy, with 17 gigs on soundcheck across Milan, Munich and Rome. Often billed alongside Lavandonia, Alles Andere and Marcel Dettmann. Next up: Altrove, Milan on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Alessio Barletta is an electro and electronica artist based in Italy, with 17 gi
 
 Lavandonia, Alles Andere, Marcel Dettmann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alessiobarletta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alessiobarletta/)*

@@ -1,8 +1,8 @@
 # merely
 
-merely is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EartH, London on Mon, 7 Dec 2026.
+merely is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EartH, London on Mon, 7 Dec 2026.
 
-merely is an electronica and experimental artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Lisbon and 2 more. Often billed alongside Niko Demus, Himera and baby ganoush. Next up: EartH, London on Mon 7 Dec.
+merely is an electronica and experimental artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam, Berlin, Helsinki and Lisbon and 2 more. Often billed alongside Niko Demus, baby ganoush and Himera. Next up: EartH, London on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ merely is an electronica and experimental artist based in Netherlands, with 9 gi
 
 ## Shares bills with
 
-Niko Demus, Himera, baby ganoush
+Niko Demus, baby ganoush, Himera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merely/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merely/)*

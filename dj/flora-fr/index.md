@@ -1,8 +1,8 @@
 # FLORA (fr)
 
-FLORA (fr) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sun, 6 Dec 2026.
+FLORA (fr) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sun, 6 Dec 2026.
 
-FLORA (fr) is a techno and trance artist, with 9 gigs on soundcheck across Bordeaux, Lyon, Nantes and Paris. Often billed alongside Bambi (FR), Akira Yamagata and Binome. Next up: Macadam, Nantes on Sun 6 Dec.
+FLORA (fr) is a house and techno artist, with 9 gigs on soundcheck across Bordeaux, Lyon, Nantes and Paris. Often billed alongside Bambi (FR), Akira Yamagata and Binome. Next up: Macadam, Nantes on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ FLORA (fr) is a techno and trance artist, with 9 gigs on soundcheck across Borde
 
 Bambi (FR), Akira Yamagata, Binome
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flora-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flora-fr/)*

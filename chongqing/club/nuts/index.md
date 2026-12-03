@@ -1,6 +1,6 @@
 # 坚果NUTS
 
-坚果NUTS is a music venue in Chongqing with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NUTS NIGHT FAIR-SECONDHAND GOODIES" on Fri, 4 Dec 2026.
+坚果NUTS is a music venue in Chongqing with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "NUTS NIGHT FAIR-SECONDHAND GOODIES" on Fri, 4 Dec 2026.
 
 坚果NUTS is a music venue in Chongqing listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing. 重庆两江新区龙湖新壹街C馆1F（1F Building C,Xinyijie, District Liangjiangxinqu,Chongqing,China）.
 
@@ -16,4 +16,4 @@
 
 重庆两江新区龙湖新壹街C馆1F（1F Building C,Xinyijie, District Liangjiangxinqu,Chongqing,China）, Chongqing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chongqing/club/nuts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/chongqing/club/nuts/)*

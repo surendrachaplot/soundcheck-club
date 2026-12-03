@@ -1,6 +1,6 @@
 # Farhan
 
-Farhan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
+Farhan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
 
 Farhan is a house and techno artist based in Canada, with 26 gigs on soundcheck across Amsterdam, Athens, Berlin and Budapest and 7 more. Often billed alongside Hang Aoki, Irakli and La Schmock. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Farhan is a house and techno artist based in Canada, with 26 gigs on soundcheck 
 
 Hang Aoki, Irakli, La Schmock
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/farhan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/farhan/)*

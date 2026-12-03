@@ -1,6 +1,6 @@
 # Laps x Ambrio / Workshop #2 at TBA
 
-Laps x Ambrio / Workshop #2 at TBA on Sat 5 Dec, Paris. Experimental and Baile Funk. See the line-up on soundcheck.
+Laps x Ambrio / Workshop #2 at TBA on Sat 5 Dec, Paris. Baile Funk and Experimental. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

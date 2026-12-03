@@ -1,6 +1,6 @@
 # Le Nomad
 
-Le Nomad is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goya Social Club, Madrid on Fri, 4 Dec 2026.
+Le Nomad is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goya Social Club, Madrid on Fri, 4 Dec 2026.
 
 Le Nomad is a house and electronica artist based in Spain, with 85 gigs on soundcheck across Barcelona, Budapest, Madrid and New York City and 1 more. Often billed alongside Foie Gras, Gaspar Antuña and Antoine.. Next up: Goya Social Club, Madrid on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Le Nomad is a house and electronica artist based in Spain, with 85 gigs on sound
 
 Foie Gras, Gaspar Antuña, Antoine.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenomad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lenomad/)*

@@ -1,6 +1,6 @@
 # Acid Basket
 
-Acid Basket is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Portico Brewing, Boston on Fri, 4 Dec 2026.
+Acid Basket is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Portico Brewing, Boston on Fri, 4 Dec 2026.
 
 Acid Basket is an acid and house artist based in United States of America, with 24 gigs on soundcheck across Boston. Next up: Portico Brewing, Boston on Fri 4 Dec.
 
@@ -21,4 +21,4 @@ Acid Basket is an acid and house artist based in United States of America, with 
 - Portico Brewing, Boston · Fri, 17 Oct 2025
 - Portico Brewing, Boston · Fri, 12 Sept 2025
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidbasket/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acidbasket/)*

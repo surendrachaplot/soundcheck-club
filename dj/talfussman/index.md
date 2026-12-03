@@ -1,6 +1,6 @@
 # Tal Fussman
 
-Tal Fussman is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
+Tal Fussman is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Sat, 5 Dec 2026.
 
 Tal Fussman is a house and techno artist based in Germany, with 118 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 40 more. Often billed alongside Radio Slave, Hard To Tell and Anja Schneider. Next up: Berghain | Panorama Bar | Säule, Berlin on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Tal Fussman is a house and techno artist based in Germany, with 118 gigs on soun
 
 Radio Slave, Hard To Tell, Anja Schneider
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talfussman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talfussman/)*

@@ -1,8 +1,8 @@
 # O'SIMMIE
 
-O'SIMMIE is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
+O'SIMMIE is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
 
-O'SIMMIE is a bass and club artist based in Belgium, with 20 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 1 more. Often billed alongside Erykah, Shoplifter and cyvira. Next up: C12, Brussels on Fri 1 Jan.
+O'SIMMIE is a bass and club artist based in Belgium, with 20 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 1 more. Often billed alongside Erykah, cyvira and gaiko. Next up: C12, Brussels on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ O'SIMMIE is a bass and club artist based in Belgium, with 20 gigs on soundcheck 
 
 ## Shares bills with
 
-Erykah, Shoplifter, cyvira
+Erykah, cyvira, gaiko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osimmie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osimmie/)*

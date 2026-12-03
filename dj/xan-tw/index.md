@@ -1,8 +1,8 @@
 # XAN (TW)
 
-XAN (TW) is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Taipei on Sat, 19 Dec 2026.
+XAN (TW) is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Taipei on Sat, 19 Dec 2026.
 
-XAN (TW) is a bass and club artist based in Taiwan, with 10 gigs on soundcheck across Taipei and Tokyo. Often billed alongside Jun (+886), B E N N and AoWu. Next up: TBA, Taipei on Sat 19 Dec.
+XAN (TW) is a bass and baile funk artist based in Taiwan, with 10 gigs on soundcheck across Taipei and Tokyo. Often billed alongside Jun (+886), B E N N and AoWu. Next up: TBA, Taipei on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ XAN (TW) is a bass and club artist based in Taiwan, with 10 gigs on soundcheck a
 
 Jun (+886), B E N N, AoWu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xan-tw/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xan-tw/)*

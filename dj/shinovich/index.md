@@ -1,6 +1,6 @@
 # SHINOVICH
 
-SHINOVICH is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
+SHINOVICH is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
 
 SHINOVICH is a club and techno artist based in Russia, with 3 gigs on soundcheck across Bangkok. Often billed alongside Rose Million, DukeDumb and FAROH. Next up: Blaq Lyte Bloq, Bangkok on Fri 4 Dec.
 
@@ -19,4 +19,4 @@ SHINOVICH is a club and techno artist based in Russia, with 3 gigs on soundcheck
 
 Rose Million, DukeDumb, FAROH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shinovich/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shinovich/)*

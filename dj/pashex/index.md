@@ -1,6 +1,6 @@
 # PASHEX
 
-PASHEX is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 74 Hall, Istanbul on Sat, 12 Dec 2026.
+PASHEX is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 74 Hall, Istanbul on Sat, 12 Dec 2026.
 
 PASHEX is a techno artist based in Turkey, with 4 gigs on soundcheck across Istanbul. Often billed alongside Junkie Kid, NEGITIV and O-NINEEIGHT. Next up: 74 Hall, Istanbul on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ PASHEX is a techno artist based in Turkey, with 4 gigs on soundcheck across Ista
 
 Junkie Kid, NEGITIV, O-NINEEIGHT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pashex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pashex/)*

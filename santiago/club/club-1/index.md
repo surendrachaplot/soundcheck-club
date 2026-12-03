@@ -1,6 +1,6 @@
 # Club 1
 
-Club 1 is a music venue in Santiago with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "04 de Diciembre en CLUB 1: Melania Wonder (all night long)" on Fri, 4 Dec 2026.
+Club 1 is a music venue in Santiago with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "04 de Diciembre en CLUB 1: Melania Wonder (all night long)" on Fri, 4 Dec 2026.
 
 Club 1 is a music venue in Santiago listed on soundcheck. 10 upcoming gigs, with line-ups including Andrea Riffo, Antlen Gray, DUPØUY and Eurydome and 2 more. See dates, start times and who's playing. Bombero Nuñez 1. Recoleta..
 
@@ -23,4 +23,4 @@ Club 1 is a music venue in Santiago listed on soundcheck. 10 upcoming gigs, with
 
 Bombero Nuñez 1. Recoleta., Santiago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/santiago/club/club-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/santiago/club/club-1/)*

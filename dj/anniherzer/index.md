@@ -1,6 +1,6 @@
 # Anni Herzer
 
-Anni Herzer is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SASS Music Club, Vienna on Sun, 6 Dec 2026.
+Anni Herzer is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SASS Music Club, Vienna on Sun, 6 Dec 2026.
 
 Anni Herzer is a house and techno artist based in Austria, with 87 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Munich and 1 more. Often billed alongside Paul Mile, LizN and MIA MIA. Next up: SASS Music Club, Vienna on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Anni Herzer is a house and techno artist based in Austria, with 87 gigs on sound
 
 Paul Mile, LizN, MIA MIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anniherzer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anniherzer/)*

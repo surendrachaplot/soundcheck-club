@@ -1,8 +1,8 @@
 # HARLEY GIRL
 
-HARLEY GIRL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tokyo Sing Song, Sydney on Sun, 24 Jan 2027.
+HARLEY GIRL is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokyo Sing Song, Sydney on Sun, 24 Jan 2027.
 
-HARLEY GIRL is a techno and house artist based in Australia, with 6 gigs on soundcheck across Brisbane and Sydney. Often billed alongside Max Cherry, 1tbsp and 2touch. Next up: Tokyo Sing Song, Sydney on Sun 24 Jan.
+HARLEY GIRL is a house and techno artist based in Australia, with 6 gigs on soundcheck across Brisbane and Sydney. Often billed alongside Max Cherry, 1tbsp and 2touch. Next up: Tokyo Sing Song, Sydney on Sun 24 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ HARLEY GIRL is a techno and house artist based in Australia, with 6 gigs on soun
 
 Max Cherry, 1tbsp, 2touch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harleygirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harleygirl/)*

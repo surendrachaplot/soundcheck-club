@@ -1,8 +1,8 @@
 # FANK
 
-FANK is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MUENZE, Berlin on Wed, 30 Dec 2026.
+FANK is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MUENZE, Berlin on Wed, 30 Dec 2026.
 
-FANK is a techno and house artist based in Germany, with 17 gigs on soundcheck across Berlin, Cologne and Zurich. Often billed alongside FILTRACK, MAURER and future.666. Next up: MUENZE, Berlin on Wed 30 Dec.
+FANK is a techno and house artist based in Germany, with 17 gigs on soundcheck across Berlin, Cologne and Zurich. Often billed alongside FILTRACK, future.666 and MAURER. Next up: MUENZE, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ FANK is a techno and house artist based in Germany, with 17 gigs on soundcheck a
 
 ## Shares bills with
 
-FILTRACK, MAURER, future.666
+FILTRACK, future.666, MAURER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fank/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fank/)*

@@ -1,8 +1,8 @@
 # Paulina (2)
 
-Paulina (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pamela Club, Paris on Sat, 5 Dec 2026.
+Paulina (2) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pamela Club, Paris on Sat, 5 Dec 2026.
 
-Paulina is a techno and house artist based in France, with 6 gigs on soundcheck across Berlin, Paris and Zurich. Often billed alongside Amina, Cheriii and DJ Luv You. Next up: Pamela Club, Paris on Sat 5 Dec.
+Paulina is a house and tech house artist based in France, with 6 gigs on soundcheck across Berlin, Paris and Zurich. Often billed alongside Amina, Cheriii and Dgeral. Next up: Pamela Club, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Paulina is a techno and house artist based in France, with 6 gigs on soundcheck 
 
 ## Shares bills with
 
-Amina, Cheriii, DJ Luv You
+Amina, Cheriii, Dgeral
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulina-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulina-2/)*

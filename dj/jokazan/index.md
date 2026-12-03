@@ -1,6 +1,6 @@
 # Jo Kazan
 
-Jo Kazan is a Italo Disco and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Fri, 8 Jan 2027.
+Jo Kazan is a Italo Disco and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Freedonia, Barcelona on Fri, 8 Jan 2027.
 
 Jo Kazan is an italo disco and electro artist based in France, with 72 gigs on soundcheck across Barcelona, Berlin, Bogotá and Ljubljana and 4 more. Often billed alongside Andrea Love, Alice Youngling and Cabana. Next up: Freedonia, Barcelona on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Jo Kazan is an italo disco and electro artist based in France, with 72 gigs on s
 
 Andrea Love, Alice Youngling, Cabana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jokazan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jokazan/)*

@@ -1,8 +1,8 @@
 # dj_kareless
 
-dj_kareless is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Fri, 11 Dec 2026.
+dj_kareless is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Fri, 11 Dec 2026.
 
-dj_kareless is a progressive house and house artist based in Germany, with 18 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 1 more. Often billed alongside DJ Keyframe, Bonzo and Kenny Danger. Next up: Odonien, Cologne on Fri 11 Dec.
+dj_kareless is a house and progressive house artist based in Germany, with 18 gigs on soundcheck across Berlin, Cologne, Copenhagen and Hamburg and 1 more. Often billed alongside DJ Keyframe, Bonzo and Kenny Danger. Next up: Odonien, Cologne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ dj_kareless is a progressive house and house artist based in Germany, with 18 gi
 
 DJ Keyframe, Bonzo (2), Kenny Danger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_kareless/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj_kareless/)*

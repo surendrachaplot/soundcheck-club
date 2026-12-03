@@ -1,8 +1,8 @@
 # Choirgirl
 
-Choirgirl is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Avondale Music Hall, Chicago on Fri, 11 Dec 2026.
+Choirgirl is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Avondale Music Hall, Chicago on Fri, 11 Dec 2026.
 
-Choirgirl is a house and techno artist based in United States of America, with 7 gigs on soundcheck across Chicago. Often billed alongside sweetewth, DJ Rico Culebra and Dj Daddy Wannie. Next up: Avondale Music Hall, Chicago on Fri 11 Dec.
+Choirgirl is a house and techno artist based in United States of America, with 7 gigs on soundcheck across Chicago. Often billed alongside sweetewth, Dj Daddy Wannie and DJ Rico Culebra. Next up: Avondale Music Hall, Chicago on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Choirgirl is a house and techno artist based in United States of America, with 7
 
 ## Shares bills with
 
-sweetewth, DJ Rico Culebra, Dj Daddy Wannie
+sweetewth, Dj Daddy Wannie, DJ Rico Culebra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/choirgirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/choirgirl/)*

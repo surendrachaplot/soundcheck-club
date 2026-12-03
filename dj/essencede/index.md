@@ -1,6 +1,6 @@
 # ESSENCE (DE)
 
-ESSENCE (DE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 5 Dec 2026.
+ESSENCE (DE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Louise / LOU-1, Dresden on Sat, 5 Dec 2026.
 
 ESSENCE (DE) is a techno and trance artist, with 12 gigs on soundcheck across Berlin, Dresden, Hamburg and Prague. Often billed alongside Palastoni, Bélavie and Carotin. Next up: Louise / LOU-1, Dresden on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ ESSENCE (DE) is a techno and trance artist, with 12 gigs on soundcheck across Be
 
 Palastoni, Bélavie, Carotin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/essencede/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/essencede/)*

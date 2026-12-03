@@ -1,6 +1,6 @@
 # Jon Raja
 
-Jon Raja is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
+Jon Raja is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
 
 Jon Raja is a house and disco artist based in Canada, with 7 gigs on soundcheck across Montreal. Often billed alongside Boogaloo Jones, dusk and onlyhans. Next up: TBA - 5720 RUE St-André, Montreal on Sat 5 Dec.
 
@@ -23,4 +23,4 @@ Jon Raja is a house and disco artist based in Canada, with 7 gigs on soundcheck 
 
 Boogaloo Jones, dusk (2), onlyhans
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonraja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonraja/)*

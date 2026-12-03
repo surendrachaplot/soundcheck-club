@@ -1,6 +1,6 @@
 # HNDRNC
 
-HNDRNC is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+HNDRNC is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
 HNDRNC is a techno and house artist based in United States of America, with 21 gigs on soundcheck across Boston and New York City. Often billed alongside Erik Braun, skoglund and SANDBAG. Next up: Good Room, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ HNDRNC is a techno and house artist based in United States of America, with 21 g
 
 Erik Braun, skoglund, SANDBAG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hndrnc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hndrnc/)*

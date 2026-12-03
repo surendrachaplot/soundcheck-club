@@ -1,6 +1,6 @@
 # San Farafina
 
-San Farafina is a Afro House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Sat, 19 Dec 2026.
+San Farafina is a Afro House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Sat, 19 Dec 2026.
 
 San Farafina is an afro house and club artist based in Canada, with 87 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 15 more. Often billed alongside Pierre Kwenders, Moonshine and NegoO. Next up: Bar Datcha, Montreal on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ San Farafina is an afro house and club artist based in Canada, with 87 gigs on s
 
 Pierre Kwenders, Moonshine, NegoO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanfarafina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanfarafina/)*

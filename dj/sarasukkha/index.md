@@ -1,8 +1,8 @@
 # Sara Sukkha
 
-Sara Sukkha is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Common/UNDRGRND, Calgary on Thu, 31 Dec 2026.
+Sara Sukkha is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Common/UNDRGRND, Calgary on Thu, 31 Dec 2026.
 
-Sara Sukkha is a house and tech house artist based in Canada, with 8 gigs on soundcheck across Calgary. Often billed alongside A Y L A, Cerdin and Jammz. Next up: Common/UNDRGRND, Calgary on Thu 31 Dec.
+Sara Sukkha is a house and tech house artist based in Canada, with 8 gigs on soundcheck across Calgary. Often billed alongside A Y L A, Cerdin and irish spring. Next up: Common/UNDRGRND, Calgary on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Sara Sukkha is a house and tech house artist based in Canada, with 8 gigs on sou
 
 ## Shares bills with
 
-A Y L A, Cerdin, Jammz
+A Y L A, Cerdin, irish spring
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarasukkha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarasukkha/)*

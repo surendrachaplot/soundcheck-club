@@ -1,6 +1,6 @@
 # Slater (UK)
 
-Slater (UK) is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Fri, 18 Dec 2026.
+Slater (UK) is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Fri, 18 Dec 2026.
 
 Slater (UK) is a techno and industrial artist based in United Kingdom, with 14 gigs on soundcheck across Leeds, London and Sydney. Often billed alongside Jä Milk, I-SO and Kit Kat. Next up: The Flinders, Sydney on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Slater (UK) is a techno and industrial artist based in United Kingdom, with 14 g
 
 Jä Milk, I-SO, Kit Kat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slater-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slater-uk/)*

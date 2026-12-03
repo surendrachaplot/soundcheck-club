@@ -1,6 +1,6 @@
 # Hugo Sanchez
 
-Hugo Sanchez is a Experimental and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trenta Formiche, Rome on Thu, 3 Dec 2026.
+Hugo Sanchez is a Experimental and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Trenta Formiche, Rome on Thu, 3 Dec 2026.
 
 Hugo Sanchez is an experimental and downtempo artist based in Italy, with 42 gigs on soundcheck across Berlin, Bologna, Milan and Rome. Often billed alongside Simona Beat, Vladimir Ivkovic and Bluemarina. Next up: Trenta Formiche, Rome on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Hugo Sanchez is an experimental and downtempo artist based in Italy, with 42 gig
 
 Simona Beat, Vladimir Ivkovic, Bluemarina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugosanchez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hugosanchez/)*

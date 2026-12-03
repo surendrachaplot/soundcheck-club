@@ -1,6 +1,6 @@
 # Iggy P
 
-Iggy P is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Masters, Zagreb on Fri, 11 Dec 2026.
+Iggy P is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Masters, Zagreb on Fri, 11 Dec 2026.
 
 Iggy P is a house and techno artist based in Netherlands, with 57 gigs on soundcheck across Amsterdam, Berlin, Madrid and Mexico City and 6 more. Often billed alongside Naone, Hylke and 42nd Avenue. Next up: Masters, Zagreb on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Iggy P is a house and techno artist based in Netherlands, with 57 gigs on soundc
 
 Naone, Hylke, 42nd Avenue
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iggyp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iggyp/)*

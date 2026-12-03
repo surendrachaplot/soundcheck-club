@@ -1,8 +1,8 @@
 # Dendi's Dad
 
-Dendi's Dad is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The House, New York City on Fri, 4 Dec 2026.
+Dendi's Dad is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The House, New York City on Fri, 4 Dec 2026.
 
-Dendi's Dad is a house and techno artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Sarindipity, Alkalina and Choo Choo. Next up: The House, New York City on Fri 4 Dec.
+Dendi's Dad is a house and tech house artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Sarindipity, Alkalina and Choo Choo. Next up: The House, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Dendi's Dad is a house and techno artist based in United States of America, with
 
 Sarindipity, Alkalina, Choo Choo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dendisdad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dendisdad/)*

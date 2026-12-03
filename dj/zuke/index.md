@@ -1,8 +1,8 @@
 # ZUKE
 
-ZUKE is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BASIS, Utrecht on Sat, 19 Dec 2026.
+ZUKE is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BASIS, Utrecht on Sat, 19 Dec 2026.
 
-ZUKE is a techno and house artist based in Netherlands, with 3 gigs on soundcheck across Eindhoven, Netherlands and Utrecht. Often billed alongside AAT (NL), Aphøtic and Ben Techy. Next up: BASIS, Utrecht on Sat 19 Dec.
+ZUKE is a house and techno artist based in Netherlands, with 3 gigs on soundcheck across Eindhoven, Netherlands and Utrecht. Often billed alongside AAT (NL), amara and Aphøtic. Next up: BASIS, Utrecht on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,6 @@ ZUKE is a techno and house artist based in Netherlands, with 3 gigs on soundchec
 
 ## Shares bills with
 
-AAT (NL), Aphøtic, Ben Techy
+AAT (NL), amara, Aphøtic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zuke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zuke/)*

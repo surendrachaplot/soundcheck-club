@@ -1,8 +1,8 @@
 # MM (UK)
 
-MM (UK) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Speakerbox, Bangkok on Fri, 18 Dec 2026.
+MM (UK) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Speakerbox, Bangkok on Fri, 18 Dec 2026.
 
-MM (UK) is a techno and bass artist, with 14 gigs on soundcheck across Bangkok, Beijing, Glasgow and London and 1 more. Often billed alongside AKUMU, Boosterhooch and DIJA. Next up: Speakerbox, Bangkok on Fri 18 Dec.
+MM (UK) is a bass and techno artist, with 14 gigs on soundcheck across Bangkok, Beijing, Glasgow and London and 1 more. Often billed alongside AKUMU, Boosterhooch and DIJA. Next up: Speakerbox, Bangkok on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MM (UK) is a techno and bass artist, with 14 gigs on soundcheck across Bangkok, 
 
 AKUMU, Boosterhooch, DIJA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mmuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mmuk/)*

@@ -1,8 +1,8 @@
 # Lazykid
 
-Lazykid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lieberscholli, Munich on Sat, 19 Dec 2026.
+Lazykid is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lieberscholli, Munich on Sat, 19 Dec 2026.
 
-Lazykid is a techno and house artist based in Germany, with 95 gigs on soundcheck across Berlin, Hamburg, Munich and Nürnberg. Often billed alongside Rad.Lez, SILSAN and Shabiki. Next up: Lieberscholli, Munich on Sat 19 Dec.
+Lazykid is a techno and house artist based in Germany, with 95 gigs on soundcheck across Berlin, Hamburg, Munich and Nürnberg. Often billed alongside Rad.Lez, Shabiki and SILSAN. Next up: Lieberscholli, Munich on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Lazykid is a techno and house artist based in Germany, with 95 gigs on soundchec
 
 ## Shares bills with
 
-Rad.Lez, SILSAN, Shabiki
+Rad.Lez, Shabiki, SILSAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazykid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazykid/)*

@@ -1,8 +1,8 @@
 # BELLADONNA
 
-BELLADONNA is a Tech House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brooklyn Pacha, New York City on Fri, 4 Dec 2026.
+BELLADONNA is a Electronica and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Brooklyn Pacha, New York City on Fri, 4 Dec 2026.
 
-BELLADONNA is a tech house and minimal techno artist based in Germany, with 12 gigs on soundcheck across Berlin, Düsseldorf, Frankfurt and Ibiza and 3 more. Often billed alongside belladonna of sadness, Afshin Momadi and Layla Benitez. Next up: Brooklyn Pacha, New York City on Fri 4 Dec.
+BELLADONNA is an electronica and minimal techno artist based in Germany, with 12 gigs on soundcheck across Berlin, Düsseldorf, Frankfurt and Ibiza and 3 more. Often billed alongside belladonna of sadness, Afshin Momadi and Layla Benitez. Next up: Brooklyn Pacha, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BELLADONNA is a tech house and minimal techno artist based in Germany, with 12 g
 
 belladonna of sadness, Afshin Momadi, Layla Benitez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belladonna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belladonna/)*

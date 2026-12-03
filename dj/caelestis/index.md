@@ -1,8 +1,8 @@
 # Caelestis
 
-Caelestis is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Caelestis is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
-Caelestis is a techno and house artist based in Netherlands, with 13 gigs on soundcheck across Amsterdam. Often billed alongside rebrånded, Robert De Neer and Vale.T. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
+Caelestis is a techno and afro house artist based in Netherlands, with 13 gigs on soundcheck across Amsterdam. Often billed alongside rebrånded, Robert De Neer and Vale.T. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Caelestis is a techno and house artist based in Netherlands, with 13 gigs on sou
 
 rebrånded, Robert De Neer, Vale.T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caelestis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caelestis/)*

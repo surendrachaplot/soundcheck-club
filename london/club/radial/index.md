@@ -1,6 +1,6 @@
 # radial
 
-radial is a music venue in London with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tom VR b2b Hodge + Caroune + Black Prius" on Fri, 4 Dec 2026.
+radial is a music venue in London with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Tom VR b2b Hodge + Caroune + Black Prius" on Fri, 4 Dec 2026.
 
 radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with line-ups including Alien Communications, Amy Cutter, Baby Rollén and Blue Method and 2 more. See dates, start times and who's playing. 39b Markfield Rd, N154QA, London, United Kingdom.
 
@@ -22,4 +22,4 @@ radial is a music venue in London listed on soundcheck. 9 upcoming gigs, with li
 
 39b Markfield Rd, N154QA, London, United Kingdom, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/radial/)*

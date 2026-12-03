@@ -1,8 +1,8 @@
 # Lulu (NL)
 
-Lulu (NL) is a Electronica and R&B artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Koda, Rotterdam on Sat, 5 Dec 2026.
+Lulu (NL) is a Ambient and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Koda, Rotterdam on Sat, 5 Dec 2026.
 
-Lulu (NL) is an electronica and r&b artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 3 more. Often billed alongside Conrad Pack, Merel Rhizoom and Otis (BE). Next up: Koda, Rotterdam on Sat 5 Dec.
+Lulu (NL) is an ambient and bass artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 3 more. Often billed alongside Conrad Pack, djboom and Merel Rhizoom. Next up: Koda, Rotterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Lulu (NL) is an electronica and r&b artist based in Netherlands, with 21 gigs on
 
 ## Shares bills with
 
-Conrad Pack, Merel Rhizoom, Otis (BE)
+Conrad Pack, djboom, Merel Rhizoom
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lulu-nl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lulu-nl/)*

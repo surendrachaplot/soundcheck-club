@@ -1,8 +1,8 @@
 # Dylan C. Greene
 
-Dylan C. Greene is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pier 48's Shed A, San Francisco/Oakland on Thu, 31 Dec 2026.
+Dylan C. Greene is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pier 48's Shed A, San Francisco/Oakland on Thu, 31 Dec 2026.
 
-Dylan C. Greene is a house and disco artist based in United States of America, with 20 gigs on soundcheck across Los Angeles, New York City, San Diego and San Francisco/Oakland. Often billed alongside 3kelves, Supertaste and starfari. Next up: Pier 48's Shed A, San Francisco/Oakland on Thu 31 Dec.
+Dylan C. Greene is a house and disco artist based in United States of America, with 20 gigs on soundcheck across Los Angeles, New York City, San Diego and San Francisco/Oakland. Often billed alongside 3kelves, starfari and Supertaste. Next up: Pier 48's Shed A, San Francisco/Oakland on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Dylan C. Greene is a house and disco artist based in United States of America, w
 
 ## Shares bills with
 
-3kelves, Supertaste, starfari
+3kelves, starfari, Supertaste
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanc.greene/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanc.greene/)*

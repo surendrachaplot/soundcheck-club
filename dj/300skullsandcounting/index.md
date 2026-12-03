@@ -1,8 +1,8 @@
 # 300SkullsAndCounting
 
-300SkullsAndCounting is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
+300SkullsAndCounting is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Maxim Gorki Theater, Berlin on Fri, 11 Dec 2026.
 
-300SkullsAndCounting is an experimental and electronica artist based in United Kingdom, with 16 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 4 more. Often billed alongside Shoplifting, Valeria Litvakov and Bassvictim. Next up: Maxim Gorki Theater, Berlin on Fri 11 Dec.
+300SkullsAndCounting is an electronica and experimental artist based in United Kingdom, with 16 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 4 more. Often billed alongside Shoplifting, Valeria Litvakov and Bassvictim. Next up: Maxim Gorki Theater, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Shoplifting, Valeria Litvakov, Bassvictim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/300skullsandcounting/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/300skullsandcounting/)*

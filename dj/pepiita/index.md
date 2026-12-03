@@ -1,6 +1,6 @@
 # PEPIITA
 
-PEPIITA is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bien Public, Bordeaux on Fri, 4 Dec 2026.
+PEPIITA is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bien Public, Bordeaux on Fri, 4 Dec 2026.
 
 PEPIITA is a house and techno artist based in France, with 70 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Istanbul and 4 more. Often billed alongside Nicol, RAG and Lea Occhi. Next up: Bien Public, Bordeaux on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ PEPIITA is a house and techno artist based in France, with 70 gigs on soundcheck
 
 Nicol, RAG, Lea Occhi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pepiita/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pepiita/)*

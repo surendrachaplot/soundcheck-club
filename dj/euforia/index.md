@@ -1,8 +1,8 @@
 # Euforia
 
-Euforia is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Barcelona on Sat, 5 Dec 2026.
+Euforia is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Barcelona on Sat, 5 Dec 2026.
 
-Euforia is a techno and club artist based in Spain, with 7 gigs on soundcheck across Barcelona and Mexico City. Often billed alongside Bapho999, Gabriel Arango and ALDOX. Next up: TBA, Barcelona on Sat 5 Dec.
+Euforia is a techno and breakbeat artist based in Spain, with 7 gigs on soundcheck across Barcelona and Mexico City. Often billed alongside Bapho999, Gabriel Arango and ALDOX. Next up: TBA, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Euforia is a techno and club artist based in Spain, with 7 gigs on soundcheck ac
 
 Bapho999, Gabriel Arango, ALDOX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/euforia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/euforia/)*

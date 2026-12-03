@@ -1,6 +1,6 @@
 # DJ Bar Bridge Shinjuku
 
-DJ Bar Bridge Shinjuku is a music venue in Tokyo with 38 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Fushiming & JITSUMITSU" on Thu, 3 Dec 2026.
+DJ Bar Bridge Shinjuku is a music venue in Tokyo with 38 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Fushiming & JITSUMITSU" on Thu, 3 Dec 2026.
 
 DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcoming gigs, with line-ups including Abiu, Dazzle Drums, Dictionally and Dimitri From Paris and 2 more. See dates, start times and who's playing. B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan.
 
@@ -23,4 +23,4 @@ DJ Bar Bridge Shinjuku is a music venue in Tokyo listed on soundcheck. 38 upcomi
 
 B1F KADO BILD., 2-19-9 SHINJUKU, SHINJUKU-KU, Tokyo Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/dj-bar-bridge-shinjuku/)*

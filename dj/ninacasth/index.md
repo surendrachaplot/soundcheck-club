@@ -1,8 +1,8 @@
 # Nina Casth
 
-Nina Casth is a Trance and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+Nina Casth is a House and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
-Nina Casth is a trance and house artist based in Spain, with 2 gigs on soundcheck across Berlin and Madrid. Often billed alongside Brenda Serna, Nita Key and Abel Ramos. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
+Nina Casth is a house and trance artist based in Spain, with 2 gigs on soundcheck across Berlin and Madrid. Often billed alongside Brenda Serna, Nita Key and Abel Ramos. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Nina Casth is a trance and house artist based in Spain, with 2 gigs on soundchec
 
 Brenda Serna (2), Nita Key, Abel Ramos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninacasth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninacasth/)*

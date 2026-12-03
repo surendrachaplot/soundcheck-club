@@ -1,8 +1,8 @@
 # Howie B
 
-Howie B is a Hip-Hop and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Howie B is a Electronica and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Howie B is a hip-hop and electronica artist based in United Kingdom, with 15 gigs on soundcheck across Bangkok, Edinburgh, Kyoto and London and 5 more. Often billed alongside DJ Krush, Gilles Peterson and Jerry Dammers. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Howie B is an electronica and hip-hop artist based in United Kingdom, with 15 gigs on soundcheck across Bangkok, Edinburgh, Kyoto and London and 5 more. Often billed alongside DJ Krush, Gilles Peterson and Jerry Dammers. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Howie B is a hip-hop and electronica artist based in United Kingdom, with 15 gig
 
 DJ Krush, Gilles Peterson, Jerry Dammers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/howieb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/howieb/)*

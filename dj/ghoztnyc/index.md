@@ -1,6 +1,6 @@
 # Ghozt (NYC)
 
-Ghozt (NYC) is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
+Ghozt (NYC) is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
 
 Ghozt (NYC) is a club and techno artist based in United States of America, with 29 gigs on soundcheck across Chicago, New York City, Philadelphia and Washington DC. Often billed alongside Chris Waldt, mau5am and Certified Jesus Freak. Next up: Bossa Nova Civic Club, New York City on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Ghozt (NYC) is a club and techno artist based in United States of America, with 
 
 Chris Waldt, mau5am, Certified Jesus Freak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztnyc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztnyc/)*

@@ -1,6 +1,6 @@
 # Teychee
 
-Teychee is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depo Klub, Zagreb on Sat, 5 Dec 2026.
+Teychee is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depo Klub, Zagreb on Sat, 5 Dec 2026.
 
 Teychee is a techno and acid artist based in Croatia, with 88 gigs on soundcheck across Amsterdam, Düsseldorf, Ibiza and London and 3 more. Often billed alongside Teo Harouda, Yvonne and Fabian Jakopetz. Next up: Depo Klub, Zagreb on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Teychee is a techno and acid artist based in Croatia, with 88 gigs on soundcheck
 
 Teo Harouda, Yvonne (2), Fabian Jakopetz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teychee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teychee/)*

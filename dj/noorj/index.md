@@ -1,8 +1,8 @@
 # noorj
 
-noorj is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nxt Museum, Amsterdam on Wed, 9 Dec 2026.
+noorj is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nxt Museum, Amsterdam on Wed, 9 Dec 2026.
 
-noorj is an experimental and ambient artist based in Ukraine, with 6 gigs on soundcheck across Amsterdam, Berlin and Vienna. Often billed alongside Buttechno, XTCLVR and bod [包家巷]. Next up: Nxt Museum, Amsterdam on Wed 9 Dec.
+noorj is an experimental and ambient artist based in Ukraine, with 6 gigs on soundcheck across Amsterdam, Berlin and Vienna. Often billed alongside bod [包家巷], Buttechno and e03. Next up: Nxt Museum, Amsterdam on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ noorj is an experimental and ambient artist based in Ukraine, with 6 gigs on sou
 
 ## Shares bills with
 
-Buttechno, XTCLVR, bod [包家巷]
+bod [包家巷], Buttechno, e03 (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noorj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noorj/)*

@@ -1,8 +1,8 @@
 # Dora Mask
 
-Dora Mask is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Athens Conservatoire - Ωδείον Αθηνών, Athens on Sun, 31 Jan 2027.
+Dora Mask is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Athens Conservatoire - Ωδείον Αθηνών, Athens on Sun, 31 Jan 2027.
 
-Dora Mask is a techno and electro artist based in Greece, with 68 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside IMPVLSIV, Icarus in love and Miss Trouli. Next up: Athens Conservatoire - Ωδείον Αθηνών, Athens on Sun 31 Jan.
+Dora Mask is a techno and electro artist based in Greece, with 68 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside Icarus in love, IMPVLSIV and Miss Trouli. Next up: Athens Conservatoire - Ωδείον Αθηνών, Athens on Sun 31 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dora Mask is a techno and electro artist based in Greece, with 68 gigs on soundc
 
 ## Shares bills with
 
-IMPVLSIV, Icarus in love, Miss Trouli
+Icarus in love, IMPVLSIV, Miss Trouli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doramask/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doramask/)*

@@ -1,8 +1,8 @@
 # Franco (1)
 
-Franco (1) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
+Franco (1) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
 
-Franco is a house and techno artist based in Netherlands, with 13 gigs on soundcheck across Bogotá, Lisbon, London and Manchester and 5 more. Often billed alongside ARWEN, AfroNinja and Agents Of Alchemy. Next up: Hackney Bridge, London on Sat 5 Dec.
+Franco is a house and techno artist based in Netherlands, with 13 gigs on soundcheck across Bogotá, Lisbon, London and Manchester and 5 more. Often billed alongside AfroNinja, Agents Of Alchemy and Andrreas. Next up: Hackney Bridge, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Franco is a house and techno artist based in Netherlands, with 13 gigs on soundc
 
 ## Shares bills with
 
-ARWEN, AfroNinja, Agents Of Alchemy
+AfroNinja, Agents Of Alchemy, Andrreas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franco-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franco-1/)*

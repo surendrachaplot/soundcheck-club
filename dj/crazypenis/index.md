@@ -1,6 +1,6 @@
 # Crazy P
 
-Crazy P is a Disco and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sidney & Matilda, Sheffield on Sat, 5 Dec 2026.
+Crazy P is a Disco and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sidney & Matilda, Sheffield on Sat, 5 Dec 2026.
 
 Crazy P is a disco and house artist based in United Kingdom, with 142 gigs on soundcheck across Amsterdam, Barcelona, Basel and Birmingham and 33 more. Often billed alongside Grace Sands, Luke Una and DJ Paulette. Next up: Sidney & Matilda, Sheffield on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Crazy P is a disco and house artist based in United Kingdom, with 142 gigs on so
 
 Grace Sands, Luke Una, DJ Paulette
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazypenis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazypenis/)*

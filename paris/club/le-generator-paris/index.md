@@ -1,6 +1,6 @@
 # LE Generator Paris
 
-LE Generator Paris is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "DJ Set Kaléifroscope Au Generator #3" on Fri, 11 Dec 2026.
+LE Generator Paris is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "DJ Set Kaléifroscope Au Generator #3" on Fri, 11 Dec 2026.
 
 LE Generator Paris is a music venue in Paris listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ LE Generator Paris is a music venue in Paris listed on soundcheck. 1 upcoming gi
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | DJ Set Kaléifroscope Au Generator #3 |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-generator-paris/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-generator-paris/)*

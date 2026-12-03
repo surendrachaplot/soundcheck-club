@@ -1,6 +1,6 @@
 # Compuma
 
-Compuma is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
+Compuma is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WWW X, Tokyo on Sat, 5 Dec 2026.
 
 Compuma is a techno and house artist based in Japan, with 76 gigs on soundcheck across Chicago, Chubu, Kyoto and Milan and 3 more. Often billed alongside Dr. Nishimura, AKIRAM EN and Shhhhh. Next up: WWW X, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Compuma is a techno and house artist based in Japan, with 76 gigs on soundcheck 
 
 Dr. Nishimura, AKIRAM EN, Shhhhh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/compuma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/compuma/)*

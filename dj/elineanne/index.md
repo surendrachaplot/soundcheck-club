@@ -1,6 +1,6 @@
 # Eline (BE)
 
-Eline (BE) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sat, 5 Dec 2026.
+Eline (BE) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Sat, 5 Dec 2026.
 
 Eline (BE) is a house and techno artist based in Belgium, with 35 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 4 more. Often billed alongside Courtesy, Lola Haro and r.omy. Next up: Fitzroy, Berlin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Eline (BE) is a house and techno artist based in Belgium, with 35 gigs on soundc
 
 Courtesy, Lola Haro, r.omy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elineanne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elineanne/)*

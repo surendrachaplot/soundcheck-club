@@ -1,6 +1,6 @@
 # ZAGUN
 
-ZAGUN is a Techno and Psytrance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blvck Water, Osaka on Fri, 4 Dec 2026.
+ZAGUN is a Techno and Psytrance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blvck Water, Osaka on Fri, 4 Dec 2026.
 
 ZAGUN is a techno and psytrance artist based in Japan, with 161 gigs on soundcheck across Kyushu, Osaka and Tokyo. Often billed alongside FENGX2, 死者蘇生CH and amor (JP). Next up: Blvck Water, Osaka on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ ZAGUN is a techno and psytrance artist based in Japan, with 161 gigs on soundche
 
 FENGX2, 死者蘇生CH, amor (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zagun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zagun/)*

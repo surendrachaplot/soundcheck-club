@@ -1,6 +1,6 @@
 # Crazy Cousinz
 
-Crazy Cousinz is a UK Funky and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Blues Kitchen Brixton, London on Fri, 1 Jan 2027.
+Crazy Cousinz is a UK Funky and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Blues Kitchen Brixton, London on Fri, 1 Jan 2027.
 
 Crazy Cousinz is an uk funky and garage artist based in United Kingdom, with 43 gigs on soundcheck across Amsterdam, Ibiza, London and Manchester. Often billed alongside Donae'o, Pioneer and Jerome Six. Next up: The Blues Kitchen Brixton, London on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Crazy Cousinz is an uk funky and garage artist based in United Kingdom, with 43 
 
 Donae'o, Pioneer, Jerome Six
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazycousinz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazycousinz/)*

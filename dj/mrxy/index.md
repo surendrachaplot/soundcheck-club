@@ -1,6 +1,6 @@
 # MRXY
 
-MRXY is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Super5, Lyon on Sat, 19 Dec 2026.
+MRXY is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Super5, Lyon on Sat, 19 Dec 2026.
 
 MRXY is a techno and bass artist based in France, with 11 gigs on soundcheck across Lyon. Often billed alongside Alarico, Beau Didier and Ben Klock. Next up: Super5, Lyon on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ MRXY is a techno and bass artist based in France, with 11 gigs on soundcheck acr
 
 Alarico, Beau Didier, Ben Klock
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrxy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrxy/)*

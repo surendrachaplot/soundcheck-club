@@ -1,8 +1,8 @@
 # BETIX
 
-BETIX is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
+BETIX is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
 
-BETIX is a techno and house artist based in Portugal, with 14 gigs on soundcheck across Berlin, Lisbon, Milan and Porto. Often billed alongside Let, 2jack4u and ALEKSANDRE. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
+BETIX is a techno and house artist based in Portugal, with 14 gigs on soundcheck across Berlin, Lisbon, Milan and Porto. Often billed alongside Let, 2jack4u and Acid Washed. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ BETIX is a techno and house artist based in Portugal, with 14 gigs on soundcheck
 
 ## Shares bills with
 
-Let (3), 2jack4u, ALEKSANDRE
+Let (3), 2jack4u, Acid Washed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betix/)*

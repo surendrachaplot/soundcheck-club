@@ -1,6 +1,6 @@
 # Mayuri
 
-Mayuri is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Knock, Tokyo on Sun, 6 Dec 2026.
+Mayuri is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Knock, Tokyo on Sun, 6 Dec 2026.
 
 Mayuri is a techno and house artist based in Japan, with 24 gigs on soundcheck across Berlin and Tokyo. Often billed alongside Q'hey, Takami and Drunken Kong. Next up: Knock, Tokyo on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Mayuri is a techno and house artist based in Japan, with 24 gigs on soundcheck a
 
 Q'hey, Takami, Drunken Kong
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayuri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayuri/)*

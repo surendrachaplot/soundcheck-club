@@ -1,8 +1,8 @@
 # Miette
 
-Miette is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Fri, 18 Dec 2026.
+Miette is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Système, Montreal on Fri, 18 Dec 2026.
 
-Miette is a techno and dub techno artist based in Canada, with 17 gigs on soundcheck across Montreal. Often billed alongside Sloppy, s.talbot and Safia Nihil. Next up: Système, Montreal on Fri 18 Dec.
+Miette is a techno and ambient artist based in Canada, with 17 gigs on soundcheck across Montreal. Often billed alongside Sloppy, s.talbot and Safia Nihil. Next up: Système, Montreal on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Miette is a techno and dub techno artist based in Canada, with 17 gigs on soundc
 
 Sloppy, s.talbot, Safia Nihil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miette/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miette/)*

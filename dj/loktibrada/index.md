@@ -1,8 +1,8 @@
 # Loktibrada
 
-Loktibrada is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+Loktibrada is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
-Loktibrada is a techno and house artist based in Slovakia, with 48 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 3 more. Often billed alongside Takaaki Itoh, DJ Boss and MIKLEI. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
+Loktibrada is a techno and house artist based in Slovakia, with 48 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 3 more. Often billed alongside Takaaki Itoh, DJ Boss and Majsko. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Loktibrada is a techno and house artist based in Slovakia, with 48 gigs on sound
 
 ## Shares bills with
 
-Takaaki Itoh, DJ Boss, MIKLEI
+Takaaki Itoh, DJ Boss, Majsko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loktibrada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loktibrada/)*

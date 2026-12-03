@@ -1,6 +1,6 @@
 # Veebo
 
-Veebo is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
+Veebo is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
 
 Veebo is a house and minimal artist based in Belgium, with 12 gigs on soundcheck across Antwerp, Brussels and Ghent. Often billed alongside Detash, Tomhas and Boatman. Next up: Ampere, Antwerp on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Veebo is a house and minimal artist based in Belgium, with 12 gigs on soundcheck
 
 Detash, Tomhas, Boatman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/veebo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/veebo/)*

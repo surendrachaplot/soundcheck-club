@@ -1,6 +1,6 @@
 # DJ soFa
 
-DJ soFa is a New Wave and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Swamp, Brussels on Wed, 30 Dec 2026.
+DJ soFa is a New Wave and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Swamp, Brussels on Wed, 30 Dec 2026.
 
 DJ soFa is a new wave and post-punk artist based in Belgium, with 10 gigs on soundcheck across Amsterdam, Berlin, Brussels and New York City. Often billed alongside Axelander, Boudewijn Ericx and Caillou (DE). Next up: The Swamp, Brussels on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ DJ soFa is a new wave and post-punk artist based in Belgium, with 10 gigs on sou
 
 Axelander, Boudewijn Ericx, Caillou (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsofa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsofa/)*

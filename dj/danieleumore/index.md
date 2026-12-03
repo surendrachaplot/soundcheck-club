@@ -1,6 +1,6 @@
 # Daniele Umore
 
-Daniele Umore is a EBM and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 19 Dec 2026.
+Daniele Umore is a EBM and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 19 Dec 2026.
 
 Daniele Umore is an ebm and electronica artist based in Italy, with 15 gigs on soundcheck across Milan. Often billed alongside Ezart, Tao and Wrng Pattern. Next up: CGM - Club Giovanile Milano, Milan on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Daniele Umore is an ebm and electronica artist based in Italy, with 15 gigs on s
 
 Ezart, Tao (2), Wrng Pattern
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieleumore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieleumore/)*

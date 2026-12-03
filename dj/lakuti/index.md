@@ -1,8 +1,8 @@
 # Lakuti
 
-Lakuti is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 4 Dec 2026.
+Lakuti is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 4 Dec 2026.
 
-Lakuti is a house and techno artist based in United Kingdom, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 61 more. Often billed alongside Tama Sumo, MUSCLECARS and Massimiliano Pagliara. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 4 Dec.
+Lakuti is a house and techno artist based in United Kingdom, with 226 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 61 more. Often billed alongside Tama Sumo, Massimiliano Pagliara and MUSCLECARS. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -29,6 +29,6 @@ Lakuti is a house and techno artist based in United Kingdom, with 226 gigs on so
 
 ## Shares bills with
 
-Tama Sumo, MUSCLECARS, Massimiliano Pagliara
+Tama Sumo, Massimiliano Pagliara, MUSCLECARS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lakuti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lakuti/)*

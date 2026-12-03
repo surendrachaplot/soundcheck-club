@@ -1,14 +1,15 @@
 # Ketarina
 
-Ketarina is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BRET, Amsterdam on Fri, 11 Dec 2026.
+Ketarina is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BRET, Amsterdam on Fri, 11 Dec 2026.
 
-Ketarina is a techno and trance artist based in Portugal, with 114 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 8 more. Often billed alongside Taxsh, Madson Carpenter and Schusta. Next up: BRET, Amsterdam on Fri 11 Dec.
+Ketarina is a techno and trance artist based in Portugal, with 115 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 8 more. Often billed alongside Taxsh, Madson Carpenter and Schusta. Next up: BRET, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | BRET | Amsterdam |
+| Thu, 31 Dec 2026 | Ministerium Club | Lisbon |
 | Sun, 7 Mar 2027 | KREUZWERK | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Ketarina is a techno and trance artist based in Portugal, with 114 gigs on sound
 
 Taxsh, Madson Carpenter, Schusta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketarina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ketarina/)*

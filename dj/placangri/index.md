@@ -1,8 +1,8 @@
 # P La Cangri
 
-P La Cangri is a Amapiano and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Empire Social Brickell, Miami on Sat, 5 Dec 2026.
+P La Cangri is a Amapiano and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Empire Social Brickell, Miami on Sat, 5 Dec 2026.
 
-P La Cangri is an amapiano and hip-hop artist based in Cuba, with 34 gigs on soundcheck across Miami, New York State and New York City. Often billed alongside Crystal Waters and Gene Hunt. Next up: Empire Social Brickell, Miami on Sat 5 Dec.
+P La Cangri is an amapiano and afro house artist based in Cuba, with 34 gigs on soundcheck across Miami, New York State and New York City. Often billed alongside Crystal Waters and Gene Hunt. Next up: Empire Social Brickell, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ P La Cangri is an amapiano and hip-hop artist based in Cuba, with 34 gigs on sou
 
 Crystal Waters, Gene Hunt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/placangri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/placangri/)*

@@ -1,6 +1,6 @@
 # Disko Bizarro at Dr Morse
 
-Disko Bizarro at Dr Morse on Sat 5 Dec, Melbourne. 1 artist: Salvador Ricardo. Disco and Balearic. See the line-up on soundcheck.
+Disko Bizarro at Dr Morse on Sat 5 Dec, Melbourne. 1 artist: Salvador Ricardo. Balearic and Disco. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

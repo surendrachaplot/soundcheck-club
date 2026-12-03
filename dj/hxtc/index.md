@@ -1,6 +1,6 @@
 # HXTC
 
-HXTC is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
+HXTC is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
 
 HXTC is a techno and trance artist based in Germany, with 16 gigs on soundcheck across Berlin, Freiburg, Mannheim and Nürnberg and 1 more. Often billed alongside Anina Owly, Mandibula and Thomas Klipps. Next up: Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ HXTC is a techno and trance artist based in Germany, with 16 gigs on soundcheck 
 
 Anina Owly, Mandibula, Thomas Klipps
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hxtc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hxtc/)*

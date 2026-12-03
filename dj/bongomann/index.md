@@ -1,8 +1,8 @@
 # Bongomann
 
-Bongomann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Earworm, Singapore on Fri, 18 Dec 2026.
+Bongomann is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Earworm, Singapore on Fri, 18 Dec 2026.
 
-Bongomann is a house and techno artist based in Singapore, with 57 gigs on soundcheck across Bali, Bangkok, Hanoi and Hong Kong and 4 more. Often billed alongside Toppings, MUTO and Dexter Colt. Next up: Earworm, Singapore on Fri 18 Dec.
+Bongomann is a house and disco artist based in Singapore, with 57 gigs on soundcheck across Bali, Bangkok, Hanoi and Hong Kong and 4 more. Often billed alongside Toppings, MUTO and Dexter Colt. Next up: Earworm, Singapore on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bongomann is a house and techno artist based in Singapore, with 57 gigs on sound
 
 Toppings, MUTO (2), Dexter Colt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bongomann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bongomann/)*

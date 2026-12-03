@@ -1,6 +1,6 @@
 # Pete Melba
 
-Pete Melba is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The 212 Café & Bar, Leeds on Fri, 4 Dec 2026.
+Pete Melba is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The 212 Café & Bar, Leeds on Fri, 4 Dec 2026.
 
 Pete Melba is a house and tech house artist based in United Kingdom, with 51 gigs on soundcheck across Bristol, Leeds, London and Vienna. Often billed alongside Roya Brehl, Phil Warner and LXK.. Next up: The 212 Café & Bar, Leeds on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Pete Melba is a house and tech house artist based in United Kingdom, with 51 gig
 
 Roya Brehl, Phil Warner, LXK.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petemelba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petemelba/)*

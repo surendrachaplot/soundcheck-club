@@ -1,8 +1,8 @@
 # Swin
 
-Swin is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 12 Dec 2026.
+Swin is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 12 Dec 2026.
 
-Swin is a house and electro artist based in United Kingdom, with 16 gigs on soundcheck across Barcelona, Berlin, Hamburg and Manchester and 1 more. Often billed alongside ROSIE, Holly Why and Adria (ES). Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat 12 Dec.
+Swin is an electro and house artist based in United Kingdom, with 16 gigs on soundcheck across Barcelona, Berlin, Hamburg and Manchester and 1 more. Often billed alongside ROSIE, Holly Why and Adria (ES). Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Swin is a house and electro artist based in United Kingdom, with 16 gigs on soun
 
 ROSIE, Holly Why, Adria (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swin/)*

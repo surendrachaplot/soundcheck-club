@@ -1,6 +1,6 @@
 # Zena-Rae
 
-Zena-Rae is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Koda, Rotterdam on Sun, 20 Dec 2026.
+Zena-Rae is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Koda, Rotterdam on Sun, 20 Dec 2026.
 
 Zena-Rae is a house and techno artist based in United States of America, with 22 gigs on soundcheck across Amsterdam, Rotterdam and San Diego. Often billed alongside Ansjowvis, OG Karin and Chirty. Next up: Koda, Rotterdam on Sun 20 Dec.
 
@@ -25,4 +25,4 @@ Zena-Rae is a house and techno artist based in United States of America, with 22
 
 Ansjowvis, OG Karin, Chirty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zena-rae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zena-rae/)*

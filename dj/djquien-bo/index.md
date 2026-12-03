@@ -1,6 +1,6 @@
 # Dj Quien
 
-Dj Quien is a Hip-Hop and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - The Roof Seoul, Seoul on Fri, 4 Dec 2026.
+Dj Quien is a Hip-Hop and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - The Roof Seoul, Seoul on Fri, 4 Dec 2026.
 
 Dj Quien is a hip-hop and funk / soul artist based in Bolivia, with 78 gigs on soundcheck across Berlin, Hamburg, Osaka and Seoul and 1 more. Often billed alongside Tommy Lexxus, VILIFY and Boogie Dan. Next up: TBA - The Roof Seoul, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Dj Quien is a hip-hop and funk / soul artist based in Bolivia, with 78 gigs on s
 
 Tommy Lexxus, VILIFY, Boogie Dan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djquien-bo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djquien-bo/)*

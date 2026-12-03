@@ -1,6 +1,6 @@
 # Lift Beograd
 
-Lift Beograd is a music venue in Belgrade with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Cjofo & Doshra at LIFT" on Thu, 3 Dec 2026.
+Lift Beograd is a music venue in Belgrade with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Cjofo & Doshra at LIFT" on Thu, 3 Dec 2026.
 
 Lift Beograd is a music venue in Belgrade listed on soundcheck. 11 upcoming gigs, with line-ups including DJ Fett Burger, Gigi Testa, illillillillill and Lucas Croon and 2 more. See dates, start times and who's playing. Cetinjska 15.
 
@@ -23,4 +23,4 @@ Lift Beograd is a music venue in Belgrade listed on soundcheck. 11 upcoming gigs
 
 Cetinjska 15, Belgrade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/lift-beograd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/lift-beograd/)*

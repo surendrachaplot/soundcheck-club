@@ -1,6 +1,6 @@
 # Joey with the Mustache
 
-Joey with the Mustache is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Mexico City on Sat, 6 Feb 2027.
+Joey with the Mustache is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Mexico City on Sat, 6 Feb 2027.
 
 Joey with the Mustache is a house and disco artist based in United States of America, with 21 gigs on soundcheck across Bogotá, Chicago, Mexico City and New York City and 1 more. Often billed alongside Drew Baker, Grant Tyler and Aspirin. Next up: TBA, Mexico City on Sat 6 Feb.
 
@@ -26,4 +26,4 @@ Joey with the Mustache is a house and disco artist based in United States of Ame
 
 Drew Baker, Grant Tyler, Aspirin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeywiththemustache/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeywiththemustache/)*

@@ -1,8 +1,8 @@
 # kidProquo
 
-kidProquo is a Disco and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Assai Records Aberdeen, Aberdeen on Sat, 12 Dec 2026.
+kidProquo is a Bass and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Assai Records Aberdeen, Aberdeen on Sat, 12 Dec 2026.
 
-kidProquo is a disco and jungle artist based in United Kingdom, with 8 gigs on soundcheck across Aberdeen. Often billed alongside Cornetta, FLIPSIDE. and Morphamish. Next up: Assai Records Aberdeen, Aberdeen on Sat 12 Dec.
+kidProquo is a bass and disco artist based in United Kingdom, with 8 gigs on soundcheck across Aberdeen. Often billed alongside Cornetta, FLIPSIDE. and Morphamish. Next up: Assai Records Aberdeen, Aberdeen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ kidProquo is a disco and jungle artist based in United Kingdom, with 8 gigs on s
 
 Cornetta, FLIPSIDE., Morphamish
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidproquo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidproquo/)*

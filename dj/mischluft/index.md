@@ -1,6 +1,6 @@
 # Mischluft
 
-Mischluft is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 3 Apr 2027.
+Mischluft is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 3 Apr 2027.
 
 Mischluft is a techno and trance artist based in Germany, with 227 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 67 more. Often billed alongside Bad Boombox, Janis Zielinski and Ollie Lishman. Next up: Maimarkthalle, Mannheim on Sat 3 Apr.
 
@@ -25,4 +25,4 @@ Mischluft is a techno and trance artist based in Germany, with 227 gigs on sound
 
 Bad Boombox, Janis Zielinski, Ollie Lishman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mischluft/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mischluft/)*

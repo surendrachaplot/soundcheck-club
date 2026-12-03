@@ -1,8 +1,8 @@
 # CJ Mackintosh
 
-CJ Mackintosh is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
+CJ Mackintosh is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
 
-CJ Mackintosh is a house and tech house artist based in United Kingdom, with 14 gigs on soundcheck across Bristol, Edinburgh, Glasgow and Leeds and 3 more. Often billed alongside Groove Assassin, 2 Bad Mice and ACID HARRY. Next up: UNLOCKED, London on Thu 3 Dec.
+CJ Mackintosh is a house and deep house artist based in United Kingdom, with 14 gigs on soundcheck across Bristol, Edinburgh, Glasgow and Leeds and 3 more. Often billed alongside Groove Assassin, 2 Bad Mice and ACID HARRY. Next up: UNLOCKED, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ CJ Mackintosh is a house and tech house artist based in United Kingdom, with 14 
 
 Groove Assassin, 2 Bad Mice, ACID HARRY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cjmackintosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cjmackintosh/)*

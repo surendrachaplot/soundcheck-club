@@ -1,8 +1,8 @@
 # YULIA (US)
 
-YULIA (US) is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Call Infoline for Secret Location, Boston on Fri, 4 Dec 2026.
+YULIA (US) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Call Infoline for Secret Location, Boston on Fri, 4 Dec 2026.
 
-YULIA (US) is a techno and hip-hop artist based in United States of America, with 10 gigs on soundcheck across Boston, Frankfurt and Paris. Often billed alongside BRATATTACK, dystecha and A.D.H.S.. Next up: TBA - Call Infoline for Secret Location, Boston on Fri 4 Dec.
+YULIA (US) is a techno and electro artist based in United States of America, with 10 gigs on soundcheck across Boston, Frankfurt and Paris. Often billed alongside BRATATTACK, dystecha and A.D.H.S.. Next up: TBA - Call Infoline for Secret Location, Boston on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ YULIA (US) is a techno and hip-hop artist based in United States of America, wit
 
 BRATATTACK, dystecha, A.D.H.S.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yulia-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yulia-3/)*

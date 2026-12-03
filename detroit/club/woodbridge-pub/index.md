@@ -1,6 +1,6 @@
 # Woodbridge Pub
 
-Woodbridge Pub is a music venue in Detroit with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Slow Jams" on Mon, 7 Dec 2026.
+Woodbridge Pub is a music venue in Detroit with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Slow Jams" on Mon, 7 Dec 2026.
 
 Woodbridge Pub is a music venue in Detroit listed on soundcheck. 12 upcoming gigs, with line-ups including Darryl G, DJ Moppy, DJ Skeez and Eastside Jon and 2 more. See dates, start times and who's playing. 5169 Trumbull Avenue, Detroit, MI 48208; United States.
 
@@ -23,4 +23,4 @@ Woodbridge Pub is a music venue in Detroit listed on soundcheck. 12 upcoming gig
 
 5169 Trumbull Avenue, Detroit, MI 48208; United States, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/woodbridge-pub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/woodbridge-pub/)*

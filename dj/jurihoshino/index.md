@@ -1,6 +1,6 @@
 # JURI HOSHINO
 
-JURI HOSHINO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Wed, 9 Dec 2026.
+JURI HOSHINO is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Wed, 9 Dec 2026.
 
 JURI HOSHINO is a techno and house artist based in Japan, with 32 gigs on soundcheck across Tokyo. Often billed alongside MonochroME, RYOHEI and GOLDEN ROA. Next up: WOMB, Tokyo on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ JURI HOSHINO is a techno and house artist based in Japan, with 32 gigs on soundc
 
 MonochroME (2), RYOHEI, GOLDEN ROA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jurihoshino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jurihoshino/)*

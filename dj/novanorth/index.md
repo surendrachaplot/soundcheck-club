@@ -1,8 +1,8 @@
 # Nova North
 
-Nova North is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 600 Water Street, Baltimore on Thu, 31 Dec 2026.
+Nova North is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 600 Water Street, Baltimore on Thu, 31 Dec 2026.
 
-Nova North is a house and tech house artist based in United States of America, with 8 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Angel Money, BENLOGIK and DJ AstroNat. Next up: 600 Water Street, Baltimore on Thu 31 Dec.
+Nova North is a house and tech house artist based in United States of America, with 8 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Angel Money, BENLOGIK and claire.h0e. Next up: 600 Water Street, Baltimore on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Nova North is a house and tech house artist based in United States of America, w
 
 ## Shares bills with
 
-Angel Money, BENLOGIK, DJ AstroNat
+Angel Money, BENLOGIK, claire.h0e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novanorth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novanorth/)*

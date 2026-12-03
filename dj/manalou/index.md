@@ -1,8 +1,8 @@
 # Manalou
 
-Manalou is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at All My Friends, London on Sat, 19 Dec 2026.
+Manalou is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at All My Friends, London on Sat, 19 Dec 2026.
 
-Manalou is a house and techno artist based in United Kingdom, with 22 gigs on soundcheck across London, Montreal, New York City and Toronto. Often billed alongside MNSA, Nadim Maghzal and Casa Kobrae. Next up: All My Friends, London on Sat 19 Dec.
+Manalou is a house and minimal artist based in United Kingdom, with 22 gigs on soundcheck across London, Montreal, New York City and Toronto. Often billed alongside MNSA, Nadim Maghzal and Casa Kobrae. Next up: All My Friends, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Manalou is a house and techno artist based in United Kingdom, with 22 gigs on so
 
 MNSA, Nadim Maghzal, Casa Kobrae
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manalou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manalou/)*

@@ -1,8 +1,8 @@
 # Afrique Like Me
 
-Afrique Like Me is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Standard Time, Toronto on Thu, 31 Dec 2026.
+Afrique Like Me is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Standard Time, Toronto on Thu, 31 Dec 2026.
 
-Afrique Like Me is an afro house and afro tech artist based in Canada, with 26 gigs on soundcheck across Toronto. Often billed alongside Sonic Griot, Razaq El Toro and martinses. Next up: Standard Time, Toronto on Thu 31 Dec.
+Afrique Like Me is an afro house and afro tech artist based in Canada, with 26 gigs on soundcheck across Toronto. Often billed alongside Sonic Griot, martinses and Razaq El Toro. Next up: Standard Time, Toronto on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Afrique Like Me is an afro house and afro tech artist based in Canada, with 26 g
 
 ## Shares bills with
 
-Sonic Griot, Razaq El Toro, martinses
+Sonic Griot, martinses, Razaq El Toro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afriquelikeme/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afriquelikeme/)*

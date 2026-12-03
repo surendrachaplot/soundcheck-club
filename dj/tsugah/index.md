@@ -1,8 +1,8 @@
 # T & Sugah
 
-T & Sugah is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lakota, Bristol on Sat, 6 Feb 2027.
+T & Sugah is a Drum & Bass and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lakota, Bristol on Sat, 6 Feb 2027.
 
-T & Sugah are a drum & bass and jungle duo based in Netherlands, with 55 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 24 more. Often billed alongside Mozey, Delta Heavy and Pola & Bryson. Next up: Lakota, Bristol on Sat 6 Feb.
+T & Sugah are a drum & bass and bass duo based in Netherlands, with 55 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 24 more. Often billed alongside Mozey, Delta Heavy and Pola & Bryson. Next up: Lakota, Bristol on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ T & Sugah are a drum & bass and jungle duo based in Netherlands, with 55 gigs on
 
 Mozey, Delta Heavy, Pola & Bryson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tsugah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tsugah/)*

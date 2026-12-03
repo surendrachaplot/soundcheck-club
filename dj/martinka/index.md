@@ -1,6 +1,6 @@
 # Martin Ka
 
-Martin Ka is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
+Martin Ka is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
 
 Martin Ka is a techno and house artist based in Germany, with 71 gigs on soundcheck across Berlin, Cologne, Copenhagen and Frankfurt and 4 more. Often billed alongside vom Feisten, Daniel Neuland and Sin:port. Next up: Zur Klappe, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Martin Ka is a techno and house artist based in Germany, with 71 gigs on soundch
 
 vom Feisten, Daniel Neuland, Sin:port
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinka/)*

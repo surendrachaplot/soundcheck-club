@@ -1,6 +1,6 @@
 # Laure Croft
 
-Laure Croft is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 4 Dec 2026.
+Laure Croft is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 4 Dec 2026.
 
 Laure Croft is a techno and house artist based in Netherlands, with 232 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 69 more. Often billed alongside Lacchesi, Spikey Lee and Carmen Electro. Next up: Vektor - The Klub, Budapest on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Laure Croft is a techno and house artist based in Netherlands, with 232 gigs on 
 
 Lacchesi, Spikey Lee, Carmen Electro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurecroft/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurecroft/)*

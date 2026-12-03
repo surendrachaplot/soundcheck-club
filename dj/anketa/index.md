@@ -1,8 +1,8 @@
 # Anketa
 
-Anketa is a Dancehall and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
+Anketa is a Dancehall and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
-Anketa is a dancehall and ghetto tech artist based in Georgia, with 22 gigs on soundcheck across Tbilisi. Often billed alongside Tbili orgia, Vazhmarr and ORBITA. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
+Anketa is a dancehall and club artist based in Georgia, with 22 gigs on soundcheck across Tbilisi. Often billed alongside Tbili orgia, Vazhmarr and ORBITA. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Anketa is a dancehall and ghetto tech artist based in Georgia, with 22 gigs on s
 
 Tbili orgia, Vazhmarr, ORBITA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anketa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anketa/)*

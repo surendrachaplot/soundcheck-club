@@ -1,8 +1,8 @@
 # Custard Soup
 
-Custard Soup is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
+Custard Soup is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
 
-Custard Soup is a house and disco artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Mas Que Nada Brothers, Lewys Jones and AMO. Next up: Oslo Hackney, London on Sat 12 Dec.
+Custard Soup is a house and disco artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Mas Que Nada Brothers, Lewys Jones and Albi.. Next up: Oslo Hackney, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Custard Soup is a house and disco artist based in United Kingdom, with 5 gigs on
 
 ## Shares bills with
 
-Mas Que Nada Brothers, Lewys Jones, AMO
+Mas Que Nada Brothers, Lewys Jones, Albi.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/custardsoup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/custardsoup/)*

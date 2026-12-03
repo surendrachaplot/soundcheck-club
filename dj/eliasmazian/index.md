@@ -1,8 +1,8 @@
 # Elias Mazian
 
-Elias Mazian is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
+Elias Mazian is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
 
-Elias Mazian is a house and techno artist based in Netherlands, with 132 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bristol and 25 more. Often billed alongside Suze Ijó, Tsepo and BELLA (NL). Next up: Hackney Bridge, London on Fri 4 Dec.
+Elias Mazian is a house and techno artist based in Netherlands, with 132 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bristol and 25 more. Often billed alongside Suze Ijó, Tsepo and Bastienne. Next up: Hackney Bridge, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Elias Mazian is a house and techno artist based in Netherlands, with 132 gigs on
 
 ## Shares bills with
 
-Suze Ijó, Tsepo, BELLA (NL)
+Suze Ijó, Tsepo, Bastienne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliasmazian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliasmazian/)*

@@ -1,8 +1,8 @@
 # Jyoty
 
-Jyoty is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Jyoty is a House and Garage artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-Jyoty is a house and techno artist based in Netherlands, with 151 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 49 more. Often billed alongside Overmono, Skrillex and Ben UFO. Next up: Factory Town, Miami on Wed 2 Dec.
+Jyoty is a house and garage artist based in Netherlands, with 152 gigs on soundcheck across Amsterdam, Athens, Atlanta and Auckland and 49 more. Often billed alongside Overmono, Skrillex and Ben UFO. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -13,23 +13,24 @@ Jyoty is a house and techno artist based in Netherlands, with 151 gigs on soundc
 | Sat, 5 Dec 2026 | New Century Locker | Manchester |
 | Sun, 6 Dec 2026 | Sneaky Pete's | Edinburgh |
 | Fri, 11 Dec 2026 | Kapsule | Liverpool |
+| Sat, 12 Dec 2026 | The Love Inn | Bristol |
 | Sun, 20 Dec 2026 | DRUMSHEDS | London |
 | Wed, 3 Mar 2027 | El Rio Hostel | Colombia |
 | Fri, 16 Apr 2027 | Higashi Izu Cross Country Course | Chubu |
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
+- Factory Town, Miami · Wed, 2 Dec 2026
 - TRAUMA, Rio-de-janeiro · Wed, 18 Nov 2026
 - Village Canindé, Sao Paulo · Sat, 14 Nov 2026
 - Cave Club Rio, Rio de Janeiro · Fri, 6 Nov 2026
 - The Pitt Market, Edinburgh · Sat, 31 Oct 2026
 - Ndsm Wharf, Amsterdam · Fri, 23 Oct 2026
 - RADION, Amsterdam · Fri, 23 Oct 2026
-- Het Rijk van de Keizer, Amsterdam · Fri, 23 Oct 2026
-- Depot Mayfield, Manchester · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 Overmono, Skrillex, Ben UFO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jyoty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jyoty/)*

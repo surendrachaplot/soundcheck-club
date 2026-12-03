@@ -1,6 +1,6 @@
 # VVAIN
 
-VVAIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MUA Haus Seoul, Seoul on Sat, 5 Dec 2026.
+VVAIN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MUA Haus Seoul, Seoul on Sat, 5 Dec 2026.
 
 VVAIN is a techno and house artist based in South Korea, with 13 gigs on soundcheck across Seoul. Often billed alongside Jamjari, Seongsoo and Healer_t_s. Next up: MUA Haus Seoul, Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ VVAIN is a techno and house artist based in South Korea, with 13 gigs on soundch
 
 Jamjari, Seongsoo, Healer_t_s
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vvain/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vvain/)*

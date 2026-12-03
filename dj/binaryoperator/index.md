@@ -1,8 +1,8 @@
 # Binary Operator
 
-Binary Operator is a Minimal Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret location in Farringdon , London on Sat, 16 Jan 2027.
+Binary Operator is a Club and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret location in Farringdon , London on Sat, 16 Jan 2027.
 
-Binary Operator is a minimal techno and disco artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside nicky brown snout, Tibulca and Nicky B. Next up: TBA - secret location in Farringdon , London on Sat 16 Jan.
+Binary Operator is a club and deep house artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside nicky brown snout, Tibulca and Nicky B. Next up: TBA - secret location in Farringdon , London on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Binary Operator is a minimal techno and disco artist based in United Kingdom, wi
 
 nicky brown snout, Tibulca, Nicky B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/binaryoperator/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/binaryoperator/)*

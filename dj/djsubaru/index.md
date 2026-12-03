@@ -1,6 +1,6 @@
 # DJ Subaru
 
-DJ Subaru is a Italo Disco and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Sat, 5 Dec 2026.
+DJ Subaru is a Italo Disco and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Sat, 5 Dec 2026.
 
 DJ Subaru is an italo disco and house artist based in United Kingdom, with 83 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brighton and 15 more. Often billed alongside babyschön, Sound Metaphors Djs and Michael Upson. Next up: Sameheads, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ DJ Subaru is an italo disco and house artist based in United Kingdom, with 83 gi
 
 babyschön, Sound Metaphors Djs, Michael Upson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsubaru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsubaru/)*

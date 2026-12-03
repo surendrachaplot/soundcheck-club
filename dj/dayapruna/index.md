@@ -1,6 +1,6 @@
 # Daya Pruna
 
-Daya Pruna is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Mon, 14 Dec 2026.
+Daya Pruna is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Mon, 14 Dec 2026.
 
 Daya Pruna is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin and Seoul. Often billed alongside babxi, Frankie Flowerz and Red Pig Flower. Next up: KitKatClub, Berlin on Mon 14 Dec.
 
@@ -26,4 +26,4 @@ Daya Pruna is a house and techno artist based in Germany, with 23 gigs on soundc
 
 babxi, Frankie Flowerz, Red Pig Flower
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dayapruna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dayapruna/)*

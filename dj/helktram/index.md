@@ -1,6 +1,6 @@
 # HELKTRAM
 
-HELKTRAM is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Thu, 3 Dec 2026.
+HELKTRAM is a Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Thu, 3 Dec 2026.
 
 HELKTRAM is a bass and dubstep artist based in Japan, with 42 gigs on soundcheck across Tokyo. Often billed alongside Goth-Trad, CITY1 and yuitty. Next up: Oath, Tokyo on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ HELKTRAM is a bass and dubstep artist based in Japan, with 42 gigs on soundcheck
 
 Goth-Trad, CITY1, yuitty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helktram/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helktram/)*

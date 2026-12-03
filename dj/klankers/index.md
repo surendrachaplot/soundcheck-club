@@ -1,6 +1,6 @@
 # Klankers
 
-Klankers is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
+Klankers is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
 
 Klankers is a house and electronica artist based in Netherlands, with 33 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cape Town and 1 more. Often billed alongside Lexmic, Arnau and Edenfranz. Next up: Evol, Cape Town on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Klankers is a house and electronica artist based in Netherlands, with 33 gigs on
 
 Lexmic, Arnau, Edenfranz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klankers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klankers/)*

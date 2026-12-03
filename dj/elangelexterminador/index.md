@@ -1,8 +1,8 @@
 # El Ángel Exterminador
 
-El Ángel Exterminador is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Vancouver on Fri, 18 Dec 2026.
+El Ángel Exterminador is a Experimental and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Vancouver on Fri, 18 Dec 2026.
 
-El Ángel Exterminador is an experimental and techno artist based in Canada, with 19 gigs on soundcheck across Montreal, Toronto and Vancouver. Often billed alongside Brendocha, Alan Harman and Con Secuencias. Next up: TBA, Vancouver on Fri 18 Dec.
+El Ángel Exterminador is an experimental and latin bass artist based in Canada, with 19 gigs on soundcheck across Montreal, Toronto and Vancouver. Often billed alongside Brendocha, Alan Harman and Con Secuencias. Next up: TBA, Vancouver on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ El Ángel Exterminador is an experimental and techno artist based in Canada, wit
 
 Brendocha, Alan Harman, Con Secuencias
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elangelexterminador/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elangelexterminador/)*

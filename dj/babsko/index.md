@@ -1,8 +1,8 @@
 # babsko
 
-babsko is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Samis Bar, Athens on Fri, 4 Dec 2026.
+babsko is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Samis Bar, Athens on Fri, 4 Dec 2026.
 
-babsko is a techno and trance artist based in United Kingdom, with 12 gigs on soundcheck across Athens, Copenhagen, London and Warsaw. Often billed alongside WE.LL, dgbt and Saroor. Next up: Samis Bar, Athens on Fri 4 Dec.
+babsko is a techno and house artist based in United Kingdom, with 12 gigs on soundcheck across Athens, Copenhagen, London and Warsaw. Often billed alongside dgbt, WE.LL and Saroor. Next up: Samis Bar, Athens on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ babsko is a techno and trance artist based in United Kingdom, with 12 gigs on so
 
 ## Shares bills with
 
-WE.LL, dgbt, Saroor
+dgbt, WE.LL, Saroor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babsko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babsko/)*

@@ -1,8 +1,8 @@
 # João Melgueira
 
-João Melgueira is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pensão Amor, Lisbon on Sun, 6 Dec 2026.
+João Melgueira is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pensão Amor, Lisbon on Sun, 6 Dec 2026.
 
-João Melgueira is a house and tech house artist based in Portugal, with 152 gigs on soundcheck across Lisbon. Often billed alongside Vitor Domingos, Paixão and FURAVIA. Next up: Pensão Amor, Lisbon on Sun 6 Dec.
+João Melgueira is a house and tech house artist based in Portugal, with 155 gigs on soundcheck across Lisbon. Often billed alongside Vitor Domingos, Paixão and FURAVIA. Next up: Pensão Amor, Lisbon on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,9 @@ João Melgueira is a house and tech house artist based in Portugal, with 152 gig
 | Tue, 15 Dec 2026 | Pensão Amor | Lisbon |
 | Thu, 17 Dec 2026 | Desterro | Lisbon |
 | Mon, 28 Dec 2026 | Pensão Amor | Lisbon |
+| Thu, 31 Dec 2026 | o Bom, o Mau e o Vilão | Lisbon |
+| Mon, 4 Jan 2027 | Pensão Amor | Lisbon |
+| Fri, 22 Jan 2027 | Pensão Amor | Lisbon |
 
 ## Recently played
 
@@ -29,4 +32,4 @@ João Melgueira is a house and tech house artist based in Portugal, with 152 gig
 
 Vitor Domingos, Paixão, FURAVIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joãomelgueira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joãomelgueira/)*

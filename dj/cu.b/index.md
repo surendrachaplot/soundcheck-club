@@ -1,6 +1,6 @@
 # cu.b
 
-cu.b is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Bunyip Trail Bonython, Adelaide on Sat, 9 Jan 2027.
+cu.b is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Bunyip Trail Bonython, Adelaide on Sat, 9 Jan 2027.
 
 cu.b is a minimal and house artist based in Australia, with 9 gigs on soundcheck across Adelaide and Melbourne. Often billed alongside Shani, E.LINA and Kozy. Next up: TBA - Bunyip Trail Bonython, Adelaide on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ cu.b is a minimal and house artist based in Australia, with 9 gigs on soundcheck
 
 Shani, E.LINA, Kozy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cu.b/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cu.b/)*

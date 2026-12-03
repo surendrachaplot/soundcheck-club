@@ -1,8 +1,8 @@
 # Nitin
 
-Nitin is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rhythm, Toronto on Sat, 5 Dec 2026.
+Nitin is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rhythm, Toronto on Sat, 5 Dec 2026.
 
-Nitin is a house and tech house artist based in Canada, with 39 gigs on soundcheck across Detroit, Los Angeles, Manila and Miami and 4 more. Often billed alongside Kenny Glasgow, Steingold and butr. Next up: Rhythm, Toronto on Sat 5 Dec.
+Nitin is a house and tech house artist based in Canada, with 39 gigs on soundcheck across Detroit, Los Angeles, Manila and Miami and 4 more. Often billed alongside butr, Kenny Glasgow and Steingold. Next up: Rhythm, Toronto on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nitin is a house and tech house artist based in Canada, with 39 gigs on soundche
 
 ## Shares bills with
 
-Kenny Glasgow, Steingold, butr
+butr, Kenny Glasgow, Steingold
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitin/)*

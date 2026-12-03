@@ -1,8 +1,8 @@
 # Mich (10)
 
-Mich (10) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Club, Buenos Aires on Sun, 6 Dec 2026.
+Mich (10) is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Club, Buenos Aires on Sun, 6 Dec 2026.
 
-Mich is a house and electro artist based in Argentina, with 10 gigs on soundcheck across Buenos Aires, Paris and Switzerland. Often billed alongside Manu Oubiña, Guile and LUKAS. Next up: Under Club, Buenos Aires on Sun 6 Dec.
+Mich is an electro and house artist based in Argentina, with 10 gigs on soundcheck across Buenos Aires, Paris and Switzerland. Often billed alongside Manu Oubiña, Guile and LUKAS. Next up: Under Club, Buenos Aires on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mich is a house and electro artist based in Argentina, with 10 gigs on soundchec
 
 Manu Oubiña, Guile, LUKAS (4)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mich-10/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mich-10/)*

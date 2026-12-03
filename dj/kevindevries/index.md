@@ -1,6 +1,6 @@
 # Kevin de Vries
 
-Kevin de Vries is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hemkade 48, Amsterdam on Sat, 30 Jan 2027.
+Kevin de Vries is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hemkade 48, Amsterdam on Sat, 30 Jan 2027.
 
 Kevin de Vries is a techno and house artist based in Germany, with 193 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 56 more. Often billed alongside Tale Of Us, Chris Avantgarde and Adam Beyer. Next up: Hemkade 48, Amsterdam on Sat 30 Jan.
 
@@ -29,4 +29,4 @@ Kevin de Vries is a techno and house artist based in Germany, with 193 gigs on s
 
 Tale Of Us, Chris Avantgarde, Adam Beyer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevindevries/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevindevries/)*

@@ -1,14 +1,15 @@
 # TEE EM DEE
 
-TEE EM DEE is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
+TEE EM DEE is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
 
-TEE EM DEE is a house and deep house artist based in United States of America, with 41 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside Anna Collecta, DAYE. and Deo'jorge. Next up: Good Room, New York City on Sun 6 Dec.
+TEE EM DEE is a house and deep house artist based in United States of America, with 42 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside Anna Collecta, Armii1n and DAYE.. Next up: Good Room, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Good Room | New York City |
+| Thu, 31 Dec 2026 | TBA - East Williamsburg | New York City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ TEE EM DEE is a house and deep house artist based in United States of America, w
 
 ## Shares bills with
 
-Anna Collecta, DAYE., Deo'jorge
+Anna Collecta, Armii1n, DAYE.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teeemdee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teeemdee/)*

@@ -1,6 +1,6 @@
 # DJ KORIS
 
-DJ KORIS is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Sat, 19 Dec 2026.
+DJ KORIS is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Mondo, Baltimore on Sat, 19 Dec 2026.
 
 DJ KORIS is a club and ghetto tech artist, with 37 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside CYB3R T0NIN, JACKIECHANSDOG and Mooncrumb. Next up: Le Mondo, Baltimore on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ KORIS is a club and ghetto tech artist, with 37 gigs on soundcheck across Bal
 
 CYB3R T0NIN, JACKIECHANSDOG, Mooncrumb
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkoris/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkoris/)*

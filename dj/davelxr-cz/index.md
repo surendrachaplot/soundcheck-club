@@ -1,8 +1,8 @@
 # Dave.LXR
 
-Dave.LXR is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
+Dave.LXR is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
 
-Dave.LXR is a techno and hardcore artist based in Czech Republic, with 9 gigs on soundcheck across Dresden and Prague. Often billed alongside AUGENGRAU, B.UNQ and Camarōn. Next up: Sektor Evolution, Dresden on Sat 5 Dec.
+Dave.LXR is a techno and acid artist based in Czech Republic, with 9 gigs on soundcheck across Dresden and Prague. Often billed alongside AUGENGRAU, B.UNQ and Camarōn. Next up: Sektor Evolution, Dresden on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dave.LXR is a techno and hardcore artist based in Czech Republic, with 9 gigs on
 
 AUGENGRAU, B.UNQ, Camarōn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davelxr-cz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davelxr-cz/)*

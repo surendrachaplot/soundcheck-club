@@ -1,8 +1,8 @@
 # SlREN
 
-SlREN is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 74 Hall, Istanbul on Sat, 26 Dec 2026.
+SlREN is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 74 Hall, Istanbul on Sat, 26 Dec 2026.
 
-SlREN is a techno and industrial artist based in Turkey, with 6 gigs on soundcheck across Istanbul. Often billed alongside Arda Yazkan, Taha Sezgin and ALİN. Next up: 74 Hall, Istanbul on Sat 26 Dec.
+SlREN is a techno and acid artist based in Turkey, with 6 gigs on soundcheck across Istanbul. Often billed alongside Arda Yazkan, Taha Sezgin and Afem Syko. Next up: 74 Hall, Istanbul on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ SlREN is a techno and industrial artist based in Turkey, with 6 gigs on soundche
 
 ## Shares bills with
 
-Arda Yazkan, Taha Sezgin, ALİN
+Arda Yazkan, Taha Sezgin, Afem Syko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slren/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slren/)*

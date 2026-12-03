@@ -1,6 +1,6 @@
 # vom Feisten
 
-vom Feisten is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
+vom Feisten is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
 
 vom Feisten is a techno and tech house artist based in Germany, with 87 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Cologne and 6 more. Often billed alongside Daniel Neuland, Dydaa Forne and Martin Ka. Next up: Zur Klappe, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ vom Feisten is a techno and tech house artist based in Germany, with 87 gigs on 
 
 Daniel Neuland, Dydaa Forne, Martin Ka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vomfeisten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vomfeisten/)*

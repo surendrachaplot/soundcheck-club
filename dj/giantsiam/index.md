@@ -1,6 +1,6 @@
 # Giantsiam
 
-Giantsiam is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Cafe, Bangkok on Sun, 6 Dec 2026.
+Giantsiam is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Cafe, Bangkok on Sun, 6 Dec 2026.
 
 Giantsiam is a house and techno artist based in Thailand, with 141 gigs on soundcheck across Bangkok. Often billed alongside VIM, Gayath and Funkpheno. Next up: Culture Cafe, Bangkok on Sun 6 Dec.
 
@@ -33,4 +33,4 @@ Giantsiam is a house and techno artist based in Thailand, with 141 gigs on sound
 
 VIM, Gayath, Funkpheno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giantsiam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giantsiam/)*

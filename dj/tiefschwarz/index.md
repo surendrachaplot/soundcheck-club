@@ -1,8 +1,8 @@
 # Tiefschwarz
 
-Tiefschwarz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlie, Munich on Sat, 5 Dec 2026.
+Tiefschwarz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlie, Munich on Sat, 5 Dec 2026.
 
-Tiefschwarz is a house and techno artist based in Germany, with 33 gigs on soundcheck across Athens, Bali, Berlin and Florence and 9 more. Often billed alongside Soul Bait, Mømentum and Sascha Braemer. Next up: Charlie, Munich on Sat 5 Dec.
+Tiefschwarz is a house and techno artist based in Germany, with 33 gigs on soundcheck across Athens, Bali, Berlin and Florence and 9 more. Often billed alongside Soul Bait, babxi and Mømentum. Next up: Charlie, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tiefschwarz is a house and techno artist based in Germany, with 33 gigs on sound
 
 ## Shares bills with
 
-Soul Bait, Mømentum, Sascha Braemer
+Soul Bait, babxi, Mømentum
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiefschwarz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiefschwarz/)*

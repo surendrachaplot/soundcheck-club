@@ -1,6 +1,6 @@
 # Reverse16
 
-Reverse16 is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nagomix, Tokyo on Thu, 17 Dec 2026.
+Reverse16 is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nagomix, Tokyo on Thu, 17 Dec 2026.
 
 Reverse16 is a hardcore and gabber artist based in Japan, with 21 gigs on soundcheck across Tokyo. Often billed alongside Miyuki Omura, Dynamax and Tripped. Next up: Nagomix, Tokyo on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Reverse16 is a hardcore and gabber artist based in Japan, with 21 gigs on soundc
 
 Miyuki Omura, Dynamax, Tripped
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reverse16/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reverse16/)*

@@ -1,6 +1,6 @@
 # Sissy Cinnamon
 
-Sissy Cinnamon is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
+Sissy Cinnamon is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
 
 Sissy Cinnamon is a techno and house artist based in United Kingdom, with 42 gigs on soundcheck across Brighton, London and Madrid. Often billed alongside Samantha Togni, RRUDEGIRLLL and Spinks. Next up: Electrowerkz, London on Fri 15 Jan.
 
@@ -26,4 +26,4 @@ Sissy Cinnamon is a techno and house artist based in United Kingdom, with 42 gig
 
 Samantha Togni, RRUDEGIRLLL, Spinks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sissycinnamon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sissycinnamon/)*

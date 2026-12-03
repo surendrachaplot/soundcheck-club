@@ -1,8 +1,8 @@
 # Guido YZ
 
-Guido YZ is a Jungle and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
+Guido YZ is a Jungle and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Fri, 18 Dec 2026.
 
-Guido YZ is a jungle and hardcore artist based in United Kingdom, with 31 gigs on soundcheck across Amsterdam, Bristol, Lisbon and London and 1 more. Often billed alongside Janaway, The Bass Injector and Shirley Temper. Next up: The Cause, London on Fri 18 Dec.
+Guido YZ is a jungle and bass artist based in United Kingdom, with 31 gigs on soundcheck across Amsterdam, Bristol, Lisbon and London and 1 more. Often billed alongside Janaway, The Bass Injector and Shirley Temper. Next up: The Cause, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Guido YZ is a jungle and hardcore artist based in United Kingdom, with 31 gigs o
 
 Janaway, The Bass Injector, Shirley Temper
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guidoyz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guidoyz/)*

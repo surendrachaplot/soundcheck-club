@@ -1,8 +1,8 @@
 # GISZA
 
-GISZA is a Techno and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Worm, Rotterdam on Fri, 18 Dec 2026.
+GISZA is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Worm, Rotterdam on Fri, 18 Dec 2026.
 
-GISZA is a techno and r&b artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam, Rotterdam and The Hague. Often billed alongside MBQT, Ansjowvis and Diklipdaan. Next up: Worm, Rotterdam on Fri 18 Dec.
+GISZA is a techno and breakbeat artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam, Rotterdam and The Hague. Often billed alongside MBQT, Ansjowvis and Diklipdaan. Next up: Worm, Rotterdam on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ GISZA is a techno and r&b artist based in Netherlands, with 7 gigs on soundcheck
 
 MBQT, Ansjowvis, Diklipdaan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gisza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gisza/)*

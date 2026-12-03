@@ -1,8 +1,8 @@
 # Mística
 
-Mística is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat, 5 Dec 2026.
+Mística is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat, 5 Dec 2026.
 
-Mística is a club and techno artist based in Colombia, with 33 gigs on soundcheck across Bogotá and Medellin. Often billed alongside DJ Maybe, Didacta and Ritornelo. Next up: TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat 5 Dec.
+Mística is a club and techno artist based in Colombia, with 33 gigs on soundcheck across Bogotá and Medellin. Often billed alongside Didacta, DJ Maybe and Ritornelo. Next up: TBA - Bodega 17 (Cll. 17 # 68B-48), Bogotá on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mística is a club and techno artist based in Colombia, with 33 gigs on soundche
 
 ## Shares bills with
 
-DJ Maybe, Didacta, Ritornelo
+Didacta, DJ Maybe, Ritornelo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mistica-co/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mistica-co/)*

@@ -1,6 +1,6 @@
 # P-YAN
 
-P-YAN is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Tue, 8 Dec 2026.
+P-YAN is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Numm, Tokyo on Tue, 8 Dec 2026.
 
 P-YAN is a house and techno artist based in Japan, with 123 gigs on soundcheck across Hanoi, Okinawa, Osaka and Seoul and 1 more. Often billed alongside RYOKEI, YAMARCHY and Celter. Next up: Numm, Tokyo on Tue 8 Dec.
 
@@ -26,4 +26,4 @@ P-YAN is a house and techno artist based in Japan, with 123 gigs on soundcheck a
 
 RYOKEI, YAMARCHY, Celter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p-yan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p-yan/)*

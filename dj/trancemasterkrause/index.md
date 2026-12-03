@@ -1,6 +1,6 @@
 # Trancemaster Krause
 
-Trancemaster Krause is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Machine Du Moulin Rouge, Paris on Fri, 4 Dec 2026.
+Trancemaster Krause is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Machine Du Moulin Rouge, Paris on Fri, 4 Dec 2026.
 
 Trancemaster Krause is a techno and trance artist based in Germany, with 246 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 47 more. Often billed alongside Cleopard2000, Mika Heggemann and Justin Tinderdate. Next up: La Machine Du Moulin Rouge, Paris on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Trancemaster Krause is a techno and trance artist based in Germany, with 246 gig
 
 Cleopard2000, Mika Heggemann, Justin Tinderdate
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancemasterkrause/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancemasterkrause/)*

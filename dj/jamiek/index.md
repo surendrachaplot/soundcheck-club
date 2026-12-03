@@ -1,6 +1,6 @@
 # Jamie K
 
-Jamie K is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Talon Bar, New York City on Fri, 11 Dec 2026.
+Jamie K is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Talon Bar, New York City on Fri, 11 Dec 2026.
 
 Jamie K is an ebm and industrial artist based in United States of America, with 13 gigs on soundcheck across Leipzig and New York City. Often billed alongside Joe Hart (US), Mark Cage and Brad Scott. Next up: Talon Bar, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Jamie K is an ebm and industrial artist based in United States of America, with 
 
 Joe Hart (US), Mark Cage, Brad Scott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiek/)*

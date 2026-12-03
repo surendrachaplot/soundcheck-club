@@ -1,6 +1,6 @@
 # Goblin Princete
 
-Goblin Princete is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Fri, 11 Dec 2026.
+Goblin Princete is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Mondo, Baltimore on Fri, 11 Dec 2026.
 
 Goblin Princete is a club and house artist based in United States of America, with 8 gigs on soundcheck across Baltimore. Often billed alongside Amy Reid, Cadeem LaMarr and CalvoMusic. Next up: Le Mondo, Baltimore on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ Goblin Princete is a club and house artist based in United States of America, wi
 
 Amy Reid, Cadeem LaMarr, CalvoMusic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goblinprincete/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goblinprincete/)*

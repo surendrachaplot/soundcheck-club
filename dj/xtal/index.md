@@ -1,6 +1,6 @@
 # XTAL
 
-XTAL is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWWβ, Tokyo on Sat, 30 Jan 2027.
+XTAL is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WWWβ, Tokyo on Sat, 30 Jan 2027.
 
 XTAL is a house and techno artist based in Japan, with 19 gigs on soundcheck across Seoul and Tokyo. Often billed alongside AMANE, U-T and Gonno. Next up: WWWβ, Tokyo on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ XTAL is a house and techno artist based in Japan, with 19 gigs on soundcheck acr
 
 AMANE, U-T, Gonno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtal/)*

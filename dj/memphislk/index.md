@@ -1,8 +1,8 @@
 # Memphis LK
 
-Memphis LK is a House and Pop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Memphis LK is a House and Pop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Memphis LK is a house and pop artist based in Australia, with 30 gigs on soundcheck across Adelaide, Auckland, Brisbane and Brussels and 11 more. Often billed alongside Barry Can't Swim, Harry Hayes and Hasvat Informant. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+Memphis LK is a house and pop artist based in Australia, with 30 gigs on soundcheck across Adelaide, Auckland, Brisbane and Brussels and 11 more. Often billed alongside Barry Can't Swim, dameeeela and Harry Hayes. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Memphis LK is a house and pop artist based in Australia, with 30 gigs on soundch
 
 ## Shares bills with
 
-Barry Can't Swim, Harry Hayes, Hasvat Informant
+Barry Can't Swim, dameeeela, Harry Hayes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memphislk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memphislk/)*

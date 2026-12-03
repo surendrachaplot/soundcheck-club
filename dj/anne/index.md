@@ -1,6 +1,6 @@
 # ANNĒ
 
-ANNĒ is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+ANNĒ is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 ANNĒ is a techno and house artist based in Greece, with 226 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 76 more. Often billed alongside SHDW, Sera J and Alarico. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -21,17 +21,17 @@ ANNĒ is a techno and house artist based in Greece, with 226 gigs on soundcheck 
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Manning Bar, Sydney · Sat, 28 Nov 2026
 - Lardner Park, Melbourne · Fri, 27 Nov 2026
 - WE club, Thessaloniki · Sat, 21 Nov 2026
 - Schrotty, Cologne · Fri, 20 Nov 2026
 - Metro Dance Club, Alicante · Sat, 14 Nov 2026
 - Gotec, Karlsruhe · Fri, 13 Nov 2026
-- Bunker, Turin · Fri, 6 Nov 2026
-- TBA - DM @fenderbenderphl for address, Philadelphia · Sat, 31 Oct 2026
 
 ## Shares bills with
 
 SHDW, Sera J, Alarico
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne/)*

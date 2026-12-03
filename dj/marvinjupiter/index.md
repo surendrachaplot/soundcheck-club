@@ -1,8 +1,8 @@
 # Marvin Jupiter
 
-Marvin Jupiter is a Broken Beat and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Carpet Shop, London on Fri, 4 Dec 2026.
+Marvin Jupiter is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Carpet Shop, London on Fri, 4 Dec 2026.
 
-Marvin Jupiter is a broken beat and jazz artist based in United Kingdom, with 19 gigs on soundcheck across Leeds and London. Often billed alongside CasuallyClued, Juno and REO (UK). Next up: The Carpet Shop, London on Fri 4 Dec.
+Marvin Jupiter is a broken beat and house artist based in United Kingdom, with 19 gigs on soundcheck across Leeds and London. Often billed alongside CasuallyClued, Juno and REO (UK). Next up: The Carpet Shop, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Marvin Jupiter is a broken beat and jazz artist based in United Kingdom, with 19
 
 CasuallyClued, Juno (4), REO (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marvinjupiter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marvinjupiter/)*

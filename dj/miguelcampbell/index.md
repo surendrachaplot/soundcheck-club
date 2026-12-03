@@ -1,6 +1,6 @@
 # Miguel Campbell
 
-Miguel Campbell is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Warehouse, Leeds on Sat, 12 Dec 2026.
+Miguel Campbell is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Warehouse, Leeds on Sat, 12 Dec 2026.
 
 Miguel Campbell is a house and deep house artist based in United Kingdom, with 40 gigs on soundcheck across Amsterdam, Auckland, Birmingham and Edinburgh and 10 more. Often billed alongside Alexis Raphael, Shadow Child and Steven Cee. Next up: The Warehouse, Leeds on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Miguel Campbell is a house and deep house artist based in United Kingdom, with 4
 
 Alexis Raphael, Shadow Child, Steven Cee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miguelcampbell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miguelcampbell/)*

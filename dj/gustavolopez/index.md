@@ -1,6 +1,6 @@
 # Gustavo Lopez
 
-Gustavo Lopez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
+Gustavo Lopez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
 
 Gustavo Lopez is a techno and house artist based in Spain, with 21 gigs on soundcheck across Barcelona. Often billed alongside Gato, Miguel Silva and Ana Alves. Next up: Seaseaclub Barcelona, Barcelona on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Gustavo Lopez is a techno and house artist based in Spain, with 21 gigs on sound
 
 Gato, Miguel Silva, Ana Alves
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gustavolopez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gustavolopez/)*

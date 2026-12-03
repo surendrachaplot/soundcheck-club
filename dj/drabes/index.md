@@ -1,6 +1,6 @@
 # Drabes
 
-Drabes is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BASIS, Utrecht on Sat, 20 Feb 2027.
+Drabes is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BASIS, Utrecht on Sat, 20 Feb 2027.
 
 Drabes is a house and disco artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Midas Field, Bibi Seck and Dam Swindle. Next up: BASIS, Utrecht on Sat 20 Feb.
 
@@ -25,4 +25,4 @@ Drabes is a house and disco artist based in Netherlands, with 16 gigs on soundch
 
 Midas Field, Bibi Seck, Dam Swindle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drabes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drabes/)*

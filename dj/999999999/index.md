@@ -1,6 +1,6 @@
 # 999999999
 
-999999999 is a Techno and Acid artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+999999999 is a Techno and Acid artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 999999999 is a techno and acid artist based in Italy, with 332 gigs on soundcheck across Aberdeen, Adelaide, Amsterdam and Antwerp and 95 more. Often billed alongside I Hate Models, Charlie Sparks and Clara Cuvé. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -33,4 +33,4 @@
 
 I Hate Models, Charlie Sparks, Clara Cuvé
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/999999999/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/999999999/)*

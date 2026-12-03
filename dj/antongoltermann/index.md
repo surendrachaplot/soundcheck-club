@@ -1,6 +1,6 @@
 # Anton Goltermann
 
-Anton Goltermann is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RUST, Copenhagen on Thu, 25 Mar 2027.
+Anton Goltermann is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RUST, Copenhagen on Thu, 25 Mar 2027.
 
 Anton Goltermann is a house and techno artist based in Denmark, with 55 gigs on soundcheck across Copenhagen. Often billed alongside DJ 2LATE, ASTA MARI and Arto. Next up: RUST, Copenhagen on Thu 25 Mar.
 
@@ -26,4 +26,4 @@ Anton Goltermann is a house and techno artist based in Denmark, with 55 gigs on 
 
 DJ 2LATE, ASTA MARI, Arto (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antongoltermann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antongoltermann/)*

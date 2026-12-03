@@ -1,6 +1,6 @@
 # ryota dj
 
-ryota dj is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed, 30 Dec 2026.
+ryota dj is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed, 30 Dec 2026.
 
 ryota dj is a bass and garage artist based in Japan, with 103 gigs on soundcheck across Bali, Bangkok, Barcelona and Brighton and 22 more. Often billed alongside Ryota, SAMO (JP) and kengotaki. Next up: Namura Zosenjo Atochi / Creative Center Osaka, Osaka on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ ryota dj is a bass and garage artist based in Japan, with 103 gigs on soundcheck
 
 Ryota, SAMO (JP), kengotaki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryotadj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryotadj/)*

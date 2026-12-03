@@ -1,6 +1,6 @@
 # Ahiram
 
-Ahiram is a Electronica and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gazebo, Stockholm on Sat, 12 Dec 2026.
+Ahiram is a Electronica and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gazebo, Stockholm on Sat, 12 Dec 2026.
 
 Ahiram is an electronica and minimal artist based in Sweden, with 13 gigs on soundcheck across Oslo and Stockholm. Often billed alongside Hraach, Victor Norman and Ed Noodle. Next up: Gazebo, Stockholm on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Ahiram is an electronica and minimal artist based in Sweden, with 13 gigs on sou
 
 Hraach, Victor Norman, Ed Noodle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ahiram/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ahiram/)*

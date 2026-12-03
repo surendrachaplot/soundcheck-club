@@ -1,8 +1,8 @@
 # Sara P
 
-Sara P is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Limehouse Town Hall, London on Sat, 13 Feb 2027.
+Sara P is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Limehouse Town Hall, London on Sat, 13 Feb 2027.
 
-Sara P is a techno and house artist based in United Kingdom, with 18 gigs on soundcheck across London. Often billed alongside Bushy Squirrel, Folek and MARIUS SEBASTIAN. Next up: Limehouse Town Hall, London on Sat 13 Feb.
+Sara P is a house and techno artist based in United Kingdom, with 18 gigs on soundcheck across London. Often billed alongside Bushy Squirrel, Folek and MARIUS SEBASTIAN. Next up: Limehouse Town Hall, London on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sara P is a techno and house artist based in United Kingdom, with 18 gigs on sou
 
 Bushy Squirrel, Folek, MARIUS SEBASTIAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarap/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarap/)*

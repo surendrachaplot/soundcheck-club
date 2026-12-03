@@ -1,8 +1,8 @@
 # Fauren
 
-Fauren is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rhythm, Toronto on Fri, 18 Dec 2026.
+Fauren is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rhythm, Toronto on Fri, 18 Dec 2026.
 
-Fauren is a minimal and house artist, with 15 gigs on soundcheck across Toronto. Often billed alongside Thomas James, Greg Burke and Hair Gel. Next up: Rhythm, Toronto on Fri 18 Dec.
+Fauren is a house and minimal artist, with 15 gigs on soundcheck across Toronto. Often billed alongside Thomas James, Greg Burke and Hair Gel. Next up: Rhythm, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Fauren is a minimal and house artist, with 15 gigs on soundcheck across Toronto.
 
 Thomas James (2), Greg Burke, Hair Gel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fauren-co/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fauren-co/)*

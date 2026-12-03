@@ -1,8 +1,8 @@
 # Betical
 
-Betical is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 19 Dec 2026.
+Betical is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Sat, 19 Dec 2026.
 
-Betical is a house and techno artist based in France, with 45 gigs on soundcheck across Amsterdam, Athens, Bali and Bangkok and 19 more. Often billed alongside ANNA, Alex Wann and Bibi Seck. Next up: Do Not Sit On The Furniture, Miami on Sat 19 Dec.
+Betical is a house and techno artist based in France, with 45 gigs on soundcheck across Amsterdam, Athens, Bali and Bangkok and 19 more. Often billed alongside Alex Wann, Âme and ANNA. Next up: Do Not Sit On The Furniture, Miami on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Betical is a house and techno artist based in France, with 45 gigs on soundcheck
 
 ## Shares bills with
 
-ANNA, Alex Wann, Bibi Seck
+Alex Wann, Âme, ANNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betical/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/betical/)*

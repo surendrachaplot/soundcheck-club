@@ -1,8 +1,8 @@
 # Dora (UK)
 
-Dora (UK) is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sun, 27 Dec 2026.
+Dora (UK) is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Sun, 27 Dec 2026.
 
-Dora (UK) is a techno and progressive house artist, with 5 gigs on soundcheck across London. Often billed alongside Eksish, !NN and Adi (CO). Next up: FOLD, London on Sun 27 Dec.
+Dora (UK) is a progressive house and techno artist, with 5 gigs on soundcheck across London. Often billed alongside Eksish, ___Maya and !NN. Next up: FOLD, London on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Dora (UK) is a techno and progressive house artist, with 5 gigs on soundcheck ac
 
 ## Shares bills with
 
-Eksish, !NN, Adi (CO)
+Eksish, ___Maya, !NN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dora-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dora-4/)*

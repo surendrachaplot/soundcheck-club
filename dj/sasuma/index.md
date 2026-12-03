@@ -1,6 +1,6 @@
 # Sasuma
 
-Sasuma is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Helios37, Cologne on Thu, 31 Dec 2026.
+Sasuma is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Helios37, Cologne on Thu, 31 Dec 2026.
 
 Sasuma is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Cologne and Düsseldorf. Often billed alongside HENNESY, SPEEDO and Pamela Rave. Next up: Helios37, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Sasuma is a techno and trance artist based in Germany, with 11 gigs on soundchec
 
 HENNESY, SPEEDO (2), Pamela Rave
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sasuma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sasuma/)*

@@ -1,6 +1,6 @@
 # Jasmin Blust
 
-Jasmin Blust is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kurhaus Baden-Baden, Baden-w-rttemberg on Tue, 5 Jan 2027.
+Jasmin Blust is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kurhaus Baden-Baden, Baden-w-rttemberg on Tue, 5 Jan 2027.
 
 Jasmin Blust is a techno and progressive house artist based in Germany, with 15 gigs on soundcheck across Amsterdam, Baden W Rttemberg, Basel and Berlin and 5 more. Often billed alongside Alle Farben, AKA AKA and Lilly Palmer. Next up: Kurhaus Baden-Baden, Baden W Rttemberg on Tue 5 Jan.
 
@@ -25,4 +25,4 @@ Jasmin Blust is a techno and progressive house artist based in Germany, with 15 
 
 Alle Farben, AKA AKA, Lilly Palmer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasminblust/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasminblust/)*

@@ -1,8 +1,8 @@
 # Gáme
 
-Gáme is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Edison, Monterrey on Sat, 12 Dec 2026.
+Gáme is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Edison, Monterrey on Sat, 12 Dec 2026.
 
-Gáme is a progressive house and house artist based in Mexico, with 12 gigs on soundcheck across Barcelona, Guadalajara, Mexico City and Monterrey. Often billed alongside Colossio, Cabizbajo and Cano (MX). Next up: Club Edison, Monterrey on Sat 12 Dec.
+Gáme is a progressive house and deep house artist based in Mexico, with 12 gigs on soundcheck across Barcelona, Guadalajara, Mexico City and Monterrey. Often billed alongside Colossio, Cabizbajo and Cano (MX). Next up: Club Edison, Monterrey on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Gáme is a progressive house and house artist based in Mexico, with 12 gigs on s
 
 Colossio, Cabizbajo, Cano (MX)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/game/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/game/)*

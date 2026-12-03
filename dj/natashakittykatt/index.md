@@ -1,6 +1,6 @@
 # Natasha Kitty Katt
 
-Natasha Kitty Katt is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at CANVAS, Dundee on Sat, 12 Dec 2026.
+Natasha Kitty Katt is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at CANVAS, Dundee on Sat, 12 Dec 2026.
 
 Natasha Kitty Katt is a disco and house artist based in United Kingdom, with 61 gigs on soundcheck across Dundee, Edinburgh, Glasgow and Leeds and 9 more. Often billed alongside Dicky Trisco, Craig Smith and Young Pulse. Next up: CANVAS, Dundee on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Natasha Kitty Katt is a disco and house artist based in United Kingdom, with 61 
 
 Dicky Trisco, Craig Smith, Young Pulse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natashakittykatt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natashakittykatt/)*

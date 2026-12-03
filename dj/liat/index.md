@@ -1,8 +1,8 @@
 # Lia T
 
-Lia T is a Experimental and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fremantle Arts Centre, Perth on Sun, 20 Dec 2026.
+Lia T is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fremantle Arts Centre, Perth on Sun, 20 Dec 2026.
 
-Lia T is an experimental and dub techno artist based in Australia, with 16 gigs on soundcheck across Perth and Sydney. Often billed alongside Rok Riley, Jxnior and Montana. Next up: Fremantle Arts Centre, Perth on Sun 20 Dec.
+Lia T is an experimental and bass artist based in Australia, with 16 gigs on soundcheck across Perth and Sydney. Often billed alongside Rok Riley, Jxnior and Montana. Next up: Fremantle Arts Centre, Perth on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lia T is an experimental and dub techno artist based in Australia, with 16 gigs 
 
 Rok Riley, Jxnior, Montana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liat/)*

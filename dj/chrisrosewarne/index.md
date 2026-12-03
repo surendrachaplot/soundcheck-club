@@ -1,6 +1,6 @@
 # Chris Rosewarne
 
-Chris Rosewarne is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar v Krymský, Prague on Fri, 8 Jan 2027.
+Chris Rosewarne is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar v Krymský, Prague on Fri, 8 Jan 2027.
 
 Chris Rosewarne is a tech house and house artist based in United Kingdom, with 8 gigs on soundcheck across Prague. Often billed alongside SAAB, Nicco Lupen and Sam Gittis. Next up: Bar v Krymský, Prague on Fri 8 Jan.
 
@@ -24,4 +24,4 @@ Chris Rosewarne is a tech house and house artist based in United Kingdom, with 8
 
 SAAB, Nicco Lupen, Sam Gittis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisrosewarne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisrosewarne/)*

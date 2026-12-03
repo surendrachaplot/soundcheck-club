@@ -1,6 +1,6 @@
 # Cassiopeia
 
-Cassiopeia is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Senser (UK / Live)" on Sun, 6 Dec 2026.
+Cassiopeia is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Senser (UK / Live)" on Sun, 6 Dec 2026.
 
 Cassiopeia is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, with line-ups including Kontravoid and Nation Unrest. See dates, start times and who's playing. Revaler Str. 99, 10245 Berlin, Germany.
 
@@ -16,4 +16,4 @@ Cassiopeia is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, wit
 
 Revaler Str. 99, 10245 Berlin, Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/cassiopeia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/cassiopeia/)*

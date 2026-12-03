@@ -1,8 +1,8 @@
 # Lee Gamble
 
-Lee Gamble is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
+Lee Gamble is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
 
-Lee Gamble is a techno and experimental artist based in United Kingdom, with 66 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 29 more. Often billed alongside ojoo, Crystallmess and JASSS. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
+Lee Gamble is a techno and bass artist based in United Kingdom, with 66 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 29 more. Often billed alongside ojoo, Crystallmess and JASSS. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Lee Gamble is a techno and experimental artist based in United Kingdom, with 66 
 
 ojoo, Crystallmess, JASSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leegamble/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leegamble/)*

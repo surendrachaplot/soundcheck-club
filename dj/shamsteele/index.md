@@ -1,8 +1,8 @@
 # Sham Steele
 
-Sham Steele is a House and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
+Sham Steele is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
 
-Sham Steele is a house and dancehall artist, with 39 gigs on soundcheck across Birmingham, Glasgow, Leeds and London and 2 more. Often billed alongside Adele Tondu, HARUNA and Reon Vanger. Next up: Stage and Radio, Manchester on Fri 11 Dec.
+Sham Steele is a house and afro house artist, with 39 gigs on soundcheck across Birmingham, Glasgow, Leeds and London and 2 more. Often billed alongside Adele Tondu, HARUNA and Reon Vanger. Next up: Stage and Radio, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sham Steele is a house and dancehall artist, with 39 gigs on soundcheck across B
 
 Adele Tondu, HARUNA (2), Reon Vanger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shamsteele/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shamsteele/)*

@@ -1,8 +1,8 @@
 # Mr. Increible
 
-Mr. Increible is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zona Rosa, Mexico City on Sat, 5 Dec 2026.
+Mr. Increible is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zona Rosa, Mexico City on Sat, 5 Dec 2026.
 
-Mr. Increible is a techno and house artist based in Mexico, with 19 gigs on soundcheck across Mexico City and Monterrey. Often billed alongside Le Fortier, Denisse Leilany and Fortier. Next up: Zona Rosa, Mexico City on Sat 5 Dec.
+Mr. Increible is a techno and hardcore artist based in Mexico, with 19 gigs on soundcheck across Mexico City and Monterrey. Often billed alongside Le Fortier, Denisse Leilany and Fortier. Next up: Zona Rosa, Mexico City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Mr. Increible is a techno and house artist based in Mexico, with 19 gigs on soun
 
 Le Fortier, Denisse Leilany, Fortier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.increible/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.increible/)*

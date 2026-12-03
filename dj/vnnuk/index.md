@@ -1,8 +1,8 @@
 # VNNUK
 
-VNNUK is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bike Jesus, Prague on Sat, 19 Dec 2026.
+VNNUK is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bike Jesus, Prague on Sat, 19 Dec 2026.
 
-VNNUK is a techno and experimental artist based in Czech Republic, with 33 gigs on soundcheck across Prague. Often billed alongside Atlaskin, zazitech and 3ever. Next up: Bike Jesus, Prague on Sat 19 Dec.
+VNNUK is a techno and ambient artist based in Czech Republic, with 33 gigs on soundcheck across Prague. Often billed alongside Atlaskin, zazitech and 3ever. Next up: Bike Jesus, Prague on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ VNNUK is a techno and experimental artist based in Czech Republic, with 33 gigs 
 
 Atlaskin, zazitech, 3ever
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vnnuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vnnuk/)*

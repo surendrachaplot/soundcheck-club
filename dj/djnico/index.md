@@ -1,6 +1,6 @@
 # Dj Nico
 
-Dj Nico is a Club and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
+Dj Nico is a Club and Ghetto Tech artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
 
 Dj Nico is a club and ghetto tech artist based in United States of America, with 69 gigs on soundcheck across Atlanta, Baltimore, Chicago and Detroit and 15 more. Often billed alongside Cquestt, Qemist and shekdash. Next up: Over Under, Miami on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Dj Nico is a club and ghetto tech artist based in United States of America, with
 
 Cquestt, Qemist, shekdash
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnico/)*

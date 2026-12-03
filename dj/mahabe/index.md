@@ -1,6 +1,6 @@
 # Mahabe
 
-Mahabe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mono, Rotterdam on Sat, 5 Dec 2026.
+Mahabe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mono, Rotterdam on Sat, 5 Dec 2026.
 
 Mahabe is a house and techno artist based in Netherlands, with 34 gigs on soundcheck across Amsterdam, Netherlands, Rotterdam and Utrecht. Often billed alongside Bastienne, TAFKAMP and Mauro Moreno. Next up: Mono, Rotterdam on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mahabe is a house and techno artist based in Netherlands, with 34 gigs on soundc
 
 Bastienne, TAFKAMP, Mauro Moreno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mahabe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mahabe/)*

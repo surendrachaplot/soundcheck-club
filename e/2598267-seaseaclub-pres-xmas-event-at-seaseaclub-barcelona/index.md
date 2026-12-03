@@ -1,6 +1,6 @@
 # Seaseaclub pres. Xmas Event at Seaseaclub Barcelona
 
-Seaseaclub pres. Xmas Event at Seaseaclub Barcelona on Sat 19 Dec, Barcelona. 11 artists: Alex (ES), Alex Pott, Ana Alves and Catalina and 7 more. Techno and House. See the line-up on soundcheck.
+Seaseaclub pres. Xmas Event at Seaseaclub Barcelona on Sat 19 Dec, Barcelona. 12 artists: Alex (ES), Alex Pott, Ana Alves and Catalina and 8 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -20,6 +20,7 @@ Seaseaclub pres. Xmas Event at Seaseaclub Barcelona on Sat 19 Dec, Barcelona. 11
 - MARYO
 - MostWanted
 - PAULA ZAPY
+- RŌ(AR)
 - Sampol
 
 *Source: [soundcheck](https://soundcheck.club/e/2598267-seaseaclub-pres-xmas-event-at-seaseaclub-barcelona/)*

@@ -1,6 +1,6 @@
 # Becking
 
-Becking is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parallel, Amsterdam on Fri, 4 Dec 2026.
+Becking is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parallel, Amsterdam on Fri, 4 Dec 2026.
 
 Becking is a garage and house artist based in Netherlands, with 22 gigs on soundcheck across Amsterdam, Leeds, London and Manchester. Often billed alongside Kirilski, Pura Pachanga and Snooz. Next up: Parallel, Amsterdam on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Becking is a garage and house artist based in Netherlands, with 22 gigs on sound
 
 Kirilski, Pura Pachanga, Snooz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/becking/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/becking/)*

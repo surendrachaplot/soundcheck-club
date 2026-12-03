@@ -1,6 +1,6 @@
 # Mira
 
-Mira is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sat, 19 Dec 2026.
+Mira is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Sat, 19 Dec 2026.
 
 Mira is a house and techno artist based in Germany, with 214 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 45 more. Often billed alongside Chris Schwarzwälder, Britta Arnold and Caleesi. Next up: WOMB, Tokyo on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Mira is a house and techno artist based in Germany, with 214 gigs on soundcheck 
 
 Chris Schwarzwälder, Britta Arnold, Caleesi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mira/)*

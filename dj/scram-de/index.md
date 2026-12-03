@@ -1,8 +1,8 @@
 # scram
 
-scram is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
+scram is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
 
-scram is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin and Madrid. Often billed alongside Reka Zalan, STASIC and THNTS. Next up: ://about blank, Berlin on Thu 24 Dec.
+scram is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin and Madrid. Often billed alongside derRaab, Reka Zalan and STASIC. Next up: ://about blank, Berlin on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ scram is a house and techno artist based in Germany, with 13 gigs on soundcheck 
 
 ## Shares bills with
 
-Reka Zalan, STASIC, THNTS
+derRaab, Reka Zalan, STASIC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scram-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scram-de/)*

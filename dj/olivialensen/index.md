@@ -1,6 +1,6 @@
 # OLIVIA LENSEN
 
-OLIVIA LENSEN is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
+OLIVIA LENSEN is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Sieraad, Amsterdam on Sat, 12 Dec 2026.
 
 OLIVIA LENSEN is a house and techno artist based in Netherlands, with 71 gigs on soundcheck across Amsterdam, Cologne, Dortmund / Essen and Netherlands and 3 more. Often billed alongside Freddi, Lisa Korver and NewTone. Next up: Het Sieraad, Amsterdam on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ OLIVIA LENSEN is a house and techno artist based in Netherlands, with 71 gigs on
 
 Freddi, Lisa Korver, NewTone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olivialensen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olivialensen/)*

@@ -1,8 +1,8 @@
 # Batida
 
-Batida is a Club and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
+Batida is a Afro House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
 
-Batida is a club and disco artist, with 8 gigs on soundcheck across Bucharest, Lisbon and Lyon. Often billed alongside 2ManyDJs, AVÖ (PT) and Adriana Ruas. Next up: Casa Capitão, Lisbon on Sat 5 Dec.
+Batida is an afro house and club artist, with 8 gigs on soundcheck across Bucharest, Lisbon and Lyon. Often billed alongside 2ManyDJs, Adriana Ruas and Amulador. Next up: Casa Capitão, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Batida is a club and disco artist, with 8 gigs on soundcheck across Bucharest, L
 
 ## Shares bills with
 
-2ManyDJs, AVÖ (PT), Adriana Ruas
+2ManyDJs, Adriana Ruas, Amulador
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/batida/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/batida/)*

@@ -1,8 +1,8 @@
 # Rosa Pistola
 
-Rosa Pistola is a Reggaeton and Latin Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmen Camina, Strasbourg on Fri, 11 Dec 2026.
+Rosa Pistola is a Reggaeton and Latin Bass artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmen Camina, Strasbourg on Fri, 11 Dec 2026.
 
-Rosa Pistola is a reggaeton and latin bass artist based in Colombia, with 121 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 36 more. Often billed alongside Bclip, Freebot and DJ Travella. Next up: Karmen Camina, Strasbourg on Fri 11 Dec.
+Rosa Pistola is a reggaeton and latin bass artist based in Colombia, with 122 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 36 more. Often billed alongside Bclip, Freebot and Debit. Next up: Karmen Camina, Strasbourg on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Rosa Pistola is a reggaeton and latin bass artist based in Colombia, with 121 gi
 | Sat, 12 Dec 2026 | La Machine Du Moulin Rouge | Paris |
 | Sat, 12 Dec 2026 | La Machine Du Moulin Rouge | Paris |
 | Sat, 19 Dec 2026 | Radio Estrella | Bogotá |
+| Fri, 22 Jan 2027 | The Great Northern | San Francisco/Oakland |
 
 ## Recently played
 
@@ -26,6 +27,6 @@ Rosa Pistola is a reggaeton and latin bass artist based in Colombia, with 121 gi
 
 ## Shares bills with
 
-Bclip, Freebot, DJ Travella
+Bclip, Freebot, Debit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosapistola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosapistola/)*

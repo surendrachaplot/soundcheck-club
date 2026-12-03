@@ -1,6 +1,6 @@
 # dj bootymagic
 
-dj bootymagic is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
+dj bootymagic is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
 
 dj bootymagic is a techno and house artist based in Denmark, with 40 gigs on soundcheck across Copenhagen. Often billed alongside Baime, Arto and Anna Logic. Next up: MODULE, Copenhagen on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ dj bootymagic is a techno and house artist based in Denmark, with 40 gigs on sou
 
 Baime, Arto (2), Anna Logic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbootymagic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbootymagic/)*

@@ -1,8 +1,8 @@
 # ovrrride
 
-ovrrride is a Bass and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
+ovrrride is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Live Haus, Tokyo on Fri, 4 Dec 2026.
 
-ovrrride is a bass and hip-hop artist based in Japan, with 11 gigs on soundcheck across Tohoku and Tokyo. Often billed alongside DUCK, BLUEMEW and Shimon Taka. Next up: Live Haus, Tokyo on Fri 4 Dec.
+ovrrride is a bass and electro artist based in Japan, with 11 gigs on soundcheck across Tohoku and Tokyo. Often billed alongside DUCK, BLUEMEW and Shimon Taka. Next up: Live Haus, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ ovrrride is a bass and hip-hop artist based in Japan, with 11 gigs on soundcheck
 
 DUCK, BLUEMEW, Shimon Taka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ovrrride/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ovrrride/)*

@@ -1,8 +1,8 @@
 # zicke kuh
 
-zicke kuh is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+zicke kuh is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-zicke kuh is a techno and trance artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Popsen, Deltapeak and FRÆNCIS. Next up: ÆDEN, Berlin on Fri 11 Dec.
+zicke kuh is a techno and trance artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Popsen, bbymeister and Deltapeak. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ zicke kuh is a techno and trance artist based in Germany, with 17 gigs on soundc
 
 ## Shares bills with
 
-Popsen, Deltapeak, FRÆNCIS
+Popsen, bbymeister, Deltapeak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zickekuh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zickekuh/)*

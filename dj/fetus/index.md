@@ -1,6 +1,6 @@
 # Fetus
 
-Fetus is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Daphnia, Osaka on Fri, 11 Dec 2026.
+Fetus is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Daphnia, Osaka on Fri, 11 Dec 2026.
 
 Fetus is a bass and techno artist based in Japan, with 46 gigs on soundcheck across Chengdu, Kyoto, Osaka and Seoul and 2 more. Often billed alongside Oyubi, Seimei and Albino Sound. Next up: Club Daphnia, Osaka on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Fetus is a bass and techno artist based in Japan, with 46 gigs on soundcheck acr
 
 Oyubi, Seimei, Albino Sound
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fetus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fetus/)*

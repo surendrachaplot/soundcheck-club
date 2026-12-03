@@ -1,6 +1,6 @@
 # Deenamic
 
-Deenamic is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oven Club, Valencia on Fri, 11 Dec 2026.
+Deenamic is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oven Club, Valencia on Fri, 11 Dec 2026.
 
 Deenamic is a house and deep house artist based in Spain, with 6 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside Rafa Santos, ANIMANUEL and Ariezzz. Next up: Oven Club, Valencia on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ Deenamic is a house and deep house artist based in Spain, with 6 gigs on soundch
 
 Rafa Santos, ANIMANUEL, Ariezzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deenamic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deenamic/)*

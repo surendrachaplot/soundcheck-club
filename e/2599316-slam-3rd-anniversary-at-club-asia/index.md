@@ -1,6 +1,6 @@
 # SLAM 3rd Anniversary at club asia
 
-SLAM 3rd Anniversary at club asia on Fri 15 Jan, Tokyo. 15 artists: 2nd Floor, Albino Sound, aruto and Dayzero and 11 more. Techno and Bass. See the line-up on soundcheck.
+SLAM 3rd Anniversary at club asia on Fri 15 Jan, Tokyo. 14 artists: 2nd Floor, Albino Sound, aruto and Dayzero and 10 more. Techno and Bass. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -18,7 +18,6 @@ SLAM 3rd Anniversary at club asia on Fri 15 Jan, Tokyo. 15 artists: 2nd Floor, A
 - HAYATE
 - Herbalistek
 - m-int
-- Ma Sha
 - MAYUDEPTH
 - MoEPiKA
 - Pine

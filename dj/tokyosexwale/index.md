@@ -1,6 +1,6 @@
 # Tokyo Sexwale
 
-Tokyo Sexwale is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
+Tokyo Sexwale is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
 
 Tokyo Sexwale is a house and techno artist, with 37 gigs on soundcheck across Melbourne, San Diego and Sydney. Often billed alongside Elijah Something, Caleb Jackson and Silly Lily. Next up: Chinese Laundry, Sydney on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Tokyo Sexwale is a house and techno artist, with 37 gigs on soundcheck across Me
 
 Elijah Something, Caleb Jackson, Silly Lily
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokyosexwale/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokyosexwale/)*

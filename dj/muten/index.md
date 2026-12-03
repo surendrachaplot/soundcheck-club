@@ -1,8 +1,8 @@
 # Muten
 
-Muten is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage 442, Barcelona on Fri, 18 Dec 2026.
+Muten is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage 442, Barcelona on Fri, 18 Dec 2026.
 
-Muten is a techno and drum & bass artist based in Uruguay, with 12 gigs on soundcheck across Barcelona, Brussels, Medellin and Naples and 1 more. Often billed alongside Dso, Andrey Pushkarev and Camea. Next up: Garage 442, Barcelona on Fri 18 Dec.
+Muten is a drum & bass and techno artist based in Uruguay, with 12 gigs on soundcheck across Barcelona, Brussels, Medellin and Naples and 1 more. Often billed alongside Dso, Andrey Pushkarev and Camea. Next up: Garage 442, Barcelona on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Muten is a techno and drum & bass artist based in Uruguay, with 12 gigs on sound
 
 Dso, Andrey Pushkarev, Camea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muten/)*

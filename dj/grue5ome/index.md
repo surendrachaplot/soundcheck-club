@@ -1,8 +1,8 @@
 # GRUE5OME
 
-GRUE5OME is a Neo Perreo and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
+GRUE5OME is a Neo Perreo and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Over Under, Miami on Sat, 5 Dec 2026.
 
-GRUE5OME is a neo perreo and reggaeton artist based in United States of America, with 23 gigs on soundcheck across Florida and Miami. Often billed alongside Racci, Lady Narcisse and Trippie Hippie (US). Next up: Over Under, Miami on Sat 5 Dec.
+GRUE5OME is a neo perreo and ghetto tech artist based in United States of America, with 23 gigs on soundcheck across Florida and Miami. Often billed alongside Racci, Lady Narcisse and Trippie Hippie (US). Next up: Over Under, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ GRUE5OME is a neo perreo and reggaeton artist based in United States of America,
 
 Racci, Lady Narcisse, Trippie Hippie (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grue5ome/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grue5ome/)*

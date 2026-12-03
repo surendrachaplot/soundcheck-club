@@ -1,6 +1,6 @@
 # AJNA
 
-AJNA is a House and Afro House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Somewhere Nowhere NYC, New York City on Sun, 6 Dec 2026.
+AJNA is a House and Afro House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Somewhere Nowhere NYC, New York City on Sun, 6 Dec 2026.
 
 AJNA is a house and afro house artist based in Belgium, with 48 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 18 more. Often billed alongside Samm (BE), Maxi Meraki and Samm. Next up: Somewhere Nowhere NYC, New York City on Sun 6 Dec.
 
@@ -29,4 +29,4 @@ AJNA is a house and afro house artist based in Belgium, with 48 gigs on soundche
 
 Samm (BE), Maxi Meraki, Samm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ajna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ajna/)*

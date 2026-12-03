@@ -1,8 +1,8 @@
 # Matt Bird aka Birdman
 
-Matt Bird aka Birdman is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WaterBear Venue, Brighton on Fri, 11 Dec 2026.
+Matt Bird aka Birdman is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WaterBear Venue, Brighton on Fri, 11 Dec 2026.
 
-Matt Bird aka Birdman is a progressive house and techno artist based in United Kingdom, with 5 gigs on soundcheck across Brighton. Often billed alongside Sp.oon, Xpanda and Nadia. Next up: WaterBear Venue, Brighton on Fri 11 Dec.
+Matt Bird aka Birdman is a progressive house and techno artist based in United Kingdom, with 5 gigs on soundcheck across Brighton. Often billed alongside Sp.oon, Xpanda and ÉRIU. Next up: WaterBear Venue, Brighton on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Matt Bird aka Birdman is a progressive house and techno artist based in United K
 
 ## Shares bills with
 
-Sp.oon, Xpanda, Nadia
+Sp.oon, Xpanda, ÉRIU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattbirdakabirdman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattbirdakabirdman/)*

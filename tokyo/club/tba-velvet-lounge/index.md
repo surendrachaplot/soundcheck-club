@@ -1,6 +1,6 @@
 # TBA - VELVET Lounge
 
-TBA - VELVET Lounge is a music venue in Tokyo with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "VELVET Lounge (Melodic Techno)" on Thu, 3 Dec 2026.
+TBA - VELVET Lounge is a music venue in Tokyo with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "VELVET Lounge (Melodic Techno)" on Thu, 3 Dec 2026.
 
 TBA - VELVET Lounge is a music venue in Tokyo listed on soundcheck. 6 upcoming gigs, with line-ups including GOLDEN ROA, MonochroME and YUXI. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ TBA - VELVET Lounge is a music venue in Tokyo listed on soundcheck. 6 upcoming g
 | Fri, 11 Dec 2026 | VELVET LOUNGE 1st Anniversary - DRIVING TECHNO | GOLDEN ROA, YUXI |
 | Sat, 12 Dec 2026 | VELVET LOUNGE 1st Anniversary - MELODIC TECHNO.TECH HOUSE | MonochroME (2) |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/tba-velvet-lounge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/tba-velvet-lounge/)*

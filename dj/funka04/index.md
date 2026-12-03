@@ -1,6 +1,6 @@
 # FUNKA04
 
-FUNKA04 is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Silodom, Saarland on Sat, 26 Dec 2026.
+FUNKA04 is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Silodom, Saarland on Sat, 26 Dec 2026.
 
 FUNKA04 is a techno and house artist based in Germany, with 28 gigs on soundcheck across Amsterdam, Baden W Rttemberg, Berlin and Dresden and 9 more. Often billed alongside Skotsch, Dj Kero B and MATRIX3K. Next up: Silodom, Saarland on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ FUNKA04 is a techno and house artist based in Germany, with 28 gigs on soundchec
 
 Skotsch, Dj Kero B, MATRIX3K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funka04/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funka04/)*

@@ -1,6 +1,6 @@
 # Via Seri
 
-Via Seri is a Amapiano and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
+Via Seri is a Amapiano and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
 
 Via Seri is an amapiano and afro house artist based in United Kingdom, with 54 gigs on soundcheck across Berlin, Birmingham, London and Paris and 1 more. Often billed alongside Supa D, Shenin Amara and Jerome Six. Next up: Ministry Of Sound, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Via Seri is an amapiano and afro house artist based in United Kingdom, with 54 g
 
 Supa D, Shenin Amara, Jerome Six
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viaseri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viaseri/)*

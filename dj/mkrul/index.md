@@ -1,8 +1,8 @@
 # MKRUL
 
-MKRUL is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
+MKRUL is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
 
-MKRUL is a club and techno artist, with 5 gigs on soundcheck across Mexico City. Often billed alongside Botelo, Ariadna Sanjuan and DJ Hiccup. Next up: YuYu Cine Club, Mexico City on Sat 19 Dec.
+MKRUL is a club and hardcore artist, with 5 gigs on soundcheck across Mexico City. Often billed alongside Botelo, Ariadna Sanjuan and DJ Hiccup. Next up: YuYu Cine Club, Mexico City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ MKRUL is a club and techno artist, with 5 gigs on soundcheck across Mexico City.
 
 Botelo, Ariadna Sanjuan, DJ Hiccup
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mkrul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mkrul/)*

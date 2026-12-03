@@ -1,6 +1,6 @@
 # Lewii (2)
 
-Lewii (2) is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
+Lewii (2) is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M-BIA, Berlin on Thu, 31 Dec 2026.
 
 Lewii is a psytrance and trance artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Daora, Texo and John Kotti. Next up: M-BIA, Berlin on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Lewii is a psytrance and trance artist based in Germany, with 6 gigs on soundche
 
 Daora, Texo, John Kotti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewii-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewii-2/)*

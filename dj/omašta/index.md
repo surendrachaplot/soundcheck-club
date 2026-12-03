@@ -1,8 +1,8 @@
 # Omašta
 
-Omašta is a Grime and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
+Omašta is a Grime and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
 
-Omašta is a grime and club artist based in United Kingdom, with 14 gigs on soundcheck across London and Sheffield. Often billed alongside Eze, Zeki and MYNA. Next up: Gut Level, Sheffield on Fri 11 Dec.
+Omašta is a grime and club artist based in United Kingdom, with 14 gigs on soundcheck across London and Sheffield. Often billed alongside Eze, Zeki and colecta. Next up: Gut Level, Sheffield on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Omašta is a grime and club artist based in United Kingdom, with 14 gigs on soun
 
 ## Shares bills with
 
-Eze, Zeki, MYNA
+Eze, Zeki, colecta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omašta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omašta/)*

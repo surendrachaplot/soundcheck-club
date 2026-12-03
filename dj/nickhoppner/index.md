@@ -1,6 +1,6 @@
 # Nick Höppner
 
-Nick Höppner is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Nick Höppner is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Nick Höppner is a house and techno artist based in Germany, with 49 gigs on soundcheck across Amsterdam, Beijing, Berlin and Chengdu and 10 more. Often billed alongside Soundstream, Steffi and JakoJako. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Nick Höppner is a house and techno artist based in Germany, with 49 gigs on sou
 
 Soundstream, Steffi, JakoJako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickhoppner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickhoppner/)*

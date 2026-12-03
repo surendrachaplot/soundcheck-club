@@ -1,8 +1,8 @@
 # Akilla
 
-Akilla is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Usquare, Brussels on Sat, 12 Dec 2026.
+Akilla is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Usquare, Brussels on Sat, 12 Dec 2026.
 
-Akilla is a house and disco artist based in Belgium, with 4 gigs on soundcheck across Brussels and Ghent. Often billed alongside Arian Zand, Bafana and Cröak. Next up: Usquare, Brussels on Sat 12 Dec.
+Akilla is a disco and house artist based in Belgium, with 4 gigs on soundcheck across Brussels and Ghent. Often billed alongside Arian Zand, Bafana and Cröak. Next up: Usquare, Brussels on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ Akilla is a house and disco artist based in Belgium, with 4 gigs on soundcheck a
 
 Arian Zand, Bafana, Cröak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akilla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akilla/)*

@@ -1,6 +1,6 @@
 # Genki Tanaka
 
-Genki Tanaka is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
+Genki Tanaka is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
 
 Genki Tanaka is a house and techno artist based in Japan, with 78 gigs on soundcheck across Melbourne, Osaka, Seoul and Sydney and 1 more. Often billed alongside Kamome, Peteza and TORAO. Next up: Mitsuki, Tokyo on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ Genki Tanaka is a house and techno artist based in Japan, with 78 gigs on soundc
 
 Kamome, Peteza, TORAO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genkitanaka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genkitanaka/)*

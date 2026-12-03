@@ -1,6 +1,6 @@
 # Cristina Lazic - Per Hammar at Flash
 
-Cristina Lazic - Per Hammar at Flash on Fri 8 Jan, Washington DC. 2 artists: Cristina Lazic and Per Hammar. House and Minimal. See the line-up on soundcheck.
+Cristina Lazic - Per Hammar at Flash on Fri 8 Jan, Washington DC. 3 artists: Cristina Lazic, DURFY and Per Hammar. House and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ Cristina Lazic - Per Hammar at Flash on Fri 8 Jan, Washington DC. 2 artists: Cri
 ## Line-up
 
 - Cristina Lazic
+- DURFY
 - Per Hammar
 
 *Source: [soundcheck](https://soundcheck.club/e/2597264-cristina-lazic-per-hammar-at-flash/)*

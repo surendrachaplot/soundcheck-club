@@ -1,8 +1,8 @@
 # 96 Back
 
-96 Back is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
+96 Back is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
 
-96 Back is an experimental and techno artist based in United Kingdom, with 56 gigs on soundcheck across Beijing, Berlin, Bristol and Brussels and 16 more. Often billed alongside aya, Jennifer Walton and MYNA. Next up: TBA, Berlin on Fri 22 Jan.
+96 Back is an experimental and techno artist based in United Kingdom, with 56 gigs on soundcheck across Beijing, Berlin, Bristol and Brussels and 16 more. Often billed alongside aya, Jennifer Walton and Microplastics. Next up: TBA, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@
 
 ## Shares bills with
 
-aya, Jennifer Walton, MYNA
+aya, Jennifer Walton, Microplastics
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/96back/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/96back/)*

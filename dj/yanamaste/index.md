@@ -1,6 +1,6 @@
 # Yanamaste
 
-Yanamaste is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Yanamaste is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Yanamaste is a techno and house artist based in Georgia, with 280 gigs on soundcheck across Alicante, Amsterdam, Athens and Atlanta and 81 more. Often billed alongside Alarico, Chlär and Grace Dahl. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Yanamaste is a techno and house artist based in Georgia, with 280 gigs on soundc
 
 Alarico, Chlär, Grace Dahl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanamaste/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanamaste/)*

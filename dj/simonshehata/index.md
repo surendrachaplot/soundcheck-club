@@ -1,8 +1,8 @@
 # Simon Shehata
 
-Simon Shehata is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jungla London, London on Fri, 22 Jan 2027.
+Simon Shehata is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jungla London, London on Fri, 22 Jan 2027.
 
-Simon Shehata is a techno and progressive house artist based in United Kingdom, with 13 gigs on soundcheck across London. Often billed alongside Leonid K, Khoshekh and Alythia Kwan. Next up: Jungla London, London on Fri 22 Jan.
+Simon Shehata is a progressive house and techno artist based in United Kingdom, with 13 gigs on soundcheck across London. Often billed alongside Leonid K, Khoshekh and Alythia Kwan. Next up: Jungla London, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Simon Shehata is a techno and progressive house artist based in United Kingdom, 
 
 Leonid K, Khoshekh, Alythia Kwan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonshehata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonshehata/)*

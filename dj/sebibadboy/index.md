@@ -1,6 +1,6 @@
 # Sebibadboy
 
-Sebibadboy is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
+Sebibadboy is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
 
 Sebibadboy is a house and techno artist based in South Korea, with 63 gigs on soundcheck across Seoul. Often billed alongside Youngseok, Nolove and Mignon. Next up: Stoked&stoned, Seoul on Mon 30 Nov.
 
@@ -26,4 +26,4 @@ Sebibadboy is a house and techno artist based in South Korea, with 63 gigs on so
 
 Youngseok, Nolove, Mignon (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebibadboy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebibadboy/)*

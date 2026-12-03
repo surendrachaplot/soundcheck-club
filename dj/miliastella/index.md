@@ -1,13 +1,14 @@
 # Milia Stella
 
-Milia Stella is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Milia Stella is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Fri, 11 Dec 2026.
 
-Milia Stella is a trance and techno artist based in Germany, with 3 gigs on soundcheck across Berlin and Cologne. Often billed alongside MAURO, TBA and Atzendent. Next up: Garagen, Cologne on Thu 31 Dec.
+Milia Stella is a trance and techno artist based in Germany, with 4 gigs on soundcheck across Berlin and Cologne. Often billed alongside MAURO, TBA and 3LEEZA. Next up: Lokschuppen Berlin, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Thu, 31 Dec 2026 | Garagen | Cologne |
 | Sat, 30 Jan 2027 | ://about blank | Berlin |
 
@@ -17,6 +18,6 @@ Milia Stella is a trance and techno artist based in Germany, with 3 gigs on soun
 
 ## Shares bills with
 
-MAURO, TBA, Atzendent
+MAURO, TBA, 3LEEZA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miliastella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miliastella/)*

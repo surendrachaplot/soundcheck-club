@@ -1,6 +1,6 @@
 # Shervy
 
-Shervy is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
+Shervy is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
 
 Shervy is a house and afro house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside AZZA, venice x and Magaziine. Next up: The Cross, London on Thu 31 Dec.
 
@@ -23,4 +23,4 @@ Shervy is a house and afro house artist based in United Kingdom, with 7 gigs on 
 
 AZZA, venice x, Magaziine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shervy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shervy/)*

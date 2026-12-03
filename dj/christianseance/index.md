@@ -1,8 +1,8 @@
 # Christian Séance
 
-Christian Séance is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - House of Ursa, Gothenburg on Mon, 20 Jun 2044.
+Christian Séance is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - House of Ursa, Gothenburg on Mon, 20 Jun 2044.
 
-Christian Séance is a house and minimal techno artist based in Germany, with 13 gigs on soundcheck across Gothenburg. Often billed alongside Ajaks, AndArc and Bomström. Next up: TBA - House of Ursa, Gothenburg on Mon 20 Jun.
+Christian Séance is a house and deep house artist based in Germany, with 13 gigs on soundcheck across Gothenburg. Often billed alongside Ajaks, AndArc and Bomström. Next up: TBA - House of Ursa, Gothenburg on Mon 20 Jun.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Christian Séance is a house and minimal techno artist based in Germany, with 13
 
 Ajaks, AndArc, Bomström
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christianseance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christianseance/)*

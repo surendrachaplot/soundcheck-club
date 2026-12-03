@@ -1,6 +1,6 @@
 # Versalles 64
 
-Versalles 64 is a music venue in Mexico City with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "[sic] x Forma 404" on Sat, 5 Dec 2026.
+Versalles 64 is a music venue in Mexico City with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "[sic] x Forma 404" on Sat, 5 Dec 2026.
 
 Versalles 64 is a music venue in Mexico City listed on soundcheck. 5 upcoming gigs, with line-ups including Animam, chicoritmo, daveh00d and DU'DU (MX) and 2 more. See dates, start times and who's playing. Calle Versalles 64, Col. Juárez. CDMX.
 
@@ -18,4 +18,4 @@ Versalles 64 is a music venue in Mexico City listed on soundcheck. 5 upcoming gi
 
 Calle Versalles 64, Col. Juárez. CDMX, Mexico City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/versalles-64/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/versalles-64/)*

@@ -1,8 +1,8 @@
 # The Resistance
 
-The Resistance is a Dubstep and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
+The Resistance is a Dubstep and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bootshaus, Cologne on Fri, 11 Dec 2026.
 
-The Resistance is a dubstep and drum & bass artist based in Netherlands, with 6 gigs on soundcheck across Budapest, Cologne, Detroit and Florida and 2 more. Often billed alongside 6amsunset, A Hundred Drums and AG (NYC). Next up: Bootshaus, Cologne on Fri 11 Dec.
+The Resistance is a dubstep and breakbeat artist based in Netherlands, with 6 gigs on soundcheck across Budapest, Cologne, Detroit and Florida and 2 more. Often billed alongside 6amsunset, A Hundred Drums and AG (NYC). Next up: Bootshaus, Cologne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ The Resistance is a dubstep and drum & bass artist based in Netherlands, with 6 
 
 6amsunset, A Hundred Drums, AG (NYC)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theresistance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theresistance/)*

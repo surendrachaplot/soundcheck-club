@@ -1,6 +1,6 @@
 # Elli Altenberger
 
-Elli Altenberger is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Sat, 5 Dec 2026.
+Elli Altenberger is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Sat, 5 Dec 2026.
 
 Elli Altenberger is a house and techno artist based in Austria, with 53 gigs on soundcheck across Berlin, Byron Bay, Hamburg and Leipzig and 4 more. Often billed alongside Leon Licht, Annina and Edgar Peng. Next up: Zur Klappe, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Elli Altenberger is a house and techno artist based in Austria, with 53 gigs on 
 
 Leon Licht, Annina, Edgar Peng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellialtenberger/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellialtenberger/)*

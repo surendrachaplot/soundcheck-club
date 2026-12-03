@@ -1,6 +1,6 @@
 # KRS George
 
-KRS George is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Thu, 3 Dec 2026.
+KRS George is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soup, Manchester on Thu, 3 Dec 2026.
 
 KRS George is a house and disco artist based in United Kingdom, with 3 gigs on soundcheck across Manchester. Often billed alongside Joseph Tunde, Jim Bane and Kieran Jandu. Next up: Soup, Manchester on Thu 3 Dec.
 
@@ -16,4 +16,4 @@ KRS George is a house and disco artist based in United Kingdom, with 3 gigs on s
 
 Joseph Tunde, Jim Bane, Kieran Jandu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krsgeorge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krsgeorge/)*

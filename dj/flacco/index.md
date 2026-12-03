@@ -1,8 +1,8 @@
 # FLACCO
 
-FLACCO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sun, 28 Feb 2027.
+FLACCO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sun, 28 Feb 2027.
 
-FLACCO is a techno and trance artist based in Germany, with 9 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Münster. Often billed alongside Amilli, SERA and mae.ly. Next up: Odonien, Cologne on Sun 28 Feb.
+FLACCO is a techno and trance artist based in Germany, with 9 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Münster. Often billed alongside Amilli, mae.ly and SERA. Next up: Odonien, Cologne on Sun 28 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ FLACCO is a techno and trance artist based in Germany, with 9 gigs on soundcheck
 
 ## Shares bills with
 
-Amilli, SERA (2), mae.ly
+Amilli, mae.ly, SERA (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flacco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flacco/)*

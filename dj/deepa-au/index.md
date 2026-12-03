@@ -1,6 +1,6 @@
 # Deepa
 
-Deepa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
+Deepa is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Northcote Theatre, Melbourne on Thu, 31 Dec 2026.
 
 Deepa is a house and techno artist based in Australia, with 125 gigs on soundcheck across Berlin, Brisbane, London and Melbourne and 1 more. Often billed alongside Ciara, Rakish and Baschoe. Next up: Northcote Theatre, Melbourne on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Deepa is a house and techno artist based in Australia, with 125 gigs on soundche
 
 Ciara, Rakish, Baschoe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepa-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepa-au/)*

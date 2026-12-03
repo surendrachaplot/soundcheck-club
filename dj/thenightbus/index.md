@@ -1,8 +1,8 @@
 # The Nightbus
 
-The Nightbus is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
+The Nightbus is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Fri, 4 Dec 2026.
 
-The Nightbus is a club and bass artist based in United Kingdom, with 7 gigs on soundcheck across Berlin and London. Often billed alongside Ahni, DJ Trade Trainer and ADAM MUNNINGS. Next up: Fitzroy, Berlin on Fri 4 Dec.
+The Nightbus is a bass and club artist based in United Kingdom, with 7 gigs on soundcheck across Berlin and London. Often billed alongside Ahni, DJ Trade Trainer and ^waste^. Next up: Fitzroy, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ The Nightbus is a club and bass artist based in United Kingdom, with 7 gigs on s
 
 ## Shares bills with
 
-Ahni, DJ Trade Trainer, ADAM MUNNINGS
+Ahni, DJ Trade Trainer, ^waste^
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenightbus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenightbus/)*

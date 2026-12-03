@@ -1,6 +1,6 @@
 # Coline Cornélis
 
-Coline Cornélis is a House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
+Coline Cornélis is a House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
 
 Coline Cornélis is a house and downtempo artist based in Belgium, with 24 gigs on soundcheck across Amsterdam, Barcelona, Brussels and Seoul. Often billed alongside bonpublic, Umbra. and Catalina. Next up: Buda BXL, Brussels on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Coline Cornélis is a house and downtempo artist based in Belgium, with 24 gigs 
 
 bonpublic, Umbra., Catalina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/colinecornelis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/colinecornelis/)*

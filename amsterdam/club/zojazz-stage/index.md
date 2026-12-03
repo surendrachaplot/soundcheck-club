@@ -1,6 +1,6 @@
 # Zojazz Stage
 
-Zojazz Stage is a music venue in Amsterdam with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lucas Santana invites Femke Smit and Mike del Ferro • Brazilian Music Night" on Sat, 5 Dec 2026.
+Zojazz Stage is a music venue in Amsterdam with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Lucas Santana invites Femke Smit and Mike del Ferro • Brazilian Music Night" on Sat, 5 Dec 2026.
 
 Zojazz Stage is a music venue in Amsterdam listed on soundcheck. 5 upcoming gigs. See dates, start times and who's playing.
 
@@ -14,4 +14,4 @@ Zojazz Stage is a music venue in Amsterdam listed on soundcheck. 5 upcoming gigs
 | Thu, 17 Dec 2026 | Rembrandt Quartet featuring Jesse Schilderink |  |
 | Fri, 18 Dec 2026 | Licks & Brains • Funky Xmas • feat. Mrs. Hips |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/zojazz-stage/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/zojazz-stage/)*

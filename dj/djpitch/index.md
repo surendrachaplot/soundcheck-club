@@ -1,8 +1,8 @@
 # DJ Pitch
 
-DJ Pitch is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
+DJ Pitch is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
 
-DJ Pitch is a techno and club artist, with 53 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bristol and 17 more. Often billed alongside Simkin, Madjestic Kasual and Coe. Next up: Ormside Projects, London on Sat 12 Dec.
+DJ Pitch is a techno and bass artist, with 53 gigs on soundcheck across Amsterdam, Beijing, Berlin and Bristol and 17 more. Often billed alongside Simkin, Madjestic Kasual and Coe. Next up: Ormside Projects, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Pitch is a techno and club artist, with 53 gigs on soundcheck across Amsterda
 
 Simkin, Madjestic Kasual, Coe (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpitch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpitch/)*

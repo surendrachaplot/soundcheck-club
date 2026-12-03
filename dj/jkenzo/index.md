@@ -1,8 +1,8 @@
 # J:Kenzo
 
-J:Kenzo is a Dubstep and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 5 Feb 2027.
+J:Kenzo is a Dubstep and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden, Manchester on Fri, 5 Feb 2027.
 
-J:Kenzo is a dubstep and drum & bass artist based in United Kingdom, with 62 gigs on soundcheck across Atlanta, Auckland, Berlin and Boston and 20 more. Often billed alongside Youngsta, SGT Pokes and SP:MC. Next up: Hidden, Manchester on Fri 5 Feb.
+J:Kenzo is a dubstep and bass artist based in United Kingdom, with 62 gigs on soundcheck across Atlanta, Auckland, Berlin and Boston and 20 more. Often billed alongside Youngsta, SGT Pokes and SP:MC. Next up: Hidden, Manchester on Fri 5 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ J:Kenzo is a dubstep and drum & bass artist based in United Kingdom, with 62 gig
 
 Youngsta, SGT Pokes, SP:MC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jkenzo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jkenzo/)*

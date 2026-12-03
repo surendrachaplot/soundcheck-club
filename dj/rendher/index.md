@@ -1,6 +1,6 @@
 # Rendher
 
-Rendher is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
+Rendher is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
 
 Rendher is a tech house and house artist based in Spain, with 76 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bogotá and 20 more. Often billed alongside Paco Osuna, Bastian Bux and Chelina Manuhutu. Next up: Florida Park, Madrid on Sun 13 Dec.
 
@@ -27,4 +27,4 @@ Rendher is a tech house and house artist based in Spain, with 76 gigs on soundch
 
 Paco Osuna, Bastian Bux, Chelina Manuhutu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rendher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rendher/)*

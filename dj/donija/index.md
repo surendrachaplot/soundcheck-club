@@ -1,6 +1,6 @@
 # Donija
 
-Donija is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
+Donija is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OCZKI, Warsaw on Sat, 12 Dec 2026.
 
 Donija is a techno and bass artist based in Poland, with 25 gigs on soundcheck across Krakow, Oslo, Poznan and Seoul and 2 more. Often billed alongside Glassz, F141 and Bulka. Next up: OCZKI, Warsaw on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Donija is a techno and bass artist based in Poland, with 25 gigs on soundcheck a
 
 Glassz, F141, Bulka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donija/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donija/)*

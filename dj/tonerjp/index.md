@@ -1,8 +1,8 @@
 # Toner(JP)
 
-Toner(JP) is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
+Toner(JP) is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ya Teng Homestay, Thailand on Fri, 12 Feb 2027.
 
-Toner(JP) is a techno and ambient artist based in Japan, with 49 gigs on soundcheck across Seoul, Taipei, Thailand and Tokyo. Often billed alongside Atsushi Maeda, OCCA and Lynne. Next up: Ya Teng Homestay, Thailand on Fri 12 Feb.
+Toner(JP) is a techno and ambient artist based in Japan, with 49 gigs on soundcheck across Seoul, Taipei, Thailand and Tokyo. Often billed alongside Atsushi Maeda, OCCA and imus. Next up: Ya Teng Homestay, Thailand on Fri 12 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Toner(JP) is a techno and ambient artist based in Japan, with 49 gigs on soundch
 
 ## Shares bills with
 
-Atsushi Maeda, OCCA, Lynne
+Atsushi Maeda, OCCA, imus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonerjp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonerjp/)*

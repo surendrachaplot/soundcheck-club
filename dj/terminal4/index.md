@@ -1,6 +1,6 @@
 # TERMINAL 4
 
-TERMINAL 4 is a Afro House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Acres, London on Sat, 5 Dec 2026.
+TERMINAL 4 is a Afro House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Acres, London on Sat, 5 Dec 2026.
 
 TERMINAL 4 is an afro house and tech house artist based in United Kingdom, with 14 gigs on soundcheck across London and Midlands. Often billed alongside Supa D, DJ Majesty and Shenin Amara. Next up: Acres, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ TERMINAL 4 is an afro house and tech house artist based in United Kingdom, with 
 
 Supa D, DJ Majesty, Shenin Amara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terminal4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terminal4/)*

@@ -1,6 +1,6 @@
 # JAZZ (2)
 
-JAZZ (2) is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moyston, Melbourne on Fri, 5 Mar 2027.
+JAZZ (2) is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moyston, Melbourne on Fri, 5 Mar 2027.
 
 JAZZ is a progressive house and techno artist based in Australia, with 13 gigs on soundcheck across Berlin, London, Manchester and Melbourne and 1 more. Often billed alongside Reptant, Sugar Free and Accent'. Next up: Moyston, Melbourne on Fri 5 Mar.
 
@@ -25,4 +25,4 @@ JAZZ is a progressive house and techno artist based in Australia, with 13 gigs o
 
 Reptant, Sugar Free, Accent'
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazz-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazz-2/)*

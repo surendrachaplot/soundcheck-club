@@ -1,8 +1,8 @@
 # Rio Kawamoto
 
-Rio Kawamoto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Fri, 18 Dec 2026.
+Rio Kawamoto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Fri, 18 Dec 2026.
 
-Rio Kawamoto is a house and techno artist based in Japan, with 24 gigs on soundcheck across Bangkok, Kyoto, Seoul and Taipei and 1 more. Often billed alongside Wada Yosuke, TORAO and Takashi Himeoka. Next up: Daikanyama ORD., Tokyo on Fri 18 Dec.
+Rio Kawamoto is a house and techno artist based in Japan, with 24 gigs on soundcheck across Bangkok, Kyoto, Seoul and Taipei and 1 more. Often billed alongside Wada Yosuke, Takashi Himeoka and TORAO. Next up: Daikanyama ORD., Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rio Kawamoto is a house and techno artist based in Japan, with 24 gigs on soundc
 
 ## Shares bills with
 
-Wada Yosuke, TORAO, Takashi Himeoka
+Wada Yosuke, Takashi Himeoka, TORAO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riokawamoto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riokawamoto/)*

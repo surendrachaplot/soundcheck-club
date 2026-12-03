@@ -1,6 +1,6 @@
 # Mooi Space
 
-Mooi Space is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hypnotic Parallel #3" on Fri, 18 Dec 2026.
+Mooi Space is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hypnotic Parallel #3" on Fri, 18 Dec 2026.
 
 Mooi Space is a music venue in Toronto listed on soundcheck. 1 upcoming gig, with line-ups including Ciel, Cosmic JD and Emissive. See dates, start times and who's playing. 75 Pelham Avenue, Toronto, ON, M6N1A5.
 
@@ -14,4 +14,4 @@ Mooi Space is a music venue in Toronto listed on soundcheck. 1 upcoming gig, wit
 
 75 Pelham Avenue, Toronto, ON, M6N1A5, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/mooi-space/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/mooi-space/)*

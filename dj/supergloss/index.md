@@ -1,8 +1,8 @@
 # Supergloss
 
-Supergloss is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Supergloss is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Supergloss is a techno and trance artist based in Germany, with 251 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside Funk Tribu, Omon Breaker and Benwal. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+Supergloss is a techno and trance artist based in Germany, with 252 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 72 more. Often billed alongside Funk Tribu, Omon Breaker and Benwal. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Supergloss is a techno and trance artist based in Germany, with 251 gigs on soun
 | Fri, 1 Jan 2027 | TBA - Chinatown Rooftop Carpark | Melbourne |
 | Sun, 3 Jan 2027 | The Ivy | Sydney |
 | Sat, 16 Jan 2027 | WAS. | Utrecht |
+| Fri, 22 Jan 2027 | FVTVR | Paris |
 | Fri, 29 Jan 2027 | Grelle Forelle | Vienna |
 
 ## Recently played
@@ -30,4 +31,4 @@ Supergloss is a techno and trance artist based in Germany, with 251 gigs on soun
 
 Funk Tribu, Omon Breaker, Benwal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/supergloss/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/supergloss/)*

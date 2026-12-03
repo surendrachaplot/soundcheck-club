@@ -1,6 +1,6 @@
 # Rafa Barrios
 
-Rafa Barrios is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Loo Loo, Mexico City on Fri, 18 Dec 2026.
+Rafa Barrios is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Loo Loo, Mexico City on Fri, 18 Dec 2026.
 
 Rafa Barrios is a tech house and house artist based in Spain, with 91 gigs on soundcheck across Austin, Barcelona, Berlin and Bogotá and 23 more. Often billed alongside Paco Osuna, Chelina Manuhutu and Hector Couto. Next up: Loo Loo, Mexico City on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Rafa Barrios is a tech house and house artist based in Spain, with 91 gigs on so
 
 Paco Osuna, Chelina Manuhutu, Hector Couto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafabarrios/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafabarrios/)*

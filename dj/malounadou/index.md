@@ -1,6 +1,6 @@
 # Malounadou
 
-Malounadou is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SASS Music Club, Vienna on Fri, 11 Dec 2026.
+Malounadou is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SASS Music Club, Vienna on Fri, 11 Dec 2026.
 
 Malounadou is a house and techno artist based in Germany, with 10 gigs on soundcheck across Vienna. Often billed alongside Altroy Jerome, Rayya and Anna Soto. Next up: SASS Music Club, Vienna on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Malounadou is a house and techno artist based in Germany, with 10 gigs on soundc
 
 Altroy Jerome, Rayya, Anna Soto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malounadou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malounadou/)*

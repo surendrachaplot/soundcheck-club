@@ -1,8 +1,8 @@
 # aerodynamisme
 
-aerodynamisme is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Rotonde Stalingrad, Paris on Sat, 5 Dec 2026.
+aerodynamisme is a Techno and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Rotonde Stalingrad, Paris on Sat, 5 Dec 2026.
 
-aerodynamisme is a techno and electronica artist based in France, with 15 gigs on soundcheck across Paris. Often billed alongside Muddyoush, SIL V3 R 100 and 9oodkid. Next up: La Rotonde Stalingrad, Paris on Sat 5 Dec.
+aerodynamisme is a techno and afro tech artist based in France, with 15 gigs on soundcheck across Paris. Often billed alongside Muddyoush, SIL V3 R 100 and 9oodkid. Next up: La Rotonde Stalingrad, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ aerodynamisme is a techno and electronica artist based in France, with 15 gigs o
 
 Muddyoush, SIL V3 R 100, 9oodkid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerodynamisme/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aerodynamisme/)*

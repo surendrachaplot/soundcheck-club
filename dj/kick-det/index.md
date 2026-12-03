@@ -1,8 +1,8 @@
 # KICK (DET)
 
-KICK (DET) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Warehouse TBA, Detroit on Sat, 12 Dec 2026.
+KICK (DET) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Warehouse TBA, Detroit on Sat, 12 Dec 2026.
 
-KICK (DET) is a techno and house artist based in United States of America, with 12 gigs on soundcheck across Detroit. Often billed alongside Redax, moregasm and DJ SPHiNX. Next up: TBA - Warehouse TBA, Detroit on Sat 12 Dec.
+KICK (DET) is a techno and house artist based in United States of America, with 12 gigs on soundcheck across Detroit. Often billed alongside moregasm, Redax and DJ SPHiNX. Next up: TBA - Warehouse TBA, Detroit on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KICK (DET) is a techno and house artist based in United States of America, with 
 
 ## Shares bills with
 
-Redax, moregasm, DJ SPHiNX
+moregasm, Redax, DJ SPHiNX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kick-det/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kick-det/)*

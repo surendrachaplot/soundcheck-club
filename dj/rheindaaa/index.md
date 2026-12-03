@@ -1,8 +1,8 @@
 # Rheindaaa
 
-Rheindaaa is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 18 Dec 2026.
+Rheindaaa is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 18 Dec 2026.
 
-Rheindaaa is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside Brizze, e.leptic and EZA (DE). Next up: ://about blank, Berlin on Fri 18 Dec.
+Rheindaaa is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside Brizze, e.leptic and elvito. Next up: ://about blank, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Rheindaaa is a techno and trance artist based in Germany, with 5 gigs on soundch
 
 ## Shares bills with
 
-Brizze, e.leptic, EZA (DE)
+Brizze, e.leptic, elvito
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rheindaaa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rheindaaa/)*

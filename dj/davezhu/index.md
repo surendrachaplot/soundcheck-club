@@ -1,6 +1,6 @@
 # Dave Zhu
 
-Dave Zhu is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dalston Den, London on Thu, 31 Dec 2026.
+Dave Zhu is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dalston Den, London on Thu, 31 Dec 2026.
 
 Dave Zhu is a drum & bass and jungle artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Agility, Bryn Brax and Whatsname. Next up: Dalston Den, London on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Dave Zhu is a drum & bass and jungle artist based in United Kingdom, with 6 gigs
 
 Agility, Bryn Brax, Whatsname
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davezhu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davezhu/)*

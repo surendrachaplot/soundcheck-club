@@ -1,8 +1,8 @@
 # Nicooly
 
-Nicooly is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Low Key Records, Sofia on Thu, 3 Dec 2026.
+Nicooly is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Low Key Records, Sofia on Thu, 3 Dec 2026.
 
-Nicooly is a techno and house artist based in Bulgaria, with 11 gigs on soundcheck across Amsterdam and Sofia. Often billed alongside Dylanh, TWO DRAMA QUEENZ and Algorithm. Next up: Low Key Records, Sofia on Thu 3 Dec.
+Nicooly is a techno and electronica artist based in Bulgaria, with 11 gigs on soundcheck across Amsterdam and Sofia. Often billed alongside Dylanh, TWO DRAMA QUEENZ and Algorithm. Next up: Low Key Records, Sofia on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Nicooly is a techno and house artist based in Bulgaria, with 11 gigs on soundche
 
 Dylanh, TWO DRAMA QUEENZ, Algorithm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicooly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicooly/)*

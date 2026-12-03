@@ -1,14 +1,15 @@
 # Kyau & Albert
 
-Kyau & Albert is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Paula, Dresden on Sat, 12 Dec 2026.
+Kyau & Albert is a Trance and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Paula, Dresden on Sat, 12 Dec 2026.
 
-Kyau & Albert are a trance and progressive house duo based in Germany, with 20 gigs on soundcheck across Dresden, Dublin, Glasgow and Hamburg and 11 more. Often billed alongside nümind, Boss Axis and Stoneface & Terminal. Next up: Club Paula, Dresden on Sat 12 Dec.
+Kyau & Albert are a trance and progressive house duo based in Germany, with 21 gigs on soundcheck across Dresden, Dublin, Glasgow and Hamburg and 11 more. Often billed alongside nümind, Boss Axis and Kryder. Next up: Club Paula, Dresden on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Club Paula | Dresden |
+| Sat, 30 Jan 2027 | Outernet Live | London |
 | Sat, 30 Jan 2027 | Outernet Live | London |
 
 ## Recently played
@@ -24,6 +25,6 @@ Kyau & Albert are a trance and progressive house duo based in Germany, with 20 g
 
 ## Shares bills with
 
-nümind, Boss Axis, Stoneface & Terminal
+nümind, Boss Axis, Kryder
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyaualbert/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyaualbert/)*

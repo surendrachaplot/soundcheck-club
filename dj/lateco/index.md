@@ -1,8 +1,8 @@
 # LATE C/O
 
-LATE C/O is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Athens on Sat, 12 Dec 2026.
+LATE C/O is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Athens on Sat, 12 Dec 2026.
 
-LATE C/O is a techno artist based in Greece, with 2 gigs on soundcheck across Athens. Often billed alongside Adam Des, Até. and Cirkle. Next up: TBA, Athens on Sat 12 Dec.
+LATE C/O is a techno artist based in Greece, with 2 gigs on soundcheck across Athens. Often billed alongside a.metz, Adam Des and Até.. Next up: TBA, Athens on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ LATE C/O is a techno artist based in Greece, with 2 gigs on soundcheck across At
 
 ## Shares bills with
 
-Adam Des, Até., Cirkle
+a.metz, Adam Des, Até.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lateco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lateco/)*

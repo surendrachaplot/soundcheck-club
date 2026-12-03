@@ -1,6 +1,6 @@
 # DJ Yogurt
 
-DJ Yogurt is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 20 Dec 2026.
+DJ Yogurt is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 20 Dec 2026.
 
 DJ Yogurt is a house and techno artist based in Japan, with 97 gigs on soundcheck across Kyoto, Okinawa, Osaka and Tokyo. Often billed alongside RYOHEI, SIGNAL (JP) and Osamu M. Next up: Aoyama Hachi, Tokyo on Sun 20 Dec.
 
@@ -26,4 +26,4 @@ DJ Yogurt is a house and techno artist based in Japan, with 97 gigs on soundchec
 
 RYOHEI, SIGNAL (JP), Osamu M
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyogurt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyogurt/)*

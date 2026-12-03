@@ -1,8 +1,8 @@
 # Zischko
 
-Zischko is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
+Zischko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 16 Jan 2027.
 
-Zischko is a techno and house artist based in Germany, with 16 gigs on soundcheck across Leipzig. Often billed alongside Zacharias, Mathias Ache and Nienein. Next up: Distillery, Leipzig on Sat 16 Jan.
+Zischko is a house and techno artist based in Germany, with 16 gigs on soundcheck across Leipzig. Often billed alongside Zacharias, Mathias Ache and Nienein. Next up: Distillery, Leipzig on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Zischko is a techno and house artist based in Germany, with 16 gigs on soundchec
 
 Zacharias, Mathias Ache, Nienein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zischko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zischko/)*

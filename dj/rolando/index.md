@@ -1,14 +1,15 @@
 # DJ Rolando
 
-DJ Rolando is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Independance Club, Madrid on Sun, 6 Dec 2026.
+DJ Rolando is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Independance Club, Madrid on Sun, 6 Dec 2026.
 
-DJ Rolando is a techno and house artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Belfast, Berlin and Bratislava and 15 more. Often billed alongside Gerd Janson, James Ruskin and Lakuti. Next up: Sala Independance Club, Madrid on Sun 6 Dec.
+DJ Rolando is a techno and house artist based in United States of America, with 37 gigs on soundcheck across Amsterdam, Belfast, Berlin and Bratislava and 16 more. Often billed alongside abs8lute, Gerd Janson and James Ruskin. Next up: Sala Independance Club, Madrid on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Sala Independance Club | Madrid |
+| Fri, 5 Feb 2027 | Ormside Projects | London |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ DJ Rolando is a techno and house artist based in United States of America, with 
 
 ## Shares bills with
 
-Gerd Janson, James Ruskin, Lakuti
+abs8lute, Gerd Janson, James Ruskin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolando/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolando/)*

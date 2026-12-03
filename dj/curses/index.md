@@ -1,6 +1,6 @@
 # Curses
 
-Curses is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sun, 13 Dec 2026.
+Curses is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sun, 13 Dec 2026.
 
 Curses is a techno and house artist based in United States of America, with 199 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 67 more. Often billed alongside The Lady Machine, Rakans and Cormac. Next up: Good Room, New York City on Sun 13 Dec.
 
@@ -28,4 +28,4 @@ Curses is a techno and house artist based in United States of America, with 199 
 
 The Lady Machine, Rakans, Cormac
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/curses/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/curses/)*

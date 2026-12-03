@@ -1,6 +1,6 @@
 # Dom K
 
-Dom K is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eleusis LFC Music Studio, Athens on Fri, 4 Dec 2026.
+Dom K is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Eleusis LFC Music Studio, Athens on Fri, 4 Dec 2026.
 
 Dom K is a techno and house artist based in Bangladesh, with 18 gigs on soundcheck across Athens. Often billed alongside Takis DK, Mágafas and Gatsio. Next up: Eleusis LFC Music Studio, Athens on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Dom K is a techno and house artist based in Bangladesh, with 18 gigs on soundche
 
 Takis DK, Mágafas, Gatsio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domk/)*

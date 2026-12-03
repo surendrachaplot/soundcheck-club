@@ -1,6 +1,6 @@
 # Arildo
 
-Arildo is a Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Switch Bar, Barcelona on Sat, 5 Dec 2026.
+Arildo is a Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch Bar, Barcelona on Sat, 5 Dec 2026.
 
 Arildo is an electro artist, with 147 gigs on soundcheck across Barcelona and Oslo. Often billed alongside DAVID LOST, Cyberdom and C.MØ. Next up: Switch Bar, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Arildo is an electro artist, with 147 gigs on soundcheck across Barcelona and Os
 
 DAVID LOST, Cyberdom, C.MØ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arildo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arildo/)*

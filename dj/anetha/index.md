@@ -1,6 +1,6 @@
 # Anetha
 
-Anetha is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Anetha is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Anetha is a techno and house artist based in France, with 247 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 77 more. Often billed alongside Mac Declos, SPFDJ and DJ Gigola. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -35,4 +35,4 @@ Anetha is a techno and house artist based in France, with 247 gigs on soundcheck
 
 Mac Declos, SPFDJ, DJ Gigola
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anetha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anetha/)*

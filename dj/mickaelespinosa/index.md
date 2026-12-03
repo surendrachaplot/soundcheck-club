@@ -1,6 +1,6 @@
 # Mickael Espinosa
 
-Mickael Espinosa is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
+Mickael Espinosa is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
 
 Mickael Espinosa is a tech house and house artist based in Switzerland, with 20 gigs on soundcheck across Basel, East, London and Zurich. Often billed alongside Ramoss, Ale Grooves and And Hazel. Next up: Elysia, Basel on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Mickael Espinosa is a tech house and house artist based in Switzerland, with 20 
 
 Ramoss, Ale Grooves, And Hazel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mickaelespinosa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mickaelespinosa/)*

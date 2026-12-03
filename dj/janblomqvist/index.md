@@ -1,6 +1,6 @@
 # Jan Blomqvist
 
-Jan Blomqvist is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Fri, 11 Dec 2026.
+Jan Blomqvist is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KOKO, London on Fri, 11 Dec 2026.
 
 Jan Blomqvist is a house and deep house artist based in Germany, with 157 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 51 more. Often billed alongside Bedouin, Kölsch and WhoMadeWho. Next up: KOKO, London on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Jan Blomqvist is a house and deep house artist based in Germany, with 157 gigs o
 
 Bedouin, Kölsch, WhoMadeWho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janblomqvist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janblomqvist/)*

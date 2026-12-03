@@ -1,8 +1,8 @@
 # Dominique (2)
 
-Dominique (2) is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madame Claude, Berlin on Sat, 12 Dec 2026.
+Dominique (2) is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Madame Claude, Berlin on Sat, 12 Dec 2026.
 
-Dominique is an electronic artist based in United States of America, with 9 gigs on soundcheck across Amsterdam, Berlin, Glasgow and New York City and 1 more. Often billed alongside AISHA, ASLO and Adrian Mills. Next up: Madame Claude, Berlin on Sat 12 Dec.
+Dominique is an electronic artist based in United States of America, with 9 gigs on soundcheck across Amsterdam, Berlin, Glasgow and New York City and 1 more. Often billed alongside Adrian Mills, AISHA and Alignment. Next up: Madame Claude, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dominique is an electronic artist based in United States of America, with 9 gigs
 
 ## Shares bills with
 
-AISHA, ASLO, Adrian Mills
+Adrian Mills, AISHA, Alignment
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dominique-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dominique-2/)*

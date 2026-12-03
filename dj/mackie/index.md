@@ -1,8 +1,8 @@
 # Mackie
 
-Mackie is a Tech House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vittoria Wharf Studio, London on Sun, 20 Dec 2026.
+Mackie is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vittoria Wharf Studio, London on Sun, 20 Dec 2026.
 
-Mackie is a tech house and electro artist based in United Kingdom, with 14 gigs on soundcheck across London and Melbourne. Often billed alongside Basement Maxx, nicky brown snout and B&H Bronze. Next up: Vittoria Wharf Studio, London on Sun 20 Dec.
+Mackie is an electro and tech house artist based in United Kingdom, with 14 gigs on soundcheck across London and Melbourne. Often billed alongside Basement Maxx, nicky brown snout and B&H Bronze. Next up: Vittoria Wharf Studio, London on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mackie is a tech house and electro artist based in United Kingdom, with 14 gigs 
 
 Basement Maxx, nicky brown snout, B&H Bronze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mackie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mackie/)*

@@ -1,8 +1,8 @@
 # Salamanda
 
-Salamanda is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inkonst, Malmo on Sat, 19 Dec 2026.
+Salamanda is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inkonst, Malmo on Sat, 19 Dec 2026.
 
-Salamanda is a techno and ambient artist based in South Korea, with 35 gigs on soundcheck across Amsterdam, Bali, Barcelona and Beijing and 13 more. Often billed alongside Sapphire Slows, Anthony Naples and Avalon Emerson. Next up: Inkonst, Malmo on Sat 19 Dec.
+Salamanda is an ambient and experimental artist based in South Korea, with 35 gigs on soundcheck across Amsterdam, Bali, Barcelona and Beijing and 13 more. Often billed alongside Sapphire Slows, Anthony Naples and Avalon Emerson. Next up: Inkonst, Malmo on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Salamanda is a techno and ambient artist based in South Korea, with 35 gigs on s
 
 Sapphire Slows, Anthony Naples, Avalon Emerson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salamanda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salamanda/)*

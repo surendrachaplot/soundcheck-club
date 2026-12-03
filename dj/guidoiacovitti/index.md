@@ -1,6 +1,6 @@
 # Guido Iacovitti
 
-Guido Iacovitti is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
+Guido Iacovitti is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
 
 Guido Iacovitti is a techno and house artist based in Germany, with 29 gigs on soundcheck across Berlin and Hannover. Often billed alongside Gforty, Bconscious and Sciarada. Next up: Crack Bellmer, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Guido Iacovitti is a techno and house artist based in Germany, with 29 gigs on s
 
 Gforty, Bconscious, Sciarada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guidoiacovitti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guidoiacovitti/)*

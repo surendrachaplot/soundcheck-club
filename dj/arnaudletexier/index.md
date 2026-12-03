@@ -1,8 +1,8 @@
 # Arnaud Le Texier
 
-Arnaud Le Texier is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
+Arnaud Le Texier is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
 
-Arnaud Le Texier is a techno and trance artist based in France, with 21 gigs on soundcheck across Amsterdam, Denmark, Ibiza and London and 6 more. Often billed alongside Antonio De Angelis, Pre Silent and ADRI.G. Next up: Distillery N17, London on Thu 31 Dec.
+Arnaud Le Texier is a techno and dub techno artist based in France, with 21 gigs on soundcheck across Amsterdam, Denmark, Ibiza and London and 6 more. Often billed alongside Antonio De Angelis, Pre Silent and ADRI.G. Next up: Distillery N17, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Arnaud Le Texier is a techno and trance artist based in France, with 21 gigs on 
 
 Antonio De Angelis, Pre Silent, ADRI.G
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arnaudletexier/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arnaudletexier/)*

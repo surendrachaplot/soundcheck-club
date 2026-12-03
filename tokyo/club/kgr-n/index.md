@@ -1,6 +1,6 @@
 # KGR(n)
 
-KGR(n) is a music venue in Tokyo with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "KGR(invites)" on Fri, 4 Dec 2026.
+KGR(n) is a music venue in Tokyo with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "KGR(invites)" on Fri, 4 Dec 2026.
 
 KGR(n) is a music venue in Tokyo listed on soundcheck. 1 upcoming gig, with line-ups including karanaki and Moli. See dates, start times and who's playing. 6-48 Kagurazaka, Shinjuku-ku, Tokyo, 162-0825 Japan.
 
@@ -14,4 +14,4 @@ KGR(n) is a music venue in Tokyo listed on soundcheck. 1 upcoming gig, with line
 
 6-48 Kagurazaka, Shinjuku-ku, Tokyo, 162-0825 Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/kgr-n/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/kgr-n/)*

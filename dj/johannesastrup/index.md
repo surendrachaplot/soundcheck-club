@@ -1,6 +1,6 @@
 # Johannes Astrup
 
-Johannes Astrup is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 18 Dec 2026.
+Johannes Astrup is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 18 Dec 2026.
 
 Johannes Astrup is a techno and trance artist based in Denmark, with 62 gigs on soundcheck across Barcelona, Berlin, Copenhagen and Düsseldorf and 3 more. Often billed alongside Milo Makua, Anders Horse and Anna Logic. Next up: Den Anden Side, Copenhagen on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Johannes Astrup is a techno and trance artist based in Denmark, with 62 gigs on 
 
 Milo Makua, Anders Horse, Anna Logic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannesastrup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannesastrup/)*

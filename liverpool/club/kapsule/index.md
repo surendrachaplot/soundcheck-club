@@ -1,6 +1,6 @@
 # Kapsule
 
-Kapsule is a music venue in Liverpool with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NICECATCH! PRESENTS Foehn & Jerome" on Fri, 4 Dec 2026.
+Kapsule is a music venue in Liverpool with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "NICECATCH! PRESENTS Foehn & Jerome" on Fri, 4 Dec 2026.
 
 Kapsule is a music venue in Liverpool listed on soundcheck. 10 upcoming gigs, with line-ups including Aerofunk, Cersy, DJ Cosworth and DMC. and 2 more. See dates, start times and who's playing. 3 Regent Road, Liverpool, L3 7DS.
 
@@ -23,4 +23,4 @@ Kapsule is a music venue in Liverpool listed on soundcheck. 10 upcoming gigs, wi
 
 3 Regent Road, Liverpool, L3 7DS, Liverpool
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/kapsule/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/kapsule/)*

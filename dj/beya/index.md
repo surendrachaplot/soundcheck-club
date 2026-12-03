@@ -1,6 +1,6 @@
 # BEYA
 
-BEYA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+BEYA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
 BEYA is a house and techno artist based in United States of America, with 37 gigs on soundcheck across Los Angeles, Mexico City, New York City and Philadelphia and 1 more. Often billed alongside Mark O'Brien, likeholywine and DJ M3. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ BEYA is a house and techno artist based in United States of America, with 37 gig
 
 Mark O'Brien, likeholywine, DJ M3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beya/)*

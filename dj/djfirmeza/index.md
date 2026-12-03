@@ -1,8 +1,8 @@
 # DJ Firmeza
 
-DJ Firmeza is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
+DJ Firmeza is a Experimental and Kuduro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
 
-DJ Firmeza is an experimental and techno artist based in Portugal, with 45 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 15 more. Often billed alongside Dj Danifox, DJ Nigga Fox and Nídia. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
+DJ Firmeza is an experimental and kuduro artist based in Portugal, with 45 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 15 more. Often billed alongside Dj Danifox, DJ Nigga Fox and Nídia. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Firmeza is an experimental and techno artist based in Portugal, with 45 gigs 
 
 Dj Danifox, DJ Nigga Fox, Nídia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfirmeza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfirmeza/)*

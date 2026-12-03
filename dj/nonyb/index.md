@@ -1,6 +1,6 @@
 # Nony B
 
-Nony B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
+Nony B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
 
 Nony B is a house and techno artist based in United Kingdom, with 9 gigs on soundcheck across Manchester. Often billed alongside Adele Tondu, Ayy Den and Boxia. Next up: Stage and Radio, Manchester on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Nony B is a house and techno artist based in United Kingdom, with 9 gigs on soun
 
 Adele Tondu, Ayy Den, Boxia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonyb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonyb/)*

@@ -1,8 +1,8 @@
 # Third Space (AU)
 
-Third Space (AU) is a IDM and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 11 Dec 2026.
+Third Space (AU) is a Drum & Bass and IDM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 11 Dec 2026.
 
-Third Space (AU) is an idm and drum & bass artist, with 7 gigs on soundcheck across Amsterdam, Berlin, Melbourne and Paris and 1 more. Often billed alongside Faeryn, Hagva and Akimat. Next up: Garage Noord, Amsterdam on Fri 11 Dec.
+Third Space (AU) is a drum & bass and idm artist, with 7 gigs on soundcheck across Amsterdam, Berlin, Melbourne and Paris and 1 more. Often billed alongside Faeryn, Hagva and Akimat. Next up: Garage Noord, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Third Space (AU) is an idm and drum & bass artist, with 7 gigs on soundcheck acr
 
 Faeryn, Hagva, Akimat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirdspace-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirdspace-au/)*

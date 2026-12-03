@@ -1,8 +1,8 @@
 # Pattrn
 
-Pattrn is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
+Pattrn is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
 
-Pattrn is a techno and electronica artist, with 8 gigs on soundcheck across Berlin, Brussels, London and Lyon. Often billed alongside Jamie de Rooy, Labyrinthine and Alci. Next up: Buda BXL, Brussels on Thu 31 Dec.
+Pattrn is a techno and ambient artist, with 8 gigs on soundcheck across Berlin, Brussels, London and Lyon. Often billed alongside Jamie de Rooy, Labyrinthine and Alci. Next up: Buda BXL, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Pattrn is a techno and electronica artist, with 8 gigs on soundcheck across Berl
 
 Jamie de Rooy, Labyrinthine, Alci
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pattrn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pattrn/)*

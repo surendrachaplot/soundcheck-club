@@ -1,6 +1,6 @@
 # arawzi
 
-arawzi is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
+arawzi is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
 
 arawzi is a techno and minimal techno artist based in United Kingdom, with 26 gigs on soundcheck across Brighton and London. Often billed alongside Atoxyl, O.KAYE and Yiota. Next up: M.O.T, London on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ arawzi is a techno and minimal techno artist based in United Kingdom, with 26 gi
 
 Atoxyl, O.KAYE, Yiota
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arawzi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arawzi/)*

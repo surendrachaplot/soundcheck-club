@@ -1,6 +1,6 @@
 # James Deron
 
-James Deron is a House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Ariston Bar & Restaurant, Rue du Port 6, Geneva on Sat, 5 Dec 2026.
+James Deron is a House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Ariston Bar & Restaurant, Rue du Port 6, Geneva on Sat, 5 Dec 2026.
 
 James Deron is a house and afro house artist based in Switzerland, with 15 gigs on soundcheck across Geneva and Miami. Often billed alongside Bryan Peroni, Saliva Commandos and Ray Vazquez. Next up: TBA - Ariston Bar & Restaurant, Rue du Port 6, Geneva on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ James Deron is a house and afro house artist based in Switzerland, with 15 gigs 
 
 Bryan Peroni, Saliva Commandos, Ray Vazquez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesderon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesderon/)*

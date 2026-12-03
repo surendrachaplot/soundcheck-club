@@ -1,8 +1,8 @@
 # Brizman
 
-Brizman is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Folklor, Lausanne on Fri, 4 Dec 2026.
+Brizman is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Folklor, Lausanne on Fri, 4 Dec 2026.
 
-Brizman is a techno and house artist based in Germany, with 35 gigs on soundcheck across Berlin, Geneva, Lausanne and Poznan and 1 more. Often billed alongside Edgar Peng, Nils Ohrmann and Tripmastaz. Next up: Folklor, Lausanne on Fri 4 Dec.
+Brizman is a house and techno artist based in Germany, with 35 gigs on soundcheck across Berlin, Geneva, Lausanne and Poznan and 1 more. Often billed alongside Edgar Peng, Nils Ohrmann and Tripmastaz. Next up: Folklor, Lausanne on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Brizman is a techno and house artist based in Germany, with 35 gigs on soundchec
 
 Edgar Peng, Nils Ohrmann, Tripmastaz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brizman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brizman/)*

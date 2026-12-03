@@ -1,6 +1,6 @@
 # Rokah Night at Golden Gate
 
-Rokah Night at Golden Gate on Sat 12 Dec, Berlin. 4 artists: Blame Anthony, Kahru, nmadria and Rozin. See the line-up on soundcheck.
+Rokah Night at Golden Gate on Sat 12 Dec, Berlin. 5 artists: Blame Anthony, Kahru, nmadria and Rozin and 1 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -14,5 +14,6 @@ Rokah Night at Golden Gate on Sat 12 Dec, Berlin. 4 artists: Blame Anthony, Kahr
 - Kahru
 - nmadria
 - Rozin
+- Tommy Vicari Jnr
 
 *Source: [soundcheck](https://soundcheck.club/e/2595303-rokah-night-at-golden-gate/)*

@@ -1,8 +1,8 @@
 # SHAE REID (2)
 
-SHAE REID (2) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
+SHAE REID (2) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
 
-SHAE REID is a tech house and house artist based in United Kingdom, with 15 gigs on soundcheck across Dubai, Ibiza, London and Malaga. Often billed alongside Djammin, Meeshy and The Menendez Brothers. Next up: Ministry Of Sound, London on Sat 19 Dec.
+SHAE REID is a house and tech house artist based in United Kingdom, with 15 gigs on soundcheck across Dubai, Ibiza, London and Malaga. Often billed alongside Djammin, Meeshy and The Menendez Brothers. Next up: Ministry Of Sound, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SHAE REID is a tech house and house artist based in United Kingdom, with 15 gigs
 
 Djammin, Meeshy, The Menendez Brothers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shaereid-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shaereid-2/)*

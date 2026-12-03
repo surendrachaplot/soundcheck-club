@@ -1,6 +1,6 @@
 # DJ WINDOWS 7
 
-DJ WINDOWS 7 is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tito Club Mx, Guadalajara on Fri, 4 Dec 2026.
+DJ WINDOWS 7 is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tito Club Mx, Guadalajara on Fri, 4 Dec 2026.
 
 DJ WINDOWS 7 is a house and garage artist based in Mexico, with 10 gigs on soundcheck across Argentina, Bogotá, Guadalajara and Medellin and 5 more. Often billed alongside Pijus, Target Demographic and Mike.D. Next up: Tito Club Mx, Guadalajara on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ WINDOWS 7 is a house and garage artist based in Mexico, with 10 gigs on sound
 
 Pijus, Target Demographic, Mike.D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwindows7/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwindows7/)*

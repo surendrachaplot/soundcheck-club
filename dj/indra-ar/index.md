@@ -1,8 +1,8 @@
 # INDRA TRAFERRI
 
-INDRA TRAFERRI is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
+INDRA TRAFERRI is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
 
-INDRA TRAFERRI is a house and tech house artist based in Argentina, with 57 gigs on soundcheck across Barcelona. Often billed alongside Galu Bla, Mat Spiaggi and Vennegur. Next up: Les Enfants Brillants, Barcelona on Sat 19 Dec.
+INDRA TRAFERRI is a house and minimal artist based in Argentina, with 57 gigs on soundcheck across Barcelona. Often billed alongside Galu Bla, Mat Spiaggi and Vennegur. Next up: Les Enfants Brillants, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ INDRA TRAFERRI is a house and tech house artist based in Argentina, with 57 gigs
 
 Galu Bla, Mat Spiaggi, Vennegur
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indra-ar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indra-ar/)*

@@ -1,6 +1,6 @@
 # Gen Yamada
 
-Gen Yamada is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Saloon, Tokyo on Fri, 4 Dec 2026.
+Gen Yamada is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Saloon, Tokyo on Fri, 4 Dec 2026.
 
 Gen Yamada is a house and hip-hop artist based in Japan, with 54 gigs on soundcheck across Shanghai and Tokyo. Often billed alongside WASP, HIMAWARI and Big Animal Theory. Next up: Saloon, Tokyo on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Gen Yamada is a house and hip-hop artist based in Japan, with 54 gigs on soundch
 
 WASP, HIMAWARI, Big Animal Theory
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genyamada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genyamada/)*

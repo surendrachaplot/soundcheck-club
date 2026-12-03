@@ -1,8 +1,8 @@
 # Nine of Wands
 
-Nine of Wands is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Thu, 31 Dec 2026.
+Nine of Wands is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Thu, 31 Dec 2026.
 
-Nine of Wands is a techno and experimental artist based in United States of America, with 17 gigs on soundcheck across Philadelphia. Often billed alongside 6LOV3, Cubby and Vicenta. Next up: The Sound Lounge at Percy, Philadelphia on Thu 31 Dec.
+Nine of Wands is a techno and experimental artist based in United States of America, with 17 gigs on soundcheck across Philadelphia. Often billed alongside 6LOV3, Cubby and human plushie. Next up: The Sound Lounge at Percy, Philadelphia on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nine of Wands is a techno and experimental artist based in United States of Amer
 
 ## Shares bills with
 
-6LOV3, Cubby, Vicenta
+6LOV3, Cubby, human plushie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nineofwands/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nineofwands/)*

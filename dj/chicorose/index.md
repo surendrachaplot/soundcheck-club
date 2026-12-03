@@ -1,6 +1,6 @@
 # Chico Rose
 
-Chico Rose is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tanzhaus West, Frankfurt on Sat, 5 Dec 2026.
+Chico Rose is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tanzhaus West, Frankfurt on Sat, 5 Dec 2026.
 
 Chico Rose is a tech house and house artist based in Netherlands, with 11 gigs on soundcheck across Amsterdam, Barcelona, Frankfurt and Medellin and 4 more. Often billed alongside Edson César, ADEZ and Alexander Aurel. Next up: Tanzhaus West, Frankfurt on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Chico Rose is a tech house and house artist based in Netherlands, with 11 gigs o
 
 Edson César, ADEZ, Alexander Aurel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicorose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicorose/)*

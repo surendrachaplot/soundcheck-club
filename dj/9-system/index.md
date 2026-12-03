@@ -1,8 +1,8 @@
 # 9-System
 
-9-System is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
+9-System is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-9-System is a techno and trance artist based in United States of America, with 38 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside MILANA, Max Gardner and Adra. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
+9-System is a techno and bass artist based in United States of America, with 38 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside MILANA, Max Gardner and Adra. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 MILANA, Max Gardner, Adra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/9-system/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/9-system/)*

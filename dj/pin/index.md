@@ -1,6 +1,6 @@
 # Pin
 
-Pin is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pacha Ibiza, Ibiza on Sat, 5 Dec 2026.
+Pin is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pacha Ibiza, Ibiza on Sat, 5 Dec 2026.
 
 Pin is a house and tech house artist, with 84 gigs on soundcheck across Barcelona, Berlin, Ibiza and Lisbon and 6 more. Often billed alongside Pau Pérez, Sueezo and Blanch. Next up: Pacha Ibiza, Ibiza on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Pin is a house and tech house artist, with 84 gigs on soundcheck across Barcelon
 
 Pau Pérez, Sueezo, Blanch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pin/)*

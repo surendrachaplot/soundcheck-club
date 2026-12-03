@@ -1,6 +1,6 @@
 # Township Rebellion
 
-Township Rebellion is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+Township Rebellion is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
 Township Rebellion is a techno and house artist based in Germany, with 135 gigs on soundcheck across Amsterdam, Austin, Baden W Rttemberg and Basel and 43 more. Often billed alongside Kaufmann, Prismode and Solvane. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Township Rebellion is a techno and house artist based in Germany, with 135 gigs 
 
 Kaufmann, Prismode, Solvane
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/townshiprebellion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/townshiprebellion/)*

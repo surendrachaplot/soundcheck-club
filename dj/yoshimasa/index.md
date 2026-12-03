@@ -1,6 +1,6 @@
 # YOSHIMASA
 
-YOSHIMASA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
+YOSHIMASA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
 
 YOSHIMASA is a techno and house artist based in Japan, with 100 gigs on soundcheck across Tokyo. Often billed alongside DJ 34, Remo-con and BEPPU. Next up: ZEROTOKYO, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ YOSHIMASA is a techno and house artist based in Japan, with 100 gigs on soundche
 
 DJ 34, Remo-con, BEPPU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshimasa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshimasa/)*

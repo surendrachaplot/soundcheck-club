@@ -1,6 +1,6 @@
 # Terry Hunter
 
-Terry Hunter is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Nocturne, Chicago on Fri, 15 Jan 2027.
+Terry Hunter is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Nocturne, Chicago on Fri, 15 Jan 2027.
 
 Terry Hunter is a house and deep house artist based in United Kingdom, with 105 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Chicago and 12 more. Often billed alongside Mike Dunn, Wayne Williams and Adorio. Next up: Le Nocturne, Chicago on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Terry Hunter is a house and deep house artist based in United Kingdom, with 105 
 
 Mike Dunn, Wayne Williams, Adorio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terryhunter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terryhunter/)*

@@ -1,6 +1,6 @@
 # Makeen
 
-Makeen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 5 Dec 2026.
+Makeen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Sat, 5 Dec 2026.
 
 Makeen is a techno and house artist based in United States of America, with 36 gigs on soundcheck across Berlin and Chicago. Often billed alongside JS Alvarez, Zona Cinco and Brenda. Next up: ÆDEN, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Makeen is a techno and house artist based in United States of America, with 36 g
 
 JS Alvarez, Zona Cinco, Brenda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makeen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makeen/)*

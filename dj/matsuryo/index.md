@@ -1,8 +1,8 @@
 # MATSURYO
 
-MATSURYO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at rake?raka?, Osaka on Wed, 9 Dec 2026.
+MATSURYO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at rake?raka?, Osaka on Wed, 9 Dec 2026.
 
-MATSURYO is a techno and trance artist based in Japan, with 14 gigs on soundcheck across Osaka. Often billed alongside ALTF4, HSC and DJ Morita. Next up: rake?raka?, Osaka on Wed 9 Dec.
+MATSURYO is a techno and trance artist based in Japan, with 14 gigs on soundcheck across Osaka. Often billed alongside ALTF4, HSC and _goodbyeforever_. Next up: rake?raka?, Osaka on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MATSURYO is a techno and trance artist based in Japan, with 14 gigs on soundchec
 
 ## Shares bills with
 
-ALTF4, HSC (1), DJ Morita
+ALTF4, HSC (1), _goodbyeforever_
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matsuryo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matsuryo/)*

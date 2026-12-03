@@ -1,8 +1,8 @@
 # Claudia León
 
-Claudia León is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lula Club, Madrid on Sat, 26 Dec 2026.
+Claudia León is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lula Club, Madrid on Sat, 26 Dec 2026.
 
-Claudia León is a house and afro house artist, with 37 gigs on soundcheck across Barcelona, Bucharest, Ibiza and Madrid and 1 more. Often billed alongside AARON SEVILLA, Pomboklap and DJ Holographic. Next up: Lula Club, Madrid on Sat 26 Dec.
+Claudia León is a house and afro house artist, with 37 gigs on soundcheck across Barcelona, Bucharest, Ibiza and Madrid and 1 more. Often billed alongside AARON SEVILLA, Pomboklap and Âme. Next up: Lula Club, Madrid on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Claudia León is a house and afro house artist, with 37 gigs on soundcheck acros
 
 ## Shares bills with
 
-AARON SEVILLA, Pomboklap, DJ Holographic
+AARON SEVILLA, Pomboklap, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudialeon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudialeon/)*

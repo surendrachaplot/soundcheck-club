@@ -1,8 +1,8 @@
 # Hesska
 
-Hesska is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
+Hesska is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
 
-Hesska is an experimental and bass artist based in United Kingdom, with 15 gigs on soundcheck across Birmingham, London, Manchester and Porto. Often billed alongside Kop-Z, Batu and Conor Thomas. Next up: The White Hotel, Manchester on Thu 31 Dec.
+Hesska is an experimental and bass artist based in United Kingdom, with 15 gigs on soundcheck across Birmingham, London, Manchester and Porto. Often billed alongside Kop-Z, aya and Batu. Next up: The White Hotel, Manchester on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hesska is an experimental and bass artist based in United Kingdom, with 15 gigs 
 
 ## Shares bills with
 
-Kop-Z, Batu, Conor Thomas
+Kop-Z, aya, Batu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hesska/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hesska/)*

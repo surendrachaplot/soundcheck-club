@@ -1,6 +1,6 @@
 # Kazuki Takahashi
 
-Kazuki Takahashi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Prisma, Berlin on Sun, 27 Dec 2026.
+Kazuki Takahashi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Prisma, Berlin on Sun, 27 Dec 2026.
 
 Kazuki Takahashi is a house and techno artist based in Japan, with 26 gigs on soundcheck across Berlin and London. Often billed alongside Emilion Dollar Baby, Yukari and Tina Technotic. Next up: Prisma, Berlin on Sun 27 Dec.
 
@@ -26,4 +26,4 @@ Kazuki Takahashi is a house and techno artist based in Japan, with 26 gigs on so
 
 Emilion Dollar Baby, Yukari, Tina Technotic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kazukitakahashi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kazukitakahashi/)*

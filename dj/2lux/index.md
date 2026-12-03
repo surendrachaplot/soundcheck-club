@@ -1,6 +1,6 @@
 # 2LUX
 
-2LUX is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
+2LUX is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
 
 2LUX is a techno and industrial artist based in France, with 13 gigs on soundcheck across Sydney. Often billed alongside ARTISAH, <777> and Aggro. Next up: The Flinders, Sydney on Sat 5 Dec.
 
@@ -26,4 +26,4 @@
 
 ARTISAH, <777>, Aggro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2lux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2lux/)*

@@ -1,8 +1,8 @@
 # rYo
 
-rYo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Lounge, Tokyo on Mon, 7 Dec 2026.
+rYo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Royal Lounge, Tokyo on Mon, 7 Dec 2026.
 
-rYo is a house and techno artist, with 19 gigs on soundcheck across Osaka, Shanghai and Tokyo. Often billed alongside YUKI (JP), AMANE and AKIHIRO. Next up: Royal Lounge, Tokyo on Mon 7 Dec.
+rYo is a house and techno artist, with 19 gigs on soundcheck across Osaka, Shanghai and Tokyo. Often billed alongside YUKI (JP), AMANE and Afriqua. Next up: Royal Lounge, Tokyo on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ rYo is a house and techno artist, with 19 gigs on soundcheck across Osaka, Shang
 
 ## Shares bills with
 
-YUKI (JP), AMANE, AKIHIRO
+YUKI (JP), AMANE, Afriqua
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryo/)*

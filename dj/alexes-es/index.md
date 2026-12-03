@@ -1,6 +1,6 @@
 # Alex (ES)
 
-Alex (ES) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
+Alex (ES) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
 
 Alex (ES) is a house and minimal artist based in Spain, with 102 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bucharest and 4 more. Often billed alongside Hitch, Sampol and De La Swing. Next up: Seaseaclub Barcelona, Barcelona on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Alex (ES) is a house and minimal artist based in Spain, with 102 gigs on soundch
 
 Hitch, Sampol, De La Swing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexes-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexes-es/)*

@@ -1,8 +1,8 @@
 # Yanther
 
-Yanther is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at B72, Vienna on Fri, 11 Dec 2026.
+Yanther is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at B72, Vienna on Fri, 11 Dec 2026.
 
-Yanther is a techno and house artist, with 9 gigs on soundcheck across Cologne and Vienna. Often billed alongside Alessia Ceruti, Andy Catana and Aside (AT). Next up: B72, Vienna on Fri 11 Dec.
+Yanther is a house and techno artist, with 9 gigs on soundcheck across Cologne and Vienna. Often billed alongside Alessia Ceruti, Andy Catana and Aside (AT). Next up: B72, Vienna on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Yanther is a techno and house artist, with 9 gigs on soundcheck across Cologne a
 
 Alessia Ceruti, Andy Catana, Aside (AT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanther/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanther/)*

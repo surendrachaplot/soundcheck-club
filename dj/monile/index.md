@@ -1,14 +1,15 @@
 # Monile
 
-Monile is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
+Monile is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
 
-Monile is a house and techno artist based in Morocco, with 128 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 26 more. Often billed alongside Desirée Falessi, Jonny Rock and Lamache. Next up: UMI, Brussels on Sat 5 Dec.
+Monile is a house and techno artist based in Morocco, with 129 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Barcelona and 26 more. Often billed alongside Desirée Falessi, Jonny Rock and Lamache. Next up: UMI, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | UMI | Brussels |
+| Thu, 31 Dec 2026 | TBA - East Williamsburg | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Monile is a house and techno artist based in Morocco, with 128 gigs on soundchec
 
 Desirée Falessi, Jonny Rock, Lamache
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monile/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monile/)*

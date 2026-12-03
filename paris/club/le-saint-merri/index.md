@@ -1,6 +1,6 @@
 # Le Saint Merri
 
-Le Saint Merri is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Micro Beaubourg" on Fri, 11 Dec 2026.
+Le Saint Merri is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Micro Beaubourg" on Fri, 11 Dec 2026.
 
 Le Saint Merri is a music venue in Paris listed on soundcheck. 1 upcoming gig, with line-ups including TIIMAL. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Le Saint Merri is a music venue in Paris listed on soundcheck. 1 upcoming gig, w
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Micro Beaubourg | TIIMAL |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-saint-merri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-saint-merri/)*

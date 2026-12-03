@@ -1,6 +1,6 @@
 # Stef Davidse
 
-Stef Davidse is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
+Stef Davidse is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Madam, Amsterdam on Sun, 6 Dec 2026.
 
 Stef Davidse is a house and tech house artist based in Netherlands, with 108 gigs on soundcheck across Amsterdam, Bali, Barcelona and Birmingham and 19 more. Often billed alongside Ryan Resso, Chopper (UK) and FINKY. Next up: Madam, Amsterdam on Sun 6 Dec.
 
@@ -28,4 +28,4 @@ Stef Davidse is a house and tech house artist based in Netherlands, with 108 gig
 
 Ryan Resso, Chopper (UK), FINKY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefdavidse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefdavidse/)*

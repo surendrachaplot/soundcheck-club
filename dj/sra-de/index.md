@@ -1,8 +1,8 @@
 # s.ra
 
-s.ra is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
+s.ra is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
 
-s.ra is a techno and house artist, with 16 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Kikimike, a:tok and Nadine Talakovics. Next up: ://about blank, Berlin on Thu 24 Dec.
+s.ra is a techno and house artist, with 16 gigs on soundcheck across Berlin and Leipzig. Often billed alongside a:tok, Kikimike and fr. JPLA. Next up: ://about blank, Berlin on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ s.ra is a techno and house artist, with 16 gigs on soundcheck across Berlin and 
 
 ## Shares bills with
 
-Kikimike, a:tok, Nadine Talakovics
+a:tok, Kikimike, fr. JPLA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sra-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sra-de/)*

@@ -1,8 +1,8 @@
 # deBasement
 
-deBasement is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
+deBasement is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 5 Dec 2026.
 
-deBasement is a techno and club artist based in United States of America, with 44 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 19 more. Often billed alongside Marie Davidson, Brutalismus 3000 and Eurohead. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
+deBasement is a techno and club artist based in United States of America, with 44 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 19 more. Often billed alongside Marie Davidson, ali rq and Brutalismus 3000. Next up: Nitsa Club, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ deBasement is a techno and club artist based in United States of America, with 4
 
 ## Shares bills with
 
-Marie Davidson, Brutalismus 3000, Eurohead
+Marie Davidson, ali rq, Brutalismus 3000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/debasement/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/debasement/)*

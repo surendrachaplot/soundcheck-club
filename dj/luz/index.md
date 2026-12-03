@@ -1,8 +1,8 @@
 # Luz
 
-Luz is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sat, 30 Jan 2027.
+Luz is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sat, 30 Jan 2027.
 
-Luz is a house and bass artist based in Germany, with 12 gigs on soundcheck across Amsterdam, Berlin, Bucharest and Leipzig and 4 more. Often billed alongside Stella Zekri, rRoxymore and BLEID. Next up: Macadam, Nantes on Sat 30 Jan.
+Luz is a house and bass artist based in Germany, with 12 gigs on soundcheck across Amsterdam, Berlin, Bucharest and Leipzig and 4 more. Often billed alongside rRoxymore, Stella Zekri and BLEID. Next up: Macadam, Nantes on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Luz is a house and bass artist based in Germany, with 12 gigs on soundcheck acro
 
 ## Shares bills with
 
-Stella Zekri, rRoxymore, BLEID
+rRoxymore, Stella Zekri, BLEID
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luz/)*

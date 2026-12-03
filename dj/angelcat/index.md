@@ -1,8 +1,8 @@
 # Angel Cat
 
-Angel Cat is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Fri, 4 Dec 2026.
+Angel Cat is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Fri, 4 Dec 2026.
 
-Angel Cat is a club and techno artist, with 11 gigs on soundcheck across Berlin, Bogotá, Dublin and Helsinki and 2 more. Often billed alongside Small Crab, Nyennea and Oleg Deluxe. Next up: Video Club, Bogotá on Fri 4 Dec.
+Angel Cat is a club and techno artist, with 11 gigs on soundcheck across Berlin, Bogotá, Dublin and Helsinki and 2 more. Often billed alongside Small Crab, e03 and Nyennea. Next up: Video Club, Bogotá on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Angel Cat is a club and techno artist, with 11 gigs on soundcheck across Berlin,
 
 ## Shares bills with
 
-Small Crab (2), Nyennea, Oleg Deluxe
+Small Crab (2), e03 (1), Nyennea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelcat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelcat/)*

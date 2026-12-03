@@ -1,6 +1,6 @@
 # Anne-Lu
 
-Anne-Lu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
+Anne-Lu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Nord, Hannover on Sat, 5 Dec 2026.
 
 Anne-Lu is a techno and trance artist based in Germany, with 38 gigs on soundcheck across Berlin, Hamburg, Hannover and Leipzig. Often billed alongside LEAN MARIS, FI3BER and DJ Semisecco. Next up: Garage Nord, Hannover on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Anne-Lu is a techno and trance artist based in Germany, with 38 gigs on soundche
 
 LEAN MARIS, FI3BER, DJ Semisecco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne-lu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anne-lu/)*

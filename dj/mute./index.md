@@ -1,8 +1,8 @@
 # Mute.
 
-Mute. is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KALT, Strasbourg on Sat, 12 Dec 2026.
+Mute. is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KALT, Strasbourg on Sat, 12 Dec 2026.
 
-Mute. is a techno and tech house artist based in France, with 23 gigs on soundcheck across Berlin, Madrid, Prague and Strasbourg and 1 more. Often billed alongside 1client, Dima Roas and FTFL. Next up: KALT, Strasbourg on Sat 12 Dec.
+Mute. is a techno and electro artist based in France, with 23 gigs on soundcheck across Berlin, Madrid, Prague and Strasbourg and 1 more. Often billed alongside 1client, Dima Roas and FTFL. Next up: KALT, Strasbourg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mute. is a techno and tech house artist based in France, with 23 gigs on soundch
 
 1client, Dima Roas, FTFL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mute./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mute./)*

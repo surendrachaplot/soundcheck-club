@@ -1,8 +1,8 @@
 # Jessen
 
-Jessen is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
+Jessen is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
 
-Jessen is a house and electro artist based in Belgium, with 25 gigs on soundcheck across Antwerp, Brussels and Ghent. Often billed alongside Bobbi Watson, OTON and Shoplifter. Next up: Buda BXL, Brussels on Thu 31 Dec.
+Jessen is an electro and house artist based in Belgium, with 25 gigs on soundcheck across Antwerp, Brussels and Ghent. Often billed alongside Bobbi Watson, OTON and phanom. Next up: Buda BXL, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jessen is a house and electro artist based in Belgium, with 25 gigs on soundchec
 
 ## Shares bills with
 
-Bobbi Watson, OTON, Shoplifter
+Bobbi Watson, OTON, phanom
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessen/)*

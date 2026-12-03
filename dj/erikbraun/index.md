@@ -1,6 +1,6 @@
 # Erik Braun
 
-Erik Braun is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+Erik Braun is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
 Erik Braun is a techno and house artist based in United States of America, with 20 gigs on soundcheck across New York City. Often billed alongside HNDRNC, skoglund and SANDBAG. Next up: Good Room, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Erik Braun is a techno and house artist based in United States of America, with 
 
 HNDRNC, skoglund, SANDBAG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erikbraun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erikbraun/)*

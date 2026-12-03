@@ -1,6 +1,6 @@
 # CJ Posada
 
-CJ Posada is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
+CJ Posada is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
 
 CJ Posada is a house and tech house artist based in United States of America, with 53 gigs on soundcheck across Amsterdam, Miami and San Diego. Often billed alongside Bondar, Oleg Bondar and Malik Mantra. Next up: Harbor Island, San Diego on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ CJ Posada is a house and tech house artist based in United States of America, wi
 
 Bondar, Oleg Bondar, Malik Mantra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cjposada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cjposada/)*

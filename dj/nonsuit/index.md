@@ -1,6 +1,6 @@
 # nonsuit
 
-nonsuit is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
+nonsuit is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 nonsuit is a techno and club artist based in United States of America, with 103 gigs on soundcheck across Chicago, Los Angeles, New York City and Portland and 2 more. Often billed alongside likeholywine, Adam Kraft and Beverly Chills. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ nonsuit is a techno and club artist based in United States of America, with 103 
 
 likeholywine, Adam Kraft, Beverly Chills
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonsuit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonsuit/)*

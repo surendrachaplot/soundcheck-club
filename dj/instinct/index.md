@@ -1,8 +1,8 @@
 # Instinct
 
-Instinct is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Music Bar Minato, Kyoto on Sat, 5 Dec 2026.
+Instinct is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Music Bar Minato, Kyoto on Sat, 5 Dec 2026.
 
-Instinct is a techno and garage artist based in United Kingdom, with 14 gigs on soundcheck across Berlin, Dublin, Kyoto and Leeds and 5 more. Often billed alongside Cannelle, Dr Banana and Interplanetary Criminal. Next up: Music Bar Minato, Kyoto on Sat 5 Dec.
+Instinct is a techno and garage artist based in United Kingdom, with 14 gigs on soundcheck across Berlin, Dublin, Kyoto and Leeds and 5 more. Often billed alongside ali rq, Cannelle and Dr Banana. Next up: Music Bar Minato, Kyoto on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Instinct is a techno and garage artist based in United Kingdom, with 14 gigs on 
 
 ## Shares bills with
 
-Cannelle, Dr Banana, Interplanetary Criminal
+ali rq, Cannelle, Dr Banana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/instinct/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/instinct/)*

@@ -1,8 +1,8 @@
 # Robin Hastings
 
-Robin Hastings is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
+Robin Hastings is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
 
-Robin Hastings is a techno and gabber artist based in Chile, with 64 gigs on soundcheck across Amsterdam, Berlin and Utrecht. Often billed alongside NAD (NL), Paroxyzm and Kento. Next up: John Doe, Amsterdam on Sat 12 Dec.
+Robin Hastings is a techno and disco artist based in Chile, with 64 gigs on soundcheck across Amsterdam, Berlin and Utrecht. Often billed alongside NAD (NL), Paroxyzm and Kento. Next up: John Doe, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Robin Hastings is a techno and gabber artist based in Chile, with 64 gigs on sou
 
 NAD (NL), Paroxyzm, Kento
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinhastings/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinhastings/)*

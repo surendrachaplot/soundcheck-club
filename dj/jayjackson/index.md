@@ -1,6 +1,6 @@
 # Jay Jackson
 
-Jay Jackson is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington-dc on Fri, 11 Dec 2026.
+Jay Jackson is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington-dc on Fri, 11 Dec 2026.
 
 Jay Jackson is a house and techno artist based in United Kingdom, with 3 gigs on soundcheck across Madrid, Washington Dc and Washington DC. Often billed alongside Cobrastrk, Diskoan and Fish House Funk. Next up: TRANSMISSION DC, Washington Dc on Fri 11 Dec.
 
@@ -19,4 +19,4 @@ Jay Jackson is a house and techno artist based in United Kingdom, with 3 gigs on
 
 Cobrastrk, Diskoan, Fish House Funk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayjackson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayjackson/)*

@@ -1,6 +1,6 @@
 # karishma
 
-karishma is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vittoria Wharf Studio, London on Sat, 19 Dec 2026.
+karishma is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vittoria Wharf Studio, London on Sat, 19 Dec 2026.
 
 karishma is a jungle and drum & bass artist based in United Kingdom, with 39 gigs on soundcheck across Leeds and London. Often billed alongside MF Ceól, INSECT CRUSHA and OS:MAN. Next up: Vittoria Wharf Studio, London on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ karishma is a jungle and drum & bass artist based in United Kingdom, with 39 gig
 
 MF Ceól, INSECT CRUSHA, OS:MAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karishma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karishma/)*

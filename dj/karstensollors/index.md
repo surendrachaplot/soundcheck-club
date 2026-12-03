@@ -1,6 +1,6 @@
 # Karsten Sollors
 
-Karsten Sollors is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at District 7, Los Angeles on Fri, 11 Dec 2026.
+Karsten Sollors is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at District 7, Los Angeles on Fri, 11 Dec 2026.
 
 Karsten Sollors is a house and tech house artist based in United States of America, with 20 gigs on soundcheck across Berlin, Calgary, Chicago and Los Angeles and 7 more. Often billed alongside DJ Dickey Doo, Feel .MA and Fisher Bryce. Next up: District 7, Los Angeles on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Karsten Sollors is a house and tech house artist based in United States of Ameri
 
 DJ Dickey Doo, Feel .MA, Fisher Bryce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karstensollors/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karstensollors/)*

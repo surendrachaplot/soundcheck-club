@@ -1,8 +1,8 @@
 # Kunas
 
-Kunas is a Dubstep and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New River Studios, London on Sun, 13 Dec 2026.
+Kunas is a Dubstep and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at New River Studios, London on Sun, 13 Dec 2026.
 
-Kunas is a dubstep and experimental artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Nio-B, Toura and CITIZEN. Next up: New River Studios, London on Sun 13 Dec.
+Kunas is a dubstep and electro artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Nio-B, Toura and CITIZEN. Next up: New River Studios, London on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Kunas is a dubstep and experimental artist based in United Kingdom, with 8 gigs 
 
 Nio-B, Toura, CITIZEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kunas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kunas/)*

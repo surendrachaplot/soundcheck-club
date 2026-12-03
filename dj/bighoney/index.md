@@ -1,8 +1,8 @@
 # Big Honey
 
-Big Honey is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Leipzig on Fri, 18 Dec 2026.
+Big Honey is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Leipzig on Fri, 18 Dec 2026.
 
-Big Honey is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin, Dresden, Hamburg and Leipzig and 1 more. Often billed alongside Vanaenae, illousion and Carlotta Jacobi. Next up: TBA, Leipzig on Fri 18 Dec.
+Big Honey is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin, Dresden, Hamburg and Leipzig and 1 more. Often billed alongside illousion, Vanaenae and Carlotta Jacobi. Next up: TBA, Leipzig on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Big Honey is a house and techno artist based in Germany, with 23 gigs on soundch
 
 ## Shares bills with
 
-Vanaenae, illousion, Carlotta Jacobi
+illousion, Vanaenae, Carlotta Jacobi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bighoney/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bighoney/)*

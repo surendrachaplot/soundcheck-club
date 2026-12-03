@@ -1,13 +1,14 @@
 # Mere Notilde
 
-Mere Notilde is a Experimental and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rickshaw Stop, San Francisco/Oakland on Fri, 8 Jan 2027.
+Mere Notilde is a Hardcore and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zuzu, Boston on Tue, 8 Dec 2026.
 
-Mere Notilde is an experimental and hardcore artist based in United States of America, with 9 gigs on soundcheck across Boston, San Francisco/Oakland and Toronto. Often billed alongside destracshn, BRATATTACK and Chelita. Next up: Rickshaw Stop, San Francisco/Oakland on Fri 8 Jan.
+Mere Notilde is a hardcore and experimental artist based in United States of America, with 10 gigs on soundcheck across Boston, San Francisco/Oakland and Toronto. Often billed alongside destracshn, BRATATTACK and Chelita. Next up: Zuzu, Boston on Tue 8 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Tue, 8 Dec 2026 | Zuzu | Boston |
 | Fri, 8 Jan 2027 | Rickshaw Stop | San Francisco/Oakland |
 
 ## Recently played
@@ -25,4 +26,4 @@ Mere Notilde is an experimental and hardcore artist based in United States of Am
 
 destracshn, BRATATTACK, Chelita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merenotilde/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merenotilde/)*

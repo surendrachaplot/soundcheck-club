@@ -1,6 +1,6 @@
 # Holly Lester
 
-Holly Lester is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ulster Sports Club, Belfast on Fri, 11 Dec 2026.
+Holly Lester is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Ulster Sports Club, Belfast on Fri, 11 Dec 2026.
 
 Holly Lester is a house and techno artist based in United Kingdom, with 68 gigs on soundcheck across Amsterdam, Bali, Belfast and Berlin and 17 more. Often billed alongside Plain Sailing DJs, Swoose and Body Clinic. Next up: The Ulster Sports Club, Belfast on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Holly Lester is a house and techno artist based in United Kingdom, with 68 gigs 
 
 Plain Sailing DJs, Swoose, Body Clinic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollylester/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hollylester/)*

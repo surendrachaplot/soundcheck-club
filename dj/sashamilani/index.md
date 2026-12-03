@@ -1,8 +1,8 @@
 # Sasha Milani
 
-Sasha Milani is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Sasha Milani is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Sasha Milani is a house and techno artist based in Australia, with 27 gigs on soundcheck across Berlin, London, Melbourne and Sydney. Often billed alongside Elijah Something, James Pepper and COZi. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+Sasha Milani is a house and techno artist based in Australia, with 27 gigs on soundcheck across Berlin, London, Melbourne and Sydney. Often billed alongside Elijah Something, James Pepper and Caleb Jackson. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sasha Milani is a house and techno artist based in Australia, with 27 gigs on so
 
 ## Shares bills with
 
-Elijah Something, James Pepper, COZi
+Elijah Something, James Pepper, Caleb Jackson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sashamilani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sashamilani/)*

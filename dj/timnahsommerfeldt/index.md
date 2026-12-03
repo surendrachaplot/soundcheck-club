@@ -1,8 +1,8 @@
 # Timnah
 
-Timnah is a Techno and Ambient artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Fri, 18 Dec 2026.
+Timnah is a Techno and Ambient artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Sucre, Lyon on Fri, 18 Dec 2026.
 
-Timnah is a techno and ambient artist based in Switzerland, with 60 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 15 more. Often billed alongside Agonis, Garçon and Patrick Russell. Next up: Le Sucre, Lyon on Fri 18 Dec.
+Timnah is a techno and ambient artist based in Switzerland, with 61 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 16 more. Often billed alongside Agonis, Garçon and Patrick Russell. Next up: Le Sucre, Lyon on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Timnah is a techno and ambient artist based in Switzerland, with 60 gigs on soun
 | Fri, 18 Dec 2026 | Le Sucre | Lyon |
 | Thu, 31 Dec 2026 | Postkantine | Basel |
 | Fri, 15 Jan 2027 | Tresor / Globus | Berlin |
+| Fri, 5 Feb 2027 | Grand Central – Warehouse | Geneva |
 | Thu, 11 Mar 2027 | Casa Montjuïc & Vall d'Hebron Olympic Pavilion | Barcelona |
 
 ## Recently played
@@ -28,4 +29,4 @@ Timnah is a techno and ambient artist based in Switzerland, with 60 gigs on soun
 
 Agonis, Garçon, Patrick Russell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timnahsommerfeldt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timnahsommerfeldt/)*

@@ -1,6 +1,6 @@
 # DJ KILLING
 
-DJ KILLING is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Thu, 10 Dec 2026.
+DJ KILLING is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Thu, 10 Dec 2026.
 
 DJ KILLING is a techno and house artist based in Germany, with 132 gigs on soundcheck across Amsterdam, Basel, Berlin and Hamburg and 8 more. Often billed alongside travaspango, LINDHOUSE and juan and only. Next up: Fitzroy, Berlin on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ DJ KILLING is a techno and house artist based in Germany, with 132 gigs on sound
 
 travaspango, LINDHOUSE, juan and only
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkilling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkilling/)*

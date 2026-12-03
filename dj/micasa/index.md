@@ -1,8 +1,8 @@
 # Mi Casa
 
-Mi Casa is a Deep House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cabo Beach Club, Cape Town on Sun, 27 Dec 2026.
+Mi Casa is a Afro House and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cabo Beach Club, Cape Town on Sun, 27 Dec 2026.
 
-Mi Casa is a deep house and afro house artist based in South Africa, with 5 gigs on soundcheck across Cape Town and London. Often billed alongside Thakzin, Dwson and Kid Fonque. Next up: Cabo Beach Club, Cape Town on Sun 27 Dec.
+Mi Casa is an afro house and afrobeats artist based in South Africa, with 5 gigs on soundcheck across Cape Town and London. Often billed alongside Thakzin, Dwson and Kid Fonque. Next up: Cabo Beach Club, Cape Town on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Mi Casa is a deep house and afro house artist based in South Africa, with 5 gigs
 
 Thakzin, Dwson, Kid Fonque
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micasa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micasa/)*

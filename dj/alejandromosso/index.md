@@ -1,8 +1,8 @@
 # Alejandro Mosso
 
-Alejandro Mosso is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ikii, Berlin on Fri, 18 Dec 2026.
+Alejandro Mosso is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ikii, Berlin on Fri, 18 Dec 2026.
 
-Alejandro Mosso is an ambient and electronica artist based in Argentina, with 17 gigs on soundcheck across Barcelona, Berlin, Geneva and Ibiza and 1 more. Often billed alongside Mad Dim, Benjamin Fehr and Lenny Mailleau. Next up: Ikii, Berlin on Fri 18 Dec.
+Alejandro Mosso is an ambient and electronica artist based in Argentina, with 17 gigs on soundcheck across Barcelona, Berlin, Geneva and Ibiza and 1 more. Often billed alongside Mad Dim, Benjamin Fehr and cadeu. Next up: Ikii, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Alejandro Mosso is an ambient and electronica artist based in Argentina, with 17
 
 ## Shares bills with
 
-Mad Dim, Benjamin Fehr, Lenny Mailleau
+Mad Dim, Benjamin Fehr, cadeu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandromosso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandromosso/)*

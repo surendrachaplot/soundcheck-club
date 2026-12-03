@@ -1,8 +1,8 @@
 # HLRTY
 
-HLRTY is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+HLRTY is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-HLRTY is a techno and drum & bass artist based in Italy, with 8 gigs on soundcheck across Bologna, London, Milan and New York City and 1 more. Often billed alongside Brown Excellence, Ehua and Main Phase. Next up: The Garden Tisno, London on Thu 22 Jul.
+HLRTY is a techno and breakbeat artist based in Italy, with 8 gigs on soundcheck across Bologna, London, Milan and New York City and 1 more. Often billed alongside Brown Excellence, Ehua and Main Phase. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ HLRTY is a techno and drum & bass artist based in Italy, with 8 gigs on soundche
 
 Brown Excellence, Ehua, Main Phase
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlrty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlrty/)*

@@ -1,8 +1,8 @@
 # Fakear
 
-Fakear is a Electro and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plage De Torcy, Paris on Sat, 15 May 2027.
+Fakear is a Downtempo and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Plage De Torcy, Paris on Sat, 15 May 2027.
 
-Fakear is an electro and downtempo artist based in France, with 35 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Copenhagen and 13 more. Often billed alongside Audem, LB aka LABAT and oOgo. Next up: Plage De Torcy, Paris on Sat 15 May.
+Fakear is a downtempo and electro artist based in France, with 35 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Copenhagen and 13 more. Often billed alongside Audem, LB aka LABAT and oOgo. Next up: Plage De Torcy, Paris on Sat 15 May.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Fakear is an electro and downtempo artist based in France, with 35 gigs on sound
 
 Audem, LB aka LABAT, oOgo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakear/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakear/)*

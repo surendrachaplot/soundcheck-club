@@ -1,8 +1,8 @@
 # Anatoli [DE]
 
-Anatoli [DE] is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Thu, 31 Dec 2026.
+Anatoli [DE] is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gewölbe, Cologne on Thu, 31 Dec 2026.
 
-Anatoli [DE] is a house and tech house artist based in Germany, with 4 gigs on soundcheck across Cologne. Often billed alongside AMSL, DCHM and Eszter. Next up: Gewölbe, Cologne on Thu 31 Dec.
+Anatoli [DE] is a house and garage artist based in Germany, with 4 gigs on soundcheck across Cologne. Often billed alongside AMSL, c00lm8 and DCHM. Next up: Gewölbe, Cologne on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Anatoli [DE] is a house and tech house artist based in Germany, with 4 gigs on s
 
 ## Shares bills with
 
-AMSL, DCHM, Eszter
+AMSL, c00lm8, DCHM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anatolide/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anatolide/)*

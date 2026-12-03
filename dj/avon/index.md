@@ -1,8 +1,8 @@
 # avoN
 
-avoN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Fri, 8 Jan 2027.
+avoN is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Box, Copenhagen on Fri, 8 Jan 2027.
 
-avoN is a techno and trance artist based in Denmark, with 36 gigs on soundcheck across Copenhagen. Often billed alongside Ziggy Stardubb, vazkez and Kardinal Bertram. Next up: Culture Box, Copenhagen on Fri 8 Jan.
+avoN is a techno and house artist based in Denmark, with 36 gigs on soundcheck across Copenhagen. Often billed alongside vazkez, Ziggy Stardubb and Kardinal Bertram. Next up: Culture Box, Copenhagen on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ avoN is a techno and trance artist based in Denmark, with 36 gigs on soundcheck 
 
 ## Shares bills with
 
-Ziggy Stardubb, vazkez, Kardinal Bertram
+vazkez, Ziggy Stardubb, Kardinal Bertram
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/avon/)*

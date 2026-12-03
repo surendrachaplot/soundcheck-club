@@ -1,8 +1,8 @@
 # Arkinice
 
-Arkinice is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
+Arkinice is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bahnwärter Thiel, Munich on Fri, 4 Dec 2026.
 
-Arkinice is a techno and trance artist based in Germany, with 6 gigs on soundcheck across Munich. Often billed alongside antyo, Terzenbreaker and ANASTASÍA. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
+Arkinice is a techno and trance artist based in Germany, with 6 gigs on soundcheck across Munich. Often billed alongside antyo, Terzenbreaker and ÆNN. Next up: Bahnwärter Thiel, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Arkinice is a techno and trance artist based in Germany, with 6 gigs on soundche
 
 ## Shares bills with
 
-antyo, Terzenbreaker, ANASTASÍA
+antyo, Terzenbreaker, ÆNN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkinice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkinice/)*

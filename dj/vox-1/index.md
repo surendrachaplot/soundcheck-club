@@ -1,6 +1,6 @@
 # VOX (1)
 
-VOX (1) is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+VOX (1) is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
 VOX is a techno and bass artist based in Japan, with 14 gigs on soundcheck across Amsterdam, Osaka and Tokyo. Often billed alongside PANICWORKS, AYANA KOSHIBA and Fetus. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ VOX is a techno and bass artist based in Japan, with 14 gigs on soundcheck acros
 
 PANICWORKS, AYANA KOSHIBA, Fetus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vox-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vox-1/)*

@@ -1,6 +1,6 @@
 # Sukubratz
 
-Sukubratz is a Techno and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
+Sukubratz is a Techno and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
 
 Sukubratz is a techno and latin bass artist based in Netherlands, with 78 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Barcelona and 29 more. Often billed alongside Slimfit, Miss Jay (RO) and NEGRACONDA. Next up: TBA - Collingwood Warehouse, Melbourne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Sukubratz is a techno and latin bass artist based in Netherlands, with 78 gigs o
 
 Slimfit, Miss Jay (RO), NEGRACONDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sukubratz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sukubratz/)*

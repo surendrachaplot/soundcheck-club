@@ -1,8 +1,8 @@
 # Stella K
 
-Stella K is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at essaim, Paris on Sat, 30 Jan 2027.
+Stella K is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at essaim, Paris on Sat, 30 Jan 2027.
 
-Stella K is a techno and house artist based in France, with 38 gigs on soundcheck across Amsterdam, Berlin, Brussels and Geneva and 4 more. Often billed alongside NMSS, Vera Moro and Golce. Next up: essaim, Paris on Sat 30 Jan.
+Stella K is a house and techno artist based in France, with 38 gigs on soundcheck across Amsterdam, Berlin, Brussels and Geneva and 4 more. Often billed alongside NMSS, Vera Moro and Golce. Next up: essaim, Paris on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Stella K is a techno and house artist based in France, with 38 gigs on soundchec
 
 NMSS, Vera Moro, Golce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellak/)*

@@ -1,8 +1,8 @@
 # Ayy Den
 
-Ayy Den is a Club and UK Funky artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
+Ayy Den is a Club and UK Funky artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Fri, 11 Dec 2026.
 
-Ayy Den is a club and uk funky artist based in United Kingdom, with 39 gigs on soundcheck across Barcelona, Bristol, Glasgow and Leeds and 6 more. Often billed alongside Adele Tondu, Bok Bok and Charlie Boy Manson. Next up: Stage and Radio, Manchester on Fri 11 Dec.
+Ayy Den is a club and uk funky artist based in United Kingdom, with 39 gigs on soundcheck across Barcelona, Bristol, Glasgow and Leeds and 6 more. Often billed alongside Adele Tondu, atalaya and Bok Bok. Next up: Stage and Radio, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Ayy Den is a club and uk funky artist based in United Kingdom, with 39 gigs on s
 
 ## Shares bills with
 
-Adele Tondu, Bok Bok, Charlie Boy Manson
+Adele Tondu, atalaya, Bok Bok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayyden/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayyden/)*

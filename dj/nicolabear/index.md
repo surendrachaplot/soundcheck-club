@@ -1,8 +1,8 @@
 # Nicola Bear
 
-Nicola Bear is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Mayrhofen, Austria, Austria on Mon, 5 Apr 2027.
+Nicola Bear is a Balearic and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Mayrhofen, Austria, Austria on Mon, 5 Apr 2027.
 
-Nicola Bear is a house and balearic artist, with 14 gigs on soundcheck across Austria, London and Manchester. Often billed alongside Rossi, Skream and Aletha. Next up: TBA - Mayrhofen, Austria, Austria on Mon 5 Apr.
+Nicola Bear is a balearic and house artist, with 14 gigs on soundcheck across Austria, London and Manchester. Often billed alongside Rossi, Skream and Aletha. Next up: TBA - Mayrhofen, Austria, Austria on Mon 5 Apr.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nicola Bear is a house and balearic artist, with 14 gigs on soundcheck across Au
 
 Rossi, Skream, Aletha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolabear/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolabear/)*

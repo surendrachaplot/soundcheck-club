@@ -1,6 +1,6 @@
 # Skin Club
 
-Skin Club is a music venue in Madrid with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SKIN ALPHA: DJ TURBO + Fran Tomas + LE GOMMEZ" on Fri, 4 Dec 2026.
+Skin Club is a music venue in Madrid with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SKIN ALPHA: DJ TURBO + Fran Tomas + LE GOMMEZ" on Fri, 4 Dec 2026.
 
 Skin Club is a music venue in Madrid listed on soundcheck. 7 upcoming gigs, with line-ups including DIOW, Djen, DJ TURBO and Ezekiel and 2 more. See dates, start times and who's playing. C. de la Aduana, 21Centro, 28013 Madrid, Spain.
 
@@ -20,4 +20,4 @@ Skin Club is a music venue in Madrid listed on soundcheck. 7 upcoming gigs, with
 
 C. de la Aduana, 21Centro, 28013 Madrid, Spain, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/skin-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/skin-club/)*

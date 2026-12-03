@@ -1,8 +1,8 @@
 # Facheroia
 
-Facheroia is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chmury, Warsaw on Sat, 12 Dec 2026.
+Facheroia is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chmury, Warsaw on Sat, 12 Dec 2026.
 
-Facheroia is a techno and experimental artist based in Ukraine, with 43 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw and 1 more. Often billed alongside Richie Beige, PAWEL (PL) and nuarrrrr. Next up: Chmury, Warsaw on Sat 12 Dec.
+Facheroia is a techno and experimental artist based in Ukraine, with 43 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw and 1 more. Often billed alongside Richie Beige, nuarrrrr and PAWEL (PL). Next up: Chmury, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Facheroia is a techno and experimental artist based in Ukraine, with 43 gigs on 
 
 ## Shares bills with
 
-Richie Beige, PAWEL (PL), nuarrrrr
+Richie Beige, nuarrrrr, PAWEL (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/facheroia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/facheroia/)*

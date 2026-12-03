@@ -1,6 +1,6 @@
 # XHOUSTED
 
-XHOUSTED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+XHOUSTED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
 XHOUSTED is a techno and trance artist based in Switzerland, with 57 gigs on soundcheck across Berlin and Leipzig. Often billed alongside LNZ., The Camel and Ayham. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ XHOUSTED is a techno and trance artist based in Switzerland, with 57 gigs on sou
 
 LNZ., The Camel, Ayham
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xhousted/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xhousted/)*

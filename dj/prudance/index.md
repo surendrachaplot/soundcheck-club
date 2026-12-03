@@ -1,8 +1,8 @@
 # Prudance
 
-Prudance is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 18 Dec 2026.
+Prudance is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 18 Dec 2026.
 
-Prudance is a house and deep house artist based in United Kingdom, with 5 gigs on soundcheck across Manchester. Often billed alongside Mike Graham, Balfey and Shwar. Next up: Joshua Brooks, Manchester on Fri 18 Dec.
+Prudance is a deep house and house artist based in United Kingdom, with 5 gigs on soundcheck across Manchester. Often billed alongside Mike Graham, Balfey and Shwar. Next up: Joshua Brooks, Manchester on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Prudance is a house and deep house artist based in United Kingdom, with 5 gigs o
 
 Mike Graham, Balfey, Shwar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prudance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prudance/)*

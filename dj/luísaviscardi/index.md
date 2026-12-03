@@ -1,8 +1,8 @@
 # Luísa Viscardi
 
-Luísa Viscardi is a Hip-Hop and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ephigenia, Sao Paulo on Sat, 5 Dec 2026.
+Luísa Viscardi is a Hip-Hop and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ephigenia, Sao Paulo on Sat, 5 Dec 2026.
 
-Luísa Viscardi is a hip-hop and house artist, with 10 gigs on soundcheck across Copenhagen and Sao Paulo. Often billed alongside Tamenpi, DJ Nuts and Lys Ventura. Next up: Ephigenia, Sao Paulo on Sat 5 Dec.
+Luísa Viscardi is a hip-hop and dub artist, with 10 gigs on soundcheck across Copenhagen and Sao Paulo. Often billed alongside Tamenpi, DJ Nuts and Lys Ventura. Next up: Ephigenia, Sao Paulo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Luísa Viscardi is a hip-hop and house artist, with 10 gigs on soundcheck across
 
 Tamenpi, DJ Nuts, Lys Ventura
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luísaviscardi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luísaviscardi/)*

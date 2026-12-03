@@ -1,8 +1,8 @@
 # Solander
 
-Solander is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 4 Dec 2026.
+Solander is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 4 Dec 2026.
 
-Solander is a house and minimal artist based in Spain, with 6 gigs on soundcheck across Barcelona, Düsseldorf, Ibiza and Madrid. Often billed alongside SHEEN, Ben:Rodd and CORZ. Next up: Vybe Department Ibiza, Ibiza on Fri 4 Dec.
+Solander is a house and deep house artist based in Spain, with 6 gigs on soundcheck across Barcelona, Düsseldorf, Ibiza and Madrid. Often billed alongside SHEEN, Ben:Rodd and CORZ. Next up: Vybe Department Ibiza, Ibiza on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Solander is a house and minimal artist based in Spain, with 6 gigs on soundcheck
 
 SHEEN (2), Ben:Rodd, CORZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solander/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solander/)*

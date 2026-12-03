@@ -1,8 +1,8 @@
 # Punching Polly
 
-Punching Polly is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
+Punching Polly is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
 
-Punching Polly is a techno and tech house artist based in Germany, with 24 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Barabass, Mwaah and gemue. Next up: Hafenklang, Hamburg on Sat 5 Dec.
+Punching Polly is a tech house and techno artist based in Germany, with 24 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Barabass, gemue and Mwaah. Next up: Hafenklang, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Punching Polly is a techno and tech house artist based in Germany, with 24 gigs 
 
 ## Shares bills with
 
-Barabass, Mwaah, gemue
+Barabass, gemue, Mwaah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punchingpolly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punchingpolly/)*

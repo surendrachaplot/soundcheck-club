@@ -1,8 +1,8 @@
 # Dynamo Dreesen
 
-Dynamo Dreesen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Sat, 12 Dec 2026.
+Dynamo Dreesen is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Sat, 12 Dec 2026.
 
-Dynamo Dreesen is a techno and house artist based in Germany, with 10 gigs on soundcheck across Berlin and Oslo. Often billed alongside Finn Johannsen, SVN and DJ Sotofett. Next up: Paloma, Berlin on Sat 12 Dec.
+Dynamo Dreesen is a techno and breakbeat artist based in Germany, with 10 gigs on soundcheck across Berlin and Oslo. Often billed alongside Finn Johannsen, SVN and DJ Sotofett. Next up: Paloma, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dynamo Dreesen is a techno and house artist based in Germany, with 10 gigs on so
 
 Finn Johannsen, SVN, DJ Sotofett
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dynamodreesen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dynamodreesen/)*

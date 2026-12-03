@@ -1,8 +1,8 @@
 # DJ Problems
 
-DJ Problems is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - ATHarea, Athens on Sat, 5 Dec 2026.
+DJ Problems is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - ATHarea, Athens on Sat, 5 Dec 2026.
 
-DJ Problems is an electro and techno artist, with 43 gigs on soundcheck across Athens, Tbilisi and Thessaloniki. Often billed alongside Yorz, KOKETAMC and Kazteins. Next up: TBA - ATHarea, Athens on Sat 5 Dec.
+DJ Problems is an electro and techno artist, with 43 gigs on soundcheck across Athens, Tbilisi and Thessaloniki. Often billed alongside Yorz, Kazteins and KOKETAMC. Next up: TBA - ATHarea, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Problems is an electro and techno artist, with 43 gigs on soundcheck across A
 
 ## Shares bills with
 
-Yorz, KOKETAMC, Kazteins
+Yorz, Kazteins, KOKETAMC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djproblems/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djproblems/)*

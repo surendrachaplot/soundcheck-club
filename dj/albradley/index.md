@@ -1,6 +1,6 @@
 # Al Bradley
 
-Al Bradley is a Deep House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The 212 Café & Bar, Leeds on Sat, 12 Dec 2026.
+Al Bradley is a Deep House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The 212 Café & Bar, Leeds on Sat, 12 Dec 2026.
 
 Al Bradley is a deep house and acid artist based in United Kingdom, with 25 gigs on soundcheck across Brighton, Bristol, Leeds and Manchester and 1 more. Often billed alongside Roya Brehl, Bod Min and Iain Mac. Next up: The 212 Café & Bar, Leeds on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Al Bradley is a deep house and acid artist based in United Kingdom, with 25 gigs
 
 Roya Brehl, Bod Min, Iain Mac
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albradley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albradley/)*

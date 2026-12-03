@@ -1,6 +1,6 @@
 # Arch 14
 
-Arch 14 is a music venue in London with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Breathe Showcase x Night Tales (Arch14) with Colaps, John's, Aga, Groove Daniel, Belmonte" on Sat, 5 Dec 2026.
+Arch 14 is a music venue in London with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Breathe Showcase x Night Tales (Arch14) with Colaps, John's, Aga, Groove Daniel, Belmonte" on Sat, 5 Dec 2026.
 
 Arch 14 is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Aga, AKWA, Bengoa and Colaps and 2 more. See dates, start times and who's playing. 14 Bohemia Place, Hackney, London, E8 1DU.
 
@@ -17,4 +17,4 @@ Arch 14 is a music venue in London listed on soundcheck. 4 upcoming gigs, with l
 
 14 Bohemia Place, Hackney, London, E8 1DU, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/arch-14/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/arch-14/)*

@@ -1,6 +1,6 @@
 # vexer
 
-vexer is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 13 Feb 2027.
+vexer is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 13 Feb 2027.
 
 vexer is a hardcore and techno artist based in Netherlands, with 16 gigs on soundcheck across Berlin, Netherlands, The Hague and Utrecht. Often billed alongside Stefan ZMK, Reflect and Falhaber. Next up: KABUL à GoGo, Utrecht on Sat 13 Feb.
 
@@ -25,4 +25,4 @@ vexer is a hardcore and techno artist based in Netherlands, with 16 gigs on soun
 
 Stefan ZMK, Reflect (2), Falhaber
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vexer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vexer/)*

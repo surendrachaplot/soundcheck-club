@@ -1,8 +1,8 @@
 # Quirin (DE)
 
-Quirin (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bootshaus, Cologne on Sat, 12 Dec 2026.
+Quirin (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bootshaus, Cologne on Sat, 12 Dec 2026.
 
-Quirin (DE) is a techno and house artist based in Germany, with 9 gigs on soundcheck across Amsterdam, Berlin, Cologne and Munich. Often billed alongside Modul Kollektiv, Nothing But Love and Yubik. Next up: Bootshaus, Cologne on Sat 12 Dec.
+Quirin (DE) is a house and techno artist based in Germany, with 9 gigs on soundcheck across Amsterdam, Berlin, Cologne and Munich. Often billed alongside Modul Kollektiv, Nothing But Love and Yubik. Next up: Bootshaus, Cologne on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Quirin (DE) is a techno and house artist based in Germany, with 9 gigs on soundc
 
 Modul Kollektiv, Nothing But Love, Yubik
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quirin-DE/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quirin-DE/)*

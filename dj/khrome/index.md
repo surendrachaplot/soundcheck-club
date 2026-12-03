@@ -1,8 +1,8 @@
 # KHROME
 
-KHROME is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NOS Event Center, Los-angeles on Thu, 31 Dec 2026.
+KHROME is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NOS Event Center, Los-angeles on Thu, 31 Dec 2026.
 
-KHROME is a techno and tech house artist based in United States of America, with 5 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside ARLO (UK), Alesso and Archie Hamilton. Next up: NOS Event Center, Los Angeles on Thu 31 Dec.
+KHROME is a techno and bass artist based in United States of America, with 5 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside Alesso, Archie Hamilton and ARLO (UK). Next up: NOS Event Center, Los Angeles on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ KHROME is a techno and tech house artist based in United States of America, with
 
 ## Shares bills with
 
-ARLO (UK), Alesso, Archie Hamilton
+Alesso, Archie Hamilton, ARLO (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khrome/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khrome/)*

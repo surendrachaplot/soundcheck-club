@@ -1,6 +1,6 @@
 # Valentine Groove
 
-Valentine Groove is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Aerosol , Marseille on Thu, 31 Dec 2026.
+Valentine Groove is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Aerosol , Marseille on Thu, 31 Dec 2026.
 
 Valentine Groove is a house and disco artist based in France, with 30 gigs on soundcheck across Geneva, Marseille, Montreal and Paris. Often billed alongside Joe Lewandowski, Bon Entendeur and Palomina. Next up: TBA - Aerosol , Marseille on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Valentine Groove is a house and disco artist based in France, with 30 gigs on so
 
 Joe Lewandowski, Bon Entendeur, Palomina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valentinegroove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valentinegroove/)*

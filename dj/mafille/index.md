@@ -1,13 +1,14 @@
 # Mafille
 
-Mafille is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sun, 13 Dec 2026.
+Mafille is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at à la Folie Paris, Paris on Fri, 11 Dec 2026.
 
-Mafille is a bass and techno artist based in France, with 18 gigs on soundcheck across Berlin, Istanbul, London and Marseille and 2 more. Often billed alongside BabyB, Butch2Bitch and Kiar Oscuro. Next up: Fitzroy, Berlin on Sun 13 Dec.
+Mafille is a bass and techno artist based in France, with 19 gigs on soundcheck across Berlin, Istanbul, London and Marseille and 2 more. Often billed alongside Lucia Loot, BabyB and Butch2Bitch. Next up: à la Folie Paris, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | à la Folie Paris | Paris |
 | Sun, 13 Dec 2026 | Fitzroy | Berlin |
 
 ## Recently played
@@ -23,6 +24,6 @@ Mafille is a bass and techno artist based in France, with 18 gigs on soundcheck 
 
 ## Shares bills with
 
-BabyB, Butch2Bitch, Kiar Oscuro
+Lucia Loot, BabyB, Butch2Bitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mafille/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mafille/)*

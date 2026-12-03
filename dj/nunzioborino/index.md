@@ -1,8 +1,8 @@
 # Nunzio Borino
 
-Nunzio Borino is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Altrove, Milan on Sat, 12 Dec 2026.
+Nunzio Borino is a House and Italo Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Altrove, Milan on Sat, 12 Dec 2026.
 
-Nunzio Borino is a house and techno artist based in Italy, with 25 gigs on soundcheck across Amsterdam, Berlin, Bologna and Florence and 6 more. Often billed alongside Vladimir Ivkovic, Ricardo Baez and Billy Idle. Next up: Altrove, Milan on Sat 12 Dec.
+Nunzio Borino is a house and italo disco artist based in Italy, with 25 gigs on soundcheck across Amsterdam, Berlin, Bologna and Florence and 6 more. Often billed alongside Vladimir Ivkovic, Ricardo Baez and Billy Idle. Next up: Altrove, Milan on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Nunzio Borino is a house and techno artist based in Italy, with 25 gigs on sound
 
 Vladimir Ivkovic, Ricardo Baez, Billy Idle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nunzioborino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nunzioborino/)*

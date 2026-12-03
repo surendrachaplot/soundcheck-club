@@ -1,8 +1,8 @@
 # Sticky
 
-Sticky is a Garage and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tola, London on Sun, 27 Dec 2026.
+Sticky is a Garage and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tola, London on Sun, 27 Dec 2026.
 
-Sticky is a garage and dancehall artist based in United Kingdom, with 18 gigs on soundcheck across Birmingham, Ghent, London and Manchester. Often billed alongside MC DT, Matt Jam Lamont and Rich Reason. Next up: Tola, London on Sun 27 Dec.
+Sticky is a garage and dancehall artist based in United Kingdom, with 18 gigs on soundcheck across Birmingham, Ghent, London and Manchester. Often billed alongside Matt Jam Lamont, MC DT and Rich Reason. Next up: Tola, London on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sticky is a garage and dancehall artist based in United Kingdom, with 18 gigs on
 
 ## Shares bills with
 
-MC DT, Matt Jam Lamont, Rich Reason
+Matt Jam Lamont, MC DT, Rich Reason
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sticky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sticky/)*

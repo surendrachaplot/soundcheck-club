@@ -1,8 +1,8 @@
 # CT Kidobó
 
-CT Kidobó is a Electro and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atno, Budapest on Sat, 19 Dec 2026.
+CT Kidobó is a Electro and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Atno, Budapest on Sat, 19 Dec 2026.
 
-CT Kidobó is an electro and disco artist based in Hungary, with 12 gigs on soundcheck across Budapest and Vienna. Often billed alongside Kvrk, Imre Kiss and LAU. Next up: Atno, Budapest on Sat 19 Dec.
+CT Kidobó is an electro and disco artist based in Hungary, with 12 gigs on soundcheck across Budapest and Vienna. Often billed alongside Kvrk, Imre Kiss and klpflrtpr. Next up: Atno, Budapest on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ CT Kidobó is an electro and disco artist based in Hungary, with 12 gigs on soun
 
 ## Shares bills with
 
-Kvrk, Imre Kiss, LAU (6)
+Kvrk, Imre Kiss, klpflrtpr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ctkidobo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ctkidobo/)*

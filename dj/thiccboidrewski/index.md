@@ -1,8 +1,8 @@
 # Thiccboi Drewski
 
-Thiccboi Drewski is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The House, New York City on Fri, 4 Dec 2026.
+Thiccboi Drewski is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The House, New York City on Fri, 4 Dec 2026.
 
-Thiccboi Drewski is a house and techno artist based in United States of America, with 19 gigs on soundcheck across New York City. Often billed alongside M33CH, Sam Valle and Sarindipity. Next up: The House, New York City on Fri 4 Dec.
+Thiccboi Drewski is a house and techno artist based in United States of America, with 19 gigs on soundcheck across New York City. Often billed alongside ellie rouge, M33CH and Sam Valle. Next up: The House, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Thiccboi Drewski is a house and techno artist based in United States of America,
 
 ## Shares bills with
 
-M33CH, Sam Valle, Sarindipity
+ellie rouge, M33CH, Sam Valle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thiccboidrewski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thiccboidrewski/)*

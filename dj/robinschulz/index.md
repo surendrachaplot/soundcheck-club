@@ -1,6 +1,6 @@
 # Robin Schulz
 
-Robin Schulz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Loo Loo, Mexico City on Fri, 12 Feb 2027.
+Robin Schulz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Loo Loo, Mexico City on Fri, 12 Feb 2027.
 
 Robin Schulz is a house and techno artist based in Germany, with 91 gigs on soundcheck across Barcelona, Bucharest, Cologne and Denver and 15 more. Often billed alongside LOVRA, Sunnery James & Ryan Marciano and MistaJam. Next up: Loo Loo, Mexico City on Fri 12 Feb.
 
@@ -25,4 +25,4 @@ Robin Schulz is a house and techno artist based in Germany, with 91 gigs on soun
 
 LOVRA, Sunnery James & Ryan Marciano, MistaJam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinschulz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robinschulz/)*

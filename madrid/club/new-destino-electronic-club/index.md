@@ -1,6 +1,6 @@
 # New Destino Electronic Club
 
-New Destino Electronic Club is a music venue in Madrid with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TANTRA ( Sound Experience )" on Fri, 4 Dec 2026.
+New Destino Electronic Club is a music venue in Madrid with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "TANTRA ( Sound Experience )" on Fri, 4 Dec 2026.
 
 New Destino Electronic Club is a music venue in Madrid listed on soundcheck. 9 upcoming gigs, with line-ups including Dj.Silent.official, MICO and Sora Éke. See dates, start times and who's playing. calle chile 33 ( Coslada ) cp:28821.
 
@@ -22,4 +22,4 @@ New Destino Electronic Club is a music venue in Madrid listed on soundcheck. 9 u
 
 calle chile 33 ( Coslada ) cp:28821, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/new-destino-electronic-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/new-destino-electronic-club/)*

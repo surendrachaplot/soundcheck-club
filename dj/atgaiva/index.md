@@ -1,8 +1,8 @@
 # Atgaiva
 
-Atgaiva is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kongresai, Vilnius on Fri, 4 Dec 2026.
+Atgaiva is a Electro and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kongresai, Vilnius on Fri, 4 Dec 2026.
 
-Atgaiva is an electro and minimal artist based in Lithuania, with 5 gigs on soundcheck across Vilnius. Often billed alongside Cheh, Dorisburg and Eric Paquet. Next up: Kongresai, Vilnius on Fri 4 Dec.
+Atgaiva is an electro and downtempo artist based in Lithuania, with 5 gigs on soundcheck across Vilnius. Often billed alongside Cheh, Dorisburg and Eric Paquet. Next up: Kongresai, Vilnius on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Atgaiva is an electro and minimal artist based in Lithuania, with 5 gigs on soun
 
 Cheh, Dorisburg, Eric Paquet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atgaiva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atgaiva/)*

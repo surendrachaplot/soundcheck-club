@@ -1,8 +1,8 @@
 # DINKS
 
-DINKS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fundbureau, Hamburg on Sat, 5 Dec 2026.
+DINKS is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fundbureau, Hamburg on Sat, 5 Dec 2026.
 
-DINKS is a house and techno artist based in Germany, with 5 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Katzenohr, Bizzarro Universe and Camion Bazar. Next up: Fundbureau, Hamburg on Sat 5 Dec.
+DINKS is a house and bass artist based in Germany, with 5 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Katzenohr, abs8lute and bīsu. Next up: Fundbureau, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ DINKS is a house and techno artist based in Germany, with 5 gigs on soundcheck a
 
 ## Shares bills with
 
-Katzenohr, Bizzarro Universe, Camion Bazar
+Katzenohr, abs8lute, bīsu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinks/)*

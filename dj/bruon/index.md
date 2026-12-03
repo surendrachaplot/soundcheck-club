@@ -1,8 +1,8 @@
 # BRU ON
 
-BRU ON is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
+BRU ON is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 11 Dec 2026.
 
-BRU ON is a techno and tech house artist, with 34 gigs on soundcheck across Barcelona. Often billed alongside Babo, NEONKOLA and KARI (Ø). Next up: 7833 Soundlab, Barcelona on Fri 11 Dec.
+BRU ON is a techno and house artist, with 34 gigs on soundcheck across Barcelona. Often billed alongside Babo, NEONKOLA and KARI (Ø). Next up: 7833 Soundlab, Barcelona on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BRU ON is a techno and tech house artist, with 34 gigs on soundcheck across Barc
 
 Babo, NEONKOLA, KARI (Ø)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bruon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bruon/)*

@@ -1,6 +1,6 @@
 # SORT SIND
 
-SORT SIND is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kafe Hærverk, Oslo on Sat, 5 Dec 2026.
+SORT SIND is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kafe Hærverk, Oslo on Sat, 5 Dec 2026.
 
 SORT SIND is a techno and acid artist based in Denmark, with 35 gigs on soundcheck across Copenhagen and Oslo. Often billed alongside Kardinal Bertram, Deril and Dico Nemus. Next up: Kafe Hærverk, Oslo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ SORT SIND is a techno and acid artist based in Denmark, with 35 gigs on soundche
 
 Kardinal Bertram, Deril, Dico Nemus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sortsind/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sortsind/)*

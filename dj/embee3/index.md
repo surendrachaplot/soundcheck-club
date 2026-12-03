@@ -1,6 +1,6 @@
 # EMBEE3
 
-EMBEE3 is a Drum & Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Fri, 11 Dec 2026.
+EMBEE3 is a Drum & Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Fri, 11 Dec 2026.
 
 EMBEE3 is a drum & bass and garage artist, with 28 gigs on soundcheck across Berlin. Often billed alongside Dj Quien, Anton Quasi and Dub Isotope. Next up: Void Club, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ EMBEE3 is a drum & bass and garage artist, with 28 gigs on soundcheck across Ber
 
 Dj Quien, Anton Quasi, Dub Isotope
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/embee3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/embee3/)*

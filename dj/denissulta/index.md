@@ -1,6 +1,6 @@
 # Denis Sulta
 
-Denis Sulta is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Fri, 4 Dec 2026.
+Denis Sulta is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Fri, 4 Dec 2026.
 
 Denis Sulta is a house and techno artist based in United Kingdom, with 160 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Bali and 56 more. Often billed alongside Ben Hemsley, CHRIS STASSY and Sarah Story. Next up: Phonox, London on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Denis Sulta is a house and techno artist based in United Kingdom, with 160 gigs 
 
 Ben Hemsley, CHRIS STASSY, Sarah Story
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denissulta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denissulta/)*

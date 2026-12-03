@@ -1,8 +1,8 @@
 # Johænsson
 
-Johænsson is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 19 Dec 2026.
+Johænsson is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Sat, 19 Dec 2026.
 
-Johænsson is a techno and trance artist based in Germany, with 51 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 4 more. Often billed alongside LASERBOY, Elias Doré and Multifun. Next up: OXI, Berlin on Sat 19 Dec.
+Johænsson is a techno and trance artist based in Germany, with 51 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 4 more. Often billed alongside LASERBOY, Elias Doré and bīsu. Next up: OXI, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Johænsson is a techno and trance artist based in Germany, with 51 gigs on sound
 
 ## Shares bills with
 
-LASERBOY, Elias Doré, Multifun
+LASERBOY, Elias Doré, bīsu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johaensson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johaensson/)*

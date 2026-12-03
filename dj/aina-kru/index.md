@@ -1,14 +1,15 @@
 # AINA.KRU
 
-AINA.KRU is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fusion Club, Münster on Thu, 31 Dec 2026.
+AINA.KRU is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fusion Club, Münster on Thu, 31 Dec 2026.
 
-AINA.KRU is a techno and trance artist based in Germany, with 28 gigs on soundcheck across Berlin and Münster. Often billed alongside NØ TiME, M21SIX and Achilles. Next up: Fusion Club, Münster on Thu 31 Dec.
+AINA.KRU is a techno and trance artist based in Germany, with 29 gigs on soundcheck across Berlin, M Nster and Münster. Often billed alongside NØ TiME, M21SIX and Achilles. Next up: Fusion Club, Münster on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Fusion Club | Münster |
+| Sat, 5 Feb 2028 | Fusion Club | M-nster |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ AINA.KRU is a techno and trance artist based in Germany, with 28 gigs on soundch
 
 NØ TiME, M21SIX, Achilles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aina-kru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aina-kru/)*

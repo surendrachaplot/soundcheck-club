@@ -1,6 +1,6 @@
 # Promenaden Eck
 
-Promenaden Eck is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Aura Mesa Vol. 5" on Fri, 4 Dec 2026.
+Promenaden Eck is a music venue in Berlin with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Aura Mesa Vol. 5" on Fri, 4 Dec 2026.
 
 Promenaden Eck is a music venue in Berlin listed on soundcheck. 3 upcoming gigs, with line-ups including 7heads, Alexander Paulski, AMAN (TU) and Caro Vola and 2 more. See dates, start times and who's playing. Schillerpromenade 11, 12049 Berlin.
 
@@ -16,4 +16,4 @@ Promenaden Eck is a music venue in Berlin listed on soundcheck. 3 upcoming gigs,
 
 Schillerpromenade 11, 12049 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/promenaden-eck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/promenaden-eck/)*

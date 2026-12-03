@@ -1,8 +1,8 @@
 # Guiltee
 
-Guiltee is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Fri, 4 Dec 2026.
+Guiltee is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Fri, 4 Dec 2026.
 
-Guiltee is a techno and bass artist based in Poland, with 25 gigs on soundcheck across Krakow, Oslo, Poznan and Warsaw and 1 more. Often billed alongside Glassz, dadan karambolo and Gheordu. Next up: Ciało, Wroclaw on Fri 4 Dec.
+Guiltee is a bass and techno artist based in Poland, with 25 gigs on soundcheck across Krakow, Oslo, Poznan and Warsaw and 1 more. Often billed alongside Glassz, dadan karambolo and Gheordu. Next up: Ciało, Wroclaw on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Guiltee is a techno and bass artist based in Poland, with 25 gigs on soundcheck 
 
 Glassz, dadan karambolo, Gheordu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guiltee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guiltee/)*

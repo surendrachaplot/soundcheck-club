@@ -1,8 +1,8 @@
 # DJ Die
 
-DJ Die is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
+DJ Die is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
 
-DJ Die is a jungle and drum & bass artist based in United Kingdom, with 36 gigs on soundcheck across Bristol, London, Manchester and Tokyo. Often billed alongside Bryan Gee, Krust and Chimpo. Next up: KOKO, London on Sat 5 Dec.
+DJ Die is a drum & bass and jungle artist based in United Kingdom, with 36 gigs on soundcheck across Bristol, London, Manchester and Tokyo. Often billed alongside Bryan Gee, Krust and Chimpo. Next up: KOKO, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Die is a jungle and drum & bass artist based in United Kingdom, with 36 gigs 
 
 Bryan Gee, Krust, Chimpo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdie/)*

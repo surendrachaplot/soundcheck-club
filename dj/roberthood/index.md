@@ -1,13 +1,14 @@
 # Robert Hood
 
-Robert Hood is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sun, 27 Dec 2026.
+Robert Hood is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch, Porto on Sat, 19 Dec 2026.
 
-Robert Hood is a techno and house artist based in United States of America, with 81 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 31 more. Often billed alongside Chlär, Floorplan and Lyric Hood. Next up: SWG3, Glasgow on Sun 27 Dec.
+Robert Hood is a techno and house artist based in United States of America, with 82 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 32 more. Often billed alongside Chlär, Floorplan and Lyric Hood. Next up: Switch, Porto on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Switch | Porto |
 | Sun, 27 Dec 2026 | SWG3 | Glasgow |
 | Thu, 31 Dec 2026 | SMUT Athens | Athens |
 
@@ -26,4 +27,4 @@ Robert Hood is a techno and house artist based in United States of America, with
 
 Chlär, Floorplan, Lyric Hood
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roberthood/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roberthood/)*

@@ -1,8 +1,8 @@
 # Echo Juliet
 
-Echo Juliet is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Three Pools, West-wales on Fri, 30 Apr 2027.
+Echo Juliet is a House and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Three Pools, West-wales on Fri, 30 Apr 2027.
 
-Echo Juliet is a house and hip-hop artist, with 11 gigs on soundcheck across Birmingham, London and West Wales. Often billed alongside L Daze, 808 State and ATOM UK. Next up: Three Pools, West Wales on Fri 30 Apr.
+Echo Juliet is a house and ambient artist, with 11 gigs on soundcheck across Birmingham, London and West Wales. Often billed alongside L Daze, 808 State and Ally Tropical. Next up: Three Pools, West Wales on Fri 30 Apr.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Echo Juliet is a house and hip-hop artist, with 11 gigs on soundcheck across Bir
 
 ## Shares bills with
 
-L Daze, 808 State, ATOM UK
+L Daze, 808 State, Ally Tropical
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/echojuliet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/echojuliet/)*

@@ -1,8 +1,8 @@
 # Sam Feldt
 
-Sam Feldt is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
+Sam Feldt is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
 
-Sam Feldt is a house and deep house artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Bali, Barcelona and Boston and 12 more. Often billed alongside Kygo, AMPRS&ND and Adam Beyer. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
+Sam Feldt is a house and deep house artist based in Netherlands, with 29 gigs on soundcheck across Amsterdam, Bali, Barcelona and Boston and 12 more. Often billed alongside Kygo, Adam Beyer and Alesso. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Sam Feldt is a house and deep house artist based in Netherlands, with 29 gigs on
 
 ## Shares bills with
 
-Kygo, AMPRS&ND, Adam Beyer
+Kygo, Adam Beyer, Alesso
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfeldt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samfeldt/)*

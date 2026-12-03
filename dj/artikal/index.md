@@ -1,8 +1,8 @@
 # Artikal
 
-Artikal is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HWK, London on Sat, 5 Dec 2026.
+Artikal is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at HWK, London on Sat, 5 Dec 2026.
 
-Artikal is a deep house and tech house artist, with 14 gigs on soundcheck across London and Manchester. Often billed alongside Jnr Windross, Boon (UK) and Steven Cee. Next up: HWK, London on Sat 5 Dec.
+Artikal is a deep house and house artist, with 14 gigs on soundcheck across London and Manchester. Often billed alongside Jnr Windross, Boon (UK) and Steven Cee. Next up: HWK, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Artikal is a deep house and tech house artist, with 14 gigs on soundcheck across
 
 Jnr Windross, Boon (UK), Steven Cee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artikal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artikal/)*

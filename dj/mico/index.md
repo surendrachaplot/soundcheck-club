@@ -1,6 +1,6 @@
 # MICO
 
-MICO is a Hip-Hop and Amapiano artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New Destino Electronic Club, Madrid on Fri, 4 Dec 2026.
+MICO is a Hip-Hop and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at New Destino Electronic Club, Madrid on Fri, 4 Dec 2026.
 
 MICO is a hip-hop and amapiano artist based in Japan, with 52 gigs on soundcheck across Madrid, Shanghai and Tokyo. Often billed alongside HIKARU, LoversOnly and nosuke. Next up: New Destino Electronic Club, Madrid on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ MICO is a hip-hop and amapiano artist based in Japan, with 52 gigs on soundcheck
 
 HIKARU, LoversOnly, nosuke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mico/)*

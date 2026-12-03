@@ -1,6 +1,6 @@
 # Berghain | Panorama Bar | Säule
 
-Berghain | Panorama Bar | Säule is a music venue in Berlin with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hyper Real" on Thu, 3 Dec 2026.
+Berghain | Panorama Bar | Säule is a music venue in Berlin with 18 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hyper Real" on Thu, 3 Dec 2026.
 
 Berghain | Panorama Bar | Säule is a music venue in Berlin listed on soundcheck. 18 upcoming gigs, with line-ups including 96 Back, abs8lute, Akua and Altinbas and 2 more. See dates, start times and who's playing. 70 Am Wriezener Bahnhof; Friedrichshain; 10243 Berlin; Germany.
 
@@ -23,4 +23,4 @@ Berghain | Panorama Bar | Säule is a music venue in Berlin listed on soundcheck
 
 70 Am Wriezener Bahnhof; Friedrichshain; 10243 Berlin; Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/berghain-panorama-bar-s-ule/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/berghain-panorama-bar-s-ule/)*

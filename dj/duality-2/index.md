@@ -1,6 +1,6 @@
 # Duality (US)
 
-Duality (US) is a Footwork and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1-800-Lucky, Miami on Sat, 5 Dec 2026.
+Duality (US) is a Footwork and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 1-800-Lucky, Miami on Sat, 5 Dec 2026.
 
 Duality (US) is a footwork and club artist based in United States of America, with 56 gigs on soundcheck across Austin, Baltimore, Chicago and Jacksonville and 6 more. Often billed alongside Sel.6, 619! and Roll-e. Next up: 1-800-Lucky, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Duality (US) is a footwork and club artist based in United States of America, wi
 
 Sel.6, 619!, Roll-e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duality-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duality-2/)*

@@ -1,6 +1,6 @@
 # Magasins Généraux
 
-Magasins Généraux is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Spectrum Waves: Anniversary" on Fri, 11 Dec 2026.
+Magasins Généraux is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Spectrum Waves: Anniversary" on Fri, 11 Dec 2026.
 
 Magasins Généraux is a music venue in Paris listed on soundcheck. 2 upcoming gigs, with line-ups including basic chanel, Carrier, DJ Fart in the Club and Forest and 2 more. See dates, start times and who's playing. 1 Rue de l'Ancien Canal, 93500 Pantin.
 
@@ -15,4 +15,4 @@ Magasins Généraux is a music venue in Paris listed on soundcheck. 2 upcoming g
 
 1 Rue de l'Ancien Canal, 93500 Pantin, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/magasins-g-n-raux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/magasins-g-n-raux/)*

@@ -1,6 +1,6 @@
 # Janis Zielinski
 
-Janis Zielinski is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Schrotty, Cologne on Fri, 11 Dec 2026.
+Janis Zielinski is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Schrotty, Cologne on Fri, 11 Dec 2026.
 
 Janis Zielinski is a techno and trance artist based in Germany, with 173 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 37 more. Often billed alongside Bad Boombox, Mischluft and Ollie Lishman. Next up: Schrotty, Cologne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Janis Zielinski is a techno and trance artist based in Germany, with 173 gigs on
 
 Bad Boombox, Mischluft, Ollie Lishman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janiszielinski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janiszielinski/)*

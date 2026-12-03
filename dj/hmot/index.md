@@ -1,8 +1,8 @@
 # HMOT
 
-HMOT is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
+HMOT is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
 
-HMOT is an experimental and techno artist based in Switzerland, with 10 gigs on soundcheck across Armenia, Basel, Berlin and Turin. Often billed alongside Kali Malone, Rabih Beaini and Riccardo La Foresta. Next up: TBA, Berlin on Fri 22 Jan.
+HMOT is an experimental and ambient artist based in Switzerland, with 10 gigs on soundcheck across Armenia, Basel, Berlin and Turin. Often billed alongside aya, Kali Malone and kamunts. Next up: TBA, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ HMOT is an experimental and techno artist based in Switzerland, with 10 gigs on 
 
 ## Shares bills with
 
-Kali Malone, Rabih Beaini, Riccardo La Foresta
+aya, Kali Malone, kamunts
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hmot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hmot/)*

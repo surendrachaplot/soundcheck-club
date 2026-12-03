@@ -1,8 +1,8 @@
 # Plateau Bitch
 
-Plateau Bitch is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Wed, 9 Dec 2026.
+Plateau Bitch is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Wed, 9 Dec 2026.
 
-Plateau Bitch is a techno and trance artist based in Germany, with 33 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ACSID, KETA PERRY and SPLINTER. Next up: elipamanoke, Leipzig on Wed 9 Dec.
+Plateau Bitch is a techno and trance artist based in Germany, with 33 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ACSID, KETA PERRY and itsadisasta. Next up: elipamanoke, Leipzig on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Plateau Bitch is a techno and trance artist based in Germany, with 33 gigs on so
 
 ## Shares bills with
 
-ACSID, KETA PERRY, SPLINTER (2)
+ACSID, KETA PERRY, itsadisasta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plateaubitch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plateaubitch/)*

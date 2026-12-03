@@ -1,8 +1,8 @@
 # Early Bird
 
-Early Bird is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
+Early Bird is a Afro House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
 
-Early Bird is a techno and afro house artist based in Romania, with 5 gigs on soundcheck across Cologne, Dortmund / Essen, London and Montreal and 1 more. Often billed alongside ANNA, Aly & Fila and Bergen. Next up: Odonien, Cologne on Sat 2 Oct.
+Early Bird is an afro house and techno artist based in Romania, with 5 gigs on soundcheck across Cologne, Dortmund / Essen, London and Montreal and 1 more. Often billed alongside Aly & Fila, andré wiese and ANNA. Next up: Odonien, Cologne on Sat 2 Oct.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Early Bird is a techno and afro house artist based in Romania, with 5 gigs on so
 
 ## Shares bills with
 
-ANNA, Aly & Fila, Bergen
+Aly & Fila, andré wiese, ANNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/earlybird/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/earlybird/)*

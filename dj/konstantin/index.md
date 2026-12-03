@@ -1,8 +1,8 @@
 # Konstantin
 
-Konstantin is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
+Konstantin is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
 
-Konstantin is a house and techno artist based in Germany, with 210 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 48 more. Often billed alongside Leafar Legov, Map.ache and Edward. Next up: TBA, Sydney on Fri 4 Dec.
+Konstantin is a house and techno artist based in Germany, with 211 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 48 more. Often billed alongside Leafar Legov, Map.ache and Edward. Next up: TBA, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Konstantin is a house and techno artist based in Germany, with 210 gigs on sound
 | Sat, 19 Dec 2026 | Postkantine | Basel |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 | Fri, 22 Jan 2027 | TBA | Cape Town |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 
 ## Recently played
 
@@ -30,4 +31,4 @@ Konstantin is a house and techno artist based in Germany, with 210 gigs on sound
 
 Leafar Legov, Map.ache, Edward
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konstantin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konstantin/)*

@@ -1,8 +1,8 @@
 # Crisalide
 
-Crisalide is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Azul Rooftop Barceloneta, Barcelona on Sun, 6 Dec 2026.
+Crisalide is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Azul Rooftop Barceloneta, Barcelona on Sun, 6 Dec 2026.
 
-Crisalide is a house and electro artist based in Italy, with 12 gigs on soundcheck across Barcelona. Often billed alongside Dimarziio, BERNOUT and Casteh. Next up: Azul Rooftop Barceloneta, Barcelona on Sun 6 Dec.
+Crisalide is a house and electro artist based in Italy, with 12 gigs on soundcheck across Barcelona. Often billed alongside Dimarziio, BERNOUT and arnald. Next up: Azul Rooftop Barceloneta, Barcelona on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Crisalide is a house and electro artist based in Italy, with 12 gigs on soundche
 
 ## Shares bills with
 
-Dimarziio, BERNOUT, Casteh
+Dimarziio, BERNOUT, arnald
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crisalide/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crisalide/)*

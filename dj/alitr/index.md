@@ -1,8 +1,8 @@
 # AliTR
 
-AliTR is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DO Not Disturb, London on Sat, 5 Dec 2026.
+AliTR is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DO Not Disturb, London on Sat, 5 Dec 2026.
 
-AliTR is a house and afro house artist based in United Kingdom, with 14 gigs on soundcheck across Istanbul and London. Often billed alongside Jezza, Yoel Telyaz and SEB JVMES. Next up: DO Not Disturb, London on Sat 5 Dec.
+AliTR is an afro house and house artist based in United Kingdom, with 14 gigs on soundcheck across Istanbul and London. Often billed alongside Jezza, Yoel Telyaz and SEB JVMES. Next up: DO Not Disturb, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ AliTR is a house and afro house artist based in United Kingdom, with 14 gigs on 
 
 Jezza, Yoel Telyaz, SEB JVMES
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alitr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alitr/)*

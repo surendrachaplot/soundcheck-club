@@ -1,8 +1,8 @@
 # Frau Mü
 
-Frau Mü is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 19 Dec 2026.
+Frau Mü is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 19 Dec 2026.
 
-Frau Mü is a house and techno artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Andre Kronert, Carbon and Green Lake Project. Next up: Crack Bellmer, Berlin on Sat 19 Dec.
+Frau Mü is a house and disco artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Andre Kronert, Carbon and Green Lake Project. Next up: Crack Bellmer, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Frau Mü is a house and techno artist based in Germany, with 2 gigs on soundchec
 
 Andre Kronert, Carbon, Green Lake Project
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fraumu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fraumu/)*

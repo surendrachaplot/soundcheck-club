@@ -1,6 +1,6 @@
 # Luk Vicent
 
-Luk Vicent is a House and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mojo, Hamburg on Thu, 31 Dec 2026.
+Luk Vicent is a House and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mojo, Hamburg on Thu, 31 Dec 2026.
 
 Luk Vicent is a house and breakbeat artist based in Germany, with 19 gigs on soundcheck across Berlin, Cape Town and Hamburg. Often billed alongside Anton Jonathan, freesi and Jean Mauj. Next up: Mojo, Hamburg on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Luk Vicent is a house and breakbeat artist based in Germany, with 19 gigs on sou
 
 Anton Jonathan, freesi, Jean Mauj
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukvicent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukvicent/)*

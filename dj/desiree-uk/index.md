@@ -1,6 +1,6 @@
 # Desiree'
 
-Desiree' is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
+Desiree' is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
 Desiree' is a techno and ambient artist based in Italy, with 53 gigs on soundcheck across Berlin, Bristol, London and Madrid and 3 more. Often billed alongside Gianmarco Gazzillo, Manlio and Ordep (UK). Next up: FOLD, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Desiree' is a techno and ambient artist based in Italy, with 53 gigs on soundche
 
 Gianmarco Gazzillo, Manlio, Ordep (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desiree-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/desiree-uk/)*

@@ -1,6 +1,6 @@
 # Gvantsky
 
-Gvantsky is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at feedbk, New York City on Thu, 3 Dec 2026.
+Gvantsky is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at feedbk, New York City on Thu, 3 Dec 2026.
 
 Gvantsky is a house and techno artist based in Georgia, with 23 gigs on soundcheck across Dublin, New York City, Philadelphia and Tbilisi. Often billed alongside Keen, Mr. Murray and Royce Larøca. Next up: feedbk, New York City on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Gvantsky is a house and techno artist based in Georgia, with 23 gigs on soundche
 
 Keen, Mr. Murray, Royce Larøca
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gvantsky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gvantsky/)*

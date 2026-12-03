@@ -1,8 +1,8 @@
 # TRIPS
 
-TRIPS is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 600 Water Street, Baltimore on Thu, 31 Dec 2026.
+TRIPS is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 600 Water Street, Baltimore on Thu, 31 Dec 2026.
 
-TRIPS is a techno and bass artist based in United States of America, with 7 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside KRØK, j:drive and BAMBI (US). Next up: 600 Water Street, Baltimore on Thu 31 Dec.
+TRIPS is a techno and bass artist based in United States of America, with 7 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside j:drive, KRØK and BAMBI (US). Next up: 600 Water Street, Baltimore on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ TRIPS is a techno and bass artist based in United States of America, with 7 gigs
 
 ## Shares bills with
 
-KRØK, j:drive, BAMBI (US)
+j:drive, KRØK, BAMBI (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trips-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trips-us/)*

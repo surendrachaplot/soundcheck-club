@@ -1,6 +1,6 @@
 # Orkus
 
-Orkus is a Techno and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pekelnej Bar, Prague on Fri, 18 Dec 2026.
+Orkus is a Techno and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pekelnej Bar, Prague on Fri, 18 Dec 2026.
 
 Orkus is a techno and deep house artist based in Czech Republic, with 43 gigs on soundcheck across Bratislava and Prague. Often billed alongside Icarian PB1, Patricio Strix and Ansea. Next up: Pekelnej Bar, Prague on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Orkus is a techno and deep house artist based in Czech Republic, with 43 gigs on
 
 Icarian PB1, Patricio Strix, Ansea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orkus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orkus/)*

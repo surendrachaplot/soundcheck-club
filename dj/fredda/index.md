@@ -1,6 +1,6 @@
 # Fredda
 
-Fredda is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
+Fredda is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FLUCC, Vienna on Sat, 5 Dec 2026.
 
 Fredda is a techno and trance artist based in Austria, with 5 gigs on soundcheck across Vienna. Often billed alongside Tekkida, Bobbery and Ibu600. Next up: FLUCC, Vienna on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Fredda is a techno and trance artist based in Austria, with 5 gigs on soundcheck
 
 Tekkida, Bobbery, Ibu600
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredda/)*

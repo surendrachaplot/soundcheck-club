@@ -1,8 +1,8 @@
 # Erik Jabari
 
-Erik Jabari is a Dub Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 8 Jan 2027.
+Erik Jabari is a Dub Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 8 Jan 2027.
 
-Erik Jabari is a dub techno and techno artist based in Germany, with 20 gigs on soundcheck across Berlin, Brussels, Krakow and London and 1 more. Often billed alongside DJ Pete, Moritz von Oswald and Skee Mask. Next up: Tresor / Globus, Berlin on Fri 8 Jan.
+Erik Jabari is a dub techno and house artist based in Germany, with 20 gigs on soundcheck across Berlin, Brussels, Krakow and London and 1 more. Often billed alongside DJ Pete, Moritz von Oswald and Skee Mask. Next up: Tresor / Globus, Berlin on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Erik Jabari is a dub techno and techno artist based in Germany, with 20 gigs on 
 
 DJ Pete, Moritz von Oswald, Skee Mask
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erikjabari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erikjabari/)*

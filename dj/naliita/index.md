@@ -1,6 +1,6 @@
 # NALIITA
 
-NALIITA is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Sat, 12 Dec 2026.
+NALIITA is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Solace, Melbourne on Sat, 12 Dec 2026.
 
 NALIITA is a house and deep house artist based in Australia, with 25 gigs on soundcheck across Melbourne. Often billed alongside Miles Ahead, Julius Myles and Emil LP. Next up: Solace, Melbourne on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ NALIITA is a house and deep house artist based in Australia, with 25 gigs on sou
 
 Miles Ahead, Julius Myles, Emil LP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naliita/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naliita/)*

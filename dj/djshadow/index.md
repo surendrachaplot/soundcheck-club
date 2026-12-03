@@ -1,8 +1,8 @@
 # DJ Shadow
 
-DJ Shadow is a Hip-Hop and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UNSW Roundhouse, Sydney on Sun, 21 Feb 2027.
+DJ Shadow is a Hip-Hop and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UNSW Roundhouse, Sydney on Sun, 21 Feb 2027.
 
-DJ Shadow is a hip-hop and electronica artist based in United States of America, with 27 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Brighton and 19 more. Often billed alongside Ben UFO, Channel Tres and KETTAMA. Next up: UNSW Roundhouse, Sydney on Sun 21 Feb.
+DJ Shadow is a hip-hop and electro artist based in United States of America, with 27 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Brighton and 19 more. Often billed alongside Ben UFO, Channel Tres and horsegiirL. Next up: UNSW Roundhouse, Sydney on Sun 21 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Shadow is a hip-hop and electronica artist based in United States of America,
 
 ## Shares bills with
 
-Ben UFO, Channel Tres, KETTAMA
+Ben UFO, Channel Tres, horsegiirL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshadow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshadow/)*

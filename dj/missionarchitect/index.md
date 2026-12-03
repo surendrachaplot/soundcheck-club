@@ -1,6 +1,6 @@
 # Mission Architect
 
-Mission Architect is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 5 Dec 2026.
+Mission Architect is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 5 Dec 2026.
 
 Mission Architect is an electro and minimal artist based in Austria, with 8 gigs on soundcheck across Amsterdam, Utrecht and Vienna. Often billed alongside Nicola Piva, AnnaM (NL) and Be.a.son. Next up: KABUL à GoGo, Utrecht on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ Mission Architect is an electro and minimal artist based in Austria, with 8 gigs
 
 Nicola Piva, AnnaM (NL), Be.a.son
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missionarchitect/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missionarchitect/)*

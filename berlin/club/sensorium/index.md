@@ -1,6 +1,6 @@
 # Sensorium
 
-Sensorium is a music venue in Berlin with 30 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TECHNO MITTWOCH" on Wed, 2 Dec 2026.
+Sensorium is a music venue in Berlin with 30 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "TECHNO MITTWOCH: TAKE YOUR FREE TICKET " on Wed, 2 Dec 2026.
 
 Sensorium is a music venue in Berlin listed on soundcheck. 30 upcoming gigs, with line-ups including ALICA RØUGH, Alina Viktoria, André Skuda and Angel Cat and 2 more. See dates, start times and who's playing. warschauer platz 18, 10245 Berlin.
 
@@ -8,7 +8,7 @@ Sensorium is a music venue in Berlin listed on soundcheck. 30 upcoming gigs, wit
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | TECHNO MITTWOCH | April the pink, Fran Lezaun, JORDVN PRINCE, Lars Löffler, Michael Marchi, Pablo Cantuarias, Thyrse, VivaLaDustin, d4ia, shakesbiier |
+| Wed, 2 Dec 2026 | TECHNO MITTWOCH: TAKE YOUR FREE TICKET  | April the pink, Fran Lezaun, JORDVN PRINCE, Lars Löffler, Pablo Cantuarias, Thyrse, VivaLaDustin, d4ia, shakesbiier |
 | Fri, 4 Dec 2026 | Heißcreme by BBTD | Alina Viktoria, Annakonda, ChéRebel, Dudulina, EVYA, Julka (2), KIVII, Karolanne, MAXIMUS., VEGANICECREAM |
 | Sat, 5 Dec 2026 | FIRE & WATER NIGHT: Cocreativerse × Oriental Nights |  |
 | Sun, 6 Dec 2026 | TRIG |  |
@@ -23,4 +23,4 @@ Sensorium is a music venue in Berlin listed on soundcheck. 30 upcoming gigs, wit
 
 warschauer platz 18, 10245 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sensorium/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/sensorium/)*

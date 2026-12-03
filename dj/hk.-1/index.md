@@ -1,6 +1,6 @@
 # HK. (1)
 
-HK. (1) is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 22 Jan 2027.
+HK. (1) is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 22 Jan 2027.
 
 HK. is a trance and psytrance artist based in Japan, with 17 gigs on soundcheck across Osaka and Tokyo. Often billed alongside WATARU, PONTA and PUSTER. Next up: ZEROTOKYO, Tokyo on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ HK. is a trance and psytrance artist based in Japan, with 17 gigs on soundcheck 
 
 WATARU, PONTA, PUSTER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hk.-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hk.-1/)*

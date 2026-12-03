@@ -1,6 +1,6 @@
 # Piotr Figiel
 
-Piotr Figiel is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
+Piotr Figiel is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
 
 Piotr Figiel is a techno and house artist based in Poland, with 36 gigs on soundcheck across Krakow and Poznan. Often billed alongside Aetha, Hellix and not so pro. Next up: Noce KRK, Krakow on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Piotr Figiel is a techno and house artist based in Poland, with 36 gigs on sound
 
 Aetha, Hellix, not so pro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piotrfigiel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piotrfigiel/)*

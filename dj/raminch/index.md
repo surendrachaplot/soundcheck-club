@@ -1,6 +1,6 @@
 # Ramin (CH)
 
-Ramin (CH) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Douze, Geneva on Sat, 5 Dec 2026.
+Ramin (CH) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Douze, Geneva on Sat, 5 Dec 2026.
 
 Ramin (CH) is a house and techno artist based in Switzerland, with 8 gigs on soundcheck across Geneva, Ghent, Lausanne and Paris. Often billed alongside Arian Zand, .wav_909 and Braises de Velours. Next up: Le Douze, Geneva on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ Ramin (CH) is a house and techno artist based in Switzerland, with 8 gigs on sou
 
 Arian Zand, .wav_909, Braises de Velours
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raminch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raminch/)*

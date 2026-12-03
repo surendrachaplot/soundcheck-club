@@ -1,6 +1,6 @@
 # theoretic
 
-theoretic is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Empire Stage, New York City on Sat, 5 Dec 2026.
+theoretic is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Empire Stage, New York City on Sat, 5 Dec 2026.
 
 theoretic is a house and deep house artist based in United States of America, with 72 gigs on soundcheck across Copenhagen, Hamburg, London and New York City and 2 more. Often billed alongside Niyah West, PlayPlay and VARSHA. Next up: Empire Stage, New York City on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ theoretic is a house and deep house artist based in United States of America, wi
 
 Niyah West, PlayPlay, VARSHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoretic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoretic/)*

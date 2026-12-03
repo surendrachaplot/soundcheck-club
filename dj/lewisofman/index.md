@@ -1,8 +1,8 @@
 # Lewis OfMan
 
-Lewis OfMan is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Botanique, Brussels on Wed, 10 Feb 2027.
+Lewis OfMan is a Electro and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Botanique, Brussels on Wed, 10 Feb 2027.
 
-Lewis OfMan is an electro and pop artist based in France, with 26 gigs on soundcheck across Berlin, Brussels, Geneva and Hamburg and 12 more. Often billed alongside Anetha, CeeDeeGee and Laurent Garnier. Next up: Botanique, Brussels on Wed 10 Feb.
+Lewis OfMan is an electro and pop artist based in France, with 26 gigs on soundcheck across Berlin, Brussels, Geneva and Hamburg and 12 more. Often billed alongside Anetha, ascendant vierge and CeeDeeGee. Next up: Botanique, Brussels on Wed 10 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lewis OfMan is an electro and pop artist based in France, with 26 gigs on soundc
 
 ## Shares bills with
 
-Anetha, CeeDeeGee, Laurent Garnier
+Anetha, ascendant vierge, CeeDeeGee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewisofman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewisofman/)*

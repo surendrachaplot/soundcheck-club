@@ -1,8 +1,8 @@
 # Breakcheck
 
-Breakcheck is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
+Breakcheck is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 5720 RUE St-André, Montreal on Sat, 5 Dec 2026.
 
-Breakcheck is a techno and house artist based in United States of America, with 22 gigs on soundcheck across Bristol and Montreal. Often billed alongside Anabasine, DJ InYourFace and Destiny (CA). Next up: TBA - 5720 RUE St-André, Montreal on Sat 5 Dec.
+Breakcheck is a techno and house artist based in United States of America, with 22 gigs on soundcheck across Bristol and Montreal. Often billed alongside Anabasine, Destiny (CA) and DJ InYourFace. Next up: TBA - 5720 RUE St-André, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Breakcheck is a techno and house artist based in United States of America, with 
 
 ## Shares bills with
 
-Anabasine, DJ InYourFace, Destiny (CA)
+Anabasine, Destiny (CA), DJ InYourFace
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breakcheck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breakcheck/)*

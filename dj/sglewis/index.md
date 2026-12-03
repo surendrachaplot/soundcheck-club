@@ -1,6 +1,6 @@
 # SG Lewis
 
-SG Lewis is a House and Electronica artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
+SG Lewis is a House and Electronica artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ZeyZey, Miami on Wed, 2 Dec 2026.
 
 SG Lewis is a house and electronica artist based in United Kingdom, with 96 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 26 more. Often billed alongside Gorgon City, Dom Dolla and Eliza Rose. Next up: ZeyZey, Miami on Wed 2 Dec.
 
@@ -16,6 +16,7 @@ SG Lewis is a house and electronica artist based in United Kingdom, with 96 gigs
 
 ## Recently played
 
+- ZeyZey, Miami · Wed, 2 Dec 2026
 - The Concourse Project, Austin · Sun, 15 Nov 2026
 - The Concourse Project, Austin · Fri, 13 Nov 2026
 - Frontón Bucareli, Mexico City · Sat, 7 Nov 2026
@@ -23,10 +24,9 @@ SG Lewis is a house and electronica artist based in United Kingdom, with 96 gigs
 - The Great Northern, San Francisco/Oakland · Sun, 27 Sept 2026
 - TBA - Pier 80, San Francisco/Oakland · Sat, 26 Sept 2026
 - FS., Tokyo · Fri, 25 Sept 2026
-- Index, Dublin · Sat, 19 Sept 2026
 
 ## Shares bills with
 
 Gorgon City, Dom Dolla, Eliza Rose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sglewis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sglewis/)*

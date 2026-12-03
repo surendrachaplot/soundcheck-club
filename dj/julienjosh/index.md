@@ -1,8 +1,8 @@
 # Julien Josh
 
-Julien Josh is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
+Julien Josh is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Süss War Gestern, Berlin on Sat, 5 Dec 2026.
 
-Julien Josh is a house and disco artist based in Germany, with 12 gigs on soundcheck across Berlin. Often billed alongside Gregor Rost, Ashbeat and ZYMT. Next up: Süss War Gestern, Berlin on Sat 5 Dec.
+Julien Josh is a house and club artist based in Germany, with 12 gigs on soundcheck across Berlin. Often billed alongside Gregor Rost, Ashbeat and fuxi. Next up: Süss War Gestern, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Julien Josh is a house and disco artist based in Germany, with 12 gigs on soundc
 
 ## Shares bills with
 
-Gregor Rost, Ashbeat, ZYMT
+Gregor Rost, Ashbeat, fuxi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julienjosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julienjosh/)*

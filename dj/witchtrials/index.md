@@ -1,8 +1,8 @@
 # Witch Trials
 
-Witch Trials is a House and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
+Witch Trials is a Dub Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
 
-Witch Trials is a house and dub techno artist based in Ireland, with 9 gigs on soundcheck across Berlin and London. Often billed alongside Sub Basics, Juhani Oivo and Anna Kost. Next up: Paloma, Berlin on Sat 5 Dec.
+Witch Trials is a dub techno and house artist based in Ireland, with 9 gigs on soundcheck across Berlin and London. Often billed alongside Sub Basics, Juhani Oivo and Anna Kost. Next up: Paloma, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Witch Trials is a house and dub techno artist based in Ireland, with 9 gigs on s
 
 Sub Basics, Juhani Oivo, Anna Kost
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/witchtrials/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/witchtrials/)*

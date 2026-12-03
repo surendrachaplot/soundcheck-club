@@ -1,8 +1,8 @@
 # BROM
 
-BROM is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Panic Room, Paris on Fri, 11 Dec 2026.
+BROM is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Panic Room, Paris on Fri, 11 Dec 2026.
 
-BROM is a techno and house artist based in France, with 16 gigs on soundcheck across Amsterdam, Bordeaux, Brussels and Cologne and 6 more. Often billed alongside DJ Brom, Sarah San and 41ISSA. Next up: Panic Room, Paris on Fri 11 Dec.
+BROM is a techno and breakbeat artist based in France, with 16 gigs on soundcheck across Amsterdam, Bordeaux, Brussels and Cologne and 6 more. Often billed alongside DJ Brom, Sarah San and 41ISSA. Next up: Panic Room, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BROM is a techno and house artist based in France, with 16 gigs on soundcheck ac
 
 DJ Brom, Sarah San, 41ISSA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brom/)*

@@ -1,8 +1,8 @@
 # Hd Substance
 
-Hd Substance is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Fri, 4 Dec 2026.
+Hd Substance is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Fri, 4 Dec 2026.
 
-Hd Substance is a techno and club artist based in Spain, with 26 gigs on soundcheck across Barcelona, Madrid, North and Porto. Often billed alongside DVS1, Rabent and Javier Gantz. Next up: TBA, Madrid on Fri 4 Dec.
+Hd Substance is a techno and club artist based in Spain, with 26 gigs on soundcheck across Barcelona, Madrid, North and Porto. Often billed alongside DVS1, Rabent and bendite. Next up: TBA, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Hd Substance is a techno and club artist based in Spain, with 26 gigs on soundch
 
 ## Shares bills with
 
-DVS1, Rabent, Javier Gantz
+DVS1, Rabent, bendite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdsubstance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdsubstance/)*

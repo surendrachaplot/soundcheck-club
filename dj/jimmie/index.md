@@ -1,6 +1,6 @@
 # Jimmie
 
-Jimmie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
+Jimmie is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
 
 Jimmie is a house and techno artist based in Italy, with 33 gigs on soundcheck across Berlin, Lausanne and Prague. Often billed alongside Kidcat, ilbroccolovolante and zikade. Next up: Renate, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Jimmie is a house and techno artist based in Italy, with 33 gigs on soundcheck a
 
 Kidcat, ilbroccolovolante, zikade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimmie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimmie/)*

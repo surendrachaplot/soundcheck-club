@@ -1,6 +1,6 @@
 # Yollks
 
-Yollks is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smith St Hotel, Melbourne on Sun, 6 Dec 2026.
+Yollks is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smith St Hotel, Melbourne on Sun, 6 Dec 2026.
 
 Yollks is a techno and bass artist based in Australia, with 53 gigs on soundcheck across Hobart, London, Melbourne and Sydney. Often billed alongside House Mum, Monfreaq and BDE. Next up: Smith St Hotel, Melbourne on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Yollks is a techno and bass artist based in Australia, with 53 gigs on soundchec
 
 House Mum, Monfreaq, BDE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yollks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yollks/)*

@@ -1,8 +1,8 @@
 # Dr Donk
 
-Dr Donk is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 5 Dec 2026.
+Dr Donk is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 5 Dec 2026.
 
-Dr Donk is a techno and hardcore artist based in Germany, with 17 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 9 more. Often billed alongside The Dark Horror, Mish and Paul Elstak. Next up: Maimarkthalle, Mannheim on Sat 5 Dec.
+Dr Donk is a hardcore and techno artist based in Germany, with 17 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 9 more. Often billed alongside The Dark Horror, Mish and Paul Elstak. Next up: Maimarkthalle, Mannheim on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dr Donk is a techno and hardcore artist based in Germany, with 17 gigs on soundc
 
 The Dark Horror, Mish, Paul Elstak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drdonk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drdonk/)*

@@ -1,8 +1,8 @@
 # Shari Who
 
-Shari Who is a Hip-Hop and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
+Shari Who is a Afrobeat and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
 
-Shari Who is a hip-hop and club artist based in Germany, with 21 gigs on soundcheck across Berlin, Copenhagen and Hamburg. Often billed alongside breakdnz, Bangerfabrique and EliaHaze. Next up: Mojo, Hamburg on Sat 12 Dec.
+Shari Who is an afrobeat and afrobeats artist based in Germany, with 21 gigs on soundcheck across Berlin, Copenhagen and Hamburg. Often billed alongside breakdnz, Bangerfabrique and EliaHaze. Next up: Mojo, Hamburg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Shari Who is a hip-hop and club artist based in Germany, with 21 gigs on soundch
 
 breakdnz, Bangerfabrique, EliaHaze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shariwho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shariwho/)*

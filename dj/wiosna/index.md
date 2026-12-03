@@ -1,8 +1,8 @@
 # Wiosna
 
-Wiosna is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Fri, 4 Dec 2026.
+Wiosna is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smolna, Warsaw on Fri, 4 Dec 2026.
 
-Wiosna is a techno and house artist, with 5 gigs on soundcheck across Warsaw. Often billed alongside Nikoletta, Sickdat and AMRTUM. Next up: Smolna, Warsaw on Fri 4 Dec.
+Wiosna is a techno and house artist, with 5 gigs on soundcheck across Warsaw. Often billed alongside Nikoletta, Sickdat and Adam Obrębski. Next up: Smolna, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Wiosna is a techno and house artist, with 5 gigs on soundcheck across Warsaw. Of
 
 ## Shares bills with
 
-Nikoletta, Sickdat, AMRTUM
+Nikoletta, Sickdat, Adam Obrębski
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wiosna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wiosna/)*

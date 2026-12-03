@@ -1,6 +1,6 @@
 # Vandiaz
 
-Vandiaz is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Thu, 10 Dec 2026.
+Vandiaz is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Siroco, Madrid on Thu, 10 Dec 2026.
 
 Vandiaz is a techno and electro artist based in Spain, with 59 gigs on soundcheck across Madrid. Often billed alongside Javier Klash, Dyans and Reitze. Next up: Sala Siroco, Madrid on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Vandiaz is a techno and electro artist based in Spain, with 59 gigs on soundchec
 
 Javier Klash, Dyans, Reitze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vandiaz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vandiaz/)*

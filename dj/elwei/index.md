@@ -1,6 +1,6 @@
 # Elwei
 
-Elwei is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 18 Dec 2026.
+Elwei is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 7833 Soundlab, Barcelona on Fri, 18 Dec 2026.
 
 Elwei is a house and techno artist based in Spain, with 104 gigs on soundcheck across Antwerp, Barcelona, Berlin and Guadalajara and 6 more. Often billed alongside Miguel Silva, Popsky and Djoan. Next up: 7833 Soundlab, Barcelona on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Elwei is a house and techno artist based in Spain, with 104 gigs on soundcheck a
 
 Miguel Silva, Popsky, Djoan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elwei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elwei/)*

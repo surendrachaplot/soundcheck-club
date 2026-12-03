@@ -1,6 +1,6 @@
 # Timelapse
 
-Timelapse is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bardo Speakeasy, Mexico City on Sat, 12 Dec 2026.
+Timelapse is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bardo Speakeasy, Mexico City on Sat, 12 Dec 2026.
 
 Timelapse is a techno and house artist based in Italy, with 7 gigs on soundcheck across Amsterdam, Armenia, Dallas/Fort Worth and Mexico City and 2 more. Often billed alongside AMANN, NAHAN and Ramiel II. Next up: Bardo Speakeasy, Mexico City on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ Timelapse is a techno and house artist based in Italy, with 7 gigs on soundcheck
 
 AMANN, NAHAN, Ramiel II
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timelapse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timelapse/)*

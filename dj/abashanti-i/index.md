@@ -1,8 +1,8 @@
 # Aba Shanti-I
 
-Aba Shanti-I is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Sat, 6 Feb 2027.
+Aba Shanti-I is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Sat, 6 Feb 2027.
 
-Aba Shanti-I is a dub and dub techno artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Berlin, Brighton and Bristol and 15 more. Often billed alongside Tash LC, ojoo and Errol. Next up: Phonox, London on Sat 6 Feb.
+Aba Shanti-I is a dub and dub techno artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Berlin, Brighton and Bristol and 15 more. Often billed alongside ojoo, Tash LC and Errol. Next up: Phonox, London on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Aba Shanti-I is a dub and dub techno artist based in United Kingdom, with 51 gig
 
 ## Shares bills with
 
-Tash LC, ojoo, Errol
+ojoo, Tash LC, Errol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abashanti-i/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abashanti-i/)*

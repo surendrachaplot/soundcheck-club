@@ -1,8 +1,8 @@
 # Afrobeat
 
-Afrobeat is a Amapiano and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 26 Dec 2026.
+Afrobeat is a Afrobeat and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 26 Dec 2026.
 
-Afrobeat is an amapiano and deep house artist based in Spain, with 16 gigs on soundcheck across Bangkok, Barcelona, London and Madrid and 6 more. Often billed alongside Jungle (UK), ANTiCLiMAX and Andrea Zarco. Next up: Ministry Of Sound, London on Sat 26 Dec.
+Afrobeat is an afrobeat and amapiano artist based in Spain, with 16 gigs on soundcheck across Bangkok, Barcelona, London and Madrid and 6 more. Often billed alongside Jungle (UK), Andrea Zarco and ANTiCLiMAX. Next up: Ministry Of Sound, London on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Afrobeat is an amapiano and deep house artist based in Spain, with 16 gigs on so
 
 ## Shares bills with
 
-Jungle (UK), ANTiCLiMAX, Andrea Zarco
+Jungle (UK), Andrea Zarco, ANTiCLiMAX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afrobeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afrobeat/)*

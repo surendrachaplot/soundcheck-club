@@ -1,8 +1,8 @@
 # Angela Rose
 
-Angela Rose is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sun, 27 Dec 2026.
+Angela Rose is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sun, 27 Dec 2026.
 
-Angela Rose is a house and afro house artist based in United Kingdom, with 31 gigs on soundcheck across London. Often billed alongside CLEIDO, Carlos Aries and Gavin Peters. Next up: Ministry Of Sound, London on Sun 27 Dec.
+Angela Rose is a house and afro house artist based in United Kingdom, with 31 gigs on soundcheck across London. Often billed alongside Carlos Aries, CLEIDO and Gavin Peters. Next up: Ministry Of Sound, London on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Angela Rose is a house and afro house artist based in United Kingdom, with 31 gi
 
 ## Shares bills with
 
-CLEIDO, Carlos Aries, Gavin Peters
+Carlos Aries, CLEIDO, Gavin Peters
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelarose-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelarose-uk/)*

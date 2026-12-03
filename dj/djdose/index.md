@@ -1,8 +1,8 @@
 # DJ Dose
 
-DJ Dose is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slot, Hamburg on Fri, 4 Dec 2026.
+DJ Dose is a Tech House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slot, Hamburg on Fri, 4 Dec 2026.
 
-DJ Dose is a tech house and techno artist, with 17 gigs on soundcheck across Hamburg, Leipzig and Nürnberg. Often billed alongside Antoine Baiser, Marco Baskind and face*. Next up: Slot, Hamburg on Fri 4 Dec.
+DJ Dose is a tech house and bass artist, with 17 gigs on soundcheck across Hamburg, Leipzig and Nürnberg. Often billed alongside Antoine Baiser, face* and Marco Baskind. Next up: Slot, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Dose is a tech house and techno artist, with 17 gigs on soundcheck across Ham
 
 ## Shares bills with
 
-Antoine Baiser, Marco Baskind, face*
+Antoine Baiser, face*, Marco Baskind
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdose/)*

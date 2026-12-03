@@ -1,6 +1,6 @@
 # Ligal Tamir
 
-Ligal Tamir is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Thu, 17 Dec 2026.
+Ligal Tamir is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Thu, 17 Dec 2026.
 
 Ligal Tamir is a house and techno artist, with 69 gigs on soundcheck across Berlin, Hamburg, Munich and Nürnberg. Often billed alongside LIZZN, AREA 101 and Inch of Shadow. Next up: Beate Uwe, Berlin on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Ligal Tamir is a house and techno artist, with 69 gigs on soundcheck across Berl
 
 LIZZN, AREA 101, Inch of Shadow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ligaltamir/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ligaltamir/)*

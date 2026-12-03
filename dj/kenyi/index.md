@@ -1,6 +1,6 @@
 # KenYi
 
-KenYi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Killing Time, Valencia on Fri, 11 Dec 2026.
+KenYi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Killing Time, Valencia on Fri, 11 Dec 2026.
 
 KenYi is a techno and house artist based in Spain, with 26 gigs on soundcheck across Barcelona and Valencia. Often billed alongside DJ Free Download, Dj badtrip and Finalversion3. Next up: Killing Time, Valencia on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ KenYi is a techno and house artist based in Spain, with 26 gigs on soundcheck ac
 
 DJ Free Download, Dj badtrip, Finalversion3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenyi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kenyi/)*

@@ -1,8 +1,8 @@
 # Suzana
 
-Suzana is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
+Suzana is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
 
-Suzana is a techno artist based in Serbia, with 8 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside Stameni, laccotti and Razzor. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
+Suzana is a techno artist based in Serbia, with 8 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside laccotti, Stameni and Razzor. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Suzana is a techno artist based in Serbia, with 8 gigs on soundcheck across Belg
 
 ## Shares bills with
 
-Stameni, laccotti, Razzor
+laccotti, Stameni, Razzor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suzana-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/suzana-2/)*

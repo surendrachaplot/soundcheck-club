@@ -1,6 +1,6 @@
 # Soundstream
 
-Soundstream is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 12 Dec 2026.
+Soundstream is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 12 Dec 2026.
 
 Soundstream is a house and disco artist based in Germany, with 73 gigs on soundcheck across Berlin, Brussels, Budapest and Chicago and 15 more. Often billed alongside Snow (DE), Virginia and Nick Höppner. Next up: Renate, Berlin on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Soundstream is a house and disco artist based in Germany, with 73 gigs on soundc
 
 Snow (DE), Virginia, Nick Höppner
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soundstream/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soundstream/)*

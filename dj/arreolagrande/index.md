@@ -1,8 +1,8 @@
 # Arreola Grande
 
-Arreola Grande is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Foundry, San Francisco/Oakland on Fri, 1 Jan 2027.
+Arreola Grande is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Foundry, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-Arreola Grande is a techno and club artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside 2dahlia, Beverly Chills and Bored Lord. Next up: The Foundry, San Francisco/Oakland on Fri 1 Jan.
+Arreola Grande is a club and house artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside 2dahlia, Beverly Chills and Bored Lord. Next up: The Foundry, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Arreola Grande is a techno and club artist based in United States of America, wi
 
 2dahlia, Beverly Chills, Bored Lord
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arreolagrande/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arreolagrande/)*

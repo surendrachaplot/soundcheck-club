@@ -1,6 +1,6 @@
 # Lady Harley
 
-Lady Harley is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gabriela, New York City on Thu, 31 Dec 2026.
+Lady Harley is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gabriela, New York City on Thu, 31 Dec 2026.
 
 Lady Harley is an electro and house artist based in United States of America, with 39 gigs on soundcheck across New York City and Washington DC. Often billed alongside Laila Amira, Mui Mui and EREZ.JPG. Next up: Gabriela, New York City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Lady Harley is an electro and house artist based in United States of America, wi
 
 Laila Amira, Mui Mui, EREZ.JPG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ladyharley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ladyharley/)*

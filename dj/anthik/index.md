@@ -1,6 +1,6 @@
 # Anthik
 
-Anthik is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Fri, 11 Dec 2026.
+Anthik is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Fri, 11 Dec 2026.
 
 Anthik is a house and techno artist based in Switzerland, with 42 gigs on soundcheck across Basel, Bern, Geneva and Lausanne and 1 more. Often billed alongside Kellerkind, Animal Trainer and ACID FLORA. Next up: Supermarket, Zurich on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Anthik is a house and techno artist based in Switzerland, with 42 gigs on soundc
 
 Kellerkind, Animal Trainer, ACID FLORA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthik/)*

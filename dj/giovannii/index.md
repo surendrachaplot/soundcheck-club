@@ -1,6 +1,6 @@
 # Giovannii
 
-Giovannii is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Thu, 3 Dec 2026.
+Giovannii is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Thu, 3 Dec 2026.
 
 Giovannii is a techno and house artist based in United States of America, with 23 gigs on soundcheck across New York City. Often billed alongside Will Jack, Sevyn Love and DJ DEADNAME. Next up: Club Rawhide, New York City on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Giovannii is a techno and house artist based in United States of America, with 2
 
 Will Jack, Sevyn Love, DJ DEADNAME
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giovannii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giovannii/)*

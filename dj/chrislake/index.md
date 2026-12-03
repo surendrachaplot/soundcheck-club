@@ -1,6 +1,6 @@
 # Chris Lake
 
-Chris Lake is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Chris Lake is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Chris Lake is a house and tech house artist based in United Kingdom, with 85 gigs on soundcheck across Atlanta, Austin, Barcelona and Boston and 30 more. Often billed alongside FISHER, Loco Dice and Boys Noize. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -17,6 +17,7 @@ Chris Lake is a house and tech house artist based in United Kingdom, with 85 gig
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Blow, Buenos Aires · Fri, 16 Oct 2026
 - Empire Polo Club, Palm-springs · Sat, 10 Oct 2026
 - OMNIA Dayclub, Las-vegas · Sat, 3 Oct 2026
@@ -24,10 +25,9 @@ Chris Lake is a house and tech house artist based in United Kingdom, with 85 gig
 - Parco Dora, Turin · Fri, 3 Jul 2026
 - [UNVRS], Ibiza · Thu, 2 Jul 2026
 - Los Angeles State Historic Park, Los Angeles · Sat, 20 Jun 2026
-- Los Angeles State Historic Park, Los Angeles · Fri, 19 Jun 2026
 
 ## Shares bills with
 
 FISHER, Loco Dice, Boys Noize
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrislake/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrislake/)*

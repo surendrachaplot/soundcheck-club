@@ -1,8 +1,8 @@
 # Ylenia Evangelista
 
-Ylenia Evangelista is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at komunal, Birmingham on Sat, 5 Dec 2026.
+Ylenia Evangelista is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at komunal, Birmingham on Sat, 5 Dec 2026.
 
-Ylenia Evangelista is a minimal and house artist, with 8 gigs on soundcheck across Bangkok, Barcelona, Birmingham and Istanbul and 3 more. Often billed alongside Marlò, Adam Mclean and Beniso. Next up: komunal, Birmingham on Sat 5 Dec.
+Ylenia Evangelista is a house and minimal artist, with 8 gigs on soundcheck across Bangkok, Barcelona, Birmingham and Istanbul and 3 more. Often billed alongside Marlò, Adam Mclean and Beniso. Next up: komunal, Birmingham on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Ylenia Evangelista is a minimal and house artist, with 8 gigs on soundcheck acro
 
 Marlò, Adam Mclean, Beniso
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yleniaevangelista/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yleniaevangelista/)*

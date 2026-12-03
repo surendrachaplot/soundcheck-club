@@ -1,8 +1,8 @@
 # Keyklau
 
-Keyklau is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cubierta de Leganés, Madrid on Fri, 1 Jan 2027.
+Keyklau is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cubierta de Leganés, Madrid on Fri, 1 Jan 2027.
 
-Keyklau is a techno and industrial artist based in Spain, with 26 gigs on soundcheck across Barcelona, Berlin, Dresden and Madrid and 2 more. Often billed alongside Giusseppi, Felinae and Matt.p. Next up: La Cubierta de Leganés, Madrid on Fri 1 Jan.
+Keyklau is a techno and hardcore artist based in Spain, with 26 gigs on soundcheck across Barcelona, Berlin, Dresden and Madrid and 2 more. Often billed alongside Giusseppi, Felinae and Matt.p. Next up: La Cubierta de Leganés, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Keyklau is a techno and industrial artist based in Spain, with 26 gigs on soundc
 
 Giusseppi, Felinae, Matt.p
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keyklau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keyklau/)*

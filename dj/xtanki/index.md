@@ -1,8 +1,8 @@
 # Xtanki
 
-Xtanki is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nashaz, Brussels on Fri, 4 Dec 2026.
+Xtanki is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nashaz, Brussels on Fri, 4 Dec 2026.
 
-Xtanki is a jungle and drum & bass artist based in Portugal, with 23 gigs on soundcheck across Brussels, Lisbon, Porto and Thessaloniki. Often billed alongside CHUBBZ, YLS and La Dame. Next up: Nashaz, Brussels on Fri 4 Dec.
+Xtanki is a drum & bass and jungle artist based in Portugal, with 23 gigs on soundcheck across Brussels, Lisbon, Porto and Thessaloniki. Often billed alongside CHUBBZ, YLS and La Dame. Next up: Nashaz, Brussels on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Xtanki is a jungle and drum & bass artist based in Portugal, with 23 gigs on sou
 
 CHUBBZ, YLS, La Dame
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtanki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtanki/)*

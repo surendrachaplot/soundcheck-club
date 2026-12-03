@@ -1,8 +1,8 @@
 # Kieran Jandu
 
-Kieran Jandu is a House and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 18 Dec 2026.
+Kieran Jandu is a House and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 18 Dec 2026.
 
-Kieran Jandu is a house and minimal techno artist based in United Kingdom, with 17 gigs on soundcheck across Copenhagen, London, Manchester and Sofia. Often billed alongside Jim Bane, AdomasLP and Avsluta. Next up: Eastern Bloc Records, Manchester on Fri 18 Dec.
+Kieran Jandu is a house and dub techno artist based in United Kingdom, with 17 gigs on soundcheck across Copenhagen, London, Manchester and Sofia. Often billed alongside Jim Bane, AdomasLP and Avsluta. Next up: Eastern Bloc Records, Manchester on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kieran Jandu is a house and minimal techno artist based in United Kingdom, with 
 
 Jim Bane, AdomasLP, Avsluta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jandu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jandu/)*

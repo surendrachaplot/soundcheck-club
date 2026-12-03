@@ -1,14 +1,15 @@
 # Lauer
 
-Lauer is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 18 Dec 2026.
+Lauer is a House and Italo Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 18 Dec 2026.
 
-Lauer is a house and italo disco artist based in Germany, with 87 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Sam Goku, Rosa Red and Sara Miller. Next up: gallery 1986, Vilnius on Fri 18 Dec.
+Lauer is a house and italo disco artist based in Germany, with 88 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Sam Goku, Rosa Red and Sara Miller. Next up: gallery 1986, Vilnius on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | gallery 1986 | Vilnius |
+| Fri, 15 Jan 2027 | RSO.BERLIN | Berlin |
 | Sat, 23 Jan 2027 | ://about blank | Berlin |
 
 ## Recently played
@@ -26,4 +27,4 @@ Lauer is a house and italo disco artist based in Germany, with 87 gigs on soundc
 
 Sam Goku, Rosa Red, Sara Miller
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lauer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lauer/)*

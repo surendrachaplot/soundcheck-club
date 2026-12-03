@@ -1,8 +1,8 @@
 # Face
 
-Face is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sat, 27 Mar 2027.
+Face is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Sat, 27 Mar 2027.
 
-Face is a techno and house artist based in Czech Republic, with 10 gigs on soundcheck across Berlin, London, Okinawa and Prague. Often billed alongside Biodan, DJ Brockie and Diom. Next up: fabric, London on Sat 27 Mar.
+Face is a techno and acid artist based in Czech Republic, with 10 gigs on soundcheck across Berlin, London, Okinawa and Prague. Often billed alongside Biodan, Diom and DJ Brockie. Next up: fabric, London on Sat 27 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Face is a techno and house artist based in Czech Republic, with 10 gigs on sound
 
 ## Shares bills with
 
-Biodan, DJ Brockie, Diom
+Biodan, Diom, DJ Brockie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/face/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/face/)*

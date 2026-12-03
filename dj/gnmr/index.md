@@ -1,6 +1,6 @@
 # GNMR
 
-GNMR is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Baumhaus, Bologna on Fri, 4 Dec 2026.
+GNMR is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Baumhaus, Bologna on Fri, 4 Dec 2026.
 
 GNMR is a techno and house artist based in Italy, with 158 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 27 more. Often billed alongside Marcolino, IRIDE and Alex Neri. Next up: TBA - Baumhaus, Bologna on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ GNMR is a techno and house artist based in Italy, with 158 gigs on soundcheck ac
 
 Marcolino, IRIDE, Alex Neri
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gnmr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gnmr/)*

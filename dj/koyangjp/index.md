@@ -1,14 +1,15 @@
 # Ko Yang (JP)
 
-Ko Yang (JP) is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at flo Soakin, Osaka on Fri, 4 Dec 2026.
+Ko Yang (JP) is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at flo Soakin, Osaka on Fri, 4 Dec 2026.
 
-Ko Yang (JP) is a house and club artist based in Japan, with 22 gigs on soundcheck across Ho Chi Minh City, Kyoto, Osaka and Tokyo. Often billed alongside CityBoyLounge, GAKUTO(TOKYO) and Lvca. Next up: flo Soakin, Osaka on Fri 4 Dec.
+Ko Yang (JP) is a house and club artist based in Japan, with 23 gigs on soundcheck across Ho Chi Minh City, Kyoto, Osaka and Tokyo. Often billed alongside CityBoyLounge, GAKUTO(TOKYO) and Lomax. Next up: flo Soakin, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | flo Soakin | Osaka |
+| Fri, 8 Jan 2027 | West Harlem | Kyoto |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Ko Yang (JP) is a house and club artist based in Japan, with 22 gigs on soundche
 
 ## Shares bills with
 
-CityBoyLounge, GAKUTO(TOKYO), Lvca
+CityBoyLounge, GAKUTO(TOKYO), Lomax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koyangjp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koyangjp/)*

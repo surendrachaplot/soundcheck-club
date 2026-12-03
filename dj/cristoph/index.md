@@ -1,8 +1,8 @@
 # Cristoph
 
-Cristoph is a Techno and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Refuge, New York City on Thu, 10 Dec 2026.
+Cristoph is a Progressive House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Refuge, New York City on Thu, 10 Dec 2026.
 
-Cristoph is a techno and progressive house artist based in United Kingdom, with 159 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 41 more. Often billed alongside Eric Prydz, Adam Beyer and Patrick Topping. Next up: Refuge, New York City on Thu 10 Dec.
+Cristoph is a progressive house and techno artist based in United Kingdom, with 159 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 41 more. Often billed alongside Eric Prydz, Adam Beyer and Patrick Topping. Next up: Refuge, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Cristoph is a techno and progressive house artist based in United Kingdom, with 
 
 Eric Prydz, Adam Beyer, Patrick Topping
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristoph/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristoph/)*

@@ -1,8 +1,8 @@
 # Aldo
 
-Aldo is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madam, Amsterdam on Sat, 26 Dec 2026.
+Aldo is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Madam, Amsterdam on Sat, 26 Dec 2026.
 
-Aldo is a tech house and techno artist based in France, with 11 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brussels and 2 more. Often billed alongside Stephen William, andela and 999999999. Next up: Madam, Amsterdam on Sat 26 Dec.
+Aldo is a tech house and house artist based in France, with 11 gigs on soundcheck across Amsterdam, Bali, Barcelona and Brussels and 2 more. Often billed alongside andela, Stephen William and 999999999. Next up: Madam, Amsterdam on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Aldo is a tech house and techno artist based in France, with 11 gigs on soundche
 
 ## Shares bills with
 
-Stephen William, andela, 999999999
+andela, Stephen William, 999999999
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aldo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aldo/)*

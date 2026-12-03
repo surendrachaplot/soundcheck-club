@@ -1,8 +1,8 @@
 # ONO (3)
 
-ONO (3) is a Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
+ONO (3) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Koenji Cave, Tokyo on Fri, 11 Dec 2026.
 
-ONO is a techno and minimal artist based in Japan, with 36 gigs on soundcheck across Montreal, Osaka and Tokyo. Often billed alongside Shingo, VIDEOBOY and Kohei. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
+ONO is a techno and house artist based in Japan, with 36 gigs on soundcheck across Montreal, Osaka and Tokyo. Often billed alongside Shingo, VIDEOBOY and Kohei. Next up: Koenji Cave, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ ONO is a techno and minimal artist based in Japan, with 36 gigs on soundcheck ac
 
 Shingo, VIDEOBOY, Kohei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ono-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ono-3/)*

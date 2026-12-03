@@ -1,8 +1,8 @@
 # MRCL
 
-MRCL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tanzhaus West, Frankfurt on Fri, 25 Dec 2026.
+MRCL is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tanzhaus West, Frankfurt on Fri, 25 Dec 2026.
 
-MRCL is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Aberdeen, Amsterdam and Frankfurt. Often billed alongside Justin Hahn, Chris Hartwig and CiKi. Next up: Tanzhaus West, Frankfurt on Fri 25 Dec.
+MRCL is a techno and tech house artist based in Germany, with 11 gigs on soundcheck across Aberdeen, Amsterdam and Frankfurt. Often billed alongside Justin Hahn, Chris Hartwig and CiKi. Next up: Tanzhaus West, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MRCL is a techno and trance artist based in Germany, with 11 gigs on soundcheck 
 
 Justin Hahn, Chris Hartwig, CiKi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrcl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrcl/)*

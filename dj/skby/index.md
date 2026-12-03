@@ -1,8 +1,8 @@
 # skby
 
-skby is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Fri, 18 Dec 2026.
+skby is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Fri, 18 Dec 2026.
 
-skby is a techno and trance artist based in Poland, with 6 gigs on soundcheck across Wroclaw. Often billed alongside Hegemoth, Donija and Glassz. Next up: Ciało, Wroclaw on Fri 18 Dec.
+skby is a techno and trance artist based in Poland, with 6 gigs on soundcheck across Wroclaw. Often billed alongside Hegemoth, dlaczego.tak and Donija. Next up: Ciało, Wroclaw on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ skby is a techno and trance artist based in Poland, with 6 gigs on soundcheck ac
 
 ## Shares bills with
 
-Hegemoth, Donija, Glassz
+Hegemoth, dlaczego.tak, Donija
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skby/)*

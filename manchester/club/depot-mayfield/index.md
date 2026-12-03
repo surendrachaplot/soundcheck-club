@@ -1,6 +1,6 @@
 # Depot Mayfield
 
-Depot Mayfield is a music venue in Manchester with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hit & Run [Concourse Only]" on Thu, 10 Dec 2026.
+Depot Mayfield is a music venue in Manchester with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hit & Run [Concourse Only]" on Thu, 10 Dec 2026.
 
 Depot Mayfield is a music venue in Manchester listed on soundcheck. 7 upcoming gigs, with line-ups including Spinelli, 2ManyDJs, Aletha and Call Super and 2 more. See dates, start times and who's playing. 11 Baring St, Manchester, M1 2PY.
 
@@ -20,4 +20,4 @@ Depot Mayfield is a music venue in Manchester listed on soundcheck. 7 upcoming g
 
 11 Baring St, Manchester, M1 2PY, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/depot-mayfield/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/depot-mayfield/)*

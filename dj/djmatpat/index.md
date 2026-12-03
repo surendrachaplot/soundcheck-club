@@ -1,6 +1,6 @@
 # DJ Matpat
 
-DJ Matpat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bastet, Philadelphia on Sat, 5 Dec 2026.
+DJ Matpat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bastet, Philadelphia on Sat, 5 Dec 2026.
 
 DJ Matpat is a house and techno artist based in United States of America, with 66 gigs on soundcheck across Boston, Detroit, Glasgow and Miami and 5 more. Often billed alongside Shang, DJ Holographic and Elvin T. Next up: Bastet, Philadelphia on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ Matpat is a house and techno artist based in United States of America, with 6
 
 Shang, DJ Holographic, Elvin T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmatpat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmatpat/)*

@@ -1,6 +1,6 @@
 # Bluekim
 
-Bluekim is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
+Bluekim is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
 
 Bluekim is a techno and house artist based in Colombia, with 38 gigs on soundcheck across Bogotá. Often billed alongside Owldisco, Camille Spectrae and Rpm87. Next up: Chapinero, Bogotá on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Bluekim is a techno and house artist based in Colombia, with 38 gigs on soundche
 
 Owldisco, Camille Spectrae, Rpm87
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bluekim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bluekim/)*

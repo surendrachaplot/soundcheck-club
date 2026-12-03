@@ -1,6 +1,6 @@
 # Char(k)
 
-Char(k) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Fri, 4 Dec 2026.
+Char(k) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Solace, Melbourne on Fri, 4 Dec 2026.
 
 Char(k) is a tech house and house artist based in Australia, with 23 gigs on soundcheck across London and Melbourne. Often billed alongside Séarlait, Silki and Hannah D. Next up: Solace, Melbourne on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Char(k) is a tech house and house artist based in Australia, with 23 gigs on sou
 
 Séarlait, Silki, Hannah D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chark/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chark/)*

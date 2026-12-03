@@ -1,6 +1,6 @@
 # L.F.T.
 
-L.F.T. is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Galaxy Bar, Christchurch on Fri, 11 Dec 2026.
+L.F.T. is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Galaxy Bar, Christchurch on Fri, 11 Dec 2026.
 
 L.F.T. is a techno and electro artist based in Germany, with 128 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 44 more. Often billed alongside Festnacht, DJ MELL G and Helena Hauff. Next up: Galaxy Bar, Christchurch on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ L.F.T. is a techno and electro artist based in Germany, with 128 gigs on soundch
 
 Festnacht, DJ MELL G, Helena Hauff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lft/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lft/)*

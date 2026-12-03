@@ -1,8 +1,8 @@
 # Genoël von Lilienstern
 
-Genoël von Lilienstern is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
+Genoël von Lilienstern is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Fri, 22 Jan 2027.
 
-Genoël von Lilienstern is an experimental and club artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside 96 Back, A.N.I. and Debit. Next up: TBA, Berlin on Fri 22 Jan.
+Genoël von Lilienstern is an experimental and club artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside 96 Back, A.N.I. and aya. Next up: TBA, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Genoël von Lilienstern is an experimental and club artist based in Germany, wit
 
 ## Shares bills with
 
-96 Back, A.N.I., Debit
+96 Back, A.N.I., aya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genoelvonlilienstern/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genoelvonlilienstern/)*

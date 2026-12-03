@@ -1,6 +1,6 @@
 # Moth1
 
-Moth1 is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Schiller Saigon, Ho Chi Minh City on Sat, 19 Dec 2026.
+Moth1 is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Schiller Saigon, Ho Chi Minh City on Sat, 19 Dec 2026.
 
 Moth1 is a techno and minimal artist based in Singapore, with 14 gigs on soundcheck across Ho Chi Minh City. Often billed alongside Chris Wolter, B.A.X. and Artmony. Next up: Schiller Saigon, Ho Chi Minh City on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Moth1 is a techno and minimal artist based in Singapore, with 14 gigs on soundch
 
 Chris Wolter, B.A.X., Artmony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moth1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moth1/)*

@@ -1,8 +1,8 @@
 # NIKO THE K1D
 
-NIKO THE K1D is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
+NIKO THE K1D is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
 
-NIKO THE K1D is a trance and techno artist based in Germany, with 31 gigs on soundcheck across Freiburg and Stuttgart. Often billed alongside DJ FEELTOOMUCH, GROOVESICK and Anina Owly. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
+NIKO THE K1D is a techno and trance artist based in Germany, with 31 gigs on soundcheck across Freiburg and Stuttgart. Often billed alongside DJ FEELTOOMUCH, GROOVESICK and Anina Owly. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ NIKO THE K1D is a trance and techno artist based in Germany, with 31 gigs on sou
 
 DJ FEELTOOMUCH, GROOVESICK, Anina Owly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikothek1d/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikothek1d/)*

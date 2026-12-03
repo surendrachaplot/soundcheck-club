@@ -1,8 +1,8 @@
 # Spinefluid
 
-Spinefluid is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Room 2 Glasgow, Glasgow on Thu, 31 Dec 2026.
+Spinefluid is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Room 2 Glasgow, Glasgow on Thu, 31 Dec 2026.
 
-Spinefluid is a techno and electronica artist based in Lithuania, with 17 gigs on soundcheck across Edinburgh, Glasgow and Manchester. Often billed alongside 3MR., Soretsia and Stolen Velour. Next up: Room 2 Glasgow, Glasgow on Thu 31 Dec.
+Spinefluid is an electronica and techno artist based in Lithuania, with 17 gigs on soundcheck across Edinburgh, Glasgow and Manchester. Often billed alongside 3MR., caonix and eurokels. Next up: Room 2 Glasgow, Glasgow on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Spinefluid is a techno and electronica artist based in Lithuania, with 17 gigs o
 
 ## Shares bills with
 
-3MR., Soretsia, Stolen Velour
+3MR., caonix, eurokels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spinefluid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spinefluid/)*

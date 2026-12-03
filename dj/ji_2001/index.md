@@ -1,14 +1,15 @@
 # JI_2001
 
-JI_2001 is a Bass and Grime artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tamson's Bar, Edinburgh on Sat, 12 Dec 2026.
+JI_2001 is a Bass and Grime artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tamson's Bar, Edinburgh on Sat, 12 Dec 2026.
 
-JI_2001 is a bass and grime artist based in United Kingdom, with 116 gigs on soundcheck across Dundee and Edinburgh. Often billed alongside Smiff, Lara Sinclair and DV60. Next up: Tamson's Bar, Edinburgh on Sat 12 Dec.
+JI_2001 is a bass and grime artist based in United Kingdom, with 117 gigs on soundcheck across Dundee and Edinburgh. Often billed alongside Smiff, Lara Sinclair and DV60. Next up: Tamson's Bar, Edinburgh on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Tamson's Bar | Edinburgh |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ JI_2001 is a bass and grime artist based in United Kingdom, with 116 gigs on sou
 
 Smiff, Lara Sinclair, DV60
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ji_2001/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ji_2001/)*

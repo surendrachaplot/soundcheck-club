@@ -1,8 +1,8 @@
 # Thandi Draai
 
-Thandi Draai is a Afro House and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Werehouse, Durban on Fri, 11 Dec 2026.
+Thandi Draai is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Werehouse, Durban on Fri, 11 Dec 2026.
 
-Thandi Draai is an afro house and afrobeats artist based in South Africa, with 13 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Durban and 4 more. Often billed alongside Jolie, Thakzin and CLEIDO. Next up: The Werehouse, Durban on Fri 11 Dec.
+Thandi Draai is an afro house and afro tech artist based in South Africa, with 13 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Durban and 4 more. Often billed alongside Jolie, Thakzin and CLEIDO. Next up: The Werehouse, Durban on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Thandi Draai is an afro house and afrobeats artist based in South Africa, with 1
 
 Jolie, Thakzin, CLEIDO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thandidraai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thandidraai/)*

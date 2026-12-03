@@ -1,8 +1,8 @@
 # M3tamyth
 
-M3tamyth is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 4 Dec 2026.
+M3tamyth is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 4 Dec 2026.
 
-M3tamyth is a techno and trance artist based in Spain, with 14 gigs on soundcheck across Madrid. Often billed alongside Vulker, Gueparda and Reitze. Next up: Hangar48 Club, Madrid on Fri 4 Dec.
+M3tamyth is a techno and tech house artist based in Spain, with 14 gigs on soundcheck across Madrid. Often billed alongside Vulker, alguien and Gueparda. Next up: Hangar48 Club, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ M3tamyth is a techno and trance artist based in Spain, with 14 gigs on soundchec
 
 ## Shares bills with
 
-Vulker, Gueparda, Reitze
+Vulker, alguien, Gueparda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m3tamyth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m3tamyth/)*

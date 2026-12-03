@@ -1,8 +1,8 @@
 # Teddy Kitano
 
-Teddy Kitano is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 3 Dec 2026.
+Teddy Kitano is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 3 Dec 2026.
 
-Teddy Kitano is a bass and jungle artist based in France, with 19 gigs on soundcheck across Belgrade, Brussels, Geneva and Lausanne and 3 more. Often billed alongside BJF, Big Dope P and Cannonbar. Next up: Le Poisson Volant, Paris on Thu 3 Dec.
+Teddy Kitano is a bass and jungle artist based in France, with 19 gigs on soundcheck across Belgrade, Brussels, Geneva and Lausanne and 3 more. Often billed alongside anyoneID, Big Dope P and BJF. Next up: Le Poisson Volant, Paris on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Teddy Kitano is a bass and jungle artist based in France, with 19 gigs on soundc
 
 ## Shares bills with
 
-BJF, Big Dope P, Cannonbar
+anyoneID, Big Dope P, BJF
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teddykitano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teddykitano/)*

@@ -1,6 +1,6 @@
 # DJ B2B
 
-DJ B2B is a Hip-Hop and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at acs,kr, Seoul on Sat, 5 Dec 2026.
+DJ B2B is a Hip-Hop and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at acs,kr, Seoul on Sat, 5 Dec 2026.
 
 DJ B2B is a hip-hop and techno artist based in Mexico, with 239 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 32 more. Often billed alongside Mori, ATAMI and Fig (DYN). Next up: acs,kr, Seoul on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DJ B2B is a hip-hop and techno artist based in Mexico, with 239 gigs on soundche
 
 Mori, ATAMI, Fig (DYN)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djb2b/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djb2b/)*

@@ -1,6 +1,6 @@
 # anise
 
-anise is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
+anise is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
 
 anise is a techno and house artist based in Canada, with 27 gigs on soundcheck across Montreal, Singapore and Toronto. Often billed alongside Chafic, Daragma and Measure Divide. Next up: TBA, Toronto on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ anise is a techno and house artist based in Canada, with 27 gigs on soundcheck a
 
 Chafic, Daragma, Measure Divide
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anise/)*

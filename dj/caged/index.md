@@ -1,8 +1,8 @@
 # CAGED
 
-CAGED is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 12 Dec 2026.
+CAGED is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 12 Dec 2026.
 
-CAGED is a house and garage artist based in Australia, with 7 gigs on soundcheck across Melbourne. Often billed alongside Lewis Cancut, Annabelle Gaspar and Bethany. Next up: Revolver Upstairs, Melbourne on Sat 12 Dec.
+CAGED is a house and garage artist based in Australia, with 7 gigs on soundcheck across Melbourne. Often billed alongside Lewis Cancut, andsimo and Annabelle Gaspar. Next up: Revolver Upstairs, Melbourne on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ CAGED is a house and garage artist based in Australia, with 7 gigs on soundcheck
 
 ## Shares bills with
 
-Lewis Cancut, Annabelle Gaspar, Bethany (1)
+Lewis Cancut, andsimo, Annabelle Gaspar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caged/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caged/)*

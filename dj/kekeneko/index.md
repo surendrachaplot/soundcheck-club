@@ -1,8 +1,8 @@
 # Kekeneko
 
-Kekeneko is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
+Kekeneko is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 11 Dec 2026.
 
-Kekeneko is a club and techno artist based in Japan, with 20 gigs on soundcheck across Brighton, London, Manchester and Tokyo. Often billed alongside DJ mǐn, Kop-Z and Loveblade. Next up: M.O.T, London on Fri 11 Dec.
+Kekeneko is a club and electro artist based in Japan, with 20 gigs on soundcheck across Brighton, London, Manchester and Tokyo. Often billed alongside DJ mǐn, ecec and Kop-Z. Next up: M.O.T, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kekeneko is a club and techno artist based in Japan, with 20 gigs on soundcheck 
 
 ## Shares bills with
 
-DJ mǐn, Kop-Z, Loveblade
+DJ mǐn, ecec, Kop-Z
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kekeneko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kekeneko/)*

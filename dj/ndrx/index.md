@@ -1,14 +1,15 @@
 # Ndrx
 
-Ndrx is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RADION, Amsterdam on Sat, 12 Dec 2026.
+Ndrx is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RADION, Amsterdam on Sat, 12 Dec 2026.
 
-Ndrx is a techno and house artist based in Georgia, with 122 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 29 more. Often billed alongside Newa, Kancheli and Sophie Phare. Next up: RADION, Amsterdam on Sat 12 Dec.
+Ndrx is a techno and house artist based in Georgia, with 123 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 29 more. Often billed alongside Newa, Kancheli and Sophie Phare. Next up: RADION, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | RADION | Amsterdam |
+| Sat, 26 Dec 2026 | Bassiani | Tbilisi |
 | Thu, 31 Dec 2026 | Bassiani | Tbilisi |
 
 ## Recently played
@@ -26,4 +27,4 @@ Ndrx is a techno and house artist based in Georgia, with 122 gigs on soundcheck 
 
 Newa, Kancheli, Sophie Phare
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ndrx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ndrx/)*

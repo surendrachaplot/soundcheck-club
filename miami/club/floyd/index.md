@@ -1,6 +1,6 @@
 # Floyd
 
-Floyd is a music venue in Miami with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PRISMA Showcase (Floyd Basel 2026)" on Wed, 2 Dec 2026.
+Floyd is a music venue in Miami with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PRISMA Showcase (Floyd Basel 2026)" on Wed, 2 Dec 2026.
 
 Floyd is a music venue in Miami listed on soundcheck. 9 upcoming gigs, with line-ups including Berrakka, Art Department, Bort and Cole Knight and 2 more. See dates, start times and who's playing. 34 NE 11th Street Miami, FL 33132.
 
@@ -22,4 +22,4 @@ Floyd is a music venue in Miami listed on soundcheck. 9 upcoming gigs, with line
 
 34 NE 11th Street Miami, FL 33132, Miami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/floyd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/floyd/)*

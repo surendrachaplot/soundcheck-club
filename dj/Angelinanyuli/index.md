@@ -1,17 +1,18 @@
 # Angelinanyulí
 
-Angelinanyulí is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at TBA - LFO, Madrid on Fri, 20 Nov 2026.
+Angelinanyulí is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Sat, 5 Dec 2026.
 
-Angelinanyulí is a techno and electronica artist based in Spain, with 19 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside Ariezzz, Vulva Vitamina and FAG HAG. Next up: TBA - LFO, Madrid on Fri 20 Nov.
+Angelinanyulí is a techno and electronica artist based in Spain, with 20 gigs on soundcheck across Barcelona, Madrid and Valencia. Often billed alongside Ariezzz, Vulva Vitamina and FAG HAG. Next up: Core, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | TBA - LFO | Madrid |
+| Sat, 5 Dec 2026 | Core | Madrid |
 
 ## Recently played
 
+- TBA - LFO, Madrid · Fri, 20 Nov 2026
 - Spook Club, Valencia · Sat, 31 Oct 2026
 - Spook Club, Valencia · Sat, 11 Jul 2026
 - Cadavra, Madrid · Sat, 4 Jul 2026
@@ -19,10 +20,9 @@ Angelinanyulí is a techno and electronica artist based in Spain, with 19 gigs o
 - Lasociaciøn, Madrid · Fri, 23 Jan 2026
 - Oven Club, Valencia · Thu, 14 Aug 2025
 - Látex Club, Valencia · Fri, 27 Jun 2025
-- High Club Room, Madrid · Fri, 6 Jun 2025
 
 ## Shares bills with
 
 Ariezzz, Vulva Vitamina, FAG HAG
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/Angelinanyuli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Angelinanyuli/)*

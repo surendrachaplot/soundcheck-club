@@ -1,8 +1,8 @@
 # John Tejada
 
-John Tejada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Campground 1H from DTLA, Los-angeles on Fri, 16 Apr 2027.
+John Tejada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Campground 1H from DTLA, Los-angeles on Fri, 16 Apr 2027.
 
-John Tejada is a house and techno artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Denver and 8 more. Often billed alongside Connor Mikami, DJ Sneak and Danny Goliger. Next up: TBA - Campground 1H from DTLA, Los Angeles on Fri 16 Apr.
+John Tejada is a house and techno artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Denver and 8 more. Often billed alongside agraybé, Connor Mikami and Danny Goliger. Next up: TBA - Campground 1H from DTLA, Los Angeles on Fri 16 Apr.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ John Tejada is a house and techno artist based in United States of America, with
 
 ## Shares bills with
 
-Connor Mikami, DJ Sneak, Danny Goliger
+agraybé, Connor Mikami, Danny Goliger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johntejada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johntejada/)*

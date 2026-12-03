@@ -1,8 +1,8 @@
 # Entaktogen
 
-Entaktogen is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cova, Hamburg on Sat, 5 Dec 2026.
+Entaktogen is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cova, Hamburg on Sat, 5 Dec 2026.
 
-Entaktogen is a techno artist, with 8 gigs on soundcheck across Hamburg and Hannover. Often billed alongside Arlo Bell, Blossmbae and Cøral Negrø. Next up: La Cova, Hamburg on Sat 5 Dec.
+Entaktogen is a techno artist, with 8 gigs on soundcheck across Hamburg and Hannover. Often billed alongside Arlo Bell, Blossmbae and bouncy cat. Next up: La Cova, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Entaktogen is a techno artist, with 8 gigs on soundcheck across Hamburg and Hann
 
 ## Shares bills with
 
-Arlo Bell, Blossmbae, Cøral Negrø
+Arlo Bell, Blossmbae, bouncy cat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/entaktogen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/entaktogen/)*

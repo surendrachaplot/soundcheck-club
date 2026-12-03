@@ -1,8 +1,8 @@
 # Pharaoh Brunson
 
-Pharaoh Brunson is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
+Pharaoh Brunson is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
 
-Pharaoh Brunson is a house and disco artist based in United Kingdom, with 38 gigs on soundcheck across Hamburg, Leeds, London and Manchester. Often billed alongside Il Bosco, Kickin Pigeon and Royal Male. Next up: The White Hotel, Manchester on Sat 5 Dec.
+Pharaoh Brunson is a disco and house artist based in United Kingdom, with 38 gigs on soundcheck across Hamburg, Leeds, London and Manchester. Often billed alongside Il Bosco, Kickin Pigeon and Royal Male. Next up: The White Hotel, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Pharaoh Brunson is a house and disco artist based in United Kingdom, with 38 gig
 
 Il Bosco, Kickin Pigeon, Royal Male
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pharaohbrunson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pharaohbrunson/)*

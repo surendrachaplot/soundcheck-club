@@ -1,8 +1,8 @@
 # Pedro da Mata
 
-Pedro da Mata is a Baile Funk and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parallel, Amsterdam on Sat, 5 Dec 2026.
+Pedro da Mata is a Baile Funk and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parallel, Amsterdam on Sat, 5 Dec 2026.
 
-Pedro da Mata is a baile funk and bass artist based in Brazil, with 30 gigs on soundcheck across Amsterdam, Brussels and Rotterdam. Often billed alongside Not Yet, AAlva and Guiz. Next up: Parallel, Amsterdam on Sat 5 Dec.
+Pedro da Mata is a baile funk and bass artist based in Brazil, with 30 gigs on soundcheck across Amsterdam, Brussels and Rotterdam. Often billed alongside Not Yet, AAlva and franchistein. Next up: Parallel, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Pedro da Mata is a baile funk and bass artist based in Brazil, with 30 gigs on s
 
 ## Shares bills with
 
-Not Yet (2), AAlva, Guiz
+Not Yet (2), AAlva, franchistein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrodamata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrodamata/)*

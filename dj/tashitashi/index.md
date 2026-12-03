@@ -1,8 +1,8 @@
 # Tashi Tashi
 
-Tashi Tashi is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 6 Jan 2027.
+Tashi Tashi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 6 Jan 2027.
 
-Tashi Tashi is a techno and tech house artist based in Germany, with 9 gigs on soundcheck across Berlin. Often billed alongside Alex Grebe, Aras and Bee Lincoln. Next up: Sensorium, Berlin on Wed 6 Jan.
+Tashi Tashi is a techno and house artist based in Germany, with 9 gigs on soundcheck across Berlin. Often billed alongside Alex Grebe, Aras and Bee Lincoln. Next up: Sensorium, Berlin on Wed 6 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Tashi Tashi is a techno and tech house artist based in Germany, with 9 gigs on s
 
 Alex Grebe, Aras, Bee Lincoln
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tashitashi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tashitashi/)*

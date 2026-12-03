@@ -1,6 +1,6 @@
 # Pure Immanence
 
-Pure Immanence is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+Pure Immanence is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
 Pure Immanence is a techno and house artist based in United States of America, with 48 gigs on soundcheck across Leipzig, Miami and New York City. Often billed alongside Shyboi, Devoye and MORENXXX. Next up: Good Room, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Pure Immanence is a techno and house artist based in United States of America, w
 
 Shyboi, Devoye, MORENXXX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pureimmanence/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pureimmanence/)*

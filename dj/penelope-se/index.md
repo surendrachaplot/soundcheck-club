@@ -1,6 +1,6 @@
 # Penelope (2)
 
-Penelope (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
+Penelope (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
 
 Penelope is a techno and house artist based in Sweden, with 34 gigs on soundcheck across Barcelona, Berlin, Brussels and Frankfurt and 9 more. Often billed alongside Kacy, nomitekk and DeGuzman. Next up: Roof 175, Frankfurt on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Penelope is a techno and house artist based in Sweden, with 34 gigs on soundchec
 
 Kacy, nomitekk, DeGuzman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/penelope-se/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/penelope-se/)*

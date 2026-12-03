@@ -1,6 +1,6 @@
 # TBA
 
-TBA is a Techno and House artist with 19 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Panaf Night Club, Osaka on Fri, 4 Dec 2026.
+TBA is a Techno and House artist with 19 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Panaf Night Club, Osaka on Fri, 4 Dec 2026.
 
 TBA is a techno and house artist based in Georgia, with 301 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 55 more. Often billed alongside PARIS (AU), SHARE (NL) and Gerald VDH. Next up: Panaf Night Club, Osaka on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ TBA is a techno and house artist based in Georgia, with 301 gigs on soundcheck a
 
 PARIS (AU), SHARE (NL), Gerald VDH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tba/)*

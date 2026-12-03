@@ -1,8 +1,8 @@
 # McGowski
 
-McGowski is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Berkeley Suite, Glasgow on Sun, 27 Dec 2026.
+McGowski is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Berkeley Suite, Glasgow on Sun, 27 Dec 2026.
 
-McGowski is a house and disco artist based in United Kingdom, with 14 gigs on soundcheck across Glasgow. Often billed alongside Daniel Hive, Austin Ato and Shoestepper.music. Next up: The Berkeley Suite, Glasgow on Sun 27 Dec.
+McGowski is a house and acid artist based in United Kingdom, with 14 gigs on soundcheck across Glasgow. Often billed alongside Daniel Hive, Austin Ato and Shoestepper.music. Next up: The Berkeley Suite, Glasgow on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ McGowski is a house and disco artist based in United Kingdom, with 14 gigs on so
 
 Daniel Hive, Austin Ato, Shoestepper.music
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcgowski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcgowski/)*

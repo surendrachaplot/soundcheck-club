@@ -1,6 +1,6 @@
 # Rindeau
 
-Rindeau is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+Rindeau is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
 Rindeau is a house and electro artist based in Argentina, with 52 gigs on soundcheck across Barcelona, Buenos Aires, Chongqing and Madrid and 5 more. Often billed alongside Stefano Andriezzi, Angelo Cortines and Villaça. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Rindeau is a house and electro artist based in Argentina, with 52 gigs on soundc
 
 Stefano Andriezzi, Angelo Cortines, Villaça
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rindeau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rindeau/)*

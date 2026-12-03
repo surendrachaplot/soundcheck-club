@@ -1,6 +1,6 @@
 # KDT
 
-KDT is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Sat, 12 Dec 2026.
+KDT is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DJ Bar Bridge Shinjuku, Tokyo on Sat, 12 Dec 2026.
 
 KDT is a house and techno artist based in Japan, with 160 gigs on soundcheck across Tokyo. Often billed alongside TOYO, Ryuichi and Issyo. Next up: DJ Bar Bridge Shinjuku, Tokyo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ KDT is a house and techno artist based in Japan, with 160 gigs on soundcheck acr
 
 TOYO, Ryuichi, Issyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kdt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kdt/)*

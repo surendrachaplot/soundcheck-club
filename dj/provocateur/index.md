@@ -1,8 +1,8 @@
 # Provocateur
 
-Provocateur is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
+Provocateur is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Werk, Vienna on Fri, 4 Dec 2026.
 
-Provocateur is a techno and industrial artist based in Germany, with 8 gigs on soundcheck across Berlin and Vienna. Often billed alongside Agent-Provocateur, Marko König and Silentsevir. Next up: Das Werk, Vienna on Fri 4 Dec.
+Provocateur is an industrial and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Vienna. Often billed alongside Agent-Provocateur, Marko König and Silentsevir. Next up: Das Werk, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Provocateur is a techno and industrial artist based in Germany, with 8 gigs on s
 
 Agent-Provocateur, Marko König, Silentsevir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/provocateur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/provocateur/)*

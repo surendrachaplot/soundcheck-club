@@ -1,8 +1,8 @@
 # Bady (FR)
 
-Bady (FR) is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Petit Bain, Paris on Fri, 11 Dec 2026.
+Bady (FR) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Petit Bain, Paris on Fri, 11 Dec 2026.
 
-Bady (FR) is a trance and techno artist, with 9 gigs on soundcheck across Berlin and Paris. Often billed alongside Yous, E.T. and ADB (FR). Next up: Petit Bain, Paris on Fri 11 Dec.
+Bady (FR) is a techno and trance artist, with 9 gigs on soundcheck across Berlin and Paris. Often billed alongside Yous, E.T. and ADB (FR). Next up: Petit Bain, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bady (FR) is a trance and techno artist, with 9 gigs on soundcheck across Berlin
 
 Yous, E.T., ADB (FR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bady-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bady-fr/)*

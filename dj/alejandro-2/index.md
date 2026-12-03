@@ -1,8 +1,8 @@
 # Alejandro (2)
 
-Alejandro (2) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
+Alejandro (2) is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
 
-Alejandro is a techno and tech house artist based in United States of America, with 9 gigs on soundcheck across Athens, New York City, Tampa Bay and Tokyo. Often billed alongside Neon Noir, Revoxx and ALEN P. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
+Alejandro is a tech house and techno artist based in United States of America, with 9 gigs on soundcheck across Athens, New York City, Tampa Bay and Tokyo. Often billed alongside Neon Noir, Revoxx and ALEN P. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alejandro is a techno and tech house artist based in United States of America, w
 
 Neon Noir, Revoxx, ALEN P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandro-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alejandro-2/)*

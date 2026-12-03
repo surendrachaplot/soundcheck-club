@@ -1,6 +1,6 @@
 # Viktor Martini
 
-Viktor Martini is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Chorus Club, Rome on Sat, 5 Dec 2026.
+Viktor Martini is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Chorus Club, Rome on Sat, 5 Dec 2026.
 
 Viktor Martini is an afro house and afro tech artist based in Italy, with 12 gigs on soundcheck across Rome. Often billed alongside Mimmo Errico, Frank Master and Aelita. Next up: TBA - Chorus Club, Rome on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Viktor Martini is an afro house and afro tech artist based in Italy, with 12 gig
 
 Mimmo Errico, Frank Master, Aelita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viktormartini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viktormartini/)*

@@ -1,14 +1,15 @@
 # Philip Bogdan
 
-Philip Bogdan is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 5 Dec 2026.
+Philip Bogdan is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 5 Dec 2026.
 
-Philip Bogdan is a tech house and minimal artist based in Germany, with 34 gigs on soundcheck across Berlin, Frankfurt, Freiburg and Hamburg and 1 more. Often billed alongside Sanel, GIORG and Temazcal. Next up: Humboldthain Club, Berlin on Sat 5 Dec.
+Philip Bogdan is a tech house and house artist based in Germany, with 35 gigs on soundcheck across Berlin, Frankfurt, Freiburg and Hamburg and 1 more. Often billed alongside Sanel, GIORG and Temazcal. Next up: Humboldthain Club, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Humboldthain Club | Berlin |
+| Sat, 19 Dec 2026 | Climax-Institutes | Stuttgart |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Philip Bogdan is a tech house and minimal artist based in Germany, with 34 gigs 
 
 Sanel, GIORG, Temazcal (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philipbogdan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philipbogdan/)*

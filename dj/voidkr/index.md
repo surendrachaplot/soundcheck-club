@@ -1,6 +1,6 @@
 # VOID (KR)
 
-VOID (KR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
+VOID (KR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
 
 VOID (KR) is a techno and house artist based in South Korea, with 44 gigs on soundcheck across Berlin, Ibiza, Seoul and Tokyo. Often billed alongside HASLA, R.I.M and Kim.Qna. Next up: Modeci, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ VOID (KR) is a techno and house artist based in South Korea, with 44 gigs on sou
 
 HASLA, R.I.M, Kim.Qna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voidkr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voidkr/)*

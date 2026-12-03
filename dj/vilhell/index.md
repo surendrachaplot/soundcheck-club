@@ -1,6 +1,6 @@
 # Vilhell
 
-Vilhell is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
+Vilhell is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sektor Evolution, Dresden on Sat, 5 Dec 2026.
 
 Vilhell is a techno and electro artist, with 12 gigs on soundcheck across Berlin and Dresden. Often billed alongside Gościńska, Suit Kei and Goldmund.99. Next up: Sektor Evolution, Dresden on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Vilhell is a techno and electro artist, with 12 gigs on soundcheck across Berlin
 
 Gościńska, Suit Kei, Goldmund.99
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilhell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilhell/)*

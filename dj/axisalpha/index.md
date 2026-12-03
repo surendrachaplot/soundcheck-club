@@ -1,6 +1,6 @@
 # Axis Alpha
 
-Axis Alpha is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 12 Dec 2026.
+Axis Alpha is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 12 Dec 2026.
 
 Axis Alpha is a techno and dub techno artist based in Czech Republic, with 76 gigs on soundcheck across Berlin, Bratislava, Krakow and Milan and 2 more. Often billed alongside Eva Falt, Nior and DJ Slater. Next up: Ankali & Planeta Za, Prague on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Axis Alpha is a techno and dub techno artist based in Czech Republic, with 76 gi
 
 Eva Falt, Nior, DJ Slater
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axisalpha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axisalpha/)*

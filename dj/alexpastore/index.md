@@ -1,6 +1,6 @@
 # Alex Pastore
 
-Alex Pastore is a Experimental and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La18, Berlin on Sun, 13 Dec 2026.
+Alex Pastore is a Experimental and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La18, Berlin on Sun, 13 Dec 2026.
 
 Alex Pastore is an experimental and drum & bass artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Krushak, RMW (DE) and DAHRAXT. Next up: La18, Berlin on Sun 13 Dec.
 
@@ -23,4 +23,4 @@ Alex Pastore is an experimental and drum & bass artist based in Germany, with 7 
 
 Krushak, RMW (DE), DAHRAXT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexpastore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexpastore/)*

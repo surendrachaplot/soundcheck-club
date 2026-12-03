@@ -1,6 +1,6 @@
 # Miss Kittin
 
-Miss Kittin is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mondo, Madrid on Sat, 5 Dec 2026.
+Miss Kittin is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mondo, Madrid on Sat, 5 Dec 2026.
 
 Miss Kittin is a techno and electro artist based in France, with 117 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 46 more. Often billed alongside The Hacker, BASHKKA and JakoJako. Next up: Mondo, Madrid on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Miss Kittin is a techno and electro artist based in France, with 117 gigs on sou
 
 The Hacker, BASHKKA, JakoJako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misskittin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misskittin/)*

@@ -1,8 +1,8 @@
 # marino2
 
-marino2 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sat, 16 Jan 2027.
+marino2 is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sat, 16 Jan 2027.
 
-marino2 is a bass and techno artist based in France, with 5 gigs on soundcheck across Berlin, Nantes and Paris. Often billed alongside CCL, Dj wiggles and Forest. Next up: Macadam, Nantes on Sat 16 Jan.
+marino2 is a bass and techno artist based in France, with 5 gigs on soundcheck across Berlin, Nantes and Paris. Often billed alongside basic chanel, carin kelly and CCL. Next up: Macadam, Nantes on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ marino2 is a bass and techno artist based in France, with 5 gigs on soundcheck a
 
 ## Shares bills with
 
-CCL, Dj wiggles, Forest
+basic chanel, carin kelly, CCL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marino2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marino2/)*

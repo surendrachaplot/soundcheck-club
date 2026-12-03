@@ -1,8 +1,8 @@
 # Jateen
 
-Jateen is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+Jateen is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-Jateen is a house and afro house artist based in Australia, with 22 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Bryan Ro, Casual P and Almared. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+Jateen is an afro house and house artist based in Australia, with 22 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Bryan Ro, Casual P and Almared. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jateen is a house and afro house artist based in Australia, with 22 gigs on soun
 
 Bryan Ro, Casual P, Almared
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jateen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jateen/)*

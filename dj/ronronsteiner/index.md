@@ -1,8 +1,8 @@
 # RON [Ron Steiner]
 
-RON [Ron Steiner] is a Club and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
+RON [Ron Steiner] is a Club and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Brixton, London on Sat, 5 Dec 2026.
 
-RON [Ron Steiner] is a club and gabber artist based in United States of America, with 5 gigs on soundcheck across Cologne, Frankfurt, London and Tokyo. Often billed alongside Mad Dog, Marc Acardipane and 7e. Next up: Electric Brixton, London on Sat 5 Dec.
+RON [Ron Steiner] is a club and drum & bass artist based in United States of America, with 5 gigs on soundcheck across Cologne, Frankfurt, London and Tokyo. Often billed alongside Mad Dog, Marc Acardipane and 7e. Next up: Electric Brixton, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ RON [Ron Steiner] is a club and gabber artist based in United States of America,
 
 Mad Dog, Marc Acardipane, 7e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronronsteiner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronronsteiner/)*

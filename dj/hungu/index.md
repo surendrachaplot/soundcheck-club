@@ -1,8 +1,8 @@
 # Hungu
 
-Hungu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Hungry Brain, Chicago on Sat, 5 Dec 2026.
+Hungu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Hungry Brain, Chicago on Sat, 5 Dec 2026.
 
-Hungu is a house and techno artist based in United States of America, with 19 gigs on soundcheck across Chicago and New York City. Often billed alongside DJ THADZ, Dj Daddy Wannie and Jeremiah Meece. Next up: The Hungry Brain, Chicago on Sat 5 Dec.
+Hungu is a house and techno artist based in United States of America, with 19 gigs on soundcheck across Chicago and New York City. Often billed alongside Dj Daddy Wannie, DJ THADZ and Jeremiah Meece. Next up: The Hungry Brain, Chicago on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hungu is a house and techno artist based in United States of America, with 19 gi
 
 ## Shares bills with
 
-DJ THADZ, Dj Daddy Wannie, Jeremiah Meece
+Dj Daddy Wannie, DJ THADZ, Jeremiah Meece
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hungu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hungu/)*

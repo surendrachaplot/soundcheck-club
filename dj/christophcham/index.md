@@ -1,8 +1,8 @@
 # Christoph Cham
 
-Christoph Cham is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 4 Dec 2026.
+Christoph Cham is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 4 Dec 2026.
 
-Christoph Cham is a techno and house artist based in United States of America, with 13 gigs on soundcheck across Amsterdam, London and Utrecht. Often billed alongside VITTAO, LGNA and ilse dorine. Next up: Toekomstmuziek, Amsterdam on Fri 4 Dec.
+Christoph Cham is a techno and house artist based in United States of America, with 13 gigs on soundcheck across Amsterdam, London and Utrecht. Often billed alongside VITTAO, ilse dorine and LGNA. Next up: Toekomstmuziek, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Christoph Cham is a techno and house artist based in United States of America, w
 
 ## Shares bills with
 
-VITTAO, LGNA, ilse dorine
+VITTAO, ilse dorine, LGNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christophcham/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christophcham/)*

@@ -1,6 +1,6 @@
 # Gwinestefani
 
-Gwinestefani is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Thu, 3 Dec 2026.
+Gwinestefani is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Daomé, Montreal on Thu, 3 Dec 2026.
 
 Gwinestefani is a disco and house artist based in Canada, with 3 gigs on soundcheck across Montreal. Often billed alongside Arielle Roberge and POM. Next up: Salon Daomé, Montreal on Thu 3 Dec.
 
@@ -19,4 +19,4 @@ Gwinestefani is a disco and house artist based in Canada, with 3 gigs on soundch
 
 Arielle Roberge, POM (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gwinestefani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gwinestefani/)*

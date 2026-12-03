@@ -1,8 +1,8 @@
 # Chus & Ceballos
 
-Chus & Ceballos is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kimpton Epic Hotel, Miami on Thu, 31 Dec 2026.
+Chus & Ceballos is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kimpton Epic Hotel, Miami on Thu, 31 Dec 2026.
 
-Chus & Ceballos are a house and tech house duo based in Spain, with 28 gigs on soundcheck across Barcelona, Boston, Chicago and Denver and 11 more. Often billed alongside DJ Chus, Pablo Ceballos and ANDREATENS. Next up: Kimpton Epic Hotel, Miami on Thu 31 Dec.
+Chus & Ceballos are a house and tech house duo based in Spain, with 28 gigs on soundcheck across Barcelona, Boston, Chicago and Denver and 11 more. Often billed alongside DJ Chus, Pablo Ceballos and Amal Nemer. Next up: Kimpton Epic Hotel, Miami on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Chus & Ceballos are a house and tech house duo based in Spain, with 28 gigs on s
 
 ## Shares bills with
 
-DJ Chus, Pablo Ceballos, ANDREATENS
+DJ Chus, Pablo Ceballos, Amal Nemer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chusnceballos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chusnceballos/)*

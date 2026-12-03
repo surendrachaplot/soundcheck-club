@@ -1,6 +1,6 @@
 # M7 Club
 
-M7 Club is a music venue in Barcelona with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BARCELONA HARD BOUNCE [Sweet & M&M]" on Thu, 3 Dec 2026.
+M7 Club is a music venue in Barcelona with 17 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BARCELONA HARD BOUNCE [Sweet & M&M]" on Thu, 3 Dec 2026.
 
 M7 Club is a music venue in Barcelona listed on soundcheck. 17 upcoming gigs, with line-ups including Adviro, Anikha, Benefice and Brenda Serna and 2 more. See dates, start times and who's playing. Carrer de Mèxic, 7, 08004 Barcelona, Spain.
 
@@ -23,4 +23,4 @@ M7 Club is a music venue in Barcelona listed on soundcheck. 17 upcoming gigs, wi
 
 Carrer de Mèxic, 7, 08004 Barcelona, Spain, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/m7-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/m7-club/)*

@@ -1,8 +1,8 @@
 # Lawrence Kurt
 
-Lawrence Kurt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slot, Hamburg on Sat, 5 Dec 2026.
+Lawrence Kurt is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slot, Hamburg on Sat, 5 Dec 2026.
 
-Lawrence Kurt is a techno and house artist, with 10 gigs on soundcheck across Berlin, Hamburg, Milan and New York City and 1 more. Often billed alongside APRS, ARMANDO and ASEC. Next up: Slot, Hamburg on Sat 5 Dec.
+Lawrence Kurt is a techno and dub techno artist, with 10 gigs on soundcheck across Berlin, Hamburg, Milan and New York City and 1 more. Often billed alongside aka ieuan, Anri and APRS. Next up: Slot, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lawrence Kurt is a techno and house artist, with 10 gigs on soundcheck across Be
 
 ## Shares bills with
 
-APRS, ARMANDO, ASEC
+aka ieuan, Anri, APRS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrencekurt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lawrencekurt/)*

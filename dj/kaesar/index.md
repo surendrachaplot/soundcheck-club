@@ -1,8 +1,8 @@
 # Kaesar
 
-Kaesar is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
+Kaesar is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
 
-Kaesar is a techno and house artist based in Portugal, with 102 gigs on soundcheck across Budapest, Lisbon, Malaga and Porto and 1 more. Often billed alongside Bernardo Vaz, Gear and Kokeshi. Next up: Casa Capitão, Lisbon on Sat 12 Dec.
+Kaesar is a house and techno artist based in Portugal, with 102 gigs on soundcheck across Budapest, Lisbon, Malaga and Porto and 1 more. Often billed alongside Bernardo Vaz, Gear and Kokeshi. Next up: Casa Capitão, Lisbon on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kaesar is a techno and house artist based in Portugal, with 102 gigs on soundche
 
 Bernardo Vaz, Gear, Kokeshi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaesar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaesar/)*

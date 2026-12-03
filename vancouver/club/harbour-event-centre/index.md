@@ -1,6 +1,6 @@
 # Harbour Event Centre
 
-Harbour Event Centre is a music venue in Vancouver with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "NOOSH presents Rekkt (Belgium)" on Sat, 19 Dec 2026.
+Harbour Event Centre is a music venue in Vancouver with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "NOOSH presents Rekkt (Belgium)" on Sat, 19 Dec 2026.
 
 Harbour Event Centre is a music venue in Vancouver listed on soundcheck. 2 upcoming gigs, with line-ups including ALOKIN, FAV1A, Rekkt and The Nu Po and 1 more. See dates, start times and who's playing. 750 Pacific BLVD, Vancouver, British Columbia.
 
@@ -15,4 +15,4 @@ Harbour Event Centre is a music venue in Vancouver listed on soundcheck. 2 upcom
 
 750 Pacific BLVD, Vancouver, British Columbia, Vancouver
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/harbour-event-centre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/harbour-event-centre/)*

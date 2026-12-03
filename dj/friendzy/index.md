@@ -1,8 +1,8 @@
 # Friendzy
 
-Friendzy is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
+Friendzy is a Tech House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sun, 13 Dec 2026.
 
-Friendzy is a tech house and house artist based in United Kingdom, with 13 gigs on soundcheck across Birmingham, London and Manchester. Often billed alongside Shenin Amara, hitty and Meeshy. Next up: The Cause, London on Sun 13 Dec.
+Friendzy is a tech house and deep house artist based in United Kingdom, with 13 gigs on soundcheck across Birmingham, London and Manchester. Often billed alongside Shenin Amara, hitty and Meeshy. Next up: The Cause, London on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Friendzy is a tech house and house artist based in United Kingdom, with 13 gigs 
 
 Shenin Amara, hitty, Meeshy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friendzy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/friendzy/)*

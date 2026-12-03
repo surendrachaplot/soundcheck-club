@@ -1,8 +1,8 @@
 # Chippy Nonstop
 
-Chippy Nonstop is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rex Club, Paris on Sat, 5 Dec 2026.
+Chippy Nonstop is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rex Club, Paris on Sat, 5 Dec 2026.
 
-Chippy Nonstop is a techno and house artist based in Canada, with 184 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Austin and 53 more. Often billed alongside Karim Olen Ash, Young Teesh and HVN. Next up: Rex Club, Paris on Sat 5 Dec.
+Chippy Nonstop is a techno and club artist based in Canada, with 184 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Austin and 53 more. Often billed alongside Karim Olen Ash, Young Teesh and HVN. Next up: Rex Club, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Chippy Nonstop is a techno and house artist based in Canada, with 184 gigs on so
 
 Karim Olen Ash, Young Teesh, HVN (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chippynonstop/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chippynonstop/)*

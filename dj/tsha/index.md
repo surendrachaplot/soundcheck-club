@@ -1,6 +1,6 @@
 # TSHA
 
-TSHA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Savaya Bali, Bali on Fri, 4 Dec 2026.
+TSHA is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Savaya Bali, Bali on Fri, 4 Dec 2026.
 
 TSHA is a house and techno artist based in United Kingdom, with 206 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 63 more. Often billed alongside Eliza Rose, Honey Dijon and Seth Troxler. Next up: Savaya Bali, Bali on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ TSHA is a house and techno artist based in United Kingdom, with 206 gigs on soun
 
 Eliza Rose, Honey Dijon, Seth Troxler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tsha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tsha/)*

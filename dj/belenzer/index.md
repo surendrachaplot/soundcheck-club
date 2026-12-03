@@ -1,8 +1,8 @@
 # Belen Zer
 
-Belen Zer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
+Belen Zer is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
 
-Belen Zer is a techno and house artist, with 27 gigs on soundcheck across Berlin, Madrid and Stuttgart. Often billed alongside KH38, Zomkrad and cristian zanotti. Next up: Der Weiße Hase, Berlin on Fri 18 Dec.
+Belen Zer is a techno and house artist, with 27 gigs on soundcheck across Berlin, Madrid and Stuttgart. Often billed alongside cristian zanotti, KH38 and Zomkrad. Next up: Der Weiße Hase, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Belen Zer is a techno and house artist, with 27 gigs on soundcheck across Berlin
 
 ## Shares bills with
 
-KH38, Zomkrad, cristian zanotti
+cristian zanotti, KH38, Zomkrad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belenzer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belenzer/)*

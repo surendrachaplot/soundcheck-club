@@ -1,6 +1,6 @@
 # Dave Aju
 
-Dave Aju is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Tee Gee, Los Angeles on Thu, 3 Dec 2026.
+Dave Aju is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Tee Gee, Los Angeles on Thu, 3 Dec 2026.
 
 Dave Aju is a house and disco artist based in United States of America, with 29 gigs on soundcheck across Berlin, Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside Tavish, SONNS and Stacy Christine. Next up: Club Tee Gee, Los Angeles on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Dave Aju is a house and disco artist based in United States of America, with 29 
 
 Tavish, SONNS, Stacy Christine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daveaju/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daveaju/)*

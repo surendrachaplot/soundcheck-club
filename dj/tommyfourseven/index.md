@@ -1,6 +1,6 @@
 # Tommy Four Seven
 
-Tommy Four Seven is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
+Tommy Four Seven is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Centrum Wystawienniczo Kongresowe, Poland on Sat, 5 Dec 2026.
 
 Tommy Four Seven is a techno and industrial artist based in United Kingdom, with 171 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 67 more. Often billed alongside Tauceti (FR), Adriana Lopez and CESAR ALMENA. Next up: Centrum Wystawienniczo Kongresowe, Poland on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Tommy Four Seven is a techno and industrial artist based in United Kingdom, with
 
 Tauceti (FR), Adriana Lopez, CESAR ALMENA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyfourseven/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyfourseven/)*

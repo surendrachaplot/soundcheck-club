@@ -1,6 +1,6 @@
 # Secret Raver
 
-Secret Raver is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, New York City on Sat, 26 Dec 2026.
+Secret Raver is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, New York City on Sat, 26 Dec 2026.
 
 Secret Raver is a techno and minimal techno artist based in United States of America, with 72 gigs on soundcheck across Boston, Detroit, Jacksonville and New York City and 1 more. Often billed alongside Adrian Hex, STE-VÍ and Giovani. Next up: TBA, New York City on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Secret Raver is a techno and minimal techno artist based in United States of Ame
 
 Adrian Hex, STE-VÍ, Giovani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/secretraver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/secretraver/)*

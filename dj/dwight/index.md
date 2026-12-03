@@ -1,6 +1,6 @@
 # DWIGHT
 
-DWIGHT is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nyapi, Seoul on Fri, 25 Dec 2026.
+DWIGHT is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nyapi, Seoul on Fri, 25 Dec 2026.
 
 DWIGHT is an electronic artist based in South Korea, with 11 gigs on soundcheck across Seoul. Often billed alongside .2ndfloor, JAEHAN and Oldshoes. Next up: Nyapi, Seoul on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ DWIGHT is an electronic artist based in South Korea, with 11 gigs on soundcheck 
 
 .2ndfloor, JAEHAN (2), Oldshoes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dwight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dwight/)*

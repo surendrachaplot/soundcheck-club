@@ -1,6 +1,6 @@
 # frankydrama
 
-frankydrama is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at High Club Room, Madrid on Sat, 5 Dec 2026.
+frankydrama is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at High Club Room, Madrid on Sat, 5 Dec 2026.
 
 frankydrama is a house and electronica artist based in Spain, with 46 gigs on soundcheck across Barcelona and Madrid. Often billed alongside BOTHER, TWO EX and ESSTI. Next up: High Club Room, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ frankydrama is a house and electronica artist based in Spain, with 46 gigs on so
 
 BOTHER, TWO EX, ESSTI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankydrama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankydrama/)*

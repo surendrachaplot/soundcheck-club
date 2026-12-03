@@ -1,6 +1,6 @@
 # The Golden Lion
 
-The Golden Lion is a music venue in Manchester with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Pambuku + Franz Scala" on Fri, 4 Dec 2026.
+The Golden Lion is a music venue in Manchester with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Pambuku + Franz Scala" on Fri, 4 Dec 2026.
 
 The Golden Lion is a music venue in Manchester listed on soundcheck. 11 upcoming gigs, with line-ups including Balrog, Daniele Baldelli, Danny Howells and Deep Futuristic and 2 more. See dates, start times and who's playing. Fielden Square, Todmorden, OL14 6LZ, United Kingdom.
 
@@ -23,4 +23,4 @@ The Golden Lion is a music venue in Manchester listed on soundcheck. 11 upcoming
 
 Fielden Square, Todmorden, OL14 6LZ, United Kingdom, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-golden-lion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-golden-lion/)*

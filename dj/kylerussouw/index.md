@@ -1,6 +1,6 @@
 # Kyle Russouw
 
-Kyle Russouw is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
+Kyle Russouw is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
 
 Kyle Russouw is a techno and house artist based in South Africa, with 34 gigs on soundcheck across Berlin, Cape Town and Munich. Often billed alongside Hypoestes, Deano and Irshaad Samaai. Next up: Evol, Cape Town on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Kyle Russouw is a techno and house artist based in South Africa, with 34 gigs on
 
 Hypoestes, Deano, Irshaad Samaai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylerussouw/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylerussouw/)*

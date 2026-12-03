@@ -1,8 +1,8 @@
 # babybel
 
-babybel is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Post Bar, Helsinki on Fri, 11 Dec 2026.
+babybel is a Bass and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Post Bar, Helsinki on Fri, 11 Dec 2026.
 
-babybel is a techno and bass artist based in Finland, with 31 gigs on soundcheck across Helsinki. Often billed alongside Sala, Basit Soomro and Exploited Body. Next up: Post Bar, Helsinki on Fri 11 Dec.
+babybel is a bass and breakbeat artist based in Finland, with 31 gigs on soundcheck across Helsinki. Often billed alongside Sala, Basit Soomro and Exploited Body. Next up: Post Bar, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ babybel is a techno and bass artist based in Finland, with 31 gigs on soundcheck
 
 Sala (3), Basit Soomro, Exploited Body
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babybel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babybel/)*

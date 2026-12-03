@@ -1,6 +1,6 @@
 # BIIA
 
-BIIA is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Thu, 17 Dec 2026.
+BIIA is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lux Fragil, Lisbon on Thu, 17 Dec 2026.
 
 BIIA is a techno and hardcore artist based in Portugal, with 173 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 69 more. Often billed alongside Shlømo, Alignment and Basswell. Next up: Lux Fragil, Lisbon on Thu 17 Dec.
 
@@ -27,4 +27,4 @@ BIIA is a techno and hardcore artist based in Portugal, with 173 gigs on soundch
 
 Shlømo, Alignment, Basswell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biia/)*

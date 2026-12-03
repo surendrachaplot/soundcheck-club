@@ -1,6 +1,6 @@
 # LEON (11)
 
-LEON (11) is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sakhelosno BAR, Tbilisi on Sat, 5 Dec 2026.
+LEON (11) is a Pop and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sakhelosno BAR, Tbilisi on Sat, 5 Dec 2026.
 
 LEON is a pop and house artist based in Georgia, with 4 gigs on soundcheck across Tbilisi. Often billed alongside DM and QEBA. Next up: Sakhelosno BAR, Tbilisi on Sat 5 Dec.
 
@@ -20,4 +20,4 @@ LEON is a pop and house artist based in Georgia, with 4 gigs on soundcheck acros
 
 DM (6), QEBA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leon-11/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leon-11/)*

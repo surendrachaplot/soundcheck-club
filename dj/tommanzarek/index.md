@@ -1,8 +1,8 @@
 # Tom Manzarek
 
-Tom Manzarek is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Tom Manzarek is a Bass and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Tom Manzarek is a house and hip-hop artist based in France, with 10 gigs on soundcheck across Bordeaux, London, Marseille and Paris. Often billed alongside Marina Rabita, ASIAN BRAT and Addison Groove. Next up: The Garden Tisno, London on Thu 22 Jul.
+Tom Manzarek is a bass and broken beat artist based in France, with 10 gigs on soundcheck across Bordeaux, London, Marseille and Paris. Often billed alongside Marina Rabita, Addison Groove and Andy Martin. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tom Manzarek is a house and hip-hop artist based in France, with 10 gigs on soun
 
 ## Shares bills with
 
-Marina Rabita, ASIAN BRAT, Addison Groove
+Marina Rabita, Addison Groove, Andy Martin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommanzarek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommanzarek/)*

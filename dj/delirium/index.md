@@ -1,8 +1,8 @@
 # Delirium
 
-Delirium is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
+Delirium is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
 
-Delirium is a drum & bass and techno artist based in Spain, with 14 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Bristol and 3 more. Often billed alongside Hermit (ES), 4UK and ARNAW. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
+Delirium is a drum & bass and techno artist based in Spain, with 14 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Bristol and 3 more. Often billed alongside Hermit (ES), 4UK and Akira. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Delirium is a drum & bass and techno artist based in Spain, with 14 gigs on soun
 
 ## Shares bills with
 
-Hermit (ES), 4UK (1), ARNAW
+Hermit (ES), 4UK (1), Akira
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delirium/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delirium/)*

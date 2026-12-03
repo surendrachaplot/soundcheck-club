@@ -1,6 +1,6 @@
 # widdows95
 
-widdows95 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Quebec City on Fri, 4 Dec 2026.
+widdows95 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Quebec City on Fri, 4 Dec 2026.
 
 widdows95 is a house and techno artist based in Canada, with 12 gigs on soundcheck across New York City, Quebec City, Rio de Janeiro and Toronto and 1 more. Often billed alongside DJ Deseo, Kai (TO) and R-ODERICK. Next up: TBA, Quebec City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ widdows95 is a house and techno artist based in Canada, with 12 gigs on soundche
 
 DJ Deseo, Kai (TO), R-ODERICK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/widdows95/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/widdows95/)*

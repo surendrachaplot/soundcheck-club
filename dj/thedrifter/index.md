@@ -1,6 +1,6 @@
 # The Drifter
 
-The Drifter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 6 Feb 2027.
+The Drifter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 6 Feb 2027.
 
 The Drifter is a house and techno artist based in Ireland, with 13 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cape Town and 4 more. Often billed alongside Mano Le Tough, Rosa Red and Sara Miller. Next up: Yamamori Tengu, Dublin on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ The Drifter is a house and techno artist based in Ireland, with 13 gigs on sound
 
 Mano Le Tough, Rosa Red, Sara Miller
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedrifter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedrifter/)*

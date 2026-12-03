@@ -1,6 +1,6 @@
 # SONRISA
 
-SONRISA is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ramen Shop, San Francisco/Oakland on Sat, 12 Dec 2026.
+SONRISA is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ramen Shop, San Francisco/Oakland on Sat, 12 Dec 2026.
 
 SONRISA is a house and tech house artist based in United States of America, with 17 gigs on soundcheck across Frankfurt, New York City and San Francisco/Oakland. Often billed alongside AMLA.DHAS, Decibel and $EJ. Next up: Ramen Shop, San Francisco/Oakland on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ SONRISA is a house and tech house artist based in United States of America, with
 
 AMLA.DHAS, Decibel, $EJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonrisa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonrisa/)*

@@ -1,6 +1,6 @@
 # Szermi
 
-Szermi is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sikalafą Freaky Neon bar, Wroclaw on Sat, 5 Dec 2026.
+Szermi is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sikalafą Freaky Neon bar, Wroclaw on Sat, 5 Dec 2026.
 
 Szermi is a techno and bass artist based in Poland, with 16 gigs on soundcheck across Bratislava, Krakow, London and Prague and 2 more. Often billed alongside F141, Minna Murra and A_tropic. Next up: Sikalafą Freaky Neon bar, Wroclaw on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Szermi is a techno and bass artist based in Poland, with 16 gigs on soundcheck a
 
 F141, Minna Murra, A_tropic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szermi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/szermi/)*

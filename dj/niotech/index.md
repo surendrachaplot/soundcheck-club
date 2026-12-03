@@ -1,6 +1,6 @@
 # Niotech
 
-Niotech is a Techno and Trance artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
+Niotech is a Techno and Trance artist with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
 
 Niotech is a techno and trance artist based in Germany, with 100 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Belgrade and 34 more. Often billed alongside AREA ØNE, IGDA and 3LEEZA. Next up: Fuchs2, Prague on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Niotech is a techno and trance artist based in Germany, with 100 gigs on soundch
 
 AREA ØNE, IGDA, 3LEEZA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niotech/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niotech/)*

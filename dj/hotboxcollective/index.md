@@ -1,8 +1,8 @@
 # HOTBOX COLLECTIVE
 
-HOTBOX COLLECTIVE is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+HOTBOX COLLECTIVE is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
-HOTBOX COLLECTIVE is a tech house and house artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Gils Promor, Joshi Shawn and Nindo. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
+HOTBOX COLLECTIVE is a house and tech house artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Gils Promor, Joshi Shawn and Nindo. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ HOTBOX COLLECTIVE is a tech house and house artist based in Netherlands, with 18
 
 Gils Promor, Joshi Shawn, Nindo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotboxcollective/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hotboxcollective/)*

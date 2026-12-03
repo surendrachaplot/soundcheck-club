@@ -1,6 +1,6 @@
 # P2UYA
 
-P2UYA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
+P2UYA is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at City Hall, Barcelona on Tue, 8 Dec 2026.
 
 P2UYA is a house and tech house artist based in United Kingdom, with 39 gigs on soundcheck across Barcelona and London. Often billed alongside Nojan, Karillix and Ali Sayadi. Next up: City Hall, Barcelona on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ P2UYA is a house and tech house artist based in United Kingdom, with 39 gigs on 
 
 Nojan, Karillix, Ali Sayadi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p2uya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p2uya/)*

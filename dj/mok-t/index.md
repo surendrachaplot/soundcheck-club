@@ -1,8 +1,8 @@
 # Mok-T
 
-Mok-T is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Super5, Lyon on Fri, 18 Dec 2026.
+Mok-T is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Super5, Lyon on Fri, 18 Dec 2026.
 
-Mok-T is a house and techno artist, with 54 gigs on soundcheck across Lyon, Marseille, Mexico City and Montreal. Often billed alongside somebody3lse, Dj Hermano and D.B.Y.. Next up: Super5, Lyon on Fri 18 Dec.
+Mok-T is a house and deep house artist, with 54 gigs on soundcheck across Lyon, Marseille, Mexico City and Montreal. Often billed alongside somebody3lse, Dj Hermano and D.B.Y.. Next up: Super5, Lyon on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mok-T is a house and techno artist, with 54 gigs on soundcheck across Lyon, Mars
 
 somebody3lse, Dj Hermano, D.B.Y.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mok-t/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mok-t/)*

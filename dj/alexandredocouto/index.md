@@ -1,6 +1,6 @@
 # Alexandre Docouto
 
-Alexandre Docouto is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Fri, 11 Dec 2026.
+Alexandre Docouto is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Fri, 11 Dec 2026.
 
 Alexandre Docouto is a house and deep house artist based in United States of America, with 8 gigs on soundcheck across Washington DC. Often billed alongside Chris Nitti, Hoppa and Andy Big. Next up: 618 DC, Washington DC on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ Alexandre Docouto is a house and deep house artist based in United States of Ame
 
 Chris Nitti, Hoppa, Andy Big
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexandredocouto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexandredocouto/)*

@@ -1,6 +1,6 @@
 # Optical
 
-Optical is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
+Optical is a Drum & Bass and Jungle artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
 
 Optical is a drum & bass and jungle artist based in United Kingdom, with 48 gigs on soundcheck across Adelaide, Bali, Berlin and Bogotá and 23 more. Often billed alongside Ed Rush, Audio and Matrix. Next up: Rock Country MKE, Milwaukee on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Optical is a drum & bass and jungle artist based in United Kingdom, with 48 gigs
 
 Ed Rush, Audio, Matrix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/optical/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/optical/)*

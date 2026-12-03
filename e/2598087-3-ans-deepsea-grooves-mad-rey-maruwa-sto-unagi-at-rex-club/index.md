@@ -1,10 +1,10 @@
 # 3 ans Deepsea Grooves: Mad Rey, Maruwa, Sto, Unagi at Rex Club
 
-3 ans Deepsea Grooves: Mad Rey, Maruwa, Sto, Unagi at Rex Club on Fri 8 Jan, Paris. 3 artists: Mad Rey, Maruwa and STO (FR). House and Minimal. See the line-up on soundcheck.
+3 ans Deepsea Grooves: Mad Rey, Maruwa, Sto, Unagi at Rex Club on Sat 9 Jan, Paris. 3 artists: Mad Rey, Maruwa and STO (FR). House and Minimal. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Fri, 8 Jan 2027 |
+| Date | Sat, 9 Jan 2027 |
 | Venue | Rex Club |
 | City | Paris |
 

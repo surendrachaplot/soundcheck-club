@@ -1,6 +1,6 @@
 # NUSNOOM
 
-NUSNOOM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sfactory Sector D, 3rd Floor, Seoul on Sat, 5 Dec 2026.
+NUSNOOM is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sfactory Sector D, 3rd Floor, Seoul on Sat, 5 Dec 2026.
 
 NUSNOOM is a techno and house artist based in South Korea, with 112 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Seoul and 2 more. Often billed alongside Stann Lumo, Mars Parck and Marcus L. Next up: Sfactory Sector D, 3rd Floor, Seoul on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ NUSNOOM is a techno and house artist based in South Korea, with 112 gigs on soun
 
 Stann Lumo, Mars Parck, Marcus L
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nusnoom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nusnoom/)*

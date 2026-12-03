@@ -1,6 +1,6 @@
 # HoneyLuv
 
-HoneyLuv is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+HoneyLuv is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 HoneyLuv is a house and tech house artist based in United States of America, with 189 gigs on soundcheck across Amsterdam, Austin, Baltimore and Barcelona and 48 more. Often billed alongside Dennis Ferrer, Nic Fanciulli and Andrea Oliva. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -16,6 +16,7 @@ HoneyLuv is a house and tech house artist based in United States of America, wit
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Fleet Steps - Mrs Macquaries Point, Sydney · Sat, 21 Nov 2026
 - Brooklyn Pacha, New York City · Fri, 6 Nov 2026
 - Thuishaven, Amsterdam · Thu, 22 Oct 2026
@@ -23,10 +24,9 @@ HoneyLuv is a house and tech house artist based in United States of America, wit
 - Unidad Deportiva Atanasio Girardot, Medellin · Sat, 10 Oct 2026
 - Amnesia Ibiza, Ibiza · Fri, 9 Oct 2026
 - Volt Club Milano, Milan · Thu, 8 Oct 2026
-- Piknic Électronik / Parc Jean Drapeau, Montreal · Fri, 2 Oct 2026
 
 ## Shares bills with
 
 Dennis Ferrer, Nic Fanciulli, Andrea Oliva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honeyluv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honeyluv/)*

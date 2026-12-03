@@ -1,8 +1,8 @@
 # Craig Heneveld
 
-Craig Heneveld is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Location With Ticket, Denver on Fri, 18 Dec 2026.
+Craig Heneveld is a Techno and Drone artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Location With Ticket, Denver on Fri, 18 Dec 2026.
 
-Craig Heneveld is a techno and electronica artist based in United States of America, with 6 gigs on soundcheck across Denver and Mexico City. Often billed alongside ALX-106, Alala.One and Andrew Bon Bosher. Next up: TBA - Location With Ticket, Denver on Fri 18 Dec.
+Craig Heneveld is a techno and drone artist based in United States of America, with 6 gigs on soundcheck across Denver and Mexico City. Often billed alongside Alala.One, ALX-106 and Andrew Bon Bosher. Next up: TBA - Location With Ticket, Denver on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Craig Heneveld is a techno and electronica artist based in United States of Amer
 
 ## Shares bills with
 
-ALX-106, Alala.One, Andrew Bon Bosher
+Alala.One, ALX-106, Andrew Bon Bosher
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craigheneveld/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/craigheneveld/)*

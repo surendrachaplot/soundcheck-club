@@ -1,8 +1,8 @@
 # Dea (6)
 
-Dea (6) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Fri, 11 Dec 2026.
+Dea (6) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Fri, 11 Dec 2026.
 
-Dea is a techno and house artist based in Croatia, with 76 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 21 more. Often billed alongside ERIS, Enrica Falqui and Free Zing. Next up: Hoppetosse, Berlin on Fri 11 Dec.
+Dea is a techno and house artist based in Croatia, with 76 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 21 more. Often billed alongside Enrica Falqui, ERIS and Free Zing. Next up: Hoppetosse, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Dea is a techno and house artist based in Croatia, with 76 gigs on soundcheck ac
 
 ## Shares bills with
 
-ERIS, Enrica Falqui, Free Zing
+Enrica Falqui, ERIS, Free Zing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deadvornik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deadvornik/)*

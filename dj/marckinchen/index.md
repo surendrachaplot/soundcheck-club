@@ -1,8 +1,8 @@
 # Marc Kinchen
 
-Marc Kinchen is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beach House San Diego, San Diego on Sat, 5 Dec 2026.
+Marc Kinchen is a House and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Beach House San Diego, San Diego on Sat, 5 Dec 2026.
 
-Marc Kinchen is a house and tech house artist based in United States of America, with 111 gigs on soundcheck across Antwerp, Austin, Bali and Barcelona and 29 more. Often billed alongside Calvin Harris, Sonny Fodera and Green Velvet. Next up: Beach House San Diego, San Diego on Sat 5 Dec.
+Marc Kinchen is a house and progressive house artist based in United States of America, with 111 gigs on soundcheck across Antwerp, Austin, Bali and Barcelona and 29 more. Often billed alongside Calvin Harris, Sonny Fodera and Green Velvet. Next up: Beach House San Diego, San Diego on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Marc Kinchen is a house and tech house artist based in United States of America,
 
 Calvin Harris, Sonny Fodera, Green Velvet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marckinchen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marckinchen/)*

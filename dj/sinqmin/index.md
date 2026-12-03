@@ -1,6 +1,6 @@
 # Sinqmin
 
-Sinqmin is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 5 Dec 2026.
+Sinqmin is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 5 Dec 2026.
 
 Sinqmin is a house and techno artist based in South Korea, with 78 gigs on soundcheck across Kyoto, North, Osaka and Seoul and 1 more. Often billed alongside Lonho, Sekitova and Pine. Next up: Aoyama Hachi, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Sinqmin is a house and techno artist based in South Korea, with 78 gigs on sound
 
 Lonho, Sekitova, Pine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinqmin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinqmin/)*

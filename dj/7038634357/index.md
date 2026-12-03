@@ -1,8 +1,8 @@
 # 7038634357
 
-7038634357 is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KW Institute for Contemporary Art, Berlin on Fri, 8 Jan 2027.
+7038634357 is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KW Institute for Contemporary Art, Berlin on Fri, 8 Jan 2027.
 
-7038634357 is an experimental and ambient artist based in United States of America, with 26 gigs on soundcheck across Austin, Berlin, Brussels and Chicago and 11 more. Often billed alongside Shyboi, 2K88 and Ian Kim Judd. Next up: KW Institute for Contemporary Art, Berlin on Fri 8 Jan.
+7038634357 is an experimental and ambient artist based in United States of America, with 26 gigs on soundcheck across Austin, Berlin, Brussels and Chicago and 11 more. Often billed alongside Shyboi, ¥ØU$UK€ ¥UK1MAT$U and 2K88. Next up: KW Institute for Contemporary Art, Berlin on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-Shyboi, 2K88, Ian Kim Judd
+Shyboi, ¥ØU$UK€ ¥UK1MAT$U, 2K88
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7038634357/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7038634357/)*

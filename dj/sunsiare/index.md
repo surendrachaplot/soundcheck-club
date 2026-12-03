@@ -1,6 +1,6 @@
 # Sunsiaré
 
-Sunsiaré is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 26 Dec 2026.
+Sunsiaré is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 26 Dec 2026.
 
 Sunsiaré is a house and techno artist based in China, with 63 gigs on soundcheck across Beijing, Chengdu, Hanoi and Hong Kong and 9 more. Often billed alongside Xiaolin, Vence and Anyss. Next up: 宀 Club, Hong Kong on Sat 26 Dec.
 
@@ -28,4 +28,4 @@ Sunsiaré is a house and techno artist based in China, with 63 gigs on soundchec
 
 Xiaolin, Vence, Anyss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunsiare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunsiare/)*

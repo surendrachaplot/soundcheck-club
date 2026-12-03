@@ -1,6 +1,6 @@
 # Georgia Bird
 
-Georgia Bird is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OHM, Berlin on Sat, 5 Dec 2026.
+Georgia Bird is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OHM, Berlin on Sat, 5 Dec 2026.
 
 Georgia Bird is a techno and house artist based in Australia, with 36 gigs on soundcheck across Berlin, Byron Bay, Hobart and Melbourne and 4 more. Often billed alongside Alfred Czital, Yan (CZ) and Ayū. Next up: OHM, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Georgia Bird is a techno and house artist based in Australia, with 36 gigs on so
 
 Alfred Czital, Yan (CZ), Ayū (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georgiabird/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georgiabird/)*

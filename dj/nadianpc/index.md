@@ -1,14 +1,15 @@
 # nadia (npc)
 
-nadia (npc) is a Club and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+nadia (npc) is a Ambient and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-nadia (npc) is a club and ambient artist, with 23 gigs on soundcheck across Berlin. Often billed alongside JD Typo, Lyo. and eric.a. Next up: Renate, Berlin on Thu 31 Dec.
+nadia (npc) is an ambient and breakbeat artist, with 24 gigs on soundcheck across Berlin. Often billed alongside eric.a, JD Typo and Lyo.. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Renate | Berlin |
+| Thu, 31 Dec 2026 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ nadia (npc) is a club and ambient artist, with 23 gigs on soundcheck across Berl
 
 ## Shares bills with
 
-JD Typo, Lyo., eric.a
+eric.a, JD Typo, Lyo.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadianpc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadianpc/)*

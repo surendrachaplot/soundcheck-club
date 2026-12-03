@@ -1,6 +1,6 @@
 # Redfreya
 
-Redfreya is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
+Redfreya is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
 
 Redfreya is a house and techno artist based in United Kingdom, with 75 gigs on soundcheck across Amsterdam, Berlin, Bristol and Cardiff and 6 more. Often billed alongside Rebecca Gough, Carina Lawrence and Motip White. Next up: E1, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Redfreya is a house and techno artist based in United Kingdom, with 75 gigs on s
 
 Rebecca Gough, Carina Lawrence, Motip White
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redfreya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redfreya/)*

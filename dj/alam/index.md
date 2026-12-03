@@ -1,6 +1,6 @@
 # Alam
 
-Alam is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
+Alam is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pisco Bar, Kuala Lumpur on Fri, 4 Dec 2026.
 
 Alam is a house and tech house artist based in Malaysia, with 202 gigs on soundcheck across Bali, Kuala Lumpur and Singapore. Often billed alongside Victor G (MY), Axel Groove and Odd (MY). Next up: Pisco Bar, Kuala Lumpur on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Alam is a house and tech house artist based in Malaysia, with 202 gigs on soundc
 
 Victor G (MY), Axel Groove, Odd (MY)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alam/)*

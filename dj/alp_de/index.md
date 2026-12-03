@@ -1,8 +1,8 @@
 # ALP (DE)
 
-ALP (DE) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
+ALP (DE) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
 
-ALP (DE) is a techno and house artist based in Germany, with 42 gigs on soundcheck across Berlin, Hamburg and Paris. Often billed alongside Khloe, Mama Yha Yha and Dirty Daddy Don. Next up: KREUZWERK, Berlin on Sat 5 Dec.
+ALP (DE) is a house and techno artist based in Germany, with 42 gigs on soundcheck across Berlin, Hamburg and Paris. Often billed alongside Khloe, Mama Yha Yha and Dirty Daddy Don. Next up: KREUZWERK, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ ALP (DE) is a techno and house artist based in Germany, with 42 gigs on soundche
 
 Khloe, Mama Yha Yha, Dirty Daddy Don
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alp_de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alp_de/)*

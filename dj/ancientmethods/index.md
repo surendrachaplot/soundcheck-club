@@ -1,6 +1,6 @@
 # Ancient Methods
 
-Ancient Methods is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Wed, 16 Dec 2026.
+Ancient Methods is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Wed, 16 Dec 2026.
 
 Ancient Methods is a techno and industrial artist based in Germany, with 126 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 39 more. Often billed alongside OTHR, 00rt and Puritan. Next up: Moog Club, Barcelona on Wed 16 Dec.
 
@@ -27,4 +27,4 @@ Ancient Methods is a techno and industrial artist based in Germany, with 126 gig
 
 OTHR, 00rt, Puritan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ancientmethods/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ancientmethods/)*

@@ -1,6 +1,6 @@
 # Royksopp
 
-Royksopp is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Church, London on Fri, 4 Dec 2026.
+Royksopp is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Church, London on Fri, 4 Dec 2026.
 
 Royksopp is a house and electronica artist based in Norway, with 46 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 24 more. Often billed alongside Ben Böhmer, Jayda G and The Blaze. Next up: Hackney Church, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Royksopp is a house and electronica artist based in Norway, with 46 gigs on soun
 
 Ben Böhmer, Jayda G, The Blaze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/royksopp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/royksopp/)*

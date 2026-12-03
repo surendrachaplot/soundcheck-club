@@ -1,8 +1,8 @@
 # RAYBAY
 
-RAYBAY is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+RAYBAY is a Drum & Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
-RAYBAY is a drum & bass and jungle artist based in United Kingdom, with 21 gigs on soundcheck across Bristol and Leeds. Often billed alongside Demetria, Burt Cope and Amelia Leigh. Next up: Beaver Works, Leeds on Fri 11 Dec.
+RAYBAY is a drum & bass and breakbeat artist based in United Kingdom, with 21 gigs on soundcheck across Bristol and Leeds. Often billed alongside Demetria, Burt Cope and Amelia Leigh. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ RAYBAY is a drum & bass and jungle artist based in United Kingdom, with 21 gigs 
 
 Demetria, Burt Cope, Amelia Leigh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raybay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raybay/)*

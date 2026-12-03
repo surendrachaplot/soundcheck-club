@@ -1,6 +1,6 @@
 # Sigma
 
-Sigma is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thirty3hz, South-east on Sat, 12 Dec 2026.
+Sigma is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thirty3hz, South-east on Sat, 12 Dec 2026.
 
 Sigma is a drum & bass and jungle artist based in United Kingdom, with 35 gigs on soundcheck across Auckland, Bratislava, Brighton and Bristol and 19 more. Often billed alongside Circadian, Emily Makis and Hedex. Next up: Thirty3hz, South East on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Sigma is a drum & bass and jungle artist based in United Kingdom, with 35 gigs o
 
 Circadian, Emily Makis, Hedex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sigma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sigma/)*

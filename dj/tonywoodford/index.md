@@ -1,8 +1,8 @@
 # Tony Woodford
 
-Tony Woodford is a Tech House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Amsterdam on Fri, 9 Apr 2027.
+Tony Woodford is a Club and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Amsterdam on Fri, 9 Apr 2027.
 
-Tony Woodford is a tech house and garage artist based in United Kingdom, with 7 gigs on soundcheck across Amsterdam and London. Often billed alongside Craze, Huck Finn and Shady Lady. Next up: TBA, Amsterdam on Fri 9 Apr.
+Tony Woodford is a club and garage artist based in United Kingdom, with 7 gigs on soundcheck across Amsterdam and London. Often billed alongside Craze, Huck Finn and Shady Lady. Next up: TBA, Amsterdam on Fri 9 Apr.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Tony Woodford is a tech house and garage artist based in United Kingdom, with 7 
 
 Craze, Huck Finn, Shady Lady
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonywoodford/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonywoodford/)*

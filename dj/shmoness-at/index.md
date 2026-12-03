@@ -1,8 +1,8 @@
 # Shmonèss
 
-Shmonèss is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun, 13 Dec 2026.
+Shmonèss is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun, 13 Dec 2026.
 
-Shmonèss is a techno and house artist based in Austria, with 7 gigs on soundcheck across Berlin and Vienna. Often billed alongside DJ SWISHERMAN, EliaHaze and babymullet. Next up: TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun 13 Dec.
+Shmonèss is a techno and house artist based in Austria, with 7 gigs on soundcheck across Berlin and Vienna. Often billed alongside babymullet, DJ SWISHERMAN and EliaHaze. Next up: TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Shmonèss is a techno and house artist based in Austria, with 7 gigs on soundche
 
 ## Shares bills with
 
-DJ SWISHERMAN, EliaHaze, babymullet
+babymullet, DJ SWISHERMAN, EliaHaze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shmoness-at/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shmoness-at/)*

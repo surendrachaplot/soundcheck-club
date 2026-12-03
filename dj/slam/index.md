@@ -1,6 +1,6 @@
 # Slam
 
-Slam is a Techno and Dub Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 5 Dec 2026.
+Slam is a Techno and Dub Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bongo Club, Edinburgh on Sat, 5 Dec 2026.
 
 Slam is a techno and dub techno artist based in United Kingdom, with 150 gigs on soundcheck across Aberdeen, Barcelona, Belfast and Berlin and 35 more. Often billed alongside KAAI, Kairogen and Nightwave. Next up: The Bongo Club, Edinburgh on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Slam is a techno and dub techno artist based in United Kingdom, with 150 gigs on
 
 KAAI, Kairogen, Nightwave
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slam/)*

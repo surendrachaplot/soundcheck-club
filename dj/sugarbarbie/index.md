@@ -1,8 +1,8 @@
 # Sugar Barbie
 
-Sugar Barbie is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
+Sugar Barbie is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Thu, 31 Dec 2026.
 
-Sugar Barbie is a club and r&b artist based in Germany, with 18 gigs on soundcheck across Berlin and Sydney. Often billed alongside Anthracene, Warlord® and Nyennea. Next up: Sensorium, Berlin on Thu 31 Dec.
+Sugar Barbie is a club and r&b artist based in Germany, with 18 gigs on soundcheck across Berlin and Sydney. Often billed alongside Anthracene, Warlord® and auto_timer. Next up: Sensorium, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sugar Barbie is a club and r&b artist based in Germany, with 18 gigs on soundche
 
 ## Shares bills with
 
-Anthracene, Warlord®, Nyennea
+Anthracene, Warlord®, auto_timer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sugarbarbie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sugarbarbie/)*

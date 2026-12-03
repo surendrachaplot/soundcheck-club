@@ -1,8 +1,8 @@
 # Vicky Montefusco
 
-Vicky Montefusco is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 19 Dec 2026.
+Vicky Montefusco is a EBM and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 19 Dec 2026.
 
-Vicky Montefusco is a techno and ebm artist based in Italy, with 19 gigs on soundcheck across Berlin, Milan and Naples. Often billed alongside CRHERZ, Lvca Versace and Eros Renard. Next up: CGM - Club Giovanile Milano, Milan on Sat 19 Dec.
+Vicky Montefusco is an ebm and techno artist based in Italy, with 19 gigs on soundcheck across Berlin, Milan and Naples. Often billed alongside CRHERZ, Lvca Versace and Eros Renard. Next up: CGM - Club Giovanile Milano, Milan on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vicky Montefusco is a techno and ebm artist based in Italy, with 19 gigs on soun
 
 CRHERZ, Lvca Versace, Eros Renard
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vickymontefusco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vickymontefusco/)*

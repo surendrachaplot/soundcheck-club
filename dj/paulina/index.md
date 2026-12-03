@@ -1,6 +1,6 @@
 # Paulina
 
-Paulina is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Paulina is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 Paulina is a techno and trance artist based in Chile, with 9 gigs on soundcheck across Cologne, Hamburg and Paris. Often billed alongside MAURO, Atzendent and I.D.A. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Paulina is a techno and trance artist based in Chile, with 9 gigs on soundcheck 
 
 MAURO, Atzendent, I.D.A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulina/)*

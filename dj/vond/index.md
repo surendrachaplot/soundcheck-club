@@ -1,6 +1,6 @@
 # Von D
 
-Von D is a Dubstep and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Fri, 11 Dec 2026.
+Von D is a Dubstep and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Fri, 11 Dec 2026.
 
 Von D is a dubstep and dub artist based in France, with 24 gigs on soundcheck across Antwerp, Berlin, Brighton and Bristol and 9 more. Often billed alongside Dub Athlete, Goth-Trad and Mala. Next up: Ampere, Antwerp on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Von D is a dubstep and dub artist based in France, with 24 gigs on soundcheck ac
 
 Dub Athlete, Goth-Trad, Mala
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vond/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vond/)*

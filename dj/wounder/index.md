@@ -1,6 +1,6 @@
 # Wounder
 
-Wounder is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vittoria Wharf Studio, London on Thu, 10 Dec 2026.
+Wounder is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vittoria Wharf Studio, London on Thu, 10 Dec 2026.
 
 Wounder is a club and experimental artist, with 18 gigs on soundcheck across Berlin, London, Manchester and Vienna. Often billed alongside Crimson Chaos, Kamixlo and Madjestic Kasual. Next up: Vittoria Wharf Studio, London on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Wounder is a club and experimental artist, with 18 gigs on soundcheck across Ber
 
 Crimson Chaos, Kamixlo, Madjestic Kasual
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wounder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wounder/)*

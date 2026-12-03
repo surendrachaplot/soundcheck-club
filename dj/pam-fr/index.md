@@ -1,8 +1,8 @@
 # pam (unofficial)
 
-pam (unofficial) is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 11 Dec 2026.
+pam (unofficial) is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 11 Dec 2026.
 
-pam (unofficial) is a club and electro artist based in France, with 21 gigs on soundcheck across Berlin, Brussels, Mexico City and Paris and 1 more. Often billed alongside Clara!, Kadri-Ann and VINESSETT. Next up: Le Poisson Volant, Paris on Fri 11 Dec.
+pam (unofficial) is a club and electro artist based in France, with 21 gigs on soundcheck across Berlin, Brussels, Mexico City and Paris and 1 more. Often billed alongside Clara!, iced lattina and Kadri-Ann. Next up: Le Poisson Volant, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ pam (unofficial) is a club and electro artist based in France, with 21 gigs on s
 
 ## Shares bills with
 
-Clara!, Kadri-Ann, VINESSETT
+Clara!, iced lattina, Kadri-Ann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pam-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pam-fr/)*

@@ -1,8 +1,8 @@
 # Loki
 
-Loki is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kesselhaus & Maschinenhaus Kulturbrauerei Berlin, Berlin on Mon, 28 Dec 2026.
+Loki is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kesselhaus & Maschinenhaus Kulturbrauerei Berlin, Berlin on Mon, 28 Dec 2026.
 
-Loki is a techno and drum & bass artist based in United Kingdom, with 17 gigs on soundcheck across Barcelona, Berlin and London. Often billed alongside Uncle G, Dexta and Slundarq. Next up: Kesselhaus & Maschinenhaus Kulturbrauerei Berlin, Berlin on Mon 28 Dec.
+Loki is a drum & bass and techno artist based in United Kingdom, with 17 gigs on soundcheck across Barcelona, Berlin and London. Often billed alongside Uncle G, Dexta and Slundarq. Next up: Kesselhaus & Maschinenhaus Kulturbrauerei Berlin, Berlin on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Loki is a techno and drum & bass artist based in United Kingdom, with 17 gigs on
 
 Uncle G, Dexta, Slundarq
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loki/)*

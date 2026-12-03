@@ -1,6 +1,6 @@
 # Alignment
 
-Alignment is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kompass Klub, Ghent on Sat, 12 Dec 2026.
+Alignment is a Techno and House artist with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kompass Klub, Ghent on Sat, 12 Dec 2026.
 
 Alignment is a techno and house artist based in Germany, with 267 gigs on soundcheck across Amsterdam, Andorra, Antwerp and Athens and 86 more. Often billed alongside Shlømo, Basswell and DYEN. Next up: Kompass Klub, Ghent on Sat 12 Dec.
 
@@ -35,4 +35,4 @@ Alignment is a techno and house artist based in Germany, with 267 gigs on soundc
 
 Shlømo, Basswell, DYEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alignment/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alignment/)*

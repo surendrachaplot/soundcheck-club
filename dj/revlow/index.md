@@ -1,8 +1,8 @@
 # Revlow
 
-Revlow is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mezzanine - Tooting, London on Thu, 31 Dec 2026.
+Revlow is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mezzanine - Tooting, London on Thu, 31 Dec 2026.
 
-Revlow is a house and tech house artist based in United Kingdom, with 41 gigs on soundcheck across London. Often billed alongside Ardishko, LuSay and AJ Moreno. Next up: Mezzanine - Tooting, London on Thu 31 Dec.
+Revlow is a house and disco artist based in United Kingdom, with 41 gigs on soundcheck across London. Often billed alongside Ardishko, LuSay and AJ Moreno. Next up: Mezzanine - Tooting, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Revlow is a house and tech house artist based in United Kingdom, with 41 gigs on
 
 Ardishko, LuSay, AJ Moreno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/revlow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/revlow/)*

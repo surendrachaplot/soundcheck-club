@@ -1,6 +1,6 @@
 # Skotsch
 
-Skotsch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circie, Dresden on Sat, 13 Feb 2027.
+Skotsch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circie, Dresden on Sat, 13 Feb 2027.
 
 Skotsch is a techno and house artist based in Germany, with 15 gigs on soundcheck across Berlin, Dresden, Hamburg and Stuttgart. Often billed alongside FUNKA04, Sqinkel and Alphonsine Koh. Next up: Circie, Dresden on Sat 13 Feb.
 
@@ -25,4 +25,4 @@ Skotsch is a techno and house artist based in Germany, with 15 gigs on soundchec
 
 FUNKA04, Sqinkel, Alphonsine Koh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skotsch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skotsch/)*

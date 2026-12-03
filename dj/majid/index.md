@@ -1,8 +1,8 @@
 # Majid
 
-Majid is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
+Majid is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
 
-Majid is a house artist based in Saudi Arabia, with 9 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 2 more. Often billed alongside Always Late, Baloo (SA) and CHKLTE. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
+Majid is a house artist based in Saudi Arabia, with 9 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 2 more. Often billed alongside Always Late, Baloo (SA) and Cap. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Majid is a house artist based in Saudi Arabia, with 9 gigs on soundcheck across 
 
 ## Shares bills with
 
-Always Late, Baloo (SA), CHKLTE
+Always Late, Baloo (SA), Cap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majid/)*

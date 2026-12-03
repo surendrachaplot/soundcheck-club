@@ -1,6 +1,6 @@
 # Simply City
 
-Simply City is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Fri, 1 Jan 2027.
+Simply City is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Montreal on Fri, 1 Jan 2027.
 
 Simply City is a progressive house and house artist based in Canada, with 32 gigs on soundcheck across Amsterdam, Buenos Aires, Miami and Montreal and 1 more. Often billed alongside Hernan Cattaneo, Dimuth K and Graziano Raffa. Next up: Stereo, Montreal on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Simply City is a progressive house and house artist based in Canada, with 32 gig
 
 Hernan Cattaneo, Dimuth K, Graziano Raffa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simplycity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simplycity/)*

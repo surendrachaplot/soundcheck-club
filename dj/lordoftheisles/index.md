@@ -1,8 +1,8 @@
 # Lord Of The Isles
 
-Lord Of The Isles is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
+Lord Of The Isles is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
 
-Lord Of The Isles is a house and techno artist, with 15 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Edinburgh and 2 more. Often billed alongside Eclair Fifi, LWS and Linkwood. Next up: People's Leisure Club, Edinburgh on Sat 12 Dec.
+Lord Of The Isles is a house and electronica artist, with 15 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Edinburgh and 2 more. Often billed alongside Eclair Fifi, Linkwood and LWS. Next up: People's Leisure Club, Edinburgh on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lord Of The Isles is a house and techno artist, with 15 gigs on soundcheck acros
 
 ## Shares bills with
 
-Eclair Fifi, LWS, Linkwood
+Eclair Fifi, Linkwood, LWS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lordoftheisles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lordoftheisles/)*

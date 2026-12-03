@@ -1,6 +1,6 @@
 # Reactor Shanghai
 
-Reactor Shanghai is a music venue in Shanghai with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Antigen岁末巨献：aya + Carrier + Async Figure" on Fri, 4 Dec 2026.
+Reactor Shanghai is a music venue in Shanghai with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Antigen岁末巨献：aya + Carrier + Async Figure" on Fri, 4 Dec 2026.
 
 Reactor Shanghai is a music venue in Shanghai listed on soundcheck. 5 upcoming gigs, with line-ups including Async Figure, aya, Batu and Guso and 2 more. See dates, start times and who's playing. D-L1-03, B1, C·PARK, No. 638 Zhaohua Road, Changning District, Shanghai.
 
@@ -18,4 +18,4 @@ Reactor Shanghai is a music venue in Shanghai listed on soundcheck. 5 upcoming g
 
 D-L1-03, B1, C·PARK, No. 638 Zhaohua Road, Changning District, Shanghai, Shanghai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/shanghai/club/reactor-shanghai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/shanghai/club/reactor-shanghai/)*

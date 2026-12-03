@@ -1,8 +1,8 @@
 # NIIX
 
-NIIX is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 6 Feb 2027.
+NIIX is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sat, 6 Feb 2027.
 
-NIIX is a techno and bass artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, Barcelona, Edinburgh and Liverpool and 3 more. Often billed alongside SK4NK, Kutchi and colecta. Next up: The Cause, London on Sat 6 Feb.
+NIIX is a bass and drum & bass artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, Barcelona, Edinburgh and Liverpool and 3 more. Often billed alongside SK4NK, colecta and Kutchi. Next up: The Cause, London on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ NIIX is a techno and bass artist based in United Kingdom, with 30 gigs on soundc
 
 ## Shares bills with
 
-SK4NK, Kutchi, colecta
+SK4NK, colecta, Kutchi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niix/)*

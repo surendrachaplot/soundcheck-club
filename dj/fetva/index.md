@@ -1,8 +1,8 @@
 # fetva
 
-fetva is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Sat, 5 Dec 2026.
+fetva is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Sat, 5 Dec 2026.
 
-fetva is an experimental and electro artist based in France, with 47 gigs on soundcheck across Athens, Berlin, Bologna and Brussels and 5 more. Often billed alongside Golce, DJ Music and Lux18. Next up: Le Poisson Volant, Paris on Sat 5 Dec.
+fetva is an experimental and club artist based in France, with 47 gigs on soundcheck across Athens, Berlin, Bologna and Brussels and 5 more. Often billed alongside Golce, DJ Music and Lux18. Next up: Le Poisson Volant, Paris on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ fetva is an experimental and electro artist based in France, with 47 gigs on sou
 
 Golce, DJ Music, Lux18
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fetva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fetva/)*

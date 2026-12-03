@@ -1,6 +1,6 @@
 # Mirko Loko
 
-Mirko Loko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 5 Mar 2027.
+Mirko Loko is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 5 Mar 2027.
 
 Mirko Loko is a house and techno artist based in Switzerland, with 23 gigs on soundcheck across Antwerp, Brussels, Cleveland and Detroit and 9 more. Often billed alongside Carl Craig, Kevin Reynolds and Laurent Garnier. Next up: FVTVR, Paris on Fri 5 Mar.
 
@@ -25,4 +25,4 @@ Mirko Loko is a house and techno artist based in Switzerland, with 23 gigs on so
 
 Carl Craig, Kevin Reynolds, Laurent Garnier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirkoloko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirkoloko/)*

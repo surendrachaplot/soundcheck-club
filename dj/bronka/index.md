@@ -1,8 +1,8 @@
 # Bronka
 
-Bronka is a Baile Funk and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
+Bronka is a Baile Funk and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
 
-Bronka is a baile funk and club artist based in Brazil, with 15 gigs on soundcheck across Amsterdam, Barcelona, Cologne and Hamburg and 9 more. Often billed alongside Mango and Ginger, AKI JUN and BILL.E. Next up: Bolero, Seoul on Sat 5 Dec.
+Bronka is a baile funk and club artist based in Brazil, with 15 gigs on soundcheck across Amsterdam, Barcelona, Cologne and Hamburg and 9 more. Often billed alongside Mango and Ginger, AKI JUN and Bia Marques. Next up: Bolero, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bronka is a baile funk and club artist based in Brazil, with 15 gigs on soundche
 
 ## Shares bills with
 
-Mango and Ginger, AKI JUN, BILL.E
+Mango and Ginger, AKI JUN, Bia Marques
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bronka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bronka/)*

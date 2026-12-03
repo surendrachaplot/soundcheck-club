@@ -1,6 +1,6 @@
 # Meg10
 
-Meg10 is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nulab Chengdu, Chengdu on Fri, 4 Dec 2026.
+Meg10 is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nulab Chengdu, Chengdu on Fri, 4 Dec 2026.
 
 Meg10 is a techno and club artist based in Germany, with 162 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Basel and 38 more. Often billed alongside Hanaby, Luca Eck and MCR-T. Next up: Nulab Chengdu, Chengdu on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Meg10 is a techno and club artist based in Germany, with 162 gigs on soundcheck 
 
 Hanaby, Luca Eck, MCR-T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meg10/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meg10/)*

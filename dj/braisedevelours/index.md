@@ -1,8 +1,8 @@
 # Braises de Velours
 
-Braises de Velours is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
+Braises de Velours is a Bass and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
 
-Braises de Velours is a bass and techno artist based in Switzerland, with 57 gigs on soundcheck across Geneva, Lausanne, Lyon and Milan and 3 more. Often billed alongside Dj Laxxiste A., picchu and ATØNAL. Next up: Canal 54, Geneva on Fri 11 Dec.
+Braises de Velours is a bass and drum & bass artist based in Switzerland, with 57 gigs on soundcheck across Geneva, Lausanne, Lyon and Milan and 3 more. Often billed alongside Dj Laxxiste A., picchu and ATØNAL. Next up: Canal 54, Geneva on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Braises de Velours is a bass and techno artist based in Switzerland, with 57 gig
 
 Dj Laxxiste A., picchu, ATØNAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/braisedevelours/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/braisedevelours/)*

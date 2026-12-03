@@ -1,6 +1,6 @@
 # Bonjessu
 
-Bonjessu is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker Club, Schleswig-holstein on Sat, 5 Dec 2026.
+Bonjessu is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker Club, Schleswig-holstein on Sat, 5 Dec 2026.
 
 Bonjessu is a house and minimal artist based in Germany, with 30 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Munich and 1 more. Often billed alongside Bomchello, Bailey Brown and DJ Hellfire. Next up: Bunker Club, Schleswig Holstein on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Bonjessu is a house and minimal artist based in Germany, with 30 gigs on soundch
 
 Bomchello, Bailey Brown, DJ Hellfire
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonjessu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonjessu/)*

@@ -1,8 +1,8 @@
 # Dimanté
 
-Dimanté is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Protocol, London on Sat, 12 Dec 2026.
+Dimanté is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Protocol, London on Sat, 12 Dec 2026.
 
-Dimanté is a techno and house artist based in Ukraine, with 20 gigs on soundcheck across Cologne and London. Often billed alongside Enrico Chirchiello, Francesco Poggi and erroneous. Next up: Protocol, London on Sat 12 Dec.
+Dimanté is a house and techno artist based in Ukraine, with 20 gigs on soundcheck across Cologne and London. Often billed alongside Enrico Chirchiello, Francesco Poggi and erroneous. Next up: Protocol, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Dimanté is a techno and house artist based in Ukraine, with 20 gigs on soundche
 
 Enrico Chirchiello, Francesco Poggi, erroneous
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimante-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dimante-uk/)*

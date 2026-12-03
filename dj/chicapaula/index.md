@@ -1,8 +1,8 @@
 # Chica Paula
 
-Chica Paula is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Block1, Berlin on Sat, 5 Dec 2026.
+Chica Paula is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Block1, Berlin on Sat, 5 Dec 2026.
 
-Chica Paula is a house and minimal artist based in Germany, with 18 gigs on soundcheck across Berlin, Geneva and Santiago. Often billed alongside Ramona Yacef, Dandy Jack and Ponura. Next up: Block1, Berlin on Sat 5 Dec.
+Chica Paula is a house and minimal artist based in Germany, with 18 gigs on soundcheck across Berlin, Geneva and Santiago. Often billed alongside Ramona Yacef, Dandy Jack and himeee. Next up: Block1, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Chica Paula is a house and minimal artist based in Germany, with 18 gigs on soun
 
 ## Shares bills with
 
-Ramona Yacef, Dandy Jack, Ponura
+Ramona Yacef, Dandy Jack, himeee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicapaula/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicapaula/)*

@@ -1,8 +1,8 @@
 # ravecoat
 
-ravecoat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alphaville, New York City on Sat, 19 Dec 2026.
+ravecoat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Alphaville, New York City on Sat, 19 Dec 2026.
 
-ravecoat is a house and techno artist based in United States of America, with 8 gigs on soundcheck across New York City. Often billed alongside measuring cups, KT//GRL and dj onetwo. Next up: Alphaville, New York City on Sat 19 Dec.
+ravecoat is a house and techno artist based in United States of America, with 8 gigs on soundcheck across New York City. Often billed alongside measuring cups, dj onetwo and KT//GRL. Next up: Alphaville, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ ravecoat is a house and techno artist based in United States of America, with 8 
 
 ## Shares bills with
 
-measuring cups, KT//GRL, dj onetwo
+measuring cups, dj onetwo, KT//GRL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravecoat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ravecoat/)*

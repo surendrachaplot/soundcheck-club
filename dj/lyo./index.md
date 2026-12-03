@@ -1,8 +1,8 @@
 # Lyo.
 
-Lyo. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Lyo. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-Lyo. is a techno and house artist based in Germany, with 21 gigs on soundcheck across Barcelona, Berlin, Madrid and Mallorca and 1 more. Often billed alongside JD Typo, eric.a and xupid. Next up: Renate, Berlin on Thu 31 Dec.
+Lyo. is a house and techno artist based in Germany, with 21 gigs on soundcheck across Barcelona, Berlin, Madrid and Mallorca and 1 more. Often billed alongside eric.a, JD Typo and xupid. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lyo. is a techno and house artist based in Germany, with 21 gigs on soundcheck a
 
 ## Shares bills with
 
-JD Typo, eric.a, xupid
+eric.a, JD Typo, xupid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyo./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyo./)*

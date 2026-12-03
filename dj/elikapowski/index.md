@@ -1,6 +1,6 @@
 # Eli Kapowski
 
-Eli Kapowski is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Thu, 10 Dec 2026.
+Eli Kapowski is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Thu, 10 Dec 2026.
 
 Eli Kapowski is a house and electro artist based in Spain, with 45 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Jade Rolt, Dadame and Panpe n' u. Next up: Club Malasaña, Madrid on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Eli Kapowski is a house and electro artist based in Spain, with 45 gigs on sound
 
 Jade Rolt, Dadame, Panpe n' u
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elikapowski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elikapowski/)*

@@ -1,6 +1,6 @@
 # Ryota (JP)
 
-Ryota (JP) is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unit, Tokyo on Thu, 31 Dec 2026.
+Ryota (JP) is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unit, Tokyo on Thu, 31 Dec 2026.
 
 Ryota (JP) is a bass and garage artist based in Japan, with 43 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Beijing and 10 more. Often billed alongside Ryota, SAMO (JP) and YUVIE. Next up: Unit, Tokyo on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Ryota (JP) is a bass and garage artist based in Japan, with 43 gigs on soundchec
 
 Ryota, SAMO (JP), YUVIE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryota-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryota-jp/)*

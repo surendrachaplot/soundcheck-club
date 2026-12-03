@@ -1,6 +1,6 @@
 # Sala Groove
 
-Sala Groove is a music venue in Madrid with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "FACE OFF" on Mon, 7 Dec 2026.
+Sala Groove is a music venue in Madrid with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "FACE OFF" on Mon, 7 Dec 2026.
 
 Sala Groove is a music venue in Madrid listed on soundcheck. 2 upcoming gigs, with line-ups including Abel Ramos, Cristian Varela, Ian Ludvig and Joey Daniel and 1 more. See dates, start times and who's playing. A4 - Ctra. Andalucia Km 20,900 Salida 20 Pinto, Madrid.
 
@@ -15,4 +15,4 @@ Sala Groove is a music venue in Madrid listed on soundcheck. 2 upcoming gigs, wi
 
 A4 - Ctra. Andalucia Km 20,900 Salida 20 Pinto, Madrid, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-groove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/sala-groove/)*

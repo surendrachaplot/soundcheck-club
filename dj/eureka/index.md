@@ -1,6 +1,6 @@
 # EUREKA
 
-EUREKA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Mon, 7 Dec 2026.
+EUREKA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Mon, 7 Dec 2026.
 
 EUREKA is a house and disco artist based in Japan, with 100 gigs on soundcheck across Kyoto, New York City, Osaka and Pittsburgh and 1 more. Often billed alongside SOTA, Kross Section and KOTSU. Next up: West Harlem, Kyoto on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ EUREKA is a house and disco artist based in Japan, with 100 gigs on soundcheck a
 
 SOTA, Kross Section, KOTSU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eureka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eureka/)*

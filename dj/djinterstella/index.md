@@ -1,8 +1,8 @@
 # DJ Interstella
 
-DJ Interstella is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
+DJ Interstella is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET LOCATION, Hannover on Fri, 25 Dec 2026.
 
-DJ Interstella is a house and techno artist based in Germany, with 16 gigs on soundcheck across Berlin, Dresden, Hannover and Leipzig. Often billed alongside Brandyy, Session Restore and dxrvo. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
+DJ Interstella is a house and techno artist based in Germany, with 16 gigs on soundcheck across Berlin, Dresden, Hannover and Leipzig. Often billed alongside Brandyy, dxrvo and goldie. Next up: TBA - SECRET LOCATION, Hannover on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Interstella is a house and techno artist based in Germany, with 16 gigs on so
 
 ## Shares bills with
 
-Brandyy, Session Restore, dxrvo
+Brandyy, dxrvo, goldie (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djinterstella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djinterstella/)*

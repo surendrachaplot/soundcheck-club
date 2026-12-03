@@ -1,8 +1,8 @@
 # AMIDAdrive
 
-AMIDAdrive is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+AMIDAdrive is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
-AMIDAdrive is a techno and house artist based in Japan, with 47 gigs on soundcheck across Tokyo. Often billed alongside uuu7, KUNPEI and Kengo Yuasa. Next up: HVEN, Tokyo on Sat 5 Dec.
+AMIDAdrive is a techno and house artist based in Japan, with 47 gigs on soundcheck across Tokyo. Often billed alongside uuu7, Kengo Yuasa and KUNPEI. Next up: HVEN, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ AMIDAdrive is a techno and house artist based in Japan, with 47 gigs on soundche
 
 ## Shares bills with
 
-uuu7, KUNPEI, Kengo Yuasa
+uuu7, Kengo Yuasa, KUNPEI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amidadrive/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amidadrive/)*

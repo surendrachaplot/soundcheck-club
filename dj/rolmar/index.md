@@ -1,8 +1,8 @@
 # Rolmar
 
-Rolmar is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Salon, Amsterdam on Fri, 4 Dec 2026.
+Rolmar is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Salon, Amsterdam on Fri, 4 Dec 2026.
 
-Rolmar is a house and tech house artist based in Switzerland, with 24 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Malom, SHAY and Karina.. Next up: Het Salon, Amsterdam on Fri 4 Dec.
+Rolmar is a house and minimal artist based in Switzerland, with 24 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Malom, SHAY and Karina.. Next up: Het Salon, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Rolmar is a house and tech house artist based in Switzerland, with 24 gigs on so
 
 Malom, SHAY, Karina.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolmar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rolmar/)*

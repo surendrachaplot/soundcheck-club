@@ -1,8 +1,8 @@
 # BROOS
 
-BROOS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at De Kreun, Belgium on Fri, 11 Dec 2026.
+BROOS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at De Kreun, Belgium on Fri, 11 Dec 2026.
 
-BROOS is a techno and trance artist based in Belgium, with 10 gigs on soundcheck across Antwerp, Belgium and Ghent. Often billed alongside MOKER, Matthias Geerts and AEREA. Next up: De Kreun, Belgium on Fri 11 Dec.
+BROOS is a techno and trance artist based in Belgium, with 10 gigs on soundcheck across Antwerp, Belgium and Ghent. Often billed alongside Matthias Geerts, MOKER and AEREA. Next up: De Kreun, Belgium on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ BROOS is a techno and trance artist based in Belgium, with 10 gigs on soundcheck
 
 ## Shares bills with
 
-MOKER, Matthias Geerts, AEREA
+Matthias Geerts, MOKER, AEREA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/broos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/broos/)*

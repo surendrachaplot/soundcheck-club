@@ -1,8 +1,8 @@
 # SEWA
 
-SEWA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Warehouse Location, Philadelphia on Sat, 12 Dec 2026.
+SEWA is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Warehouse Location, Philadelphia on Sat, 12 Dec 2026.
 
-SEWA is a techno and house artist based in United States of America, with 20 gigs on soundcheck across Austin, Dallas/Fort Worth, Mexico City and Montreal and 4 more. Often billed alongside Vonne, ITZA and JAViii. Next up: TBA - Warehouse Location, Philadelphia on Sat 12 Dec.
+SEWA is a techno and acid artist based in United States of America, with 20 gigs on soundcheck across Austin, Dallas/Fort Worth, Mexico City and Montreal and 4 more. Often billed alongside Vonne, ITZA and JAViii. Next up: TBA - Warehouse Location, Philadelphia on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SEWA is a techno and house artist based in United States of America, with 20 gig
 
 Vonne, ITZA, JAViii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sewa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sewa/)*

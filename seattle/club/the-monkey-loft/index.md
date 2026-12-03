@@ -1,6 +1,6 @@
 # The Monkey Loft
 
-The Monkey Loft is a music venue in Seattle with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Miracle on 1st Ave - A Christmas Day Gathering and Dance Party" on Fri, 25 Dec 2026.
+The Monkey Loft is a music venue in Seattle with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Miracle on 1st Ave - A Christmas Day Gathering and Dance Party" on Fri, 25 Dec 2026.
 
 The Monkey Loft is a music venue in Seattle listed on soundcheck. 2 upcoming gigs, with line-ups including Aivilo, Brian Lyons, Christine Michelle and Dane Garfield and 2 more. See dates, start times and who's playing. 2917 1st Ave So. Seattle WA 98134.
 
@@ -15,4 +15,4 @@ The Monkey Loft is a music venue in Seattle listed on soundcheck. 2 upcoming gig
 
 2917 1st Ave So. Seattle WA 98134, Seattle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/the-monkey-loft/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/seattle/club/the-monkey-loft/)*

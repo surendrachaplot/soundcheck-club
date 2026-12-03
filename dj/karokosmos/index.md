@@ -1,8 +1,8 @@
 # Karo Kosmos
 
-Karo Kosmos is a Electronica and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hive Club, Zurich on Fri, 29 Jan 2027.
+Karo Kosmos is a Deep House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hive Club, Zurich on Fri, 29 Jan 2027.
 
-Karo Kosmos is an electronica and deep house artist, with 10 gigs on soundcheck across Berlin and Zurich. Often billed alongside Juli Lee, fabulus and Alissa. Next up: Hive Club, Zurich on Fri 29 Jan.
+Karo Kosmos is a deep house and electronica artist, with 10 gigs on soundcheck across Berlin and Zurich. Often billed alongside fabulus, Juli Lee and Alissa. Next up: Hive Club, Zurich on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Karo Kosmos is an electronica and deep house artist, with 10 gigs on soundcheck 
 
 ## Shares bills with
 
-Juli Lee, fabulus, Alissa
+fabulus, Juli Lee, Alissa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karokosmos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karokosmos/)*

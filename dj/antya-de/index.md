@@ -1,6 +1,6 @@
 # ANTYA
 
-ANTYA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Thu, 3 Dec 2026.
+ANTYA is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Thu, 3 Dec 2026.
 
 ANTYA is a house and tech house artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Cyranotaurus Cortex, Don Rogall and Emma Keks. Next up: KitKatClub, Berlin on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ ANTYA is a house and tech house artist based in Germany, with 17 gigs on soundch
 
 Cyranotaurus Cortex, Don Rogall, Emma Keks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antya-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antya-de/)*

@@ -1,8 +1,8 @@
 # JAEL
 
-JAEL is a House and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 19 Dec 2026.
+JAEL is a House and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 19 Dec 2026.
 
-JAEL is a house and bass artist based in Netherlands, with 105 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Barcelona and 37 more. Often billed alongside TINS, p-rallel and Champion. Next up: SISSI'S Amsterdam, Amsterdam on Sat 19 Dec.
+JAEL is a house and bass artist based in Netherlands, with 105 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Barcelona and 37 more. Often billed alongside p-rallel, TINS and bebe bad. Next up: SISSI'S Amsterdam, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ JAEL is a house and bass artist based in Netherlands, with 105 gigs on soundchec
 
 ## Shares bills with
 
-TINS, p-rallel, Champion
+p-rallel, TINS, bebe bad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jael-nl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jael-nl/)*

@@ -1,6 +1,6 @@
 # Di Linh
 
-Di Linh is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
+Di Linh is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
 Di Linh is a techno and house artist based in Vietnam, with 142 gigs on soundcheck across Bali, Bangkok, Beijing and Berlin and 17 more. Often billed alongside TaoFu, Ouissam and CONG. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Di Linh is a techno and house artist based in Vietnam, with 142 gigs on soundche
 
 TaoFu, Ouissam, CONG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dilinh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dilinh/)*

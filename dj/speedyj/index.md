@@ -1,6 +1,6 @@
 # Speedy J
 
-Speedy J is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
+Speedy J is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 5 Dec 2026.
 
 Speedy J is a techno and house artist based in Netherlands, with 160 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 44 more. Often billed alongside SPEEDY, Chris Liebing and FJAAK. Next up: Razzmatazz, Barcelona on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Speedy J is a techno and house artist based in Netherlands, with 160 gigs on sou
 
 SPEEDY, Chris Liebing, FJAAK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/speedyj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/speedyj/)*

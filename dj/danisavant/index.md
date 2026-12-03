@@ -1,6 +1,6 @@
 # Dani Savant
 
-Dani Savant is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
+Dani Savant is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
 
 Dani Savant is a techno and house artist based in Japan, with 58 gigs on soundcheck across Kyoto, Osaka, Rome and Tokyo. Often billed alongside Drunken Kong, DANA NADA and DANDAN. Next up: WOMB, Tokyo on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Dani Savant is a techno and house artist based in Japan, with 58 gigs on soundch
 
 Drunken Kong, DANA NADA, DANDAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danisavant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danisavant/)*

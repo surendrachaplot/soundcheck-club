@@ -1,6 +1,6 @@
 # Hellix
 
-Hellix is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
+Hellix is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Thu, 31 Dec 2026.
 
 Hellix is a techno and house artist based in Poland, with 41 gigs on soundcheck across Krakow, Warsaw and Wroclaw. Often billed alongside Aetha, diabot and Gabi Bury. Next up: Noce KRK, Krakow on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Hellix is a techno and house artist based in Poland, with 41 gigs on soundcheck 
 
 Aetha, diabot, Gabi Bury
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellix/)*

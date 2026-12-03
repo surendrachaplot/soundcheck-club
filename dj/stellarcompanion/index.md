@@ -1,8 +1,8 @@
 # Stellarcompanion
 
-Stellarcompanion is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmakoma, Belgrade on Sat, 26 Dec 2026.
+Stellarcompanion is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmakoma, Belgrade on Sat, 26 Dec 2026.
 
-Stellarcompanion is a techno and house artist based in Serbia, with 31 gigs on soundcheck across Belgrade, Berlin, New York City and Zagreb and 1 more. Often billed alongside Ali Guney, mdngt and Feloneezy. Next up: Karmakoma, Belgrade on Sat 26 Dec.
+Stellarcompanion is a house and techno artist based in Serbia, with 31 gigs on soundcheck across Belgrade, Berlin, New York City and Zagreb and 1 more. Often billed alongside Ali Guney, mdngt and Feloneezy. Next up: Karmakoma, Belgrade on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Stellarcompanion is a techno and house artist based in Serbia, with 31 gigs on s
 
 Ali Guney, mdngt, Feloneezy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellarcompanion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellarcompanion/)*

@@ -1,8 +1,8 @@
 # Or:la
 
-Or:la is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Fri, 18 Dec 2026.
+Or:la is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soup, Manchester on Fri, 18 Dec 2026.
 
-Or:la is a techno and house artist based in Ireland, with 132 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 32 more. Often billed alongside Amaliah, Pariah and Objekt. Next up: Soup, Manchester on Fri 18 Dec.
+Or:la is a house and techno artist based in Ireland, with 132 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 32 more. Often billed alongside Amaliah, Pariah and Objekt. Next up: Soup, Manchester on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Or:la is a techno and house artist based in Ireland, with 132 gigs on soundcheck
 
 Amaliah, Pariah, Objekt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orla/)*

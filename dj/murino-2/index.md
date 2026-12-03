@@ -1,6 +1,6 @@
 # MURINO (2)
 
-MURINO (2) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Sat, 12 Dec 2026.
+MURINO (2) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Sat, 12 Dec 2026.
 
 MURINO is a techno and electro artist based in Italy, with 18 gigs on soundcheck across Milan and Rome. Often billed alongside Asymptote, Speedy J and AcOH. Next up: Soap House - Ex Saponerie Mira Lanza, Rome on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ MURINO is a techno and electro artist based in Italy, with 18 gigs on soundcheck
 
 Asymptote, Speedy J, AcOH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/murino-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/murino-2/)*

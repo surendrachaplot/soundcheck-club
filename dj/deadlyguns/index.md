@@ -1,6 +1,6 @@
 # Deadly Guns
 
-Deadly Guns is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Deadly Guns is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
 Deadly Guns is a hardcore and techno artist based in United Kingdom, with 17 gigs on soundcheck across Berlin, Frankfurt, Glasgow and Madrid and 4 more. Often billed alongside Angerfist, DRS and Korsakoff. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Deadly Guns is a hardcore and techno artist based in United Kingdom, with 17 gig
 
 Angerfist, DRS, Korsakoff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deadlyguns/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deadlyguns/)*

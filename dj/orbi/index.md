@@ -1,8 +1,8 @@
 # Orbi
 
-Orbi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 74 Hall, Istanbul on Sat, 12 Dec 2026.
+Orbi is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 74 Hall, Istanbul on Sat, 12 Dec 2026.
 
-Orbi is a techno and trance artist based in Germany, with 42 gigs on soundcheck across Ankara, Berlin, Cologne and Ghent and 3 more. Often billed alongside EGE363, REEZN and Neoma. Next up: 74 Hall, Istanbul on Sat 12 Dec.
+Orbi is a techno and hardcore artist based in Germany, with 42 gigs on soundcheck across Ankara, Berlin, Cologne and Ghent and 3 more. Often billed alongside EGE363, REEZN and Neoma. Next up: 74 Hall, Istanbul on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Orbi is a techno and trance artist based in Germany, with 42 gigs on soundcheck 
 
 EGE363, REEZN, Neoma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbi/)*

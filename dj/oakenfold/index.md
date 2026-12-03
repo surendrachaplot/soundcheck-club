@@ -1,6 +1,6 @@
 # Paul Oakenfold
 
-Paul Oakenfold is a Trance and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gallery, London on Fri, 4 Dec 2026.
+Paul Oakenfold is a Trance and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gallery, London on Fri, 4 Dec 2026.
 
 Paul Oakenfold is a trance and house artist based in United Kingdom, with 53 gigs on soundcheck across Athens, Atlanta, Bali and Baltimore and 25 more. Often billed alongside The Crystal Method, Jason Bye and Infected Mushroom. Next up: Gallery, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Paul Oakenfold is a trance and house artist based in United Kingdom, with 53 gig
 
 The Crystal Method, Jason Bye, Infected Mushroom
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oakenfold/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oakenfold/)*

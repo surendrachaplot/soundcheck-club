@@ -1,8 +1,8 @@
 # Nick Devon
 
-Nick Devon is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ROSA, Berlin on Wed, 30 Dec 2026.
+Nick Devon is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ROSA, Berlin on Wed, 30 Dec 2026.
 
-Nick Devon is a techno and industrial artist based in Greece, with 19 gigs on soundcheck across Athens and Berlin. Often billed alongside Rezo, DjSteph and MPathy. Next up: ROSA, Berlin on Wed 30 Dec.
+Nick Devon is a techno and industrial artist based in Greece, with 19 gigs on soundcheck across Athens and Berlin. Often billed alongside Rezo, DjSteph and Miss Monique. Next up: ROSA, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nick Devon is a techno and industrial artist based in Greece, with 19 gigs on so
 
 ## Shares bills with
 
-Rezo (2), DjSteph, MPathy
+Rezo (2), DjSteph, Miss Monique
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickdevon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nickdevon/)*

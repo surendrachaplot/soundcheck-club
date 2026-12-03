@@ -1,8 +1,8 @@
 # Blackhaine
 
-Blackhaine is a Experimental and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Dome, London on Thu, 25 Mar 2027.
+Blackhaine is a Experimental and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Dome, London on Thu, 25 Mar 2027.
 
-Blackhaine is an experimental and hip-hop artist based in United Kingdom, with 19 gigs on soundcheck across Barcelona, Berlin, Copenhagen and London and 7 more. Often billed alongside Loraine James, Space Afrika and Blawan. Next up: The Dome, London on Thu 25 Mar.
+Blackhaine is an experimental and hip-hop artist based in United Kingdom, with 19 gigs on soundcheck across Barcelona, Berlin, Copenhagen and London and 7 more. Often billed alongside Loraine James, Space Afrika and ¥ØU$UK€ ¥UK1MAT$U. Next up: The Dome, London on Thu 25 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Blackhaine is an experimental and hip-hop artist based in United Kingdom, with 1
 
 ## Shares bills with
 
-Loraine James, Space Afrika, Blawan
+Loraine James, Space Afrika, ¥ØU$UK€ ¥UK1MAT$U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackhaine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackhaine/)*

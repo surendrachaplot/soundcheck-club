@@ -1,6 +1,6 @@
 # Andre Zimmer
 
-Andre Zimmer is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at boomroom, Perth on Fri, 4 Dec 2026.
+Andre Zimmer is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at boomroom, Perth on Fri, 4 Dec 2026.
 
 Andre Zimmer is a house and techno artist based in Canada, with 74 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 18 more. Often billed alongside AKWA, Jacob de Hooge and Carluschka. Next up: boomroom, Perth on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Andre Zimmer is a house and techno artist based in Canada, with 74 gigs on sound
 
 AKWA, Jacob de Hooge, Carluschka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrezimmer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrezimmer/)*

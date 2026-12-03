@@ -1,6 +1,6 @@
 # Zenith - Die Kulturhalle
 
-Zenith - Die Kulturhalle is a music venue in Munich with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hardshift" on Fri, 4 Dec 2026.
+Zenith - Die Kulturhalle is a music venue in Munich with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hardshift" on Fri, 4 Dec 2026.
 
 Zenith - Die Kulturhalle is a music venue in Munich listed on soundcheck. 4 upcoming gigs, with line-ups including 2HOT2PLAY, NYRA (DE), Alarico and Angerfist and 2 more. See dates, start times and who's playing. Lilienthalallee 80939 Munich, Germany.
 
@@ -17,4 +17,4 @@ Zenith - Die Kulturhalle is a music venue in Munich listed on soundcheck. 4 upco
 
 Lilienthalallee 80939 Munich, Germany, Munich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/zenith-die-kulturhalle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/zenith-die-kulturhalle/)*

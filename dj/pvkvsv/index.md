@@ -1,8 +1,8 @@
 # pvkvsv
 
-pvkvsv is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hot Mass, Pittsburgh on Fri, 1 Jan 2027.
+pvkvsv is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hot Mass, Pittsburgh on Fri, 1 Jan 2027.
 
-pvkvsv is a club and experimental artist based in United States of America, with 36 gigs on soundcheck across Pittsburgh. Often billed alongside Ondo / Gusto, Formosa and DJ Furniture. Next up: Hot Mass, Pittsburgh on Fri 1 Jan.
+pvkvsv is a club and experimental artist based in United States of America, with 36 gigs on soundcheck across Pittsburgh. Often billed alongside Ondo / Gusto, Formosa and Davis Galvin. Next up: Hot Mass, Pittsburgh on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ pvkvsv is a club and experimental artist based in United States of America, with
 
 ## Shares bills with
 
-Ondo / Gusto, Formosa (1), DJ Furniture
+Ondo / Gusto, Formosa (1), Davis Galvin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pvkvsv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pvkvsv/)*

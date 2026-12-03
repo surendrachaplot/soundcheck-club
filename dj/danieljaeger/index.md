@@ -1,6 +1,6 @@
 # Daniel Jaeger
 
-Daniel Jaeger is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
+Daniel Jaeger is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
 
 Daniel Jaeger is a house and techno artist based in Germany, with 25 gigs on soundcheck across Berlin, Bratislava, Cape Town and Denver and 8 more. Often billed alongside AVA Irandoost, Hochholzner and Kaufmann. Next up: BABY01, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Daniel Jaeger is a house and techno artist based in Germany, with 25 gigs on sou
 
 AVA Irandoost, Hochholzner, Kaufmann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieljaeger/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danieljaeger/)*

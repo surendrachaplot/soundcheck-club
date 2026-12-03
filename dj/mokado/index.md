@@ -1,8 +1,8 @@
 # Mokado
 
-Mokado is a House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 22 Jan 2027.
+Mokado is a House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 22 Jan 2027.
 
-Mokado is a house artist based in France, with 2 gigs on soundcheck across Berlin and Paris. Often billed alongside Bonnie Spacey, BUSSI and Baptiste Lagrave. Next up: Crack Bellmer, Berlin on Fri 22 Jan.
+Mokado is a house artist based in France, with 2 gigs on soundcheck across Berlin and Paris. Often billed alongside Bonnie Spacey, Baptiste Lagrave and BUSSI. Next up: Crack Bellmer, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Mokado is a house artist based in France, with 2 gigs on soundcheck across Berli
 
 ## Shares bills with
 
-Bonnie Spacey, BUSSI, Baptiste Lagrave
+Bonnie Spacey, Baptiste Lagrave, BUSSI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mokado/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mokado/)*

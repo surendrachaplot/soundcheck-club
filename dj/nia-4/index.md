@@ -1,6 +1,6 @@
 # NIA (4)
 
-NIA (4) is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Sat, 19 Dec 2026.
+NIA (4) is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Sat, 19 Dec 2026.
 
 NIA is a trance and techno artist based in Germany, with 14 gigs on soundcheck across Berlin, Cologne, Leipzig and Munich and 1 more. Often billed alongside Amøn, DETOXX and DJ Achim Feuervogel. Next up: Rote Sonne, Munich on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ NIA is a trance and techno artist based in Germany, with 14 gigs on soundcheck a
 
 Amøn, DETOXX, DJ Achim Feuervogel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nia-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nia-4/)*

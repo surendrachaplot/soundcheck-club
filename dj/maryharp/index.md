@@ -1,8 +1,8 @@
 # Mary Harp
 
-Mary Harp is a House and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Fri, 29 Jan 2027.
+Mary Harp is a Drum & Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Box, Copenhagen on Fri, 29 Jan 2027.
 
-Mary Harp is a house and jungle artist based in Denmark, with 24 gigs on soundcheck across Copenhagen. Often billed alongside CAYOOTEE, parashoot and DJ Lukey. Next up: Culture Box, Copenhagen on Fri 29 Jan.
+Mary Harp is a drum & bass and garage artist based in Denmark, with 24 gigs on soundcheck across Copenhagen. Often billed alongside CAYOOTEE, parashoot and DJ Lukey. Next up: Culture Box, Copenhagen on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mary Harp is a house and jungle artist based in Denmark, with 24 gigs on soundch
 
 CAYOOTEE, parashoot, DJ Lukey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryharp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryharp/)*

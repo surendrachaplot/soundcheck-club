@@ -1,8 +1,8 @@
 # Chris Jackson
 
-Chris Jackson is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Fri, 26 Feb 2027.
+Chris Jackson is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gut Level, Sheffield on Fri, 26 Feb 2027.
 
-Chris Jackson is a techno and electronica artist, with 13 gigs on soundcheck across Sheffield. Often billed alongside Jacksa, Paniolo and Wanton Beast. Next up: Gut Level, Sheffield on Fri 26 Feb.
+Chris Jackson is a techno and electronica artist, with 13 gigs on soundcheck across Sheffield. Often billed alongside Jacksa, Paniolo and sleepsang. Next up: Gut Level, Sheffield on Fri 26 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Chris Jackson is a techno and electronica artist, with 13 gigs on soundcheck acr
 
 ## Shares bills with
 
-Jacksa, Paniolo, Wanton Beast
+Jacksa, Paniolo, sleepsang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisjackson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisjackson/)*

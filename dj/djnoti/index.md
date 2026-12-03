@@ -1,8 +1,8 @@
 # DJ NOT I
 
-DJ NOT I is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Patision65, Athens on Sat, 5 Dec 2026.
+DJ NOT I is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Patision65, Athens on Sat, 5 Dec 2026.
 
-DJ NOT I is a bass and experimental artist based in Greece, with 22 gigs on soundcheck across Athens, Milan and Thessaloniki. Often billed alongside Socrates Antypas, pink.wav and Andreas Palmer. Next up: Patision65, Athens on Sat 5 Dec.
+DJ NOT I is a bass and breakbeat artist based in Greece, with 22 gigs on soundcheck across Athens, Milan and Thessaloniki. Often billed alongside pink.wav, Socrates Antypas and Andreas Palmer. Next up: Patision65, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ NOT I is a bass and experimental artist based in Greece, with 22 gigs on soun
 
 ## Shares bills with
 
-Socrates Antypas, pink.wav, Andreas Palmer
+pink.wav, Socrates Antypas, Andreas Palmer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnoti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djnoti/)*

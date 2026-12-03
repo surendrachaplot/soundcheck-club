@@ -1,8 +1,8 @@
 # Pura Pura
 
-Pura Pura is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
+Pura Pura is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
 
-Pura Pura is a bass and techno artist based in France, with 40 gigs on soundcheck across Bordeaux, Brussels, Ghent and Lyon and 5 more. Often billed alongside Hyas, Miley Serious and Dylan Dylan. Next up: La Fabriek, Brussels on Thu 31 Dec.
+Pura Pura is a bass and techno artist based in France, with 40 gigs on soundcheck across Bordeaux, Brussels, Ghent and Lyon and 5 more. Often billed alongside Hyas, Miley Serious and carin kelly. Next up: La Fabriek, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Pura Pura is a bass and techno artist based in France, with 40 gigs on soundchec
 
 ## Shares bills with
 
-Hyas, Miley Serious, Dylan Dylan
+Hyas, Miley Serious, carin kelly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purapura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purapura/)*

@@ -1,8 +1,8 @@
 # LAMSI
 
-LAMSI is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 5 Feb 2027.
+LAMSI is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 5 Feb 2027.
 
-LAMSI is a house and electronica artist based in Netherlands, with 65 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 13 more. Often billed alongside Jarreau Vandal, Tida Kamara and Chinnamasta. Next up: SISSI'S Amsterdam, Amsterdam on Fri 5 Feb.
+LAMSI is a house and bass artist based in Netherlands, with 65 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 13 more. Often billed alongside Jarreau Vandal, Tida Kamara and Chinnamasta. Next up: SISSI'S Amsterdam, Amsterdam on Fri 5 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ LAMSI is a house and electronica artist based in Netherlands, with 65 gigs on so
 
 Jarreau Vandal, Tida Kamara, Chinnamasta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamsi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lamsi/)*

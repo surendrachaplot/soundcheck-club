@@ -1,6 +1,6 @@
 # serpentskirt
 
-serpentskirt is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+serpentskirt is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
 serpentskirt is a techno and electro artist based in United States of America, with 16 gigs on soundcheck across Berlin and New York City. Often billed alongside Subcultures, SWIMMIE and Zeigler. Next up: Good Room, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ serpentskirt is a techno and electro artist based in United States of America, w
 
 Subcultures, SWIMMIE, Zeigler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serpentskirt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serpentskirt/)*

@@ -1,6 +1,6 @@
 # MOSHBEAT
 
-MOSHBEAT is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at IT Athens, Athens on Sat, 12 Dec 2026.
+MOSHBEAT is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at IT Athens, Athens on Sat, 12 Dec 2026.
 
 MOSHBEAT is a techno and acid artist based in Greece, with 84 gigs on soundcheck across Athens and Berlin. Often billed alongside Plagger, TYPEO and Human Cruelty. Next up: IT Athens, Athens on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ MOSHBEAT is a techno and acid artist based in Greece, with 84 gigs on soundcheck
 
 Plagger, TYPEO (3), Human Cruelty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moshbeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moshbeat/)*

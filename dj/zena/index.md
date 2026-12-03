@@ -1,8 +1,8 @@
 # ZENA
 
-ZENA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Tue, 22 Dec 2026.
+ZENA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at John Doe, Amsterdam on Tue, 22 Dec 2026.
 
-ZENA is a techno and industrial artist based in Germany, with 16 gigs on soundcheck across Amsterdam, Berlin, Cologne and Frankfurt and 4 more. Often billed alongside Rivako, OLIV and 2fox. Next up: John Doe, Amsterdam on Tue 22 Dec.
+ZENA is a techno and hardcore artist based in Germany, with 16 gigs on soundcheck across Amsterdam, Berlin, Cologne and Frankfurt and 4 more. Often billed alongside Rivako, OLIV and 2fox. Next up: John Doe, Amsterdam on Tue 22 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ZENA is a techno and industrial artist based in Germany, with 16 gigs on soundch
 
 Rivako, OLIV, 2fox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zena/)*

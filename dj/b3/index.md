@@ -1,6 +1,6 @@
 # B3
 
-B3 is a Deep House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basing House, London on Sat, 26 Dec 2026.
+B3 is a Deep House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Basing House, London on Sat, 26 Dec 2026.
 
 B3 is a deep house and tech house artist based in United Kingdom, with 41 gigs on soundcheck across Birmingham and London. Often billed alongside Mark Radford, Lance Morgan and Jerome Six. Next up: Basing House, London on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ B3 is a deep house and tech house artist based in United Kingdom, with 41 gigs o
 
 Mark Radford, Lance Morgan, Jerome Six
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b3/)*

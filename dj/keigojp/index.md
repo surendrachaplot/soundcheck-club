@@ -1,6 +1,6 @@
 # Keigo (JP)
 
-Keigo (JP) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
+Keigo (JP) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 12 Dec 2026.
 
 Keigo (JP) is a house and tech house artist based in Japan, with 12 gigs on soundcheck across Chubu, Osaka and Tokyo. Often billed alongside AY, Onacity and KURIOS(JP). Next up: ZEROTOKYO, Tokyo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Keigo (JP) is a house and tech house artist based in Japan, with 12 gigs on soun
 
 AY (10), Onacity, KURIOS(JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keigojp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keigojp/)*

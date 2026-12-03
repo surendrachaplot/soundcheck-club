@@ -1,6 +1,6 @@
 # Ireen Amnes
 
-Ireen Amnes is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 12 Dec 2026.
+Ireen Amnes is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 12 Dec 2026.
 
 Ireen Amnes is a techno and experimental artist, with 80 gigs on soundcheck across Amsterdam, Athens, Berlin and Bologna and 13 more. Often billed alongside Faux Naif, Infinity Division and Chloe Lula. Next up: EXIT Glasgow, Glasgow on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Ireen Amnes is a techno and experimental artist, with 80 gigs on soundcheck acro
 
 Faux Naif, Infinity Division, Chloe Lula
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ireenamnes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ireenamnes/)*

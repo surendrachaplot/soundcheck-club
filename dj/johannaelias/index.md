@@ -1,8 +1,8 @@
 # Johanna Elias
 
-Johanna Elias is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
+Johanna Elias is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jonny Knüppel, Berlin on Sat, 5 Dec 2026.
 
-Johanna Elias is a house and techno artist based in Trinidad and Tobago, with 30 gigs on soundcheck across Berlin, Budapest, Hamburg and Leipzig. Often billed alongside Kallaloo, Big Leg and Black Mirror Park. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
+Johanna Elias is a house and tech house artist based in Trinidad and Tobago, with 30 gigs on soundcheck across Berlin, Budapest, Hamburg and Leipzig. Often billed alongside Kallaloo, Big Leg and Black Mirror Park. Next up: Jonny Knüppel, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Johanna Elias is a house and techno artist based in Trinidad and Tobago, with 30
 
 Kallaloo, Big Leg, Black Mirror Park
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannaelias/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johannaelias/)*

@@ -1,6 +1,6 @@
 # Susi&Paula
 
-Susi&Paula is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Slot, Hamburg on Fri, 4 Dec 2026.
+Susi&Paula is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Slot, Hamburg on Fri, 4 Dec 2026.
 
 Susi&Paula is a techno and tech house artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 4 more. Often billed alongside JUSTICE (DE), Avocado and Baerbel. Next up: Slot, Hamburg on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Susi&Paula is a techno and tech house artist based in Germany, with 35 gigs on s
 
 JUSTICE (DE), Avocado, Baerbel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/susiandpaula/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/susiandpaula/)*

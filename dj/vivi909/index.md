@@ -1,6 +1,6 @@
 # VIVI909
 
-VIVI909 is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Central Sector Tirana, Tirana on Fri, 4 Dec 2026.
+VIVI909 is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Central Sector Tirana, Tirana on Fri, 4 Dec 2026.
 
 VIVI909 is a techno and trance artist based in Germany, with 21 gigs on soundcheck across Berlin, Brandenburg, Cologne and Düsseldorf and 6 more. Often billed alongside Mila Black, CAIVA and Cera Khin. Next up: Central Sector Tirana, Tirana on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ VIVI909 is a techno and trance artist based in Germany, with 21 gigs on soundche
 
 Mila Black, CAIVA, Cera Khin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivi909/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivi909/)*

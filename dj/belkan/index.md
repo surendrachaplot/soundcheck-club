@@ -1,8 +1,8 @@
 # Belkan
 
-Belkan is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
+Belkan is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Siroco, Madrid on Sat, 5 Dec 2026.
 
-Belkan is a techno and electronica artist based in Spain, with 22 gigs on soundcheck across Madrid. Often billed alongside Dyans, Djen and Vandiaz. Next up: Sala Siroco, Madrid on Sat 5 Dec.
+Belkan is a techno and acid artist based in Spain, with 22 gigs on soundcheck across Madrid. Often billed alongside Dyans, Djen and Vandiaz. Next up: Sala Siroco, Madrid on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Belkan is a techno and electronica artist based in Spain, with 22 gigs on soundc
 
 Dyans, Djen, Vandiaz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belkan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belkan/)*

@@ -1,13 +1,14 @@
 # Fher Uribe
 
-Fher Uribe is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Salas Roma, Mexico City on Sat, 5 Dec 2026.
+Fher Uribe is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Palomilla, Mexico City on Fri, 4 Dec 2026.
 
-Fher Uribe is a house and deep house artist based in Mexico, with 20 gigs on soundcheck across Mexico City. Often billed alongside Irena Stanisic, Awa (ARG) and DJ Milka. Next up: Salas Roma, Mexico City on Sat 5 Dec.
+Fher Uribe is a house and deep house artist based in Mexico, with 21 gigs on soundcheck across Mexico City. Often billed alongside Irena Stanisic, Awa (ARG) and DJ Milka. Next up: Salon Palomilla, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Salon Palomilla | Mexico City |
 | Sat, 5 Dec 2026 | Salas Roma | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Fher Uribe is a house and deep house artist based in Mexico, with 20 gigs on sou
 
 Irena Stanisic, Awa (ARG), DJ Milka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fheruribe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fheruribe/)*

@@ -1,6 +1,6 @@
-# Christmas Winyl Market - Thursday 10/12 at Fabryka Norblina
+# Christmas - Winyl Market  Thursday 10/12 at Fabryka Norblina
 
-Christmas Winyl Market - Thursday 10/12 at Fabryka Norblina on Thu 10 Dec, Warsaw. Jazz and Electronica. See the line-up on soundcheck.
+Christmas - Winyl Market  Thursday 10/12 at Fabryka Norblina on Thu 10 Dec, Warsaw. Jazz and Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

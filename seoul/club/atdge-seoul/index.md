@@ -1,6 +1,6 @@
 # Atdge Seoul
 
-Atdge Seoul is a music venue in Seoul with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Jaehan Park, Draconi, JAMWON" on Fri, 4 Dec 2026.
+Atdge Seoul is a music venue in Seoul with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Jaehan Park, Draconi, JAMWON" on Fri, 4 Dec 2026.
 
 Atdge Seoul is a music venue in Seoul listed on soundcheck. 14 upcoming gigs, with line-ups including AL.P0, Andriy K., Cozyhoon and Direkt and 2 more. See dates, start times and who's playing. 29, Bogwang-ro 59-gil, Yongsan-gu, Seoul.
 
@@ -23,4 +23,4 @@ Atdge Seoul is a music venue in Seoul listed on soundcheck. 14 upcoming gigs, wi
 
 29, Bogwang-ro 59-gil, Yongsan-gu, Seoul, Seoul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/atdge-seoul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/atdge-seoul/)*

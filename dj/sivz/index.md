@@ -1,6 +1,6 @@
 # Sivz
 
-Sivz is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Vancouver on Fri, 1 Jan 2027.
+Sivz is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Vancouver on Fri, 1 Jan 2027.
 
 Sivz is a tech house and house artist based in Canada, with 21 gigs on soundcheck across Miami and Vancouver. Often billed alongside Paul Franc, Bryn Liedl and STILL LNDN. Next up: TBA, Vancouver on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Sivz is a tech house and house artist based in Canada, with 21 gigs on soundchec
 
 Paul Franc, Bryn Liedl, STILL LNDN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sivz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sivz/)*

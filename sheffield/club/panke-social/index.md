@@ -1,6 +1,6 @@
 # Panke Social
 
-Panke Social is a music venue in Sheffield with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TEKNO JUNKIEZ" on Sat, 5 Dec 2026.
+Panke Social is a music venue in Sheffield with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "TEKNO JUNKIEZ" on Sat, 5 Dec 2026.
 
 Panke Social is a music venue in Sheffield listed on soundcheck. 5 upcoming gigs, with line-ups including Cimmerian, Move Elusive, Olórin and TEKNO Monkey and 1 more. See dates, start times and who's playing. 16 Exchange street, Sheffield, S25TR.
 
@@ -18,4 +18,4 @@ Panke Social is a music venue in Sheffield listed on soundcheck. 5 upcoming gigs
 
 16 Exchange street, Sheffield, S25TR, Sheffield
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/panke-social/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/panke-social/)*

@@ -1,8 +1,8 @@
 # SEMPLIFIER
 
-SEMPLIFIER is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BASIS, Utrecht on Fri, 11 Dec 2026.
+SEMPLIFIER is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BASIS, Utrecht on Fri, 11 Dec 2026.
 
-SEMPLIFIER is a techno and industrial artist based in Netherlands, with 5 gigs on soundcheck across Berlin, Dubai, Rotterdam and Utrecht. Often billed alongside D|K|OXY, GWELD and ANXIETY. Next up: BASIS, Utrecht on Fri 11 Dec.
+SEMPLIFIER is a techno and industrial artist based in Netherlands, with 5 gigs on soundcheck across Berlin, Dubai, Rotterdam and Utrecht. Often billed alongside D|K|OXY, GWELD and ÆCSEDI. Next up: BASIS, Utrecht on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ SEMPLIFIER is a techno and industrial artist based in Netherlands, with 5 gigs o
 
 ## Shares bills with
 
-D|K|OXY, GWELD, ANXIETY (2)
+D|K|OXY, GWELD, ÆCSEDI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semplifier/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semplifier/)*

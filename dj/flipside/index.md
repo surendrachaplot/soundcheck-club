@@ -1,6 +1,6 @@
 # Flipside
 
-Flipside is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
+Flipside is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
 
 Flipside is a house and club artist, with 12 gigs on soundcheck across Edinburgh, Glasgow, London and Nürnberg and 1 more. Often billed alongside Manzone & Strong, SHERA and Addy. Next up: The Comfort Zone, Toronto on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Flipside is a house and club artist, with 12 gigs on soundcheck across Edinburgh
 
 Manzone & Strong, SHERA, Addy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flipside/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flipside/)*

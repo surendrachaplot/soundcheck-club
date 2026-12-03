@@ -1,14 +1,14 @@
 # Taxsh
 
-Taxsh is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Mon, 30 Nov 2026. Next at Gare Porto, Porto on Mon, 7 Dec 2026.
+Taxsh is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministerium Club, Lisbon on Fri, 4 Dec 2026.
 
-Taxsh is a techno and hardcore artist based in Portugal, with 69 gigs on soundcheck across Lisbon, London, Paris and Porto. Often billed alongside Ketarina, Madson Carpenter and Stëh. Next up: Gare Porto, Porto on Mon 7 Dec.
+Taxsh is a techno and hardcore artist based in Portugal, with 69 gigs on soundcheck across Lisbon, London, Paris and Porto. Often billed alongside Ketarina, Madson Carpenter and Stëh. Next up: Ministerium Club, Lisbon on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Mon, 7 Dec 2026 | Gare Porto | Porto |
+| Fri, 4 Dec 2026 | Ministerium Club | Lisbon |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Taxsh is a techno and hardcore artist based in Portugal, with 69 gigs on soundch
 
 Ketarina, Madson Carpenter, Stëh
 
-*Updated Mon, 30 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/taxsh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taxsh/)*

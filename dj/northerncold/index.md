@@ -1,8 +1,8 @@
 # Northern Cold
 
-Northern Cold is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Washington DC , Washington DC on Fri, 4 Dec 2026.
+Northern Cold is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Washington DC , Washington DC on Fri, 4 Dec 2026.
 
-Northern Cold is a techno and acid artist based in United States of America, with 7 gigs on soundcheck across Portland, Seattle and Washington DC. Often billed alongside IN_DUAL, Thalestriss and CLAWZ. Next up: TBA - Washington DC , Washington DC on Fri 4 Dec.
+Northern Cold is a techno and acid artist based in United States of America, with 7 gigs on soundcheck across Portland, Seattle and Washington DC. Often billed alongside IN_DUAL, Thalestriss and CancelTheCouch. Next up: TBA - Washington DC , Washington DC on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Northern Cold is a techno and acid artist based in United States of America, wit
 
 ## Shares bills with
 
-IN_DUAL, Thalestriss, CLAWZ
+IN_DUAL, Thalestriss, CancelTheCouch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/northerncold/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/northerncold/)*

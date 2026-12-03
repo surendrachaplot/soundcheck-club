@@ -1,6 +1,6 @@
 # Le Gambetta Club
 
-Le Gambetta Club is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DJ AKTARUS NRV INVITE DJ D2B LE" on Thu, 10 Dec 2026.
+Le Gambetta Club is a music venue in Paris with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "DJ AKTARUS NRV INVITE DJ D2B LE" on Thu, 10 Dec 2026.
 
 Le Gambetta Club is a music venue in Paris listed on soundcheck. 2 upcoming gigs, with line-ups including DJ D2B. See dates, start times and who's playing. 104 rue de Bagnolet, 75020 Paris.
 
@@ -15,4 +15,4 @@ Le Gambetta Club is a music venue in Paris listed on soundcheck. 2 upcoming gigs
 
 104 rue de Bagnolet, 75020 Paris, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-gambetta-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-gambetta-club/)*

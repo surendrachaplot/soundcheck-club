@@ -1,8 +1,8 @@
 # DJ Vivona
 
-DJ Vivona is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
+DJ Vivona is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 12 Dec 2026.
 
-DJ Vivona is a house and uk funky artist based in Italy, with 13 gigs on soundcheck across Amsterdam, Bali, Berlin and Ibiza and 4 more. Often billed alongside Bianchetti, TWOEF and ADEZ. Next up: E1, London on Sat 12 Dec.
+DJ Vivona is a house and disco artist based in Italy, with 13 gigs on soundcheck across Amsterdam, Bali, Berlin and Ibiza and 4 more. Often billed alongside Bianchetti, TWOEF and ADEZ. Next up: E1, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Vivona is a house and uk funky artist based in Italy, with 13 gigs on soundch
 
 Bianchetti, TWOEF, ADEZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvivona/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djvivona/)*

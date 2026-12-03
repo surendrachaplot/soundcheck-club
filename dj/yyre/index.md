@@ -1,6 +1,6 @@
 # Yyre
 
-Yyre is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The DBA, Manchester on Thu, 3 Dec 2026.
+Yyre is a Hardcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The DBA, Manchester on Thu, 3 Dec 2026.
 
 Yyre is a hardcore and jungle artist based in United Kingdom, with 30 gigs on soundcheck across Leeds, London, Manchester and Sheffield. Often billed alongside FKA Hardcore, FOULMOUTH and Princess Elf Bar. Next up: The DBA, Manchester on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Yyre is a hardcore and jungle artist based in United Kingdom, with 30 gigs on so
 
 FKA Hardcore, FOULMOUTH, Princess Elf Bar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yyre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yyre/)*

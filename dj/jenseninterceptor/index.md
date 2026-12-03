@@ -1,8 +1,8 @@
 # Jensen Interceptor
 
-Jensen Interceptor is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at export, Rotterdam on Fri, 4 Dec 2026.
+Jensen Interceptor is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at export, Rotterdam on Fri, 4 Dec 2026.
 
-Jensen Interceptor is a techno and electro artist based in Germany, with 159 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 62 more. Often billed alongside Yazzus, Lawrence Lee and DJ MELL G. Next up: export, Rotterdam on Fri 4 Dec.
+Jensen Interceptor is a techno and electro artist based in Germany, with 159 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 62 more. Often billed alongside Yazzus, Lawrence Lee and Dagga. Next up: export, Rotterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jensen Interceptor is a techno and electro artist based in Germany, with 159 gig
 
 ## Shares bills with
 
-Yazzus, Lawrence Lee, DJ MELL G
+Yazzus, Lawrence Lee, Dagga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenseninterceptor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenseninterceptor/)*

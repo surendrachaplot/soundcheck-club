@@ -1,6 +1,6 @@
 # Steddi
 
-Steddi is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Discoteca Karma, Barcelona on Mon, 7 Dec 2026.
+Steddi is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Discoteca Karma, Barcelona on Mon, 7 Dec 2026.
 
 Steddi is a techno artist based in Italy, with 13 gigs on soundcheck across Barcelona and Milan. Often billed alongside Funkinhell, Jen Cruz and Avraxas. Next up: Discoteca Karma, Barcelona on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Steddi is a techno artist based in Italy, with 13 gigs on soundcheck across Barc
 
 Funkinhell, Jen Cruz, Avraxas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steddi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steddi/)*

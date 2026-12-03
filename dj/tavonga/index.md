@@ -1,8 +1,8 @@
 # TAVONGA
 
-TAVONGA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
+TAVONGA is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 5 Dec 2026.
 
-TAVONGA is a house and techno artist based in Australia, with 15 gigs on soundcheck across Melbourne. Often billed alongside Haus of Ralph, Gay Roberto and Mon Franco. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
+TAVONGA is a bass and club artist based in Australia, with 15 gigs on soundcheck across Melbourne. Often billed alongside Haus of Ralph, Gay Roberto and Mon Franco. Next up: Sub Club Melbourne, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TAVONGA is a house and techno artist based in Australia, with 15 gigs on soundch
 
 Haus of Ralph, Gay Roberto, Mon Franco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tavonga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tavonga/)*

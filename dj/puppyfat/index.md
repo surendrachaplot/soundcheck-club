@@ -1,8 +1,8 @@
 # PuppyFat
 
-PuppyFat is a House and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gloucester Ski & Snowboard Centre, Bristol on Sat, 6 Feb 2027.
+PuppyFat is a Dubstep and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gloucester Ski & Snowboard Centre, Bristol on Sat, 6 Feb 2027.
 
-PuppyFat is a house and dubstep artist based in United Kingdom, with 9 gigs on soundcheck across Brighton, Bristol, Glasgow and London. Often billed alongside B4B, DJ TinyHandz and FURIOUS STYLES. Next up: Gloucester Ski & Snowboard Centre, Bristol on Sat 6 Feb.
+PuppyFat is a dubstep and house artist based in United Kingdom, with 9 gigs on soundcheck across Brighton, Bristol, Glasgow and London. Often billed alongside B4B, batgirl and DJ TinyHandz. Next up: Gloucester Ski & Snowboard Centre, Bristol on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ PuppyFat is a house and dubstep artist based in United Kingdom, with 9 gigs on s
 
 ## Shares bills with
 
-B4B (1), DJ TinyHandz, FURIOUS STYLES
+B4B (1), batgirl, DJ TinyHandz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puppyfat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puppyfat/)*

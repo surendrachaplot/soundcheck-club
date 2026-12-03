@@ -1,6 +1,6 @@
 # ANNX
 
-ANNX is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais, London on Fri, 11 Dec 2026.
+ANNX is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Palais, London on Fri, 11 Dec 2026.
 
 ANNX is a techno and house artist based in United Kingdom, with 50 gigs on soundcheck across Bangkok, Berlin, Bordeaux and Bristol and 13 more. Often billed alongside Lora Mipsum, noodle and Anna Wall. Next up: Palais, London on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ ANNX is a techno and house artist based in United Kingdom, with 50 gigs on sound
 
 Lora Mipsum, noodle, Anna Wall
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annx/)*

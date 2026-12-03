@@ -1,8 +1,8 @@
 # Sunden
 
-Sunden is a Ambient and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Channel Zero, Ljubljana on Fri, 18 Dec 2026.
+Sunden is a Acid and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Channel Zero, Ljubljana on Fri, 18 Dec 2026.
 
-Sunden is an ambient and acid artist based in United Kingdom, with 11 gigs on soundcheck across Chicago, Ljubljana and London. Often billed alongside Medallion Man, Charlie Boy Manson and Rommek. Next up: Channel Zero, Ljubljana on Fri 18 Dec.
+Sunden is an acid and ambient artist based in United Kingdom, with 11 gigs on soundcheck across Chicago, Ljubljana and London. Often billed alongside Medallion Man, Charlie Boy Manson and Rommek. Next up: Channel Zero, Ljubljana on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sunden is an ambient and acid artist based in United Kingdom, with 11 gigs on so
 
 Medallion Man, Charlie Boy Manson, Rommek
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunden/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunden/)*

@@ -1,8 +1,8 @@
 # Dazion
 
-Dazion is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmakoma, Belgrade on Fri, 11 Dec 2026.
+Dazion is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmakoma, Belgrade on Fri, 11 Dec 2026.
 
-Dazion is a techno and gabber artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belgrade and 2 more. Often billed alongside HyperLili, Jeans (NL) and mul/ANNA. Next up: Karmakoma, Belgrade on Fri 11 Dec.
+Dazion is a techno and electro artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belgrade and 2 more. Often billed alongside HyperLili, Jeans (NL) and mul/ANNA. Next up: Karmakoma, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dazion is a techno and gabber artist based in Netherlands, with 24 gigs on sound
 
 HyperLili, Jeans (NL), mul/ANNA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dazion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dazion/)*

@@ -1,6 +1,6 @@
 # The BBE Store
 
-The BBE Store is a music venue in London with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Louie Vega - 5 Pack Unreleased VII Instore & BBE Store Fundraiser" on Sun, 6 Dec 2026.
+The BBE Store is a music venue in London with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Louie Vega - 5 Pack Unreleased VII Instore & BBE Store Fundraiser" on Sun, 6 Dec 2026.
 
 The BBE Store is a music venue in London listed on soundcheck. 4 upcoming gigs, with line-ups including Ethan West, Faro, In The Loop: Millie & Pheebs and Kyri R2 and 2 more. See dates, start times and who's playing. 376 Helmsley Pl, London E8 3SB.
 
@@ -17,4 +17,4 @@ The BBE Store is a music venue in London listed on soundcheck. 4 upcoming gigs, 
 
 376 Helmsley Pl, London E8 3SB, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-bbe-store/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-bbe-store/)*

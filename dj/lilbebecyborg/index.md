@@ -1,8 +1,8 @@
 # Lil Bebe Cyborg
 
-Lil Bebe Cyborg is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Fri, 18 Dec 2026.
+Lil Bebe Cyborg is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Fri, 18 Dec 2026.
 
-Lil Bebe Cyborg is a techno and club artist based in United States of America, with 22 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Discnogirl, Tom Marsi and erika (SF). Next up: Monarch, San Francisco/Oakland on Fri 18 Dec.
+Lil Bebe Cyborg is a techno and club artist based in United States of America, with 22 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Discnogirl, erika (SF) and Tom Marsi. Next up: Monarch, San Francisco/Oakland on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lil Bebe Cyborg is a techno and club artist based in United States of America, w
 
 ## Shares bills with
 
-Discnogirl, Tom Marsi, erika (SF)
+Discnogirl, erika (SF), Tom Marsi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilbebecyborg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilbebecyborg/)*

@@ -1,8 +1,8 @@
 # Vladimir Cauchemar
 
-Vladimir Cauchemar is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
+Vladimir Cauchemar is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
 
-Vladimir Cauchemar is a techno and electro artist based in France, with 49 gigs on soundcheck across Barcelona, Bordeaux, Brussels and Geneva and 11 more. Often billed alongside LESSSS, billx and Angerfist. Next up: Phantom, Paris, Paris on Fri 4 Dec.
+Vladimir Cauchemar is a techno and electro artist based in France, with 49 gigs on soundcheck across Barcelona, Bordeaux, Brussels and Geneva and 11 more. Often billed alongside billx, LESSSS and Angerfist. Next up: Phantom, Paris, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Vladimir Cauchemar is a techno and electro artist based in France, with 49 gigs 
 
 ## Shares bills with
 
-LESSSS, billx, Angerfist
+billx, LESSSS, Angerfist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vladimircauchemar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vladimircauchemar/)*

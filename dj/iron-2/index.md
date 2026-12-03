@@ -1,8 +1,8 @@
 # IRON
 
-IRON is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Wed, 30 Dec 2026.
+IRON is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Wed, 30 Dec 2026.
 
-IRON is a techno and house artist based in Japan, with 25 gigs on soundcheck across Oberhausen, Seoul and Tokyo. Often billed alongside OCCA, LiaRako and DJ SO. Next up: VENT, Tokyo on Wed 30 Dec.
+IRON is a techno and house artist based in Japan, with 25 gigs on soundcheck across Oberhausen, Seoul and Tokyo. Often billed alongside OCCA, LiaRako and adak7. Next up: VENT, Tokyo on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ IRON is a techno and house artist based in Japan, with 25 gigs on soundcheck acr
 
 ## Shares bills with
 
-OCCA, LiaRako, DJ SO
+OCCA, LiaRako, adak7
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iron-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iron-2/)*

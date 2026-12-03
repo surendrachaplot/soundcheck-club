@@ -1,6 +1,6 @@
 # Renate
 
-Renate is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Renate Klubnacht w/ ENIGMA, Chloe Lula, Mystral, OLIV & more" on Fri, 4 Dec 2026.
+Renate is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Renate Klubnacht w/ ENIGMA, Chloe Lula, Mystral, OLIV & more" on Fri, 4 Dec 2026.
 
 Renate is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including Aalia Iraki, AAMIROO, ābnamā and afrodisiac and 2 more. See dates, start times and who's playing. Alt Stralau 70; Friedrichshain; 10245 Berlin; Germany.
 
@@ -12,7 +12,7 @@ Renate is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with l
 | Sat, 5 Dec 2026 | Renate Klubnacht & Daytime with FEUCHT X WITH US, HIR & Quatsch  | Amphia, Barbad, CHRANDY, Crystal (3), Doctora Amor, Femur, François Dulac, Julie Desire, Khloe, Mars O10C, hi.fí |
 | Sat, 5 Dec 2026 | FUNDRAISER: Protect The Dolls & Casa Kua |  |
 | Fri, 11 Dec 2026 | Renate Klubnacht & Daytime w/ PERPETUA SALON, WUB & Pleasure Patterns | Aslan Venom, Caillou, DJ STRAIGHT GIRL, Jimmie, KINGA, Kidcat, Lady Gaby, Mezkalito, Minq, Perpetua Band, ilbroccolovolante |
-| Sat, 12 Dec 2026 | Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate  | ARMANDO, Alison Swing, Amy Dabbs, Fabio Santos, IKIIR, KLEA, Luis Ripa, Raymond V, Soundstream |
+| Sat, 12 Dec 2026 | Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate  | ARMANDO, Alison Swing, Amy Dabbs, Coke Pereira, Fabio Santos, IKIIR, KLEA, Luis Ripa, Ocho, Raymond V, Soundstream |
 | Fri, 18 Dec 2026 | Renate Klubnacht & Daytime with Alfred Anders, Pitaya Soundsystem x Zero Beghe Festival | Alfred Anders, Pitaya Soundsystem |
 | Sat, 19 Dec 2026 | Renate Klubnacht & Daytime with Riotvan, Lawrence, Panthera Krause, Monty DJ | Christine Benz, Jennifer Touch, Joe Davies, Karl Kobs, Lawrence, Monty DJ, Niklas Wandt, Panthera Krause, Peter Invasion |
 | Fri, 25 Dec 2026 | Renate Klubnacht & Daytime w/ Apricots Jam & Italian Dance Wave | Alexandra, DJ Slim Fit, DayVentura, Enchanted Rhythms, Hara Katsiki, Shimanski, metaverde |
@@ -23,4 +23,4 @@ Renate is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with l
 
 Alt Stralau 70; Friedrichshain; 10245 Berlin; Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/renate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/renate/)*

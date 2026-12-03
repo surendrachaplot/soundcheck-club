@@ -1,8 +1,8 @@
 # ronch
 
-ronch is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
+ronch is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
 
-ronch is a house and techno artist based in Spain, with 11 gigs on soundcheck across Geneva and Manchester. Often billed alongside Sharayda, Alex Moore and Ginster. Next up: Stage and Radio, Manchester on Thu 3 Dec.
+ronch is a house and bass artist based in Spain, with 11 gigs on soundcheck across Geneva and Manchester. Often billed alongside Sharayda, Alex Moore and emiiyuu. Next up: Stage and Radio, Manchester on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ronch is a house and techno artist based in Spain, with 11 gigs on soundcheck ac
 
 ## Shares bills with
 
-Sharayda, Alex Moore, Ginster
+Sharayda, Alex Moore, emiiyuu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronch/)*

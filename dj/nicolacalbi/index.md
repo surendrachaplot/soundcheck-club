@@ -1,8 +1,8 @@
 # Nicola Calbi
 
-Nicola Calbi is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Fri, 18 Dec 2026.
+Nicola Calbi is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Z Maruyama, Tokyo on Fri, 18 Dec 2026.
 
-Nicola Calbi is a house and tech house artist based in Italy, with 26 gigs on soundcheck across Bali, Bangkok, Barcelona and Beijing and 12 more. Often billed alongside ALX, CLESENT and COCOLY. Next up: Z Maruyama, Tokyo on Fri 18 Dec.
+Nicola Calbi is a house and tech house artist based in Italy, with 26 gigs on soundcheck across Bali, Bangkok, Barcelona and Beijing and 12 more. Often billed alongside ALX, Casas and Caus. Next up: Z Maruyama, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nicola Calbi is a house and tech house artist based in Italy, with 26 gigs on so
 
 ## Shares bills with
 
-ALX, CLESENT, COCOLY
+ALX, Casas, Caus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolacalbi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicolacalbi/)*

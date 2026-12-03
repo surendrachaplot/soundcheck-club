@@ -1,6 +1,6 @@
 # Salma
 
-Salma is a Bass and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
+Salma is a Bass and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Sat, 19 Dec 2026.
 
 Salma is a bass and electro artist based in Tunisia, with 16 gigs on soundcheck across Berlin, Lyon and Madrid. Often billed alongside Ahni, DumTak and FISK. Next up: ÆDEN, Berlin on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Salma is a bass and electro artist based in Tunisia, with 16 gigs on soundcheck 
 
 Ahni, DumTak, FISK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salma/)*

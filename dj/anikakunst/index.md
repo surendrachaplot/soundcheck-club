@@ -1,8 +1,8 @@
 # Anika Kunst
 
-Anika Kunst is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Fri, 18 Dec 2026.
+Anika Kunst is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Fri, 18 Dec 2026.
 
-Anika Kunst is a techno and acid artist based in Spain, with 137 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 23 more. Often billed alongside Stojche, Tasha and Ben Sims. Next up: TBA, Madrid on Fri 18 Dec.
+Anika Kunst is a techno and acid artist based in Spain, with 138 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Boston and 24 more. Often billed alongside Stojche, Tasha and Ben Sims. Next up: TBA, Madrid on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Anika Kunst is a techno and acid artist based in Spain, with 137 gigs on soundch
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | TBA | Madrid |
 | Sat, 19 Dec 2026 | Razzmatazz | Barcelona |
+| Fri, 18 Jun 2027 | TBA - Castañeda | North |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Anika Kunst is a techno and acid artist based in Spain, with 137 gigs on soundch
 
 Stojche, Tasha, Ben Sims
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anikakunst/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anikakunst/)*

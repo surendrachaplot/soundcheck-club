@@ -1,8 +1,8 @@
 # Sunghoon
 
-Sunghoon is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at vurt., Seoul on Fri, 4 Dec 2026.
+Sunghoon is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at vurt., Seoul on Fri, 4 Dec 2026.
 
-Sunghoon is a techno and house artist based in South Korea, with 85 gigs on soundcheck across Seoul. Often billed alongside Xanexx, hcy. and Koshin. Next up: vurt., Seoul on Fri 4 Dec.
+Sunghoon is a techno and house artist based in South Korea, with 85 gigs on soundcheck across Seoul. Often billed alongside hcy., Xanexx and Koshin. Next up: vurt., Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Sunghoon is a techno and house artist based in South Korea, with 85 gigs on soun
 
 ## Shares bills with
 
-Xanexx, hcy., Koshin
+hcy., Xanexx, Koshin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunghoon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunghoon/)*

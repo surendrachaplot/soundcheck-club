@@ -1,6 +1,6 @@
 # Neotroxian
 
-Neotroxian is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blindspot*, Bucharest on Sat, 5 Dec 2026.
+Neotroxian is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blindspot*, Bucharest on Sat, 5 Dec 2026.
 
 Neotroxian is a techno and hardcore artist based in Romania, with 16 gigs on soundcheck across Bucharest. Often billed alongside Project Morpheus, Dalek and Meiremax. Next up: Blindspot*, Bucharest on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Neotroxian is a techno and hardcore artist based in Romania, with 16 gigs on sou
 
 Project Morpheus, Dalek, Meiremax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neotroxian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neotroxian/)*

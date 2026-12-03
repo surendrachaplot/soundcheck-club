@@ -1,6 +1,6 @@
 # Mellowdramatics
 
-Mellowdramatics is a Club and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
+Mellowdramatics is a Club and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
 
 Mellowdramatics is a club and dub artist based in United Kingdom, with 34 gigs on soundcheck across Glasgow, London and Norway. Often billed alongside John T. Gast, Authentically Plastic and Conrad Pack. Next up: M.O.T, London on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Mellowdramatics is a club and dub artist based in United Kingdom, with 34 gigs o
 
 John T. Gast, Authentically Plastic, Conrad Pack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mellowdramatics/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mellowdramatics/)*

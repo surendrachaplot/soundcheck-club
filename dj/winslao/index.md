@@ -1,8 +1,8 @@
 # WINSLAO
 
-WINSLAO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at block., Dublin on Fri, 15 Jan 2027.
+WINSLAO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at block., Dublin on Fri, 15 Jan 2027.
 
-WINSLAO is a techno and trance artist based in Spain, with 15 gigs on soundcheck across Dublin and Madrid. Often billed alongside ALPER SKR, SAMUX and ANDATA. Next up: block., Dublin on Fri 15 Jan.
+WINSLAO is a techno and trance artist based in Spain, with 15 gigs on soundcheck across Dublin and Madrid. Often billed alongside ALPER SKR, SAMUX and alex hasnovoice. Next up: block., Dublin on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ WINSLAO is a techno and trance artist based in Spain, with 15 gigs on soundcheck
 
 ## Shares bills with
 
-ALPER SKR, SAMUX, ANDATA
+ALPER SKR, SAMUX, alex hasnovoice
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/winslao/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/winslao/)*

@@ -1,8 +1,8 @@
 # Oshana
 
-Oshana is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Signal, New York City on Sat, 5 Dec 2026.
+Oshana is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Signal, New York City on Sat, 5 Dec 2026.
 
-Oshana is a house and techno artist based in United States of America, with 76 gigs on soundcheck across Amsterdam, Bali, Barcelona and Beijing and 35 more. Often billed alongside Anthea, Astral Travel and Giammarco Orsini. Next up: Signal, New York City on Sat 5 Dec.
+Oshana is a house and techno artist based in United States of America, with 77 gigs on soundcheck across Amsterdam, Bali, Barcelona and Beijing and 36 more. Often billed alongside Anthea, Astral Travel and Giammarco Orsini. Next up: Signal, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Oshana is a house and techno artist based in United States of America, with 76 g
 | Sat, 5 Dec 2026 | Signal | New York City |
 | Fri, 11 Dec 2026 | Taco Kat | Orlando |
 | Sat, 26 Dec 2026 | Stereo | Montreal |
+| Sun, 27 Dec 2026 | Rhythm | Toronto |
 | Thu, 31 Dec 2026 | Prince Charles | Berlin |
 
 ## Recently played
@@ -28,4 +29,4 @@ Oshana is a house and techno artist based in United States of America, with 76 g
 
 Anthea, Astral Travel, Giammarco Orsini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oshana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oshana/)*

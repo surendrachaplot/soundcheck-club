@@ -1,6 +1,6 @@
 # Klymax Discotheque
 
-Klymax Discotheque is a music venue in Bali with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Running Hot, Camilo Miranda" on Fri, 4 Dec 2026.
+Klymax Discotheque is a music venue in Bali with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Running Hot, Camilo Miranda" on Fri, 4 Dec 2026.
 
 Klymax Discotheque is a music venue in Bali listed on soundcheck. 6 upcoming gigs, with line-ups including Archie Dennis, Bagvs, Camilo Miranda and CC:DISCO! and 2 more. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ Klymax Discotheque is a music venue in Bali listed on soundcheck. 6 upcoming gig
 | Sat, 26 Dec 2026 | CC:DISCO!, Seabass | CC:DISCO! |
 | Thu, 31 Dec 2026 | Gero - All Night Long |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bali/club/klymax-discotheque/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bali/club/klymax-discotheque/)*

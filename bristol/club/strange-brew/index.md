@@ -1,6 +1,6 @@
 # Strange Brew
 
-Strange Brew is a music venue in Bristol with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PTS ϟ Foodman & Proc Fiskal" on Fri, 4 Dec 2026.
+Strange Brew is a music venue in Bristol with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PTS ϟ Foodman & Proc Fiskal" on Fri, 4 Dec 2026.
 
 Strange Brew is a music venue in Bristol listed on soundcheck. 7 upcoming gigs, with line-ups including Andy Mac, Beatrice M., Brad Bradley and Burly Chassis and 2 more. See dates, start times and who's playing. 10-12 Fairfax Street, Bristol, BS1 3DB.
 
@@ -20,4 +20,4 @@ Strange Brew is a music venue in Bristol listed on soundcheck. 7 upcoming gigs, 
 
 10-12 Fairfax Street, Bristol, BS1 3DB, Bristol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/strange-brew/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/strange-brew/)*

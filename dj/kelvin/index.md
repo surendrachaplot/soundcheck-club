@@ -1,6 +1,6 @@
 # Kelvin
 
-Kelvin is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri, 11 Dec 2026.
+Kelvin is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri, 11 Dec 2026.
 
 Kelvin is a techno and drum & bass artist based in Latvia, with 108 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Bristol and 15 more. Often billed alongside JSUS, Kelvin 373 and Kupris. Next up: TBA - Secret Location- GRĪZIŅKALNS, Riga on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Kelvin is a techno and drum & bass artist based in Latvia, with 108 gigs on soun
 
 JSUS, Kelvin 373, Kupris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kelvin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kelvin/)*

@@ -1,6 +1,6 @@
 # Samuele Pagliai
 
-Samuele Pagliai is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
+Samuele Pagliai is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
 
 Samuele Pagliai is a house and deep house artist, with 37 gigs on soundcheck across Belgrade, Berlin, Florence and Ibiza and 5 more. Often billed alongside Danilo Plessow, Marcellus Pittman and Taja. Next up: Left Bank, Tbilisi on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Samuele Pagliai is a house and deep house artist, with 37 gigs on soundcheck acr
 
 Danilo Plessow, Marcellus Pittman, Taja
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/SamuelePagliai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/SamuelePagliai/)*

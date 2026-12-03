@@ -1,8 +1,8 @@
 # Conrad Taylor
 
-Conrad Taylor is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Newspeak, Montreal on Sat, 12 Dec 2026.
+Conrad Taylor is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Newspeak, Montreal on Sat, 12 Dec 2026.
 
-Conrad Taylor is a techno and house artist based in United States of America, with 26 gigs on soundcheck across Austin, Berlin, Chicago and Dallas Fort Worth and 9 more. Often billed alongside Flash Gea, Marie Vaunt and hhunter. Next up: Newspeak, Montreal on Sat 12 Dec.
+Conrad Taylor is a techno and house artist based in United States of America, with 26 gigs on soundcheck across Austin, Berlin, Chicago and Dallas Fort Worth and 9 more. Often billed alongside Flash Gea, hhunter and Marie Vaunt. Next up: Newspeak, Montreal on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -28,6 +28,6 @@ Conrad Taylor is a techno and house artist based in United States of America, wi
 
 ## Shares bills with
 
-Flash Gea, Marie Vaunt, hhunter
+Flash Gea, hhunter, Marie Vaunt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conradtaylor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/conradtaylor/)*

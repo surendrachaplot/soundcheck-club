@@ -1,8 +1,8 @@
 # MTECH
 
-MTECH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Wed, 16 Dec 2026.
+MTECH is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Wed, 16 Dec 2026.
 
-MTECH is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Detroit, New York City and Washington DC. Often billed alongside Destro187, DEMEN-TEK and DJ SOUL SLINGER. Next up: Bossa Nova Civic Club, New York City on Wed 16 Dec.
+MTECH is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Detroit, New York City and Washington DC. Often billed alongside Destro187, Decibel Flekx and DEMEN-TEK. Next up: Bossa Nova Civic Club, New York City on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MTECH is a techno and house artist based in United States of America, with 11 gi
 
 ## Shares bills with
 
-Destro187, DEMEN-TEK, DJ SOUL SLINGER
+Destro187, Decibel Flekx, DEMEN-TEK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mtech/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mtech/)*

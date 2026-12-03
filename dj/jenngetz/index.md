@@ -1,6 +1,6 @@
 # Jenn Getz
 
-Jenn Getz is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 23 Jan 2027.
+Jenn Getz is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 23 Jan 2027.
 
 Jenn Getz is a house and tech house artist based in United Kingdom, with 37 gigs on soundcheck across Amsterdam, Chicago, Dubai and Ibiza and 6 more. Often billed alongside Jenn Getz & Alfie, Alfie and GW Harrison. Next up: Ministry Of Sound, London on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Jenn Getz is a house and tech house artist based in United Kingdom, with 37 gigs
 
 Jenn Getz & Alfie, Alfie, GW Harrison
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenngetz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenngetz/)*

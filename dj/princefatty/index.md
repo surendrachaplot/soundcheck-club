@@ -1,6 +1,6 @@
 # Prince Fatty
 
-Prince Fatty is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fox and Firkin, London on Fri, 11 Dec 2026.
+Prince Fatty is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fox and Firkin, London on Fri, 11 Dec 2026.
 
 Prince Fatty is a dub and dancehall artist based in United Kingdom, with 22 gigs on soundcheck across Brighton, Glasgow, Kyoto and Liverpool and 3 more. Often billed alongside Charlie P, Iration Steppas and Mungo's Hi Fi. Next up: The Fox and Firkin, London on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Prince Fatty is a dub and dancehall artist based in United Kingdom, with 22 gigs
 
 Charlie P, Iration Steppas, Mungo's Hi Fi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princefatty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princefatty/)*

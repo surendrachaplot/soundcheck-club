@@ -1,8 +1,8 @@
 # DJ Jeff C
 
-DJ Jeff C is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bricks, London on Sat, 5 Dec 2026.
+DJ Jeff C is a Deep House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bricks, London on Sat, 5 Dec 2026.
 
-DJ Jeff C is a disco and funk / soul artist, with 5 gigs on soundcheck across London. Often billed alongside Kenny Charles. Next up: Bricks, London on Sat 5 Dec.
+DJ Jeff C is a deep house and disco artist, with 5 gigs on soundcheck across London. Often billed alongside Kenny Charles. Next up: Bricks, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ DJ Jeff C is a disco and funk / soul artist, with 5 gigs on soundcheck across Lo
 
 Kenny Charles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjeffc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjeffc/)*

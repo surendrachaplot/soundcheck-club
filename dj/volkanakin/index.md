@@ -1,6 +1,6 @@
 # Volkan Akin
 
-Volkan Akin is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circolo degli Illuminati, Rome on Sat, 19 Dec 2026.
+Volkan Akin is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circolo degli Illuminati, Rome on Sat, 19 Dec 2026.
 
 Volkan Akin is a house and techno artist, with 33 gigs on soundcheck across Amsterdam, Berlin, Ibiza and Rome. Often billed alongside Stipé, Alexander Skancke and Arno aka Einzelkind. Next up: Circolo degli Illuminati, Rome on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Volkan Akin is a house and techno artist, with 33 gigs on soundcheck across Amst
 
 Stipé, Alexander Skancke, Arno aka Einzelkind
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/volkanakin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/volkanakin/)*

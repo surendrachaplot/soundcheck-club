@@ -1,8 +1,8 @@
 # e03 (1)
 
-e03 (1) is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chausseestrasse 131, Berlin on Sun, 20 Dec 2026.
+e03 (1) is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chausseestrasse 131, Berlin on Sun, 20 Dec 2026.
 
-e03 is an experimental and club artist, with 12 gigs on soundcheck across Berlin and Tbilisi. Often billed alongside Warlord®, bod [包家巷] and Oleg Deluxe. Next up: Chausseestrasse 131, Berlin on Sun 20 Dec.
+e03 is an experimental and club artist, with 12 gigs on soundcheck across Berlin and Tbilisi. Often billed alongside Warlord®, bod [包家巷] and exmantera. Next up: Chausseestrasse 131, Berlin on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ e03 is an experimental and club artist, with 12 gigs on soundcheck across Berlin
 
 ## Shares bills with
 
-Warlord®, bod [包家巷], Oleg Deluxe
+Warlord®, bod [包家巷], exmantera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e03-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/e03-1/)*

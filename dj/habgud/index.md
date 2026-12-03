@@ -1,8 +1,8 @@
 # Habgud
 
-Habgud is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
+Habgud is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
 
-Habgud is a techno and house artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Galway, Leeds and London and 7 more. Often billed alongside Cleric, INLIMEN and Arkane. Next up: VENT, Tokyo on Fri 4 Dec.
+Habgud is a techno and house artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Galway, Leeds and London and 7 more. Often billed alongside Cleric, INLIMEN and aalice. Next up: VENT, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Habgud is a techno and house artist based in United Kingdom, with 21 gigs on sou
 
 ## Shares bills with
 
-Cleric, INLIMEN, Arkane
+Cleric, INLIMEN, aalice
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/habgud/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/habgud/)*

@@ -1,8 +1,8 @@
 # Powder
 
-Powder is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yebisu The Garden Hall, Tokyo on Sun, 27 Dec 2026.
+Powder is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Yebisu The Garden Hall, Tokyo on Sun, 27 Dec 2026.
 
-Powder is a house and techno artist based in Japan, with 74 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Boston and 30 more. Often billed alongside 5ive, KOOLMFL and Mala. Next up: Yebisu The Garden Hall, Tokyo on Sun 27 Dec.
+Powder is a house and techno artist based in Japan, with 74 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Boston and 30 more. Often billed alongside 5ive, KOOLMFL and livwutang. Next up: Yebisu The Garden Hall, Tokyo on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Powder is a house and techno artist based in Japan, with 74 gigs on soundcheck a
 
 ## Shares bills with
 
-5ive, KOOLMFL, Mala
+5ive, KOOLMFL, livwutang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/powder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/powder/)*

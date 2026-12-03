@@ -1,6 +1,6 @@
 # Bell Towers
 
-Bell Towers is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
+Bell Towers is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
 
 Bell Towers is a house and techno artist based in Australia, with 44 gigs on soundcheck across Amsterdam, Bali, Berlin and Bucharest and 13 more. Often billed alongside Sound Metaphors Djs, David Fogarty and Public Possession. Next up: Hoppetosse, Berlin on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Bell Towers is a house and techno artist based in Australia, with 44 gigs on sou
 
 Sound Metaphors Djs, David Fogarty, Public Possession
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belltowers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belltowers/)*

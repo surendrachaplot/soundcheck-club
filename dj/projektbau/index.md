@@ -1,8 +1,8 @@
 # Projektbau
 
-Projektbau is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Thu, 21 Jan 2027.
+Projektbau is a House and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Siroco, Madrid on Thu, 21 Jan 2027.
 
-Projektbau is a house and hip-hop artist based in Germany, with 21 gigs on soundcheck across Berlin, Budapest, Cologne and Dublin and 9 more. Often billed alongside dj poolboi, Baltra and DJ Cinéma Quartier Latin. Next up: Sala Siroco, Madrid on Thu 21 Jan.
+Projektbau is a house and afrobeat artist based in Germany, with 21 gigs on soundcheck across Berlin, Budapest, Cologne and Dublin and 9 more. Often billed alongside dj poolboi, Baltra and DJ Cinéma Quartier Latin. Next up: Sala Siroco, Madrid on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Projektbau is a house and hip-hop artist based in Germany, with 21 gigs on sound
 
 dj poolboi, Baltra, DJ Cinéma Quartier Latin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/projektbau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/projektbau/)*

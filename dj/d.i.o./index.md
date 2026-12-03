@@ -1,8 +1,8 @@
 # d.i.o.
 
-d.i.o. is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pillbox Beijing, Beijing on Sat, 19 Dec 2026.
+d.i.o. is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pillbox Beijing, Beijing on Sat, 19 Dec 2026.
 
-d.i.o. is a techno and hardcore artist based in China, with 30 gigs on soundcheck across Beijing. Often billed alongside SØA, W.X.M and Skögul. Next up: Pillbox Beijing, Beijing on Sat 19 Dec.
+d.i.o. is a techno and bass artist based in China, with 30 gigs on soundcheck across Beijing. Often billed alongside SØA, W.X.M and Skögul. Next up: Pillbox Beijing, Beijing on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ d.i.o. is a techno and hardcore artist based in China, with 30 gigs on soundchec
 
 SØA (1), W.X.M, Skögul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d.i.o./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d.i.o./)*

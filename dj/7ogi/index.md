@@ -1,6 +1,6 @@
 # 7OGI
 
-7OGI is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmakoma, Belgrade on Fri, 4 Dec 2026.
+7OGI is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmakoma, Belgrade on Fri, 4 Dec 2026.
 
 7OGI is a house and tech house artist based in Serbia, with 6 gigs on soundcheck across Belgrade and Naples. Often billed alongside Benjamin., Gerun and TOMÆ. Next up: Karmakoma, Belgrade on Fri 4 Dec.
 
@@ -22,4 +22,4 @@
 
 Benjamin., Gerun, TOMÆ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7ogi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/7ogi/)*

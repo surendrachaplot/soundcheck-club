@@ -1,6 +1,6 @@
 # UMI
 
-UMI is a music venue in Brussels with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CAVE x Monarch x Fetish Project" on Fri, 4 Dec 2026.
+UMI is a music venue in Brussels with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "CAVE x Monarch x Fetish Project" on Fri, 4 Dec 2026.
 
 UMI is a music venue in Brussels listed on soundcheck. 6 upcoming gigs, with line-ups including Afonso Peixoto, Alexia Glensy, Ampe and Anthony Rother and 2 more. See dates, start times and who's playing. Rue du Marché aux Fromages 10, 1000 Bruxelles.
 
@@ -19,4 +19,4 @@ UMI is a music venue in Brussels listed on soundcheck. 6 upcoming gigs, with lin
 
 Rue du Marché aux Fromages 10, 1000 Bruxelles, Brussels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/umi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/brussels/club/umi/)*

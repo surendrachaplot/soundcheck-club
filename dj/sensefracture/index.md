@@ -1,8 +1,8 @@
 # Sense Fracture
 
-Sense Fracture is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NAMA - Nuovo Anfiteatro Martesana, Milan on Fri, 11 Dec 2026.
+Sense Fracture is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NAMA - Nuovo Anfiteatro Martesana, Milan on Fri, 11 Dec 2026.
 
-Sense Fracture is an experimental and bass artist based in Italy, with 15 gigs on soundcheck across Berlin, London, Milan and Montreal and 1 more. Often billed alongside F L V X X X, JOA (IT) and Mvcoko. Next up: NAMA - Nuovo Anfiteatro Martesana, Milan on Fri 11 Dec.
+Sense Fracture is an experimental and bass artist based in Italy, with 15 gigs on soundcheck across Berlin, London, Milan and Montreal and 1 more. Often billed alongside biased, F L V X X X and JOA (IT). Next up: NAMA - Nuovo Anfiteatro Martesana, Milan on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sense Fracture is an experimental and bass artist based in Italy, with 15 gigs o
 
 ## Shares bills with
 
-F L V X X X, JOA (IT), Mvcoko
+biased, F L V X X X, JOA (IT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sensefracture/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sensefracture/)*

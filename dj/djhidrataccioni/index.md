@@ -1,8 +1,8 @@
 # Dj Hidrataccioni
 
-Dj Hidrataccioni is a Latin Bass and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
+Dj Hidrataccioni is a Latin Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 19 Dec 2026.
 
-Dj Hidrataccioni is a latin bass and neo perreo artist based in Mexico, with 47 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 10 more. Often billed alongside DJ2D2, Dirti Larita and Gadutra. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
+Dj Hidrataccioni is a latin bass and club artist based in Mexico, with 47 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 10 more. Often billed alongside DJ2D2, Dirti Larita and Gadutra. Next up: Razzmatazz, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dj Hidrataccioni is a latin bass and neo perreo artist based in Mexico, with 47 
 
 DJ2D2, Dirti Larita, Gadutra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhidrataccioni/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhidrataccioni/)*

@@ -1,6 +1,6 @@
 # Teki Latex
 
-Teki Latex is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Teki Latex is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 Teki Latex is a techno and house artist based in France, with 87 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 28 more. Often billed alongside Dj Babatr, Neffa-T and Cassius. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -27,4 +27,4 @@ Teki Latex is a techno and house artist based in France, with 87 gigs on soundch
 
 Dj Babatr, Neffa-T, Cassius
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekilatex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tekilatex/)*

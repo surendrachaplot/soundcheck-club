@@ -1,8 +1,8 @@
 # Katja Ruge
 
-Katja Ruge is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Coda Club, Hamburg on Wed, 30 Dec 2026.
+Katja Ruge is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Coda Club, Hamburg on Wed, 30 Dec 2026.
 
-Katja Ruge is a techno and electro artist based in Germany, with 33 gigs on soundcheck across Berlin, Bochum, Frankfurt and Hamburg and 1 more. Often billed alongside DJ MELL G, Hufnagel and JakoJako. Next up: Coda Club, Hamburg on Wed 30 Dec.
+Katja Ruge is an electro and techno artist based in Germany, with 33 gigs on soundcheck across Berlin, Bochum, Frankfurt and Hamburg and 1 more. Often billed alongside DJ MELL G, Hufnagel and JakoJako. Next up: Coda Club, Hamburg on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Katja Ruge is a techno and electro artist based in Germany, with 33 gigs on soun
 
 DJ MELL G, Hufnagel, JakoJako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katjaruge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katjaruge/)*

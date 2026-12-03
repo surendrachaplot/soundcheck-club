@@ -1,6 +1,6 @@
 # elRojo
 
-elRojo is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
+elRojo is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lomas de Santa Anita, Guadalajara on Fri, 4 Dec 2026.
 
 elRojo is a house and minimal artist based in Mexico, with 37 gigs on soundcheck across Chicago, Guadalajara, Mexico City and New York City and 2 more. Often billed alongside ViiV, Bastard Love and Rubinskee. Next up: TBA - Lomas de Santa Anita, Guadalajara on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ elRojo is a house and minimal artist based in Mexico, with 37 gigs on soundcheck
 
 ViiV, Bastard Love, Rubinskee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elrojo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elrojo/)*

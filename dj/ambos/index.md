@@ -1,8 +1,8 @@
 # Ambos (1)
 
-Ambos (1) is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atno, Budapest on Wed, 30 Dec 2026.
+Ambos (1) is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Atno, Budapest on Wed, 30 Dec 2026.
 
-Ambos is a minimal and house artist based in Switzerland, with 13 gigs on soundcheck across Barcelona, Budapest, Leeds and London. Often billed alongside Electric Boutique, Reelow and Monoclick. Next up: Atno, Budapest on Wed 30 Dec.
+Ambos is a house and minimal artist based in Switzerland, with 13 gigs on soundcheck across Barcelona, Budapest, Leeds and London. Often billed alongside Electric Boutique, Reelow and Monoclick. Next up: Atno, Budapest on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ambos is a minimal and house artist based in Switzerland, with 13 gigs on soundc
 
 Electric Boutique, Reelow, Monoclick
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ambos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ambos/)*

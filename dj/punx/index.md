@@ -1,6 +1,6 @@
 # PUNX
 
-PUNX is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
+PUNX is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
 
 PUNX is a techno and industrial artist based in China, with 28 gigs on soundcheck across Beijing, Chengdu, Hong Kong and Shanghai and 1 more. Often billed alongside R Ξ Π, ΛNGELVS and DJ EBP. Next up: OIL Club, Shenzhen on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ PUNX is a techno and industrial artist based in China, with 28 gigs on soundchec
 
 R Ξ Π, ΛNGELVS, DJ EBP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punx/)*

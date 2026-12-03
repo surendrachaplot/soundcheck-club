@@ -1,6 +1,6 @@
 # Evan Espinoza
 
-Evan Espinoza is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - downtown, Vancouver on Fri, 4 Dec 2026.
+Evan Espinoza is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - downtown, Vancouver on Fri, 4 Dec 2026.
 
 Evan Espinoza is a techno and house artist based in Mexico, with 14 gigs on soundcheck across Vancouver. Often billed alongside Behrad Tehrani, C-Star and Lalo Campo. Next up: TBA - downtown, Vancouver on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Evan Espinoza is a techno and house artist based in Mexico, with 14 gigs on soun
 
 Behrad Tehrani, C-Star, Lalo Campo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evanespinoza-mx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evanespinoza-mx/)*

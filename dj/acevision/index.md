@@ -1,8 +1,8 @@
 # Ace Vision
 
-Ace Vision is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sat, 19 Dec 2026.
+Ace Vision is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sat, 19 Dec 2026.
 
-Ace Vision is a techno and electronica artist, with 15 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 7 more. Often billed alongside Andrea Vietti, Archie Dennis and CLO. Next up: Hoppetosse, Berlin on Sat 19 Dec.
+Ace Vision is a techno and electronica artist, with 15 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 7 more. Often billed alongside Andrea Vietti, Archie Dennis and Camillo. Next up: Hoppetosse, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ace Vision is a techno and electronica artist, with 15 gigs on soundcheck across
 
 ## Shares bills with
 
-Andrea Vietti, Archie Dennis, CLO (2)
+Andrea Vietti, Archie Dennis, Camillo (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acevision/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acevision/)*

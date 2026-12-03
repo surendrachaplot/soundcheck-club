@@ -1,8 +1,8 @@
 # Adlas
 
-Adlas is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
+Adlas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
 
-Adlas is a techno and house artist based in Germany, with 18 gigs on soundcheck across Amsterdam, Berlin, Canary Islands and Cologne and 4 more. Often billed alongside Victor (DE), OPH and AGY3NA. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
+Adlas is a house and techno artist based in Germany, with 18 gigs on soundcheck across Amsterdam, Berlin, Canary Islands and Cologne and 4 more. Often billed alongside Victor (DE), OPH and abs8lute. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Adlas is a techno and house artist based in Germany, with 18 gigs on soundcheck 
 
 ## Shares bills with
 
-Victor (DE), OPH, AGY3NA
+Victor (DE), OPH, abs8lute
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adlas-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adlas-de/)*

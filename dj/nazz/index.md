@@ -1,6 +1,6 @@
 # Nazz
 
-Nazz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
+Nazz is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
 
 Nazz is a techno and house artist based in Germany, with 78 gigs on soundcheck across Basel, Berlin, Dresden and Düsseldorf and 7 more. Often billed alongside AHURA, Jannis Maxim and SYMON. Next up: Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Nazz is a techno and house artist based in Germany, with 78 gigs on soundcheck a
 
 AHURA, Jannis Maxim, SYMON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nazz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nazz/)*

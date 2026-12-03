@@ -1,8 +1,8 @@
 # HYPNOSIS THERAPY
 
-HYPNOSIS THERAPY is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+HYPNOSIS THERAPY is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-HYPNOSIS THERAPY is a techno and electro artist based in South Korea, with 21 gigs on soundcheck across Berlin, Bristol, Copenhagen and Leeds and 6 more. Often billed alongside Afrodite, Closet Yi and DJ Jinwook. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+HYPNOSIS THERAPY is a techno and breakbeat artist based in South Korea, with 21 gigs on soundcheck across Berlin, Bristol, Copenhagen and Leeds and 6 more. Often billed alongside Afrodite, bojvck and Closet Yi. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ HYPNOSIS THERAPY is a techno and electro artist based in South Korea, with 21 gi
 
 ## Shares bills with
 
-Afrodite (2), Closet Yi, DJ Jinwook
+Afrodite (2), bojvck, Closet Yi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypnosistherapy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypnosistherapy/)*

@@ -1,6 +1,6 @@
 # GAYANCE
 
-GAYANCE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
+GAYANCE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
 
 GAYANCE is a house and techno artist based in Canada, with 71 gigs on soundcheck across Amsterdam, Berlin, Brussels and Leeds and 10 more. Often billed alongside Chima Isaaro, Deez and Passion DEEZ. Next up: Casa Capitão, Lisbon on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ GAYANCE is a house and techno artist based in Canada, with 71 gigs on soundcheck
 
 Chima Isaaro, Deez, Passion DEEZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gayance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gayance/)*

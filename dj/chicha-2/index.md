@@ -1,14 +1,15 @@
 # Chicha (2)
 
-Chicha (2) is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 5 Dec 2026.
+Chicha (2) is a Bass and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 5 Dec 2026.
 
-Chicha is a bass and house artist based in United Kingdom, with 44 gigs on soundcheck across Edinburgh, Glasgow, London and Madrid and 1 more. Often billed alongside xivro, Libra Esterlina and makaya. Next up: EXIT Glasgow, Glasgow on Sat 5 Dec.
+Chicha is a bass and house artist based in United Kingdom, with 45 gigs on soundcheck across Edinburgh, Glasgow, London and Madrid and 1 more. Often billed alongside xivro, makaya and Libra Esterlina. Next up: EXIT Glasgow, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | EXIT Glasgow | Glasgow |
+| Fri, 1 Jan 2027 | EXIT Glasgow | Glasgow |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Chicha is a bass and house artist based in United Kingdom, with 44 gigs on sound
 
 ## Shares bills with
 
-xivro, Libra Esterlina, makaya
+xivro, makaya, Libra Esterlina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicha-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chicha-2/)*

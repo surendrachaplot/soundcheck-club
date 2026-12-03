@@ -1,6 +1,6 @@
 # BEYBLADE SHAWTY
 
-BEYBLADE SHAWTY is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Thu, 10 Dec 2026.
+BEYBLADE SHAWTY is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Thu, 10 Dec 2026.
 
 BEYBLADE SHAWTY is a club and ghetto tech artist based in United States of America, with 51 gigs on soundcheck across Detroit and New York City. Often billed alongside Petal, LeCamille and BABEITSPURR. Next up: Mood Ring, New York City on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ BEYBLADE SHAWTY is a club and ghetto tech artist based in United States of Ameri
 
 Petal, LeCamille, BABEITSPURR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beybladeshawty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beybladeshawty/)*

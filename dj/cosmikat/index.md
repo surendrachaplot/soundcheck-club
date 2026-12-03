@@ -1,8 +1,8 @@
 # CosmiKat
 
-CosmiKat is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
+CosmiKat is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
 
-CosmiKat is a techno and house artist based in Germany, with 28 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Nat SuPrise, ZweiE and Andrea Marino. Next up: Void Club, Berlin on Sat 19 Dec.
+CosmiKat is a techno and drum & bass artist based in Germany, with 28 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Nat SuPrise, ZweiE and Andrea Marino. Next up: Void Club, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ CosmiKat is a techno and house artist based in Germany, with 28 gigs on soundche
 
 Nat SuPrise, ZweiE, Andrea Marino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmikat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cosmikat/)*

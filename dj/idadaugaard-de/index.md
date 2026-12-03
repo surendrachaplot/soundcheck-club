@@ -1,6 +1,6 @@
 # Ida Daugaard
 
-Ida Daugaard is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+Ida Daugaard is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
 Ida Daugaard is a house and techno artist based in Denmark, with 61 gigs on soundcheck across Barcelona, Berlin, Cologne and Copenhagen and 8 more. Often billed alongside Ana Karla, Markovela and Mira. Next up: Renate, Berlin on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Ida Daugaard is a house and techno artist based in Denmark, with 61 gigs on soun
 
 Ana Karla, Markovela, Mira
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idadaugaard-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idadaugaard-de/)*

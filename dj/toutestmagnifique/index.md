@@ -1,8 +1,8 @@
 # toutestmagnifique
 
-toutestmagnifique is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at underiolo, Warsaw on Sat, 5 Dec 2026.
+toutestmagnifique is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at underiolo, Warsaw on Sat, 5 Dec 2026.
 
-toutestmagnifique is a techno and trance artist based in Poland, with 35 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Abrew, dj.zamocno and DOMEL. Next up: underiolo, Warsaw on Sat 5 Dec.
+toutestmagnifique is a techno and house artist based in Poland, with 35 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Abrew, dj.zamocno and DOMEL. Next up: underiolo, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ toutestmagnifique is a techno and trance artist based in Poland, with 35 gigs on
 
 Abrew, dj.zamocno, DOMEL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toutestmagnifique/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toutestmagnifique/)*

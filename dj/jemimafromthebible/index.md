@@ -1,8 +1,8 @@
 # Jemima from the Bible
 
-Jemima from the Bible is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
+Jemima from the Bible is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Glasgow on Sun, 13 Dec 2026.
 
-Jemima from the Bible is a techno and bass artist based in United Kingdom, with 18 gigs on soundcheck across Edinburgh, Glasgow and Scotland. Often billed alongside DJ CABLECAR, Lara Sinclair and Dansa. Next up: Stereo, Glasgow on Sun 13 Dec.
+Jemima from the Bible is a bass and techno artist based in United Kingdom, with 18 gigs on soundcheck across Edinburgh, Glasgow and Scotland. Often billed alongside DJ CABLECAR, Lara Sinclair and Dansa. Next up: Stereo, Glasgow on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jemima from the Bible is a techno and bass artist based in United Kingdom, with 
 
 DJ CABLECAR, Lara Sinclair, Dansa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jemimafromthebible/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jemimafromthebible/)*

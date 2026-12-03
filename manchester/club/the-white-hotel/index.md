@@ -1,6 +1,6 @@
 # The White Hotel
 
-The White Hotel is a music venue in Manchester with 28 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Jawnino / Chamber 45 / Rosabella Allen" on Thu, 3 Dec 2026.
+The White Hotel is a music venue in Manchester with 28 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Jawnino / Chamber 45 / Rosabella Allen" on Thu, 3 Dec 2026.
 
 The White Hotel is a music venue in Manchester listed on soundcheck. 28 upcoming gigs, with line-ups including aalice, Afrodeutsche, Alliyah Enyo and Anna Gray and 2 more. See dates, start times and who's playing. Dickinson Street Salford M3 7LW, United Kingdom.
 
@@ -23,4 +23,4 @@ The White Hotel is a music venue in Manchester listed on soundcheck. 28 upcoming
 
 Dickinson Street Salford M3 7LW, United Kingdom, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-white-hotel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-white-hotel/)*

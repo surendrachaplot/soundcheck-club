@@ -1,8 +1,8 @@
 # Mr. Bitch
 
-Mr. Bitch is a Techno and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
+Mr. Bitch is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
 
-Mr. Bitch is a techno and reggaeton artist based in United States of America, with 29 gigs on soundcheck across Denver, Miami and New York City. Often billed alongside Pressure Point (US), SATURNSARii and Lady Narcisse. Next up: TBA - secret warehouse, Denver on Thu 31 Dec.
+Mr. Bitch is a techno and club artist based in United States of America, with 29 gigs on soundcheck across Denver, Miami and New York City. Often billed alongside Pressure Point (US), SATURNSARii and Lady Narcisse. Next up: TBA - secret warehouse, Denver on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mr. Bitch is a techno and reggaeton artist based in United States of America, wi
 
 Pressure Point (US), SATURNSARii, Lady Narcisse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrbitch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrbitch/)*

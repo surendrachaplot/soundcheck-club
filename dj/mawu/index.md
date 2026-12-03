@@ -1,8 +1,8 @@
 # Mawu
 
-Mawu is a Tech House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lieberscholli, Munich on Sat, 5 Dec 2026.
+Mawu is a Downtempo and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lieberscholli, Munich on Sat, 5 Dec 2026.
 
-Mawu is a tech house and downtempo artist based in Germany, with 13 gigs on soundcheck across Munich. Often billed alongside Pete Harel, Moritz Butschek and Alex Volta. Next up: Lieberscholli, Munich on Sat 5 Dec.
+Mawu is a downtempo and tech house artist based in Germany, with 13 gigs on soundcheck across Munich. Often billed alongside Pete Harel, Moritz Butschek and Alex Volta. Next up: Lieberscholli, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mawu is a tech house and downtempo artist based in Germany, with 13 gigs on soun
 
 Pete Harel, Moritz Butschek, Alex Volta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mawu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mawu/)*

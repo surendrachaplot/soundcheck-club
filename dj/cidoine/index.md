@@ -1,6 +1,6 @@
 # Cidoine
 
-Cidoine is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Thu, 10 Dec 2026.
+Cidoine is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ESC, Montreal on Thu, 10 Dec 2026.
 
 Cidoine is a funk / soul and house artist based in Haiti, with 28 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside Grid, MLLE CEE and Silktits. Next up: ESC, Montreal on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Cidoine is a funk / soul and house artist based in Haiti, with 28 gigs on soundc
 
 Grid, MLLE CEE, Silktits
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cidoine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cidoine/)*

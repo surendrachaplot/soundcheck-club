@@ -1,6 +1,6 @@
 # The Bullet Bar
 
-The Bullet Bar is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bun Shop LA" on Fri, 18 Dec 2026.
+The Bullet Bar is a music venue in Los Angeles with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Bun Shop LA" on Fri, 18 Dec 2026.
 
 The Bullet Bar is a music venue in Los Angeles listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 10522 Burbank Blvd, North Hollywood, CA 91601.
 
@@ -14,4 +14,4 @@ The Bullet Bar is a music venue in Los Angeles listed on soundcheck. 1 upcoming 
 
 10522 Burbank Blvd, North Hollywood, CA 91601, Los Angeles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-bullet-bar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/the-bullet-bar/)*

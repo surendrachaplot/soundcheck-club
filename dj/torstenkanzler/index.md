@@ -1,6 +1,6 @@
 # Torsten Kanzler
 
-Torsten Kanzler is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bernsteinsee Velten, Brandenburg on Sat, 26 Jun 2027.
+Torsten Kanzler is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bernsteinsee Velten, Brandenburg on Sat, 26 Jun 2027.
 
 Torsten Kanzler is a techno and tech house artist, with 22 gigs on soundcheck across Amsterdam, Berlin, Brandenburg and Cologne and 6 more. Often billed alongside MILAN MILANO, Felix Reichelt and Basstronauten. Next up: Bernsteinsee Velten, Brandenburg on Sat 26 Jun.
 
@@ -25,4 +25,4 @@ Torsten Kanzler is a techno and tech house artist, with 22 gigs on soundcheck ac
 
 MILAN MILANO, Felix Reichelt, Basstronauten
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/torstenkanzler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/torstenkanzler/)*

@@ -1,6 +1,6 @@
 # MONKEY LOVE
 
-MONKEY LOVE is a music venue in Warsaw with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MONKEY LOVE pres. tokami x MT-V" on Fri, 4 Dec 2026.
+MONKEY LOVE is a music venue in Warsaw with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MONKEY LOVE pres. tokami x MT-V" on Fri, 4 Dec 2026.
 
 MONKEY LOVE is a music venue in Warsaw listed on soundcheck. 5 upcoming gigs, with line-ups including bart ender, Easy Audio, espoff and Halina World and 2 more. See dates, start times and who's playing. Bulwar Flotylii Pińskiej 1a, 00-468 Warszawa.
 
@@ -18,4 +18,4 @@ MONKEY LOVE is a music venue in Warsaw listed on soundcheck. 5 upcoming gigs, wi
 
 Bulwar Flotylii Pińskiej 1a, 00-468 Warszawa, Warsaw
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/monkey-love/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/monkey-love/)*

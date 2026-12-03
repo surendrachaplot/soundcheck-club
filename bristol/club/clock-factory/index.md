@@ -1,6 +1,6 @@
 # Clock Factory
 
-Clock Factory is a music venue in Bristol with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dansu Discs: MAD.AGAIN & PAULY! - Bristol" on Fri, 4 Dec 2026.
+Clock Factory is a music venue in Bristol with 17 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dansu Discs: MAD.AGAIN & PAULY! - Bristol" on Fri, 4 Dec 2026.
 
 Clock Factory is a music venue in Bristol listed on soundcheck. 17 upcoming gigs, with line-ups including Amelia Leigh, Black Eye, Carasel and Culprate and 2 more. See dates, start times and who's playing. 63 Union Gate 1st & 2nd Floor, Broadmead, Bristol BS1 2AG.
 
@@ -23,4 +23,4 @@ Clock Factory is a music venue in Bristol listed on soundcheck. 17 upcoming gigs
 
 63 Union Gate 1st & 2nd Floor, Broadmead, Bristol BS1 2AG, Bristol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/clock-factory/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/clock-factory/)*

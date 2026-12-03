@@ -1,8 +1,8 @@
 # Solyr
 
-Solyr is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sun, 6 Dec 2026.
+Solyr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sun, 6 Dec 2026.
 
-Solyr is a techno and house artist based in Germany, with 16 gigs on soundcheck across Berlin, Krakow, Prague and Warsaw. Often billed alongside sensour, RYBA and mitt. Next up: ://about blank, Berlin on Sun 6 Dec.
+Solyr is a house and techno artist based in Germany, with 16 gigs on soundcheck across Berlin, Krakow, Prague and Warsaw. Often billed alongside sensour, mitt and RYBA. Next up: ://about blank, Berlin on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Solyr is a techno and house artist based in Germany, with 16 gigs on soundcheck 
 
 ## Shares bills with
 
-sensour, RYBA, mitt
+sensour, mitt, RYBA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solyr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/solyr/)*

@@ -1,6 +1,6 @@
 # CVNSUMED
 
-CVNSUMED is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Station - Gare des Mines, Paris on Fri, 11 Dec 2026.
+CVNSUMED is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Station - Gare des Mines, Paris on Fri, 11 Dec 2026.
 
 CVNSUMED is a techno and industrial artist based in France, with 18 gigs on soundcheck across Barcelona, Berlin, Bogotá and Brussels and 7 more. Often billed alongside Öspiel, Ey.rah and Znzl. Next up: La Station - Gare des Mines, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ CVNSUMED is a techno and industrial artist based in France, with 18 gigs on soun
 
 Öspiel, Ey.rah, Znzl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cvnsumed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cvnsumed/)*

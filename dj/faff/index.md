@@ -1,6 +1,6 @@
 # FAFF
 
-FAFF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Glove That Fits, London on Fri, 18 Dec 2026.
+FAFF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Glove That Fits, London on Fri, 18 Dec 2026.
 
 FAFF is a house and techno artist based in United Kingdom, with 116 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 20 more. Often billed alongside Angel D'lite, Michelle Manetti and Marie Malarie. Next up: The Glove That Fits, London on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ FAFF is a house and techno artist based in United Kingdom, with 116 gigs on soun
 
 Angel D'lite, Michelle Manetti, Marie Malarie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faff/)*

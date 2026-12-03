@@ -1,6 +1,6 @@
 # CRIME
 
-CRIME is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Palazzo Permanens, Budapest on Sat, 19 Dec 2026.
+CRIME is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Palazzo Permanens, Budapest on Sat, 19 Dec 2026.
 
 CRIME is a techno and trance artist based in Hungary, with 94 gigs on soundcheck across Barcelona, Budapest, Hobart and Los Angeles and 2 more. Often billed alongside Hexcode, Technokool and Akác. Next up: Palazzo Permanens, Budapest on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ CRIME is a techno and trance artist based in Hungary, with 94 gigs on soundcheck
 
 Hexcode, Technokool, Akác
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crime/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crime/)*

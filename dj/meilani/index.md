@@ -1,8 +1,8 @@
 # MEILANI
 
-MEILANI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
+MEILANI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
 
-MEILANI is a house and techno artist based in Serbia, with 6 gigs on soundcheck across Belgrade. Often billed alongside Bonita, Pehpeyh and Wrong Call. Next up: Kult, Belgrade on Wed 30 Dec.
+MEILANI is a house and techno artist based in Serbia, with 6 gigs on soundcheck across Belgrade. Often billed alongside Bonita, pallifaty and Pehpeyh. Next up: Kult, Belgrade on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ MEILANI is a house and techno artist based in Serbia, with 6 gigs on soundcheck 
 
 ## Shares bills with
 
-Bonita, Pehpeyh, Wrong Call
+Bonita, pallifaty, Pehpeyh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meilani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meilani/)*

@@ -1,6 +1,6 @@
 # Scythe
 
-Scythe is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Scythe is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Scythe is a techno and trance artist based in Malta, with 49 gigs on soundcheck across Athens, Berlin, Budapest and Liverpool and 3 more. Often billed alongside INVERTED (MT), NATURA2K and SUNTA. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Scythe is a techno and trance artist based in Malta, with 49 gigs on soundcheck 
 
 INVERTED (MT), NATURA2K, SUNTA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scythe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scythe/)*

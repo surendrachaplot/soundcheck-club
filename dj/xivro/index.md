@@ -1,14 +1,15 @@
 # xivro
 
-xivro is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 5 Dec 2026.
+xivro is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Sat, 5 Dec 2026.
 
-xivro is a bass and techno artist based in United Kingdom, with 39 gigs on soundcheck across Edinburgh, Glasgow, Manchester and Mexico City and 1 more. Often billed alongside Chicha, AKUMU and Feena. Next up: EXIT Glasgow, Glasgow on Sat 5 Dec.
+xivro is a bass and techno artist based in United Kingdom, with 40 gigs on soundcheck across Edinburgh, Glasgow, Manchester and Mexico City and 1 more. Often billed alongside Chicha, AKUMU and makaya. Next up: EXIT Glasgow, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | EXIT Glasgow | Glasgow |
+| Fri, 1 Jan 2027 | EXIT Glasgow | Glasgow |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ xivro is a bass and techno artist based in United Kingdom, with 39 gigs on sound
 
 ## Shares bills with
 
-Chicha (2), AKUMU, Feena
+Chicha (2), AKUMU, makaya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xivro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xivro/)*

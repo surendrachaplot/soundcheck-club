@@ -1,14 +1,15 @@
 # Yogi Haughton
 
-Yogi Haughton is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Street, Edinburgh on Sat, 19 Dec 2026.
+Yogi Haughton is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Street, Edinburgh on Sat, 19 Dec 2026.
 
-Yogi Haughton is a house and disco artist based in United Kingdom, with 51 gigs on soundcheck across Dundee, Edinburgh and Glasgow. Often billed alongside David Elders, Booker T and DJ Harri. Next up: The Street, Edinburgh on Sat 19 Dec.
+Yogi Haughton is a house and disco artist based in United Kingdom, with 52 gigs on soundcheck across Dundee, Edinburgh and Glasgow. Often billed alongside David Elders, Booker T and Greg Wilson. Next up: The Street, Edinburgh on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | The Street | Edinburgh |
+| Thu, 31 Dec 2026 | The People's Leisure Club | Edinburgh |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Yogi Haughton is a house and disco artist based in United Kingdom, with 51 gigs 
 
 ## Shares bills with
 
-David Elders, Booker T, DJ Harri
+David Elders, Booker T, Greg Wilson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yogihaughton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yogihaughton/)*

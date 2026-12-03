@@ -1,6 +1,6 @@
 # Wade Teo
 
-Wade Teo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
+Wade Teo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
 
 Wade Teo is a house and techno artist based in United Kingdom, with 21 gigs on soundcheck across Ibiza, London, Midlands and Seoul. Often billed alongside Davide Del Vecchio, Anthony Roachman and Dan Cluskey. Next up: UNLOCKED, London on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Wade Teo is a house and techno artist based in United Kingdom, with 21 gigs on s
 
 Davide Del Vecchio, Anthony Roachman, Dan Cluskey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wadeteo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wadeteo/)*

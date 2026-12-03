@@ -1,6 +1,6 @@
 # SKiiDA
 
-SKiiDA is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pistil, Seoul on Fri, 18 Dec 2026.
+SKiiDA is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pistil, Seoul on Fri, 18 Dec 2026.
 
 SKiiDA is a club and hip-hop artist based in South Korea, with 164 gigs on soundcheck across Kyoto, Seoul and Tokyo. Often billed alongside DOBERMAN, Multivsn and ANDOW. Next up: Pistil, Seoul on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ SKiiDA is a club and hip-hop artist based in South Korea, with 164 gigs on sound
 
 DOBERMAN, Multivsn, ANDOW
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skiida/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skiida/)*

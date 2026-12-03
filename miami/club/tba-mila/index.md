@@ -1,6 +1,6 @@
 # TBA - MILA
 
-TBA - MILA is a music venue in Miami with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mila Lounge- Bedouin-Miami Art Week Line Up" on Wed, 2 Dec 2026.
+TBA - MILA is a music venue in Miami with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Mila Lounge- Bedouin-Miami Art Week Line Up" on Wed, 2 Dec 2026.
 
 TBA - MILA is a music venue in Miami listed on soundcheck. 10 upcoming gigs, with line-ups including Adam Ten, Bedouin, Ben Sterling and Coco & Breezy and 2 more. See dates, start times and who's playing.
 
@@ -19,4 +19,4 @@ TBA - MILA is a music venue in Miami listed on soundcheck. 10 upcoming gigs, wit
 | Fri, 1 Jan 2027 | AMOG-Mila Lounge- New Years Eve |  |
 | Sat, 2 Jan 2027 | Coco & Breezy - Mila Lounge - New Years Week | Coco & Breezy |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/tba-mila/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/tba-mila/)*

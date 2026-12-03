@@ -1,8 +1,8 @@
 # CHRIS STASSY
 
-CHRIS STASSY is a House and Techno artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Fri, 4 Dec 2026.
+CHRIS STASSY is a House and Tech House artist with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KOKO, London on Fri, 4 Dec 2026.
 
-CHRIS STASSY is a house and techno artist based in Netherlands, with 307 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Austin and 71 more. Often billed alongside Jamie Jones, Seth Troxler and Joseph Capriati. Next up: KOKO, London on Fri 4 Dec.
+CHRIS STASSY is a house and tech house artist based in Netherlands, with 307 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Austin and 71 more. Often billed alongside Jamie Jones, Seth Troxler and Joseph Capriati. Next up: KOKO, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ CHRIS STASSY is a house and techno artist based in Netherlands, with 307 gigs on
 
 Jamie Jones, Seth Troxler, Joseph Capriati
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstussy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisstussy/)*

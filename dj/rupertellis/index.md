@@ -1,8 +1,8 @@
 # Rupert Ellis
 
-Rupert Ellis is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Pizza Shop, Manchester on Fri, 18 Dec 2026.
+Rupert Ellis is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Pizza Shop, Manchester on Fri, 18 Dec 2026.
 
-Rupert Ellis is a tech house and house artist based in United Kingdom, with 28 gigs on soundcheck across London, Manchester, Melbourne and Paris. Often billed alongside Will Mellor, DJOM and Bobby Scallop. Next up: Electric Pizza Shop, Manchester on Fri 18 Dec.
+Rupert Ellis is a house and tech house artist based in United Kingdom, with 28 gigs on soundcheck across London, Manchester, Melbourne and Paris. Often billed alongside Will Mellor, DJOM and Bobby Scallop. Next up: Electric Pizza Shop, Manchester on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rupert Ellis is a tech house and house artist based in United Kingdom, with 28 g
 
 Will Mellor, DJOM, Bobby Scallop
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rupertellis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rupertellis/)*

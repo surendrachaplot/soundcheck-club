@@ -1,8 +1,8 @@
 # Günther Robles
 
-Günther Robles is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nobu Za'abeel, Dubai on Fri, 18 Dec 2026.
+Günther Robles is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nobu Za'abeel, Dubai on Fri, 18 Dec 2026.
 
-Günther Robles is an afro house and house artist based in Spain, with 13 gigs on soundcheck across Amsterdam, Barcelona, Dubai and Madrid. Often billed alongside ZEIA, ATMEN and Affani. Next up: Nobu Za'abeel, Dubai on Fri 18 Dec.
+Günther Robles is an afro house and house artist based in Spain, with 13 gigs on soundcheck across Amsterdam, Barcelona, Dubai and Madrid. Often billed alongside ZEIA, Affani and ATMEN. Next up: Nobu Za'abeel, Dubai on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Günther Robles is an afro house and house artist based in Spain, with 13 gigs o
 
 ## Shares bills with
 
-ZEIA, ATMEN, Affani
+ZEIA, Affani, ATMEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guntherrobles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guntherrobles/)*

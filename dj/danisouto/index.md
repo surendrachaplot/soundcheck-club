@@ -1,8 +1,8 @@
 # Dani Souto
 
-Dani Souto is a House and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
+Dani Souto is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
 
-Dani Souto is a house and post-punk artist based in Brazil, with 5 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Deo'jorge, LAFFITTE and Pino Henrique Pedra. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
+Dani Souto is a house and club artist based in Brazil, with 5 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Deo'jorge, LAFFITTE and Pino Henrique Pedra. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Dani Souto is a house and post-punk artist based in Brazil, with 5 gigs on sound
 
 Deo'jorge, LAFFITTE, Pino Henrique Pedra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danisouto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danisouto/)*

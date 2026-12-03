@@ -1,6 +1,6 @@
 # Daviti
 
-Daviti is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Fri, 1 Jan 2027.
+Daviti is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Fri, 1 Jan 2027.
 
 Daviti is a techno and tech house artist based in Georgia, with 9 gigs on soundcheck across Berlin. Often billed alongside UniKhatu, James Cherry and PETDuo. Next up: Sensorium, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Daviti is a techno and tech house artist based in Georgia, with 9 gigs on soundc
 
 UniKhatu, James Cherry, PETDuo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daviti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daviti/)*

@@ -1,6 +1,6 @@
 # ophélie
 
-ophélie is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
+ophélie is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
 ophélie is a techno and bass artist based in France, with 99 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 19 more. Often billed alongside Marylou, Azu Tiwaline and CCL. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ ophélie is a techno and bass artist based in France, with 99 gigs on soundcheck
 
 Marylou, Azu Tiwaline, CCL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ophelie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ophelie/)*

@@ -1,6 +1,6 @@
 # HAYATE
 
-HAYATE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 15 Jan 2027.
+HAYATE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at club asia, Tokyo on Fri, 15 Jan 2027.
 
 HAYATE is a techno and house artist based in Japan, with 70 gigs on soundcheck across Kyoto, Seoul and Tokyo. Often billed alongside SOUND BRAIN, JUN INAGAWA and MoEPiKA. Next up: club asia, Tokyo on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ HAYATE is a techno and house artist based in Japan, with 70 gigs on soundcheck a
 
 SOUND BRAIN, JUN INAGAWA, MoEPiKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hayate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hayate/)*

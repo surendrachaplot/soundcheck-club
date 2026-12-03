@@ -1,6 +1,6 @@
 # Davie Miller
 
-Davie Miller is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
+Davie Miller is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 12 Dec 2026.
 
 Davie Miller is an acid and house artist based in United Kingdom, with 5 gigs on soundcheck across Edinburgh. Often billed alongside Jacuzzi General, Lara Sinclair and Zoe from Finance. Next up: People's Leisure Club, Edinburgh on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Davie Miller is an acid and house artist based in United Kingdom, with 5 gigs on
 
 Jacuzzi General, Lara Sinclair, Zoe from Finance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daviemiller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daviemiller/)*

@@ -1,14 +1,15 @@
 # Jared Maharaj
 
-Jared Maharaj is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Thu, 3 Dec 2026.
+Jared Maharaj is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Thu, 3 Dec 2026.
 
-Jared Maharaj is a house and minimal artist based in United States of America, with 15 gigs on soundcheck across New York City. Often billed alongside Harry Fletcher, Eklektik and Hugo (US). Next up: Mood Ring, New York City on Thu 3 Dec.
+Jared Maharaj is a house and minimal artist based in United States of America, with 16 gigs on soundcheck across New York City. Often billed alongside Harry Fletcher, Eklektik and Hugo (US). Next up: Mood Ring, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Mood Ring | New York City |
+| Thu, 31 Dec 2026 | TBA - East Williamsburg | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Jared Maharaj is a house and minimal artist based in United States of America, w
 
 Harry Fletcher, Eklektik, Hugo (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaredmaharaj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaredmaharaj/)*

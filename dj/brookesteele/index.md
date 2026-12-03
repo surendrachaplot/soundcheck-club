@@ -1,8 +1,8 @@
 # Brooke Steele
 
-Brooke Steele is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
+Brooke Steele is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
 
-Brooke Steele is a techno and trance artist based in United States of America, with 14 gigs on soundcheck across Detroit and New York City. Often billed alongside o.negative, ASTER (DJ) and Kweku. Next up: Paragon, New York City on Fri 18 Dec.
+Brooke Steele is a techno and electro artist based in United States of America, with 14 gigs on soundcheck across Detroit and New York City. Often billed alongside o.negative, antron and ASTER (DJ). Next up: Paragon, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Brooke Steele is a techno and trance artist based in United States of America, w
 
 ## Shares bills with
 
-o.negative, ASTER (DJ), Kweku
+o.negative, antron, ASTER (DJ)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brookesteele/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brookesteele/)*

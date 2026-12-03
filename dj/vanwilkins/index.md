@@ -1,8 +1,8 @@
 # Van Wilkins
 
-Van Wilkins is a Garage and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Sat, 12 Dec 2026.
+Van Wilkins is a Garage and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aaja Basement, London on Sat, 12 Dec 2026.
 
-Van Wilkins is a garage and breakbeat artist based in United Kingdom, with 8 gigs on soundcheck across Leeds, London, Manchester and Tokyo. Often billed alongside Phasmid, 35DH-1 and Anz. Next up: Aaja Basement, London on Sat 12 Dec.
+Van Wilkins is a garage and breakbeat artist based in United Kingdom, with 8 gigs on soundcheck across Leeds, London, Manchester and Tokyo. Often billed alongside Phasmid, 35DH-1 and akii. Next up: Aaja Basement, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Van Wilkins is a garage and breakbeat artist based in United Kingdom, with 8 gig
 
 ## Shares bills with
 
-Phasmid, 35DH-1, Anz
+Phasmid, 35DH-1, akii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanwilkins/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanwilkins/)*

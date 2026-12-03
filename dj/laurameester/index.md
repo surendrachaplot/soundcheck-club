@@ -1,6 +1,6 @@
 # Laura Meester
 
-Laura Meester is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Fri, 4 Dec 2026.
+Laura Meester is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KOKO, London on Fri, 4 Dec 2026.
 
 Laura Meester is a house and disco artist based in Netherlands, with 112 gigs on soundcheck across Amsterdam, Antwerp, Berlin and London and 3 more. Often billed alongside Tonno Disko, Boris Coelman and Kyra Khaldi. Next up: KOKO, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Laura Meester is a house and disco artist based in Netherlands, with 112 gigs on
 
 Tonno Disko, Boris Coelman, Kyra Khaldi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurameester/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurameester/)*

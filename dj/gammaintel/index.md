@@ -1,6 +1,6 @@
 # Gamma Intel
 
-Gamma Intel is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Gamma Intel is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Gamma Intel is a techno and electro artist based in Netherlands, with 36 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Frankfurt and 11 more. Often billed alongside Identified Patient, Afra and Alberta Balsam. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Gamma Intel is a techno and electro artist based in Netherlands, with 36 gigs on
 
 Identified Patient, Afra, Alberta Balsam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gammaintel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gammaintel/)*

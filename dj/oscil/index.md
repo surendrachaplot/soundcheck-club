@@ -1,8 +1,8 @@
 # Oscil
 
-Oscil is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Honey's, New York City on Thu, 3 Dec 2026.
+Oscil is a Techno and Dub Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Honey's, New York City on Thu, 3 Dec 2026.
 
-Oscil is a techno and house artist based in United States of America, with 15 gigs on soundcheck across New York City. Often billed alongside alter.world, Uttaraa and Qtea. Next up: Honey's, New York City on Thu 3 Dec.
+Oscil is a techno and dub techno artist based in United States of America, with 15 gigs on soundcheck across New York City. Often billed alongside alter.world, Uttaraa and Qtea. Next up: Honey's, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Oscil is a techno and house artist based in United States of America, with 15 gi
 
 alter.world, Uttaraa, Qtea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oscil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oscil/)*

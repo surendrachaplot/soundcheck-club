@@ -1,8 +1,8 @@
 # Balša
 
-Balša is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
+Balša is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
 
-Balša is a techno and electronica artist based in Serbia, with 17 gigs on soundcheck across Belgrade and Bosnia And Herzegovina. Often billed alongside Dažbog, .Paragon and Impedance. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
+Balša is a techno and electronica artist based in Serbia, with 17 gigs on soundcheck across Belgrade and Bosnia And Herzegovina. Often billed alongside Dažbog, .Paragon and aleksssa. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Balša is a techno and electronica artist based in Serbia, with 17 gigs on sound
 
 ## Shares bills with
 
-Dažbog, .Paragon, Impedance
+Dažbog, .Paragon, aleksssa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/balsa-se/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/balsa-se/)*

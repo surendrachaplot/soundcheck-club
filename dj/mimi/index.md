@@ -1,14 +1,15 @@
 # Mimi
 
-Mimi is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
+Mimi is a Electronica and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
 
-Mimi is a techno and electronica artist based in Croatia, with 74 gigs on soundcheck across Athens, Basel, Belgrade and Brighton and 18 more. Often billed alongside DJ Labud, JOVE and schwabe. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
+Mimi is an electronica and techno artist based in Croatia, with 75 gigs on soundcheck across Athens, Basel, Belgrade and Brighton and 18 more. Often billed alongside DJ Labud, JOVE and Konstantin. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Mimi is a techno and electronica artist based in Croatia, with 74 gigs on soundc
 
 ## Shares bills with
 
-DJ Labud, JOVE, schwabe
+DJ Labud, JOVE, Konstantin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi/)*

@@ -1,6 +1,6 @@
 # Prince Batrick
 
-Prince Batrick is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Domino, New Orleans on Sun, 6 Dec 2026.
+Prince Batrick is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Domino, New Orleans on Sun, 6 Dec 2026.
 
 Prince Batrick is a house and garage artist based in United States of America, with 65 gigs on soundcheck across London, Miami, Montreal and New Orleans and 4 more. Often billed alongside Rose Hips, Delicious DJ and Bikethug. Next up: The Domino, New Orleans on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Prince Batrick is a house and garage artist based in United States of America, w
 
 Rose Hips (2), Delicious DJ, Bikethug
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princebatrick/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princebatrick/)*

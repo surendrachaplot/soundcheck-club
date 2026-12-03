@@ -1,6 +1,6 @@
 # Destiny (CA)
 
-Destiny (CA) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Standard Time, Toronto on Sat, 5 Dec 2026.
+Destiny (CA) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Standard Time, Toronto on Sat, 5 Dec 2026.
 
 Destiny (CA) is a techno and house artist based in Canada, with 57 gigs on soundcheck across Manchester, Montreal and Toronto. Often billed alongside Anabasine, Alina (MTL) and Guthrie. Next up: Standard Time, Toronto on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Destiny (CA) is a techno and house artist based in Canada, with 57 gigs on sound
 
 Anabasine, Alina (MTL), Guthrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/destiny-ca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/destiny-ca/)*

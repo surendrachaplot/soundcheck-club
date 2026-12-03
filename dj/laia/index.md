@@ -1,6 +1,6 @@
 # Laia
 
-Laia is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bassement, Madrid on Sun, 6 Dec 2026.
+Laia is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bassement, Madrid on Sun, 6 Dec 2026.
 
 Laia is a techno and house artist based in Spain, with 139 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 18 more. Often billed alongside Roll Dann, Shadow Hrym (ES) and Héctor Oaks. Next up: The Bassement, Madrid on Sun 6 Dec.
 
@@ -33,4 +33,4 @@ Laia is a techno and house artist based in Spain, with 139 gigs on soundcheck ac
 
 Roll Dann, Shadow Hrym (ES), Héctor Oaks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laia/)*

@@ -1,8 +1,8 @@
 # Vini Martins
 
-Vini Martins is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
+Vini Martins is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
 
-Vini Martins is a techno and house artist, with 21 gigs on soundcheck across Melbourne, Sydney and Tokyo. Often billed alongside DANA NADA, Ario and Banno. Next up: TBA, Sydney on Sat 5 Dec.
+Vini Martins is a techno and ambient artist, with 21 gigs on soundcheck across Melbourne, Sydney and Tokyo. Often billed alongside DANA NADA, Ario and b_man (AU). Next up: TBA, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Vini Martins is a techno and house artist, with 21 gigs on soundcheck across Mel
 
 ## Shares bills with
 
-DANA NADA, Ario, Banno
+DANA NADA, Ario, b_man (AU)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinimartins/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinimartins/)*

@@ -1,17 +1,18 @@
 # Mechanic (CA)
 
-Mechanic (CA) is a Electro and Deep House artist with 1 upcoming gig listed on soundcheck as of Tue, 17 Nov 2026. Next at NWHR, Montreal on Fri, 20 Nov 2026.
+Mechanic (CA) is a Deep House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Daomé, Montreal on Thu, 17 Dec 2026.
 
-Mechanic (CA) is an electro and deep house artist based in Canada, with 4 gigs on soundcheck across Montreal. Often billed alongside ACE-F, Elyēs and Jino K. Next up: NWHR, Montreal on Fri 20 Nov.
+Mechanic (CA) is a deep house and electro artist based in Canada, with 5 gigs on soundcheck across Montreal. Often billed alongside ACE-F, Elyēs and Jino K. Next up: Salon Daomé, Montreal on Thu 17 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | NWHR | Montreal |
+| Thu, 17 Dec 2026 | Salon Daomé | Montreal |
 
 ## Recently played
 
+- NWHR, Montreal · Fri, 20 Nov 2026
 - Blue Room, Montreal · Sat, 7 Nov 2026
 - Blue Room, Montreal · Sat, 31 Oct 2026
 - Blue Room, Montreal · Sat, 20 Jun 2026
@@ -20,4 +21,4 @@ Mechanic (CA) is an electro and deep house artist based in Canada, with 4 gigs o
 
 ACE-F, Elyēs (2), Jino K
 
-*Updated Tue, 17 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/mechanicca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mechanicca/)*

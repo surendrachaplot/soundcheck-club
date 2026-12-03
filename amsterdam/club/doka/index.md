@@ -1,6 +1,6 @@
 # Doka
 
-Doka is a music venue in Amsterdam with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Doka Studio x Sin Señal with Elia Nafzger - Marie K - Hannecart" on Fri, 4 Dec 2026.
+Doka is a music venue in Amsterdam with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Doka Studio x Sin Señal with Elia Nafzger - Marie K - Hannecart" on Fri, 4 Dec 2026.
 
 Doka is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs, with line-ups including Actress, Aurelius, Bevan and Chima Isaaro and 2 more. See dates, start times and who's playing. Wibautstraat 150, 1091 GR Amsterdam, Netherlands.
 
@@ -23,4 +23,4 @@ Doka is a music venue in Amsterdam listed on soundcheck. 13 upcoming gigs, with 
 
 Wibautstraat 150, 1091 GR Amsterdam, Netherlands, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/doka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/doka/)*

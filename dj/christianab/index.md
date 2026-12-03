@@ -1,6 +1,6 @@
 # Christian AB
 
-Christian AB is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
+Christian AB is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
 
 Christian AB is a techno and house artist based in United Kingdom, with 49 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 25 more. Often billed alongside Christian AB, Francesco Del Garda and Ogazón. Next up: Open Ground, Wuppertal on Sat 5 Dec.
 
@@ -33,4 +33,4 @@ Christian AB is a techno and house artist based in United Kingdom, with 49 gigs 
 
 Christian AB, Francesco Del Garda, Ogazón
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christianab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christianab/)*

@@ -1,8 +1,8 @@
 # Phil Berg
 
-Phil Berg is a Techno and Club artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Village Underground Barcelona, Barcelona on Sat, 5 Dec 2026.
+Phil Berg is a Techno and Club artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Village Underground Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Lobster (NL), future.666 and Grace Dahl. Next up: Village Underground Barcelona, Barcelona on Sat 5 Dec.
+Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside future.666, Lobster (NL) and Grace Dahl. Next up: Village Underground Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -29,6 +29,6 @@ Phil Berg is a techno and club artist based in Germany, with 170 gigs on soundch
 
 ## Shares bills with
 
-Lobster (NL), future.666, Grace Dahl
+future.666, Lobster (NL), Grace Dahl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philberg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philberg/)*

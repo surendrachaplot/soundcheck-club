@@ -1,6 +1,6 @@
 # Shosho
 
-Shosho is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tell Me, Sofia on Fri, 4 Dec 2026.
+Shosho is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tell Me, Sofia on Fri, 4 Dec 2026.
 
 Shosho is a house and minimal artist based in Bulgaria, with 50 gigs on soundcheck across Amsterdam, Ho Chi Minh City, Sofia and Tokyo. Often billed alongside Zimone, Frykk and JINI. Next up: Tell Me, Sofia on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Shosho is a house and minimal artist based in Bulgaria, with 50 gigs on soundche
 
 Zimone, Frykk, JINI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shosho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shosho/)*

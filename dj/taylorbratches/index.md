@@ -1,6 +1,6 @@
 # Taylor Bratches
 
-Taylor Bratches is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
+Taylor Bratches is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret warehouse, Denver on Thu, 31 Dec 2026.
 
 Taylor Bratches is a techno and bass artist, with 11 gigs on soundcheck across Denver and New York City. Often billed alongside Leenie, Mr. Frick and Tricerahops. Next up: TBA - secret warehouse, Denver on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Taylor Bratches is a techno and bass artist, with 11 gigs on soundcheck across D
 
 Leenie, Mr. Frick, Tricerahops
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taylorbratches/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taylorbratches/)*

@@ -1,6 +1,6 @@
 # Paul Elstak
 
-Paul Elstak is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Paul Elstak is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 Paul Elstak is a hardcore and techno artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Cologne and 10 more. Often billed alongside Angerfist, The Dark Horror and Dual Damage. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Paul Elstak is a hardcore and techno artist based in Netherlands, with 28 gigs o
 
 Angerfist, The Dark Horror, Dual Damage
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulelstak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulelstak/)*

@@ -1,6 +1,6 @@
 # symmetry
 
-symmetry is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
+symmetry is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
 
 symmetry is a techno and electronica artist based in United Kingdom, with 4 gigs on soundcheck across Manchester, Melbourne and West Wales. Often billed alongside Dr Banana, Sinéad and Aggro. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
 
@@ -20,4 +20,4 @@ symmetry is a techno and electronica artist based in United Kingdom, with 4 gigs
 
 Dr Banana, Sinéad, Aggro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/symmetry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/symmetry/)*

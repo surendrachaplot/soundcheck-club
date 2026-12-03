@@ -1,8 +1,8 @@
 # DJ BJ
 
-DJ BJ is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Brightside, Brisbane on Sat, 2 Jan 2027.
+DJ BJ is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Brightside, Brisbane on Sat, 2 Jan 2027.
 
-DJ BJ is a tech house and house artist based in United Kingdom, with 14 gigs on soundcheck across Amsterdam, Brisbane, Hamburg and Leeds and 4 more. Often billed alongside Benny Rodrigues, Hollt and Joyhauser. Next up: The Brightside, Brisbane on Sat 2 Jan.
+DJ BJ is a house and tech house artist based in United Kingdom, with 14 gigs on soundcheck across Amsterdam, Brisbane, Hamburg and Leeds and 4 more. Often billed alongside Benny Rodrigues, Hollt and Joyhauser. Next up: The Brightside, Brisbane on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ BJ is a tech house and house artist based in United Kingdom, with 14 gigs on 
 
 Benny Rodrigues, Hollt, Joyhauser
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djbj/)*

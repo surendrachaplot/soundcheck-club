@@ -1,6 +1,6 @@
 # JMarga (2)
 
-JMarga (2) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Sun, 6 Dec 2026.
+JMarga (2) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M7 Club, Barcelona on Sun, 6 Dec 2026.
 
 JMarga is a techno and electronica artist based in Spain, with 6 gigs on soundcheck across Barcelona. Often billed alongside EDS (ESP), Øxiyd and ArceX. Next up: M7 Club, Barcelona on Sun 6 Dec.
 
@@ -22,4 +22,4 @@ JMarga is a techno and electronica artist based in Spain, with 6 gigs on soundch
 
 EDS (ESP), Øxiyd, ArceX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmarga-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmarga-2/)*

@@ -1,8 +1,8 @@
 # Lost Memories
 
-Lost Memories is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Glamorama, Melbourne on Sat, 5 Dec 2026.
+Lost Memories is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Glamorama, Melbourne on Sat, 5 Dec 2026.
 
-Lost Memories is a techno and house artist based in Australia, with 21 gigs on soundcheck across Melbourne. Often billed alongside Common Tribe, bellxsxs and Acid Safari. Next up: Glamorama, Melbourne on Sat 5 Dec.
+Lost Memories is a techno and house artist based in Australia, with 21 gigs on soundcheck across Melbourne. Often billed alongside bellxsxs, Common Tribe and Acid Safari. Next up: Glamorama, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lost Memories is a techno and house artist based in Australia, with 21 gigs on s
 
 ## Shares bills with
 
-Common Tribe, bellxsxs, Acid Safari
+bellxsxs, Common Tribe, Acid Safari
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lostmemories/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lostmemories/)*

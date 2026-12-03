@@ -1,8 +1,8 @@
 # Giacomo Mei
 
-Giacomo Mei is a Minimal Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
+Giacomo Mei is a Deep House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Sun, 20 Dec 2026.
 
-Giacomo Mei is a minimal techno and electro artist based in Italy, with 23 gigs on soundcheck across Amsterdam and London. Often billed alongside Billa Bazz, DEFILE and ACAPULCO. Next up: fabric, London on Sun 20 Dec.
+Giacomo Mei is a deep house and electro artist based in Italy, with 23 gigs on soundcheck across Amsterdam and London. Often billed alongside Billa Bazz, DEFILE and ACAPULCO. Next up: fabric, London on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Giacomo Mei is a minimal techno and electro artist based in Italy, with 23 gigs 
 
 Billa Bazz, DEFILE, ACAPULCO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giacomomei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giacomomei/)*

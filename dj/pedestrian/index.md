@@ -1,8 +1,8 @@
 # Pedestrian
 
-Pedestrian is a Minimal and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Milneys, Melbourne on Fri, 4 Dec 2026.
+Pedestrian is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Milneys, Melbourne on Fri, 4 Dec 2026.
 
-Pedestrian is a minimal and tech house artist based in United Kingdom, with 6 gigs on soundcheck across Colombia, London, Manchester and Melbourne. Often billed alongside Adi (CO), Alejandro Bernal and Amaliah. Next up: Milneys, Melbourne on Fri 4 Dec.
+Pedestrian is a house and minimal artist based in United Kingdom, with 6 gigs on soundcheck across Colombia, London, Manchester and Melbourne. Often billed alongside Adi (CO), Alejandro Bernal and Amaliah. Next up: Milneys, Melbourne on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Pedestrian is a minimal and tech house artist based in United Kingdom, with 6 gi
 
 Adi (CO), Alejandro Bernal, Amaliah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedestrian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedestrian/)*

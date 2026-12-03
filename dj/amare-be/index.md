@@ -1,8 +1,8 @@
 # AMARE
 
-AMARE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Antwerp, Antwerp on Thu, 3 Dec 2026.
+AMARE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Antwerp, Antwerp on Thu, 3 Dec 2026.
 
-AMARE is a techno and house artist based in Belgium, with 54 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 10 more. Often billed alongside Dirty Doering, Doreen Van Steen and DOBE. Next up: Shelter Antwerp, Antwerp on Thu 3 Dec.
+AMARE is a techno and house artist based in Belgium, with 54 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 10 more. Often billed alongside Dirty Doering, Doreen Van Steen and Darin Epsilon. Next up: Shelter Antwerp, Antwerp on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ AMARE is a techno and house artist based in Belgium, with 54 gigs on soundcheck 
 
 ## Shares bills with
 
-Dirty Doering, Doreen Van Steen, DOBE
+Dirty Doering, Doreen Van Steen, Darin Epsilon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amare-be/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amare-be/)*

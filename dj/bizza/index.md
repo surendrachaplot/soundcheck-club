@@ -1,8 +1,8 @@
 # BizZa
 
-BizZa is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - möod masella, Barcelona on Sat, 5 Dec 2026.
+BizZa is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - möod masella, Barcelona on Sat, 5 Dec 2026.
 
-BizZa is a house and tech house artist based in Spain, with 61 gigs on soundcheck across Barcelona, Buenos Aires, Chicago and Ibiza and 8 more. Often billed alongside Pau Guilera, DIROS and De La Swing. Next up: TBA - möod masella, Barcelona on Sat 5 Dec.
+BizZa is a house and tech house artist based in Spain, with 61 gigs on soundcheck across Barcelona, Buenos Aires, Chicago and Ibiza and 8 more. Often billed alongside Pau Guilera, De La Swing and DIROS. Next up: TBA - möod masella, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ BizZa is a house and tech house artist based in Spain, with 61 gigs on soundchec
 
 ## Shares bills with
 
-Pau Guilera, DIROS, De La Swing
+Pau Guilera, De La Swing, DIROS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bizza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bizza/)*

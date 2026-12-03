@@ -1,8 +1,8 @@
 # Mateusz Grzybowski
 
-Mateusz Grzybowski is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sat, 5 Dec 2026.
+Mateusz Grzybowski is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sat, 5 Dec 2026.
 
-Mateusz Grzybowski is a techno and electronica artist based in Poland, with 11 gigs on soundcheck across Krakow, Oslo, Poznan and Warsaw. Often billed alongside Pean, Gabi Bury and Violent. Next up: Mastak, Warsaw on Sat 5 Dec.
+Mateusz Grzybowski is a techno and electronica artist based in Poland, with 11 gigs on soundcheck across Krakow, Oslo, Poznan and Warsaw. Often billed alongside Pean, Gabi Bury and nthng. Next up: Mastak, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mateusz Grzybowski is a techno and electronica artist based in Poland, with 11 g
 
 ## Shares bills with
 
-Pean, Gabi Bury, Violent
+Pean, Gabi Bury, nthng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mateuszgrzybowski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mateuszgrzybowski/)*

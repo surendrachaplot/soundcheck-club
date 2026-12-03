@@ -1,8 +1,8 @@
 # starfari
 
-starfari is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+starfari is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-starfari is a house and disco artist based in United States of America, with 42 gigs on soundcheck across Los Angeles, Paris, San Francisco Oakland and San Francisco/Oakland and 1 more. Often billed alongside DJ M3, discoesq and Galen. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+starfari is a house and disco artist based in United States of America, with 42 gigs on soundcheck across Los Angeles, Paris, San Francisco Oakland and San Francisco/Oakland and 1 more. Often billed alongside discoesq, DJ M3 and Galen. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ starfari is a house and disco artist based in United States of America, with 42 
 
 ## Shares bills with
 
-DJ M3, discoesq, Galen
+discoesq, DJ M3, Galen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/starfari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/starfari/)*

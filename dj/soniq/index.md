@@ -1,14 +1,15 @@
 # Soniq
 
-Soniq is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
+Soniq is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
 
-Soniq is a drum & bass and techno artist based in Germany, with 43 gigs on soundcheck across Berlin. Often billed alongside Upzet, Aynaet and Mc Jamie White. Next up: Void Club, Berlin on Sat 19 Dec.
+Soniq is a drum & bass and techno artist based in Germany, with 44 gigs on soundcheck across Berlin. Often billed alongside Upzet, Aynaet and Mc Jamie White. Next up: Void Club, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Void Club | Berlin |
+| Thu, 31 Dec 2026 | Void Club | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Soniq is a drum & bass and techno artist based in Germany, with 43 gigs on sound
 
 Upzet, Aynaet, Mc Jamie White
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soniq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soniq/)*

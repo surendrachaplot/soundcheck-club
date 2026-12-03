@@ -1,8 +1,8 @@
 # Karina Oksa
 
-Karina Oksa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
+Karina Oksa is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Fri, 4 Dec 2026.
 
-Karina Oksa is a techno and house artist based in Russia, with 9 gigs on soundcheck across Belgrade. Often billed alongside Asarri, Moraitov and RAR. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
+Karina Oksa is a techno and house artist based in Russia, with 9 gigs on soundcheck across Belgrade. Often billed alongside Asarri, laccotti and Moraitov. Next up: Drugstore Beograd, Belgrade on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Karina Oksa is a techno and house artist based in Russia, with 9 gigs on soundch
 
 ## Shares bills with
 
-Asarri, Moraitov, RAR
+Asarri, laccotti, Moraitov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karinaoksa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karinaoksa/)*

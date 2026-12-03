@@ -1,8 +1,8 @@
 # In Between
 
-In Between is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sat, 26 Dec 2026.
+In Between is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Sat, 26 Dec 2026.
 
-In Between is a techno and house artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside Inch of Shadow, AREA 101 and Ligal Tamir. Next up: Beate Uwe, Berlin on Sat 26 Dec.
+In Between is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside Inch of Shadow, AREA 101 and Ligal Tamir. Next up: Beate Uwe, Berlin on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ In Between is a techno and house artist based in Germany, with 8 gigs on soundch
 
 Inch of Shadow, AREA 101, Ligal Tamir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inbetween/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inbetween/)*

@@ -1,8 +1,8 @@
 # Rubén Seoane
 
-Rubén Seoane is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Tue, 8 Dec 2026.
+Rubén Seoane is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Tue, 8 Dec 2026.
 
-Rubén Seoane is a techno and industrial artist based in Spain, with 158 gigs on soundcheck across Barcelona, Berlin, Madrid and Paris and 1 more. Often billed alongside uroz, Ancient Methods and DAVID LOST. Next up: Moog Club, Barcelona on Tue 8 Dec.
+Rubén Seoane is a techno and industrial artist based in Spain, with 158 gigs on soundcheck across Barcelona, Berlin, Madrid and Paris and 1 more. Often billed alongside uroz, Ancient Methods and Ángel Molina. Next up: Moog Club, Barcelona on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Rubén Seoane is a techno and industrial artist based in Spain, with 158 gigs on
 
 ## Shares bills with
 
-uroz, Ancient Methods, DAVID LOST
+uroz, Ancient Methods, Ángel Molina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenseoane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenseoane/)*

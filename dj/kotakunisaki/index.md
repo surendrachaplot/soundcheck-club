@@ -1,6 +1,6 @@
 # kotakunisaki
 
-kotakunisaki is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Fri, 11 Dec 2026.
+kotakunisaki is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Fri, 11 Dec 2026.
 
 kotakunisaki is a house and techno artist based in Japan, with 53 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside ast midori, sak and Ryogo. Next up: West Harlem, Kyoto on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ kotakunisaki is a house and techno artist based in Japan, with 53 gigs on soundc
 
 ast midori, sak (4), Ryogo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kotakunisaki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kotakunisaki/)*

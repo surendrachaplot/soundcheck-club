@@ -1,6 +1,6 @@
 # Phil Smart
 
-Phil Smart is a House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sun, 6 Dec 2026.
+Phil Smart is a House and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sun, 6 Dec 2026.
 
 Phil Smart is a house and downtempo artist based in Australia, with 102 gigs on soundcheck across Brisbane, Byron Bay, Dubai and Melbourne and 1 more. Often billed alongside Francis Xavier, Aidan Beiers and Squidgenini. Next up: TBA, Sydney on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Phil Smart is a house and downtempo artist based in Australia, with 102 gigs on 
 
 Francis Xavier, Aidan Beiers, Squidgenini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philsmart/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philsmart/)*

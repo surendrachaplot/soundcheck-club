@@ -1,8 +1,8 @@
 # Porcelain
 
-Porcelain is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
+Porcelain is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
 
-Porcelain is a techno and breakbeat artist based in New Zealand, with 7 gigs on soundcheck across Auckland, Christchurch and Sydney. Often billed alongside CLOVA, ANABE and AROHA. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
+Porcelain is a techno and breakbeat artist based in New Zealand, with 7 gigs on soundcheck across Auckland, Christchurch and Sydney. Often billed alongside CLOVA, ANABE and Andwahn. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Porcelain is a techno and breakbeat artist based in New Zealand, with 7 gigs on 
 
 ## Shares bills with
 
-CLOVA, ANABE, AROHA
+CLOVA, ANABE, Andwahn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/porcelain/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/porcelain/)*

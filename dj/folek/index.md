@@ -1,6 +1,6 @@
 # Folek
 
-Folek is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
+Folek is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
 
 Folek is a techno and minimal techno artist based in Greece, with 13 gigs on soundcheck across London. Often billed alongside MARIUS SEBASTIAN, TAGAPO and Dimanté. Next up: M.O.T, London on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Folek is a techno and minimal techno artist based in Greece, with 13 gigs on sou
 
 MARIUS SEBASTIAN, TAGAPO, Dimanté
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/folek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/folek/)*

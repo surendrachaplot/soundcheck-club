@@ -1,6 +1,6 @@
 # Metaraph
 
-Metaraph is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mdlr, Singapore on Fri, 11 Dec 2026.
+Metaraph is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mdlr, Singapore on Fri, 11 Dec 2026.
 
 Metaraph is a techno and hardcore artist based in United Kingdom, with 185 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 58 more. Often billed alongside Mar/us, Ellen Allien and Samantha Togni. Next up: Mdlr, Singapore on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ Metaraph is a techno and hardcore artist based in United Kingdom, with 185 gigs 
 
 Mar/us, Ellen Allien, Samantha Togni
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metaraph/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metaraph/)*

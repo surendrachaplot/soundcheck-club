@@ -1,8 +1,8 @@
 # Mikhu
 
-Mikhu is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nordstern, Basel on Thu, 31 Dec 2026.
+Mikhu is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nordstern, Basel on Thu, 31 Dec 2026.
 
-Mikhu is a minimal and house artist, with 18 gigs on soundcheck across Basel. Often billed alongside Gianni Callipari, Comzy and Yare. Next up: Nordstern, Basel on Thu 31 Dec.
+Mikhu is a house and minimal artist, with 18 gigs on soundcheck across Basel. Often billed alongside Gianni Callipari, Comzy and Yare. Next up: Nordstern, Basel on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mikhu is a minimal and house artist, with 18 gigs on soundcheck across Basel. Of
 
 Gianni Callipari, Comzy, Yare
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikhu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikhu/)*

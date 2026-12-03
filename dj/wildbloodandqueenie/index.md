@@ -1,8 +1,8 @@
 # Wildblood and Queenie
 
-Wildblood and Queenie is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Sat, 5 Dec 2026.
+Wildblood and Queenie is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Sat, 5 Dec 2026.
 
-Wildblood and Queenie are a house and disco duo based in United Kingdom, with 36 gigs on soundcheck across Brighton and London. Often billed alongside Horse Meat Disco, Chris de Buerre and Jess Hands. Next up: Electrowerkz, London on Sat 5 Dec.
+Wildblood and Queenie are a disco and house duo based in United Kingdom, with 36 gigs on soundcheck across Brighton and London. Often billed alongside Horse Meat Disco, Chris de Buerre and Jess Hands. Next up: Electrowerkz, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Wildblood and Queenie are a house and disco duo based in United Kingdom, with 36
 
 Horse Meat Disco, Chris de Buerre, Jess Hands
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wildbloodandqueenie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wildbloodandqueenie/)*

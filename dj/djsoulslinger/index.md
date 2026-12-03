@@ -1,8 +1,8 @@
 # DJ SOUL SLINGER
 
-DJ SOUL SLINGER is a Drum & Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Daphnia, Osaka on Fri, 4 Dec 2026.
+DJ SOUL SLINGER is a Drum & Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Daphnia, Osaka on Fri, 4 Dec 2026.
 
-DJ SOUL SLINGER is a drum & bass and techno artist based in United States of America, with 11 gigs on soundcheck across Detroit, New York City, Osaka and Tokyo. Often billed alongside MTECH, AK (US) and AceMo. Next up: Club Daphnia, Osaka on Fri 4 Dec.
+DJ SOUL SLINGER is a drum & bass and techno artist based in United States of America, with 11 gigs on soundcheck across Detroit, New York City, Osaka and Tokyo. Often billed alongside MTECH, AceMo and AK (US). Next up: Club Daphnia, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ DJ SOUL SLINGER is a drum & bass and techno artist based in United States of Ame
 
 ## Shares bills with
 
-MTECH, AK (US), AceMo
+MTECH, AceMo, AK (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsoulslinger/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsoulslinger/)*

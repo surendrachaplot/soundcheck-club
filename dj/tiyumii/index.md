@@ -1,8 +1,8 @@
 # Tiyumii
 
-Tiyumii is a Techno and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 5 Dec 2026.
+Tiyumii is a Latin Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-Tiyumii is a techno and latin bass artist based in Venezuela, with 44 gigs on soundcheck across Barcelona, Berlin, Lisbon and London and 3 more. Often billed alongside Julio César, Sofy Suars and T0M1. Next up: El Pumarejo Barcelona, Barcelona on Sat 5 Dec.
+Tiyumii is a latin bass and techno artist based in Venezuela, with 44 gigs on soundcheck across Barcelona, Berlin, Lisbon and London and 3 more. Often billed alongside Julio César, Sofy Suars and T0M1. Next up: El Pumarejo Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Tiyumii is a techno and latin bass artist based in Venezuela, with 44 gigs on so
 
 Julio César, Sofy Suars, T0M1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiyumii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiyumii/)*

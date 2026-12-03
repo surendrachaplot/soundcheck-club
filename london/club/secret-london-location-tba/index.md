@@ -1,6 +1,6 @@
 # Secret London Location TBA
 
-Secret London Location TBA is a music venue in London with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Test event groups" on Sat, 5 Dec 2026.
+Secret London Location TBA is a music venue in London with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Test event groups" on Sat, 5 Dec 2026.
 
 Secret London Location TBA is a music venue in London listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. Secret Location.
 
@@ -14,4 +14,4 @@ Secret London Location TBA is a music venue in London listed on soundcheck. 1 up
 
 Secret Location, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/secret-london-location-tba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/secret-london-location-tba/)*

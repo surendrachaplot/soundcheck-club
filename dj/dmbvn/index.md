@@ -1,6 +1,6 @@
 # dMb (VN)
 
-dMb (VN) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Fri, 4 Dec 2026.
+dMb (VN) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unmute, Hanoi on Fri, 4 Dec 2026.
 
 dMb (VN) is a techno and house artist based in Vietnam, with 58 gigs on soundcheck across Hanoi. Often billed alongside Kway, Yang (VN) and Komga. Next up: Unmute, Hanoi on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ dMb (VN) is a techno and house artist based in Vietnam, with 58 gigs on soundche
 
 Kway, Yang (VN), Komga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmbvn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dmbvn/)*

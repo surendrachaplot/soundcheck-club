@@ -1,8 +1,8 @@
 # IS:Collective
 
-IS:Collective is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 25 Dec 2026.
+IS:Collective is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 25 Dec 2026.
 
-IS:Collective is a house and techno artist based in Lithuania, with 19 gigs on soundcheck across Vilnius. Often billed alongside Clicklounge, Aiste Regina and Donatas Chipak. Next up: gallery 1986, Vilnius on Fri 25 Dec.
+IS:Collective is a house and tech house artist based in Lithuania, with 19 gigs on soundcheck across Vilnius. Often billed alongside Clicklounge, Aiste Regina and Donatas Chipak. Next up: gallery 1986, Vilnius on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ IS:Collective is a house and techno artist based in Lithuania, with 19 gigs on s
 
 Clicklounge, Aiste Regina, Donatas Chipak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iscollective-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iscollective-2/)*

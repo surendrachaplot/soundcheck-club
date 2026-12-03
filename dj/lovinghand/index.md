@@ -1,8 +1,8 @@
 # Loving Hand
 
-Loving Hand is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bsmt 254, Toronto on Sun, 6 Dec 2026.
+Loving Hand is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bsmt 254, Toronto on Sun, 6 Dec 2026.
 
-Loving Hand is a techno and electronica artist based in Canada, with 3 gigs on soundcheck across Toronto. Often billed alongside GRRLCRRSH, Kira Loxx and Pauliexoxoxo. Next up: Bsmt 254, Toronto on Sun 6 Dec.
+Loving Hand is a techno and drum & bass artist based in Canada, with 3 gigs on soundcheck across Toronto. Often billed alongside GRRLCRRSH, Kira Loxx and Pauliexoxoxo. Next up: Bsmt 254, Toronto on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Loving Hand is a techno and electronica artist based in Canada, with 3 gigs on s
 
 GRRLCRRSH, Kira Loxx, Pauliexoxoxo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovinghand/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovinghand/)*

@@ -1,6 +1,6 @@
 # CON.R
 
-CON.R is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Fri, 18 Dec 2026.
+CON.R is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Unmute, Hanoi on Fri, 18 Dec 2026.
 
 CON.R is a techno and house artist based in Ireland, with 37 gigs on soundcheck across Dublin and Hanoi. Often billed alongside dMb (VN), Emmytee and Komga. Next up: Unmute, Hanoi on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ CON.R is a techno and house artist based in Ireland, with 37 gigs on soundcheck 
 
 dMb (VN), Emmytee, Komga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/con.r/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/con.r/)*

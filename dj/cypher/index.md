@@ -1,8 +1,8 @@
 # Cypher
 
-Cypher is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lauschangriff, Berlin on Thu, 17 Dec 2026.
+Cypher is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lauschangriff, Berlin on Thu, 17 Dec 2026.
 
-Cypher is a drum & bass and techno artist based in Georgia, with 11 gigs on soundcheck across Berlin, Liverpool, London and Madrid and 3 more. Often billed alongside DJ Sense, Mancho and Sevda. Next up: Lauschangriff, Berlin on Thu 17 Dec.
+Cypher is a drum & bass and techno artist based in Georgia, with 11 gigs on soundcheck across Berlin, Liverpool, London and Madrid and 3 more. Often billed alongside DJ Sense, gwän and Mancho. Next up: Lauschangriff, Berlin on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cypher is a drum & bass and techno artist based in Georgia, with 11 gigs on soun
 
 ## Shares bills with
 
-DJ Sense, Mancho, Sevda
+DJ Sense, gwän, Mancho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cypher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cypher/)*

@@ -1,8 +1,8 @@
 # Phil Kamp
 
-Phil Kamp is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Wed, 16 Dec 2026.
+Phil Kamp is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pimpernel, Munich on Wed, 16 Dec 2026.
 
-Phil Kamp is a house and electro artist based in Germany, with 35 gigs on soundcheck across Munich. Often billed alongside Roberto Sotgia, DJ Hell and Sonson. Next up: Pimpernel, Munich on Wed 16 Dec.
+Phil Kamp is an electro and house artist based in Germany, with 35 gigs on soundcheck across Munich. Often billed alongside Roberto Sotgia, DJ Hell and Sonson. Next up: Pimpernel, Munich on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Phil Kamp is a house and electro artist based in Germany, with 35 gigs on soundc
 
 Roberto Sotgia, DJ Hell, Sonson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philkamp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philkamp/)*

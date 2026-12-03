@@ -1,6 +1,6 @@
 # DONALD - BIIG_DONNY
 
-DONALD - BIIG_DONNY is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Warehouse, Perth on Sat, 19 Dec 2026.
+DONALD - BIIG_DONNY is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Warehouse, Perth on Sat, 19 Dec 2026.
 
 DONALD - BIIG_DONNY is a house and techno artist based in Italy, with 53 gigs on soundcheck across Athens, Bali, Bangkok and Barcelona and 22 more. Often billed alongside Munir Nadir, Alex Dima and Cristian Sarde. Next up: TBA - Warehouse, Perth on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ DONALD - BIIG_DONNY is a house and techno artist based in Italy, with 53 gigs on
 
 Munir Nadir, Alex Dima, Cristian Sarde
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donald-biig_donny/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donald-biig_donny/)*

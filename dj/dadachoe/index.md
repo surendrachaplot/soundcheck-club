@@ -1,6 +1,6 @@
 # Dadachoe
 
-Dadachoe is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MUA Haus Seoul, Seoul on Fri, 4 Dec 2026.
+Dadachoe is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MUA Haus Seoul, Seoul on Fri, 4 Dec 2026.
 
 Dadachoe is a house and deep house artist based in South Korea, with 20 gigs on soundcheck across Osaka and Seoul. Often billed alongside Minish, Nocturnal (KR) and Stann Lumo. Next up: MUA Haus Seoul, Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Dadachoe is a house and deep house artist based in South Korea, with 20 gigs on 
 
 Minish, Nocturnal (KR), Stann Lumo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dadachoe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dadachoe/)*

@@ -1,8 +1,8 @@
 # Samm
 
-Samm is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Outernet Live, London on Fri, 11 Dec 2026.
+Samm is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Outernet Live, London on Fri, 11 Dec 2026.
 
-Samm is a house and deep house artist based in Greece, with 13 gigs on soundcheck across Amsterdam, Hamburg, Ibiza and London and 3 more. Often billed alongside AJNA, Andrea Oliva and Adriatique. Next up: Outernet Live, London on Fri 11 Dec.
+Samm is a house and afro house artist based in Greece, with 13 gigs on soundcheck across Amsterdam, Hamburg, Ibiza and London and 3 more. Often billed alongside AJNA, Andrea Oliva and Adriatique. Next up: Outernet Live, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Samm is a house and deep house artist based in Greece, with 13 gigs on soundchec
 
 AJNA, Andrea Oliva, Adriatique
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samm/)*

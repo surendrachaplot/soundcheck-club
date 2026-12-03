@@ -1,6 +1,6 @@
 # ALOKIN
 
-ALOKIN is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
+ALOKIN is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Harbour Event Centre, Vancouver on Sat, 19 Dec 2026.
 
 ALOKIN is a techno and hardcore artist based in Canada, with 28 gigs on soundcheck across Calgary, Edmonton, Montreal and Toronto and 1 more. Often billed alongside Behrad Tehrani, Fizch and C-Star. Next up: Harbour Event Centre, Vancouver on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ ALOKIN is a techno and hardcore artist based in Canada, with 28 gigs on soundche
 
 Behrad Tehrani, Fizch, C-Star
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alokin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alokin/)*

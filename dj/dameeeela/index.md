@@ -1,8 +1,8 @@
 # dameeeela
 
-dameeeela is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
+dameeeela is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Glenworth Valley, Sydney on Mon, 28 Dec 2026.
 
-dameeeela is a techno and house artist based in Australia, with 66 gigs on soundcheck across Adelaide, Brisbane, Byron Bay and Melbourne and 2 more. Often billed alongside DJ PGZ, FUKHED and GMOZ. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
+dameeeela is a house and techno artist based in Australia, with 66 gigs on soundcheck across Adelaide, Brisbane, Byron Bay and Melbourne and 2 more. Often billed alongside DJ PGZ, FUKHED and GMOZ. Next up: Glenworth Valley, Sydney on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ dameeeela is a techno and house artist based in Australia, with 66 gigs on sound
 
 DJ PGZ, FUKHED, GMOZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dameeeela/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dameeeela/)*

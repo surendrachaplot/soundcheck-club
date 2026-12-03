@@ -1,8 +1,8 @@
 # Fentonffp
 
-Fentonffp is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distrikt, Leeds on Thu, 31 Dec 2026.
+Fentonffp is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distrikt, Leeds on Thu, 31 Dec 2026.
 
-Fentonffp is a house and tech house artist based in United Kingdom, with 19 gigs on soundcheck across Leeds and Manchester. Often billed alongside 3PM RECORDS, Partridge and AJ Jonesy. Next up: Distrikt, Leeds on Thu 31 Dec.
+Fentonffp is a house and tech house artist based in United Kingdom, with 19 gigs on soundcheck across Leeds and Manchester. Often billed alongside 3PM RECORDS, Partridge and ad*n. Next up: Distrikt, Leeds on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fentonffp is a house and tech house artist based in United Kingdom, with 19 gigs
 
 ## Shares bills with
 
-3PM RECORDS, Partridge, AJ Jonesy
+3PM RECORDS, Partridge, ad*n
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fentonffp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fentonffp/)*

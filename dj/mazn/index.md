@@ -1,8 +1,8 @@
 # MAZ'N
 
-MAZ'N is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tanzhaus West, Frankfurt on Sat, 12 Dec 2026.
+MAZ'N is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tanzhaus West, Frankfurt on Sat, 12 Dec 2026.
 
-MAZ'N is a house and techno artist based in Germany, with 12 gigs on soundcheck across Berlin, Cologne, Frankfurt and London and 2 more. Often billed alongside Mollono.Bass, WOODKIN and LEENI. Next up: Tanzhaus West, Frankfurt on Sat 12 Dec.
+MAZ'N is a deep house and house artist based in Germany, with 12 gigs on soundcheck across Berlin, Cologne, Frankfurt and London and 2 more. Often billed alongside Mollono.Bass, WOODKIN and LEENI. Next up: Tanzhaus West, Frankfurt on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MAZ'N is a house and techno artist based in Germany, with 12 gigs on soundcheck 
 
 Mollono.Bass, WOODKIN, LEENI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mazn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mazn/)*

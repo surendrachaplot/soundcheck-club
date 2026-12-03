@@ -1,6 +1,6 @@
 # Ida Aya
 
-Ida Aya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
+Ida Aya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
 
 Ida Aya is a techno and house artist based in Denmark, with 82 gigs on soundcheck across Copenhagen, Hamburg and Malmo. Often billed alongside Miss Puppy, Phloem and Kasper Marott. Next up: Inkonst, Malmo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Ida Aya is a techno and house artist based in Denmark, with 82 gigs on soundchec
 
 Miss Puppy, Phloem, Kasper Marott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idaaya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idaaya/)*

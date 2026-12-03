@@ -1,6 +1,6 @@
 # Butwho
 
-Butwho is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Tue, 8 Dec 2026.
+Butwho is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smolna, Warsaw on Tue, 8 Dec 2026.
 
 Butwho is a techno and tech house artist based in Poland, with 14 gigs on soundcheck across Warsaw. Often billed alongside Lyor Kalt, Francesca (PL) and SYS.END. Next up: Smolna, Warsaw on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ Butwho is a techno and tech house artist based in Poland, with 14 gigs on soundc
 
 Lyor Kalt, Francesca (PL), SYS.END
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/butwho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/butwho/)*

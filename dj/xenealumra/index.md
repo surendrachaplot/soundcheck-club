@@ -1,8 +1,8 @@
 # XENEA LUMRA
 
-XENEA LUMRA is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
+XENEA LUMRA is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
 
-XENEA LUMRA is a techno and trance artist based in Czech Republic, with 20 gigs on soundcheck across Prague. Often billed alongside Katrixia, SAVBEA and 2NDRA. Next up: Fuchs2, Prague on Fri 4 Dec.
+XENEA LUMRA is a techno and hardcore artist based in Czech Republic, with 20 gigs on soundcheck across Prague. Often billed alongside Katrixia, SAVBEA and 2NDRA. Next up: Fuchs2, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ XENEA LUMRA is a techno and trance artist based in Czech Republic, with 20 gigs 
 
 Katrixia, SAVBEA, 2NDRA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xenealumra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xenealumra/)*

@@ -1,8 +1,8 @@
 # Charlotte (FR)
 
-Charlotte (FR) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goya Social Club, Madrid on Fri, 4 Dec 2026.
+Charlotte (FR) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goya Social Club, Madrid on Fri, 4 Dec 2026.
 
-Charlotte (FR) is a house and techno artist based in France, with 105 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 30 more. Often billed alongside tINI, ABI (FR) and AMEX (UK). Next up: Goya Social Club, Madrid on Fri 4 Dec.
+Charlotte (FR) is a house and techno artist based in France, with 105 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 30 more. Often billed alongside tINI, ABI (FR) and Alaska. Next up: Goya Social Club, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Charlotte (FR) is a house and techno artist based in France, with 105 gigs on so
 
 ## Shares bills with
 
-tINI, ABI (FR), AMEX (UK)
+tINI, ABI (FR), Alaska (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotte-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlotte-fr/)*

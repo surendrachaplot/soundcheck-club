@@ -1,6 +1,6 @@
 # Dark Sun Club
 
-Dark Sun Club is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "EBM UNITED 5 DJS" on Sat, 5 Dec 2026.
+Dark Sun Club is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "EBM UNITED 5 DJS" on Sat, 5 Dec 2026.
 
 Dark Sun Club is a music venue in Athens listed on soundcheck. 2 upcoming gigs, with line-ups including Alisa Murphy and Stratos K. See dates, start times and who's playing. Thivon 42, Peristeri 121 32, Greece.
 
@@ -15,4 +15,4 @@ Dark Sun Club is a music venue in Athens listed on soundcheck. 2 upcoming gigs, 
 
 Thivon 42, Peristeri 121 32, Greece, Athens
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/dark-sun-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/dark-sun-club/)*

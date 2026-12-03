@@ -1,6 +1,6 @@
 # YESSIR
 
-YESSIR is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Fri, 11 Dec 2026.
+YESSIR is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Silencio, Paris on Fri, 11 Dec 2026.
 
 YESSIR is a house and tech house artist, with 6 gigs on soundcheck across Berlin, Munich and Paris. Often billed alongside Bäggy, Wi5dom and 6RAJ. Next up: Silencio, Paris on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ YESSIR is a house and tech house artist, with 6 gigs on soundcheck across Berlin
 
 Bäggy, Wi5dom, 6RAJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yessir/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yessir/)*

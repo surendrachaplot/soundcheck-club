@@ -1,8 +1,8 @@
 # Chloe Martinez
 
-Chloe Martinez is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Audio Club, Geneva on Fri, 18 Dec 2026.
+Chloe Martinez is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Audio Club, Geneva on Fri, 18 Dec 2026.
 
-Chloe Martinez is a techno and tech house artist based in France, with 27 gigs on soundcheck across Amsterdam and Geneva. Often billed alongside La Forêt, DJ Reas and ANouch. Next up: Audio Club, Geneva on Fri 18 Dec.
+Chloe Martinez is a techno and house artist based in France, with 27 gigs on soundcheck across Amsterdam and Geneva. Often billed alongside La Forêt, DJ Reas and ANouch. Next up: Audio Club, Geneva on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Chloe Martinez is a techno and tech house artist based in France, with 27 gigs o
 
 La Forêt, DJ Reas, ANouch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloemartinez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloemartinez/)*

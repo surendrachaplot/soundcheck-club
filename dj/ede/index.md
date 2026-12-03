@@ -1,8 +1,8 @@
 # Ede
 
-Ede is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Sat, 12 Dec 2026.
+Ede is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Silencio, Paris on Sat, 12 Dec 2026.
 
-Ede is a house and techno artist based in Germany, with 111 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 29 more. Often billed alongside Skatman, julës jay and JAMIIE. Next up: Silencio, Paris on Sat 12 Dec.
+Ede is a house and techno artist based in Germany, with 111 gigs on soundcheck across Amsterdam, Athens, Austria and Barcelona and 29 more. Often billed alongside julës jay, Skatman and JAMIIE. Next up: Silencio, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Ede is a house and techno artist based in Germany, with 111 gigs on soundcheck a
 
 ## Shares bills with
 
-Skatman, julës jay, JAMIIE
+julës jay, Skatman, JAMIIE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ede/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ede/)*

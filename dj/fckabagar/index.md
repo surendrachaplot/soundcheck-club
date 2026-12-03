@@ -1,6 +1,6 @@
 # FC Kabagar
 
-FC Kabagar is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ublo, Bordeaux on Fri, 4 Dec 2026.
+FC Kabagar is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ublo, Bordeaux on Fri, 4 Dec 2026.
 
 FC Kabagar is a techno and trance artist based in France, with 24 gigs on soundcheck across Berlin, Bordeaux, Madrid and Nantes and 2 more. Often billed alongside DJ Football, EARGASM GOD and KLÖSS. Next up: Ublo, Bordeaux on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ FC Kabagar is a techno and trance artist based in France, with 24 gigs on soundc
 
 DJ Football, EARGASM GOD, KLÖSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fckabagar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fckabagar/)*

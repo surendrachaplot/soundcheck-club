@@ -1,6 +1,6 @@
 # Sara Miller
 
-Sara Miller is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 6 Feb 2027.
+Sara Miller is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yamamori Tengu, Dublin on Sat, 6 Feb 2027.
 
 Sara Miller is a house and techno artist based in Ireland, with 62 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Detroit and 6 more. Often billed alongside Benjamin Fröhlich, Mano Le Tough and Rosa Red. Next up: Yamamori Tengu, Dublin on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Sara Miller is a house and techno artist based in Ireland, with 62 gigs on sound
 
 Benjamin Fröhlich, Mano Le Tough, Rosa Red
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saramiller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saramiller/)*

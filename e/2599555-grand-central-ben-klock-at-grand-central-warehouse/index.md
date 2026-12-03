@@ -1,6 +1,6 @@
 # Grand Central ✰ Ben Klock at Grand Central – Warehouse
 
-Grand Central ✰ Ben Klock at Grand Central – Warehouse on Fri 12 Feb, Geneva. 3 artists: Ben Klock, Opuswerk and Rødig. See the line-up on soundcheck.
+Grand Central ✰ Ben Klock at Grand Central – Warehouse on Fri 12 Feb, Geneva. 3 artists: Ben Klock, Opuswerk and Rødig. Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

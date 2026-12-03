@@ -1,6 +1,6 @@
 # Space Afrika
 
-Space Afrika is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Open Ground, Wuppertal on Sat, 16 Jan 2027.
+Space Afrika is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Open Ground, Wuppertal on Sat, 16 Jan 2027.
 
 Space Afrika is an experimental and ambient artist based in United Kingdom, with 68 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Basel and 25 more. Often billed alongside Helena Hauff, Lee Gamble and Loraine James. Next up: Open Ground, Wuppertal on Sat 16 Jan.
 
@@ -12,6 +12,7 @@ Space Afrika is an experimental and ambient artist based in United Kingdom, with
 
 ## Recently played
 
+- MS Stubnitz, Hamburg · Wed, 2 Dec 2026
 - EartH, London · Sat, 28 Nov 2026
 - Fira Barcelona, Barcelona · Fri, 6 Nov 2026
 - Botanique, Brussels · Sun, 1 Nov 2026
@@ -19,10 +20,9 @@ Space Afrika is an experimental and ambient artist based in United Kingdom, with
 - Magazine London, London · Sat, 24 Oct 2026
 - Magazine London, London · Sat, 24 Oct 2026
 - Volksbühne, Berlin · Thu, 22 Oct 2026
-- TBA, Krakow · Sun, 11 Oct 2026
 
 ## Shares bills with
 
 Helena Hauff, Lee Gamble, Loraine James
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spaceafrika/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spaceafrika/)*

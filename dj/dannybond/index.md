@@ -1,6 +1,6 @@
 # Danny Bond
 
-Danny Bond is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FORGE, Sheffield on Sun, 27 Dec 2026.
+Danny Bond is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FORGE, Sheffield on Sun, 27 Dec 2026.
 
 Danny Bond is a bass and house artist based in United Kingdom, with 39 gigs on soundcheck across Birmingham, Dublin, Ibiza and Leeds and 5 more. Often billed alongside Jamie Duggan, Morgan Seatree and Big Ang. Next up: FORGE, Sheffield on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Danny Bond is a bass and house artist based in United Kingdom, with 39 gigs on s
 
 Jamie Duggan, Morgan Seatree, Big Ang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannybond/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannybond/)*

@@ -1,6 +1,6 @@
 # Woody92
 
-Woody92 is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
+Woody92 is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 Woody92 is a techno and experimental artist based in Netherlands, with 159 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 44 more. Often billed alongside Loek Frey, Jeans (NL) and Konduku. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Woody92 is a techno and experimental artist based in Netherlands, with 159 gigs 
 
 Loek Frey, Jeans (NL), Konduku
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woody-92/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/woody-92/)*

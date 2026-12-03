@@ -1,6 +1,6 @@
 # pekkuliar
 
-pekkuliar is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Fri, 25 Dec 2026.
+pekkuliar is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Fri, 25 Dec 2026.
 
 pekkuliar is a house and electro artist based in Spain, with 59 gigs on soundcheck across Barcelona, Berlin, Lisbon and London and 1 more. Often billed alongside CMYK, Adria (ES) and Pau Rosés. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ pekkuliar is a house and electro artist based in Spain, with 59 gigs on soundche
 
 CMYK, Adria (ES), Pau Rosés
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pekkuliar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pekkuliar/)*

@@ -1,6 +1,6 @@
 # Le 9B
 
-Le 9B is a music venue in Paris with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HOLY HOUSE" on Thu, 3 Dec 2026.
+Le 9B is a music venue in Paris with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HOLY HOUSE" on Thu, 3 Dec 2026.
 
 Le 9B is a music venue in Paris listed on soundcheck. 6 upcoming gigs, with line-ups including MALKÖ and POUSSIÈRE DIAMANT. See dates, start times and who's playing. 68 Bd de la Villette; 75019; Paris; France.
 
@@ -19,4 +19,4 @@ Le 9B is a music venue in Paris listed on soundcheck. 6 upcoming gigs, with line
 
 68 Bd de la Villette; 75019; Paris; France, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-9b/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-9b/)*

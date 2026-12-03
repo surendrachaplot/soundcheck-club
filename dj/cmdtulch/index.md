@@ -1,6 +1,6 @@
 # Cmd Tulch
 
-Cmd Tulch is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Sat, 2 Jan 2027.
+Cmd Tulch is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Sat, 2 Jan 2027.
 
 Cmd Tulch is an italo disco and disco artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Hank Clap, Andrea Zucca and Rena Volvo. Next up: Sameheads, Berlin on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Cmd Tulch is an italo disco and disco artist based in Germany, with 17 gigs on s
 
 Hank Clap, Andrea Zucca, Rena Volvo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cmdtulch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cmdtulch/)*

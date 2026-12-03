@@ -1,6 +1,6 @@
-# Interval - Interval Alliance [4 Hours] at Glamorama
+# Interval - Interval Alliance (4 Hours) at Glamorama
 
-Interval - Interval Alliance [4 Hours] at Glamorama on Fri 18 Dec, Melbourne. House and Garage. See the line-up on soundcheck.
+Interval - Interval Alliance (4 Hours) at Glamorama on Fri 18 Dec, Melbourne. House and Garage. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

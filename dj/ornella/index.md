@@ -1,8 +1,8 @@
 # Ornella
 
-Ornella is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Ornella is a Techno and Industrial artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
-Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Madson Carpenter, Stëh and Kobosil. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
+Ornella is a techno and industrial artist based in Portugal, with 134 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Madson Carpenter, Stëh and Kobosil. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -30,4 +30,4 @@ Ornella is a techno and trance artist based in Portugal, with 134 gigs on soundc
 
 Madson Carpenter, Stëh, Kobosil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ornella/)*

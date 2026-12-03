@@ -1,6 +1,6 @@
 # Barker
 
-Barker is a Techno and Ambient artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Babylon Club, Argentina on Fri, 4 Dec 2026.
+Barker is a Techno and Ambient artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Babylon Club, Argentina on Fri, 4 Dec 2026.
 
 Barker is a techno and ambient artist based in United Kingdom, with 108 gigs on soundcheck across Amsterdam, Antwerp, Argentina and Bangkok and 37 more. Often billed alongside JakoJako, Gabrielle Kwarteng and Ogazón. Next up: Casa Babylon Club, Argentina on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Barker is a techno and ambient artist based in United Kingdom, with 108 gigs on 
 
 JakoJako, Gabrielle Kwarteng, Ogazón
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barker/)*

@@ -1,8 +1,8 @@
 # Eisebelle
 
-Eisebelle is a Club and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Espina, Tijuana on Sat, 5 Dec 2026.
+Eisebelle is a Club and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Espina, Tijuana on Sat, 5 Dec 2026.
 
-Eisebelle is a club and ambient artist based in Mexico, with 19 gigs on soundcheck across Hamburg, Mexico City and Tijuana. Often billed alongside Babybruise, KEBRA and Mensik. Next up: Bar Espina, Tijuana on Sat 5 Dec.
+Eisebelle is a club and ambient artist based in Mexico, with 19 gigs on soundcheck across Hamburg, Mexico City and Tijuana. Often billed alongside Babybruise, fka phaedra and KEBRA. Next up: Bar Espina, Tijuana on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Eisebelle is a club and ambient artist based in Mexico, with 19 gigs on soundche
 
 ## Shares bills with
 
-Babybruise, KEBRA, Mensik
+Babybruise, fka phaedra, KEBRA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eisebelle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eisebelle/)*

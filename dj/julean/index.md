@@ -1,6 +1,6 @@
 # Julean
 
-Julean is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
+Julean is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Baalsaal, Hamburg on Fri, 4 Dec 2026.
 
 Julean is a house and afro house artist based in Germany, with 23 gigs on soundcheck across Berlin, Hamburg, Portland and Rio de Janeiro and 1 more. Often billed alongside Mario Lui, Paàl and Sofia Kourtesis. Next up: Baalsaal, Hamburg on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Julean is a house and afro house artist based in Germany, with 23 gigs on soundc
 
 Mario Lui, Paàl, Sofia Kourtesis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julean/)*

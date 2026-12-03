@@ -1,6 +1,6 @@
 # Jojo Lorenzo
 
-Jojo Lorenzo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fruit, North-carolina on Sat, 5 Dec 2026.
+Jojo Lorenzo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fruit, North-carolina on Sat, 5 Dec 2026.
 
 Jojo Lorenzo is a house and techno artist based in United States of America, with 133 gigs on soundcheck across Atlanta, Austin, Barcelona and Boston and 26 more. Often billed alongside Tinzo, RaeCola and Varist. Next up: The Fruit, North Carolina on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Jojo Lorenzo is a house and techno artist based in United States of America, wit
 
 Tinzo, RaeCola, Varist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jojolorenzo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jojolorenzo/)*

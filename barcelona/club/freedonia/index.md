@@ -1,6 +1,6 @@
 # Freedonia
 
-Freedonia is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Modern Disco Club" on Mon, 7 Dec 2026.
+Freedonia is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Modern Disco Club" on Mon, 7 Dec 2026.
 
 Freedonia is a music venue in Barcelona listed on soundcheck. 2 upcoming gigs, with line-ups including Alphanova, Atari Stacey, DAVID LOST and Jo Kazan and 2 more. See dates, start times and who's playing. Carrer de la Lleialtat, 6, 08001 Raval, Barcelona.
 
@@ -15,4 +15,4 @@ Freedonia is a music venue in Barcelona listed on soundcheck. 2 upcoming gigs, w
 
 Carrer de la Lleialtat, 6, 08001 Raval, Barcelona, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/freedonia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/freedonia/)*

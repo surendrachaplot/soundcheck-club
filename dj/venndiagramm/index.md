@@ -1,8 +1,8 @@
 # Venn Diagramm
 
-Venn Diagramm is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Marble Bar, Detroit on Sat, 26 Dec 2026.
+Venn Diagramm is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Marble Bar, Detroit on Sat, 26 Dec 2026.
 
-Venn Diagramm is a techno and electro artist based in Mexico, with 27 gigs on soundcheck across Detroit and Washington DC. Often billed alongside Tom McBride, Lady Witch and joycxi. Next up: Marble Bar, Detroit on Sat 26 Dec.
+Venn Diagramm is a techno and electro artist based in Mexico, with 27 gigs on soundcheck across Detroit and Washington DC. Often billed alongside Tom McBride, joycxi and Lady Witch. Next up: Marble Bar, Detroit on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Venn Diagramm is a techno and electro artist based in Mexico, with 27 gigs on so
 
 ## Shares bills with
 
-Tom McBride, Lady Witch, joycxi
+Tom McBride, joycxi, Lady Witch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/venndiagramm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/venndiagramm/)*

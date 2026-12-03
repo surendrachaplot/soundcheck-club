@@ -1,8 +1,8 @@
 # nataliepops
 
-nataliepops is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
+nataliepops is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
 
-nataliepops is a techno and house artist based in United States of America, with 75 gigs on soundcheck across Mexico City, New York City and Washington DC. Often billed alongside ethereal.mvp, Pacha DJ and kyxm. Next up: Bossa Nova Civic Club, New York City on Sat 5 Dec.
+nataliepops is a house and techno artist based in United States of America, with 75 gigs on soundcheck across Mexico City, New York City and Washington DC. Often billed alongside ethereal.mvp, Pacha DJ and kyxm. Next up: Bossa Nova Civic Club, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ nataliepops is a techno and house artist based in United States of America, with
 
 ethereal.mvp, Pacha DJ, kyxm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nataliepops/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nataliepops/)*

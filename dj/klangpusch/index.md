@@ -1,6 +1,6 @@
 # Klangpusch
 
-Klangpusch is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Tue, 8 Dec 2026.
+Klangpusch is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Tue, 8 Dec 2026.
 
 Klangpusch is a techno and industrial artist based in Germany, with 53 gigs on soundcheck across Berlin, Cologne and Krakow. Often billed alongside Felix Reichelt, ZÖ and Cat Vermillion. Next up: Der Weiße Hase, Berlin on Tue 8 Dec.
 
@@ -27,4 +27,4 @@ Klangpusch is a techno and industrial artist based in Germany, with 53 gigs on s
 
 Felix Reichelt, ZÖ (1), Cat Vermillion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klangpusch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klangpusch/)*

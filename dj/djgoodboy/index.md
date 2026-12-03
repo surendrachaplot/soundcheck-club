@@ -1,8 +1,8 @@
 # Dj Goodboy
 
-Dj Goodboy is a Bass and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OHM, Berlin on Thu, 17 Dec 2026.
+Dj Goodboy is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OHM, Berlin on Thu, 17 Dec 2026.
 
-Dj Goodboy is a bass and downtempo artist based in Germany, with 27 gigs on soundcheck across Berlin, Mexico City and New York City. Often billed alongside Rafush, ABRAMOV and ASA 808. Next up: OHM, Berlin on Thu 17 Dec.
+Dj Goodboy is a bass and baile funk artist based in Germany, with 27 gigs on soundcheck across Berlin, Mexico City and New York City. Often billed alongside Rafush, ABRAMOV and Alys. Next up: OHM, Berlin on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dj Goodboy is a bass and downtempo artist based in Germany, with 27 gigs on soun
 
 ## Shares bills with
 
-Rafush, ABRAMOV, ASA 808
+Rafush, ABRAMOV, Alys
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgoodboy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djgoodboy/)*

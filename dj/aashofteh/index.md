@@ -1,6 +1,6 @@
 # Aashofteh
 
-Aashofteh is a Tech House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Northside Warehouse location, Melbourne on Fri, 18 Dec 2026.
+Aashofteh is a Tech House and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Northside Warehouse location, Melbourne on Fri, 18 Dec 2026.
 
 Aashofteh is a tech house and bass artist based in Australia, with 13 gigs on soundcheck across Canberra and Melbourne. Often billed alongside Miscmeg, D-Grade and Sofay. Next up: TBA - Northside Warehouse location, Melbourne on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Aashofteh is a tech house and bass artist based in Australia, with 13 gigs on so
 
 Miscmeg, D-Grade, Sofay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aashofteh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aashofteh/)*

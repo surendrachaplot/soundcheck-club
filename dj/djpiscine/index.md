@@ -1,8 +1,8 @@
 # DJ Piscine
 
-DJ Piscine is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Du Marché, Brussels on Sat, 12 Dec 2026.
+DJ Piscine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Du Marché, Brussels on Sat, 12 Dec 2026.
 
-DJ Piscine is a techno and house artist, with 6 gigs on soundcheck across Brussels. Often billed alongside &RY., Octopus Garden and Toolate Groove. Next up: Bar Du Marché, Brussels on Sat 12 Dec.
+DJ Piscine is a house and techno artist, with 6 gigs on soundcheck across Brussels. Often billed alongside &RY., Octopus Garden and thangi. Next up: Bar Du Marché, Brussels on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ DJ Piscine is a techno and house artist, with 6 gigs on soundcheck across Brusse
 
 ## Shares bills with
 
-&RY., Octopus Garden, Toolate Groove
+&RY., Octopus Garden, thangi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpiscine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpiscine/)*

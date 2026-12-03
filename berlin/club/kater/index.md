@@ -1,6 +1,6 @@
 # Kater
 
-Kater is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Hot Mess with Funky Chicken Club" on Thu, 3 Dec 2026.
+Kater is a music venue in Berlin with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hot Mess with Funky Chicken Club" on Thu, 3 Dec 2026.
 
 Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with line-ups including Nadine Hennig, Aimé You, Aio and Alex Neri and 2 more. See dates, start times and who's playing. Holzmarktstrasse 25, 10243 Berlin.
 
@@ -23,4 +23,4 @@ Kater is a music venue in Berlin listed on soundcheck. 10 upcoming gigs, with li
 
 Holzmarktstrasse 25, 10243 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/kater/)*

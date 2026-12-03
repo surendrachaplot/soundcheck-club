@@ -1,6 +1,6 @@
 # Dűne Bár & Club
 
-Dűne Bár & Club is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DŪNE: DOUBLE VISION" on Fri, 4 Dec 2026.
+Dűne Bár & Club is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "DŪNE: DOUBLE VISION" on Fri, 4 Dec 2026.
 
 Dűne Bár & Club is a music venue in Budapest listed on soundcheck. 3 upcoming gigs. See dates, start times and who's playing.
 
@@ -12,4 +12,4 @@ Dűne Bár & Club is a music venue in Budapest listed on soundcheck. 3 upcoming 
 | Sat, 5 Dec 2026 | DŪNE: SAMBA SOIRÉE |  |
 | Fri, 11 Dec 2026 | DŪNE: SHANGRI-LA |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/d-ne-b-r-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/d-ne-b-r-club/)*

@@ -1,8 +1,8 @@
 # Tañ
 
-Tañ is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at komunal, Birmingham on Thu, 31 Dec 2026.
+Tañ is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at komunal, Birmingham on Thu, 31 Dec 2026.
 
-Tañ is a techno and house artist, with 59 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Bristol and 13 more. Often billed alongside Bakey, Dr Dubplate and Mall Grab. Next up: komunal, Birmingham on Thu 31 Dec.
+Tañ is a techno and bass artist, with 59 gigs on soundcheck across Amsterdam, Berlin, Birmingham and Bristol and 13 more. Often billed alongside Bakey, Dr Dubplate and Mall Grab. Next up: komunal, Birmingham on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Tañ is a techno and house artist, with 59 gigs on soundcheck across Amsterdam, 
 
 Bakey, Dr Dubplate, Mall Grab
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tan/)*

@@ -1,8 +1,8 @@
 # HLZ (2)
 
-HLZ (2) is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slaktkyrkan, Stockholm on Sat, 5 Dec 2026.
+HLZ (2) is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slaktkyrkan, Stockholm on Sat, 5 Dec 2026.
 
-HLZ is a drum & bass and jungle artist based in United Kingdom, with 8 gigs on soundcheck across Bologna, Boston, Brighton and Chicago and 3 more. Often billed alongside DJ Trace, Dillinja and Andy Stroble. Next up: Slaktkyrkan, Stockholm on Sat 5 Dec.
+HLZ is a drum & bass and jungle artist based in United Kingdom, with 8 gigs on soundcheck across Bologna, Boston, Brighton and Chicago and 3 more. Often billed alongside Dillinja, DJ Trace and Andy Stroble. Next up: Slaktkyrkan, Stockholm on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ HLZ is a drum & bass and jungle artist based in United Kingdom, with 8 gigs on s
 
 ## Shares bills with
 
-DJ Trace, Dillinja, Andy Stroble
+Dillinja, DJ Trace, Andy Stroble
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlz-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlz-2/)*

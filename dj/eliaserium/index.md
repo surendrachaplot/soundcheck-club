@@ -1,6 +1,6 @@
 # Elias Erium
 
-Elias Erium is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NWHR, Montreal on Wed, 23 Dec 2026.
+Elias Erium is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Wed, 23 Dec 2026.
 
 Elias Erium is a progressive house and techno artist based in Canada, with 12 gigs on soundcheck across Montreal and Toronto. Often billed alongside 8KAYS, Adam Ten and Enamour. Next up: NWHR, Montreal on Wed 23 Dec.
 
@@ -25,4 +25,4 @@ Elias Erium is a progressive house and techno artist based in Canada, with 12 gi
 
 8KAYS, Adam Ten, Enamour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliaserium/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliaserium/)*

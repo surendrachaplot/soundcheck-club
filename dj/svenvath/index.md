@@ -1,6 +1,6 @@
 # Sven Vath
 
-Sven Vath is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Document, Bristol on Fri, 4 Dec 2026.
+Sven Vath is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Document, Bristol on Fri, 4 Dec 2026.
 
 Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 65 more. Often billed alongside Maurizio Schmitz, Richie Hawtin and Nina Kraviz. Next up: Document, Bristol on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Sven Vath is a techno and house artist based in Germany, with 258 gigs on soundc
 
 Maurizio Schmitz, Richie Hawtin, Nina Kraviz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svenvath/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svenvath/)*

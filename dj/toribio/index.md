@@ -1,6 +1,6 @@
 # Toribio
 
-Toribio is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UMA Lounge bar, Miami on Wed, 2 Dec 2026.
+Toribio is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UMA Lounge bar, Miami on Wed, 2 Dec 2026.
 
 Toribio is a house and disco artist based in United States of America, with 239 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 24 more. Often billed alongside Mickey Perez, Love Injection and Guthrie. Next up: UMA Lounge bar, Miami on Wed 2 Dec.
 
@@ -17,6 +17,7 @@ Toribio is a house and disco artist based in United States of America, with 239 
 
 ## Recently played
 
+- UMA Lounge bar, Miami · Wed, 2 Dec 2026
 - Moondog Hifi, New York City · Sat, 21 Nov 2026
 - Good Room, New York City · Fri, 20 Nov 2026
 - Bar Mezzo, Tampa Bay · Sat, 14 Nov 2026
@@ -24,10 +25,9 @@ Toribio is a house and disco artist based in United States of America, with 239 
 - Loso, Richmond · Sat, 31 Oct 2026
 - TBA - Club House on Fulton, New York City · Sun, 25 Oct 2026
 - Green Room NYC, New York City · Fri, 23 Oct 2026
-- Djoon, Paris · Fri, 9 Oct 2026
 
 ## Shares bills with
 
 Mickey Perez, Love Injection, Guthrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toribio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toribio/)*

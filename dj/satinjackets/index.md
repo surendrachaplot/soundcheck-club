@@ -1,8 +1,8 @@
 # Satin Jackets
 
-Satin Jackets is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz 2, Barcelona on Wed, 10 Feb 2027.
+Satin Jackets is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz 2, Barcelona on Wed, 10 Feb 2027.
 
-Satin Jackets is a house and disco artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 22 more. Often billed alongside Undercatt, clavette and Amiti. Next up: Razzmatazz 2, Barcelona on Wed 10 Feb.
+Satin Jackets is a house and disco artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 22 more. Often billed alongside clavette, Undercatt and Amiti. Next up: Razzmatazz 2, Barcelona on Wed 10 Feb.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Satin Jackets is a house and disco artist based in Germany, with 62 gigs on soun
 
 ## Shares bills with
 
-Undercatt, clavette, Amiti
+clavette, Undercatt, Amiti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/satinjackets/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/satinjackets/)*

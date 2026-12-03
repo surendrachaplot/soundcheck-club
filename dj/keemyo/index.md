@@ -1,8 +1,8 @@
 # Keemyo
 
-Keemyo is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Sat, 5 Dec 2026.
+Keemyo is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modeci, Seoul on Sat, 5 Dec 2026.
 
-Keemyo is a house artist based in South Korea, with 18 gigs on soundcheck across Seoul. Often billed alongside .2ndfloor, Inger and DWIGHT. Next up: Modeci, Seoul on Sat 5 Dec.
+Keemyo is a house artist based in South Korea, with 18 gigs on soundcheck across Seoul. Often billed alongside .2ndfloor, Inger and Dakim. Next up: Modeci, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Keemyo is a house artist based in South Korea, with 18 gigs on soundcheck across
 
 ## Shares bills with
 
-.2ndfloor, Inger, DWIGHT
+.2ndfloor, Inger, Dakim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keemyo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keemyo/)*

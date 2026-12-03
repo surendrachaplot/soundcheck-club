@@ -1,6 +1,6 @@
 # Jason Kendig
 
-Jason Kendig is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Jason Kendig is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Jason Kendig is a techno and house artist based in United States of America, with 84 gigs on soundcheck across Bali, Berlin, Chicago and Detroit and 15 more. Often billed alongside Kilopatrah Jones, Auspex and Cosmo (NY). Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Jason Kendig is a techno and house artist based in United States of America, wit
 
 Kilopatrah Jones, Auspex, Cosmo (NY)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasonkendig/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasonkendig/)*

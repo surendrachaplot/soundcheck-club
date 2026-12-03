@@ -1,6 +1,6 @@
 # SAMIA
 
-SAMIA is a Reggaeton and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Symphonie, Mexico City on Fri, 11 Dec 2026.
+SAMIA is a Reggaeton and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Symphonie, Mexico City on Fri, 11 Dec 2026.
 
 SAMIA is a reggaeton and afro house artist based in Canada, with 87 gigs on soundcheck across Berlin, Chicago, Detroit and Lisbon and 4 more. Often billed alongside Black Daria, IYE YIN DAE and Samia. Next up: Symphonie, Mexico City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ SAMIA is a reggaeton and afro house artist based in Canada, with 87 gigs on soun
 
 Black Daria, IYE YIN DAE, Samia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samia/)*

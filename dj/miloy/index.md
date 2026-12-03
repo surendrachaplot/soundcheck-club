@@ -1,6 +1,6 @@
 # Miloy
 
-Miloy is a Electronica and Guaracha artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 50 | 50, Medellin on Fri, 11 Dec 2026.
+Miloy is a Electronica and Guaracha artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 50 | 50, Medellin on Fri, 11 Dec 2026.
 
 Miloy is an electronica and guaracha artist based in Colombia, with 20 gigs on soundcheck across Bogotá and Medellin. Often billed alongside Givan, Indogma and Jose BB. Next up: 50 | 50, Medellin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Miloy is an electronica and guaracha artist based in Colombia, with 20 gigs on s
 
 Givan, Indogma, Jose BB
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miloy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miloy/)*

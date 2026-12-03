@@ -1,8 +1,8 @@
 # Bella De León
 
-Bella De León is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mr. Nancy’s, New York City on Sat, 5 Dec 2026.
+Bella De León is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mr. Nancy’s, New York City on Sat, 5 Dec 2026.
 
-Bella De León is a house and acid artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Bag Raiders, Eli Escobar and Haruka (US). Next up: Mr. Nancy’s, New York City on Sat 5 Dec.
+Bella De León is a house and acid artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside Bag Raiders, boyyyish and cazadory. Next up: Mr. Nancy’s, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Bella De León is a house and acid artist based in United States of America, wit
 
 ## Shares bills with
 
-Bag Raiders, Eli Escobar, Haruka (US)
+Bag Raiders, boyyyish, cazadory
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belladeleon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belladeleon/)*

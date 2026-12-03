@@ -1,6 +1,6 @@
 # Emvae
 
-Emvae is a House and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bajes Amsterdam, Amsterdam on Fri, 4 Dec 2026.
+Emvae is a House and Progressive House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bajes Amsterdam, Amsterdam on Fri, 4 Dec 2026.
 
 Emvae is a house and progressive house artist based in Netherlands, with 81 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Ibiza and 3 more. Often billed alongside Moxes, SAIDAH and Benwal. Next up: Bajes Amsterdam, Amsterdam on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Emvae is a house and progressive house artist based in Netherlands, with 81 gigs
 
 Moxes, SAIDAH, Benwal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emvae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emvae/)*

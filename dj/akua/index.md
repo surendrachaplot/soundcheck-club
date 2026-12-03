@@ -1,8 +1,8 @@
 # Akua
 
-Akua is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Sent to Ticketholders Day Of, Seattle on Fri, 4 Dec 2026.
+Akua is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Sent to Ticketholders Day Of, Seattle on Fri, 4 Dec 2026.
 
-Akua is a techno and house artist based in United States of America, with 232 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 60 more. Often billed alongside 1morning, Freddy K and Rødhåd. Next up: TBA - Sent to Ticketholders Day Of, Seattle on Fri 4 Dec.
+Akua is a techno and house artist based in United States of America, with 233 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 60 more. Often billed alongside 1morning, Freddy K and Rødhåd. Next up: TBA - Sent to Ticketholders Day Of, Seattle on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Akua is a techno and house artist based in United States of America, with 232 gi
 | Sat, 19 Dec 2026 | Nowadays | New York City |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 | Sat, 9 Jan 2027 | RADION | Amsterdam |
+| Fri, 22 Jan 2027 | FVTVR | Paris |
 
 ## Recently played
 
@@ -31,4 +32,4 @@ Akua is a techno and house artist based in United States of America, with 232 gi
 
 1morning, Freddy K, Rødhåd
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akua/)*

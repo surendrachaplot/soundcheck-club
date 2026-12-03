@@ -1,14 +1,15 @@
 # Vís (1)
 
-Vís (1) is a Techno and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+Vís (1) is a Techno and Dub artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
-Vís is a techno and dub artist based in Japan, with 138 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Ryogo, Chanaz and E.O.U. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
+Vís is a techno and dub artist based in Japan, with 139 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside Ryogo, Chanaz and E.O.U. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 25 Dec 2026 | Chika-Ikkai | Osaka |
+| Fri, 15 Jan 2027 | West Harlem | Kyoto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Vís is a techno and dub artist based in Japan, with 138 gigs on soundcheck acro
 
 Ryogo, Chanaz, E.O.U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vís-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vís-1/)*

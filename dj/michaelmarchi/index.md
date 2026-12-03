@@ -1,8 +1,8 @@
 # Michael Marchi
 
-Michael Marchi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
+Michael Marchi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BABY01, Berlin on Fri, 11 Dec 2026.
 
-Michael Marchi is a techno and house artist based in Italy, with 5 gigs on soundcheck across Berlin and Florence. Often billed alongside ANTYA, Anunnaki and DJ Kodah. Next up: BABY01, Berlin on Fri 11 Dec.
+Michael Marchi is a techno and house artist based in Italy, with 5 gigs on soundcheck across Berlin and Florence. Often billed alongside Ậ.Deniậl, ANTYA and Anunnaki. Next up: BABY01, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Michael Marchi is a techno and house artist based in Italy, with 5 gigs on sound
 
 ## Shares bills with
 
-ANTYA, Anunnaki, DJ Kodah
+Ậ.Deniậl, ANTYA, Anunnaki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelmarchi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelmarchi/)*

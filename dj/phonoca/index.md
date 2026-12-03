@@ -1,6 +1,6 @@
 # Phono (CA)
 
-Phono (CA) is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Thu, 10 Dec 2026.
+Phono (CA) is a Disco and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ESC, Montreal on Thu, 10 Dec 2026.
 
 Phono (CA) is a disco and funk / soul artist based in Canada, with 8 gigs on soundcheck across Montreal. Often billed alongside Cidoine, Damacadam and Dimitry. Next up: ESC, Montreal on Thu 10 Dec.
 
@@ -24,4 +24,4 @@ Phono (CA) is a disco and funk / soul artist based in Canada, with 8 gigs on sou
 
 Cidoine, Damacadam, Dimitry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phonoca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phonoca/)*

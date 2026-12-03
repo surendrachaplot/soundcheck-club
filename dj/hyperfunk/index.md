@@ -1,8 +1,8 @@
 # Hyperfunk
 
-Hyperfunk is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yamamori Tengu, Dublin on Fri, 18 Dec 2026.
+Hyperfunk is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yamamori Tengu, Dublin on Fri, 18 Dec 2026.
 
-Hyperfunk is a house and electro artist based in Ireland, with 16 gigs on soundcheck across Dublin, London and Munich. Often billed alongside Sam Alfred, DJ SHORTKING and charlois. Next up: Yamamori Tengu, Dublin on Fri 18 Dec.
+Hyperfunk is a house and electro artist based in Ireland, with 16 gigs on soundcheck across Dublin, London and Munich. Often billed alongside Sam Alfred, charlois and DJ SHORTKING. Next up: Yamamori Tengu, Dublin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hyperfunk is a house and electro artist based in Ireland, with 16 gigs on soundc
 
 ## Shares bills with
 
-Sam Alfred, DJ SHORTKING, charlois
+Sam Alfred, charlois, DJ SHORTKING
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperfunk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperfunk/)*

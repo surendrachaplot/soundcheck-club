@@ -1,6 +1,6 @@
 # MAMO (2)
 
-MAMO (2) is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Qube, Malta on Sat, 12 Dec 2026.
+MAMO (2) is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Qube, Malta on Sat, 12 Dec 2026.
 
 MAMO is a techno and industrial artist based in Malta, with 22 gigs on soundcheck across Malta. Often billed alongside MALISTA, Lombz and Thibo Verbeke. Next up: Qube, Malta on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ MAMO is a techno and industrial artist based in Malta, with 22 gigs on soundchec
 
 MALISTA, Lombz, Thibo Verbeke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mamo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mamo-2/)*

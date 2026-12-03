@@ -1,6 +1,6 @@
 # Alcazar Live
 
-Alcazar Live is a music venue in Rome with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Music Atelier" on Fri, 4 Dec 2026.
+Alcazar Live is a music venue in Rome with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Music Atelier" on Fri, 4 Dec 2026.
 
 Alcazar Live is a music venue in Rome listed on soundcheck. 2 upcoming gigs, with line-ups including Ciancio, Garçon Heureux, Lela Xein and Magnolia_. See dates, start times and who's playing. Via Cardinale Merry Del Val , 14, 00153 Roma.
 
@@ -15,4 +15,4 @@ Alcazar Live is a music venue in Rome listed on soundcheck. 2 upcoming gigs, wit
 
 Via Cardinale Merry Del Val , 14, 00153 Roma, Rome
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/alcazar-live/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/rome/club/alcazar-live/)*

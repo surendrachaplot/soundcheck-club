@@ -1,6 +1,6 @@
 # Kribs
 
-Kribs is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
+Kribs is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at H26, Cologne on Sat, 19 Dec 2026.
 
 Kribs is a techno and house artist based in Germany, with 33 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Düsseldorf and 1 more. Often billed alongside mojo, Miles Pinkert and Anna Konda. Next up: H26, Cologne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Kribs is a techno and house artist based in Germany, with 33 gigs on soundcheck 
 
 mojo, Miles Pinkert, Anna Konda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kribs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kribs/)*

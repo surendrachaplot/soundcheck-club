@@ -1,6 +1,6 @@
 # Kosmic Skaut
 
-Kosmic Skaut is a Acid and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Groove Bar, Prague on Fri, 4 Dec 2026.
+Kosmic Skaut is a Acid and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Groove Bar, Prague on Fri, 4 Dec 2026.
 
 Kosmic Skaut is an acid and club artist based in Czech Republic, with 34 gigs on soundcheck across Prague. Often billed alongside Marie Pravda, Avsluta and Eva Porating. Next up: Groove Bar, Prague on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Kosmic Skaut is an acid and club artist based in Czech Republic, with 34 gigs on
 
 Marie Pravda, Avsluta, Eva Porating
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosmicskaut/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosmicskaut/)*

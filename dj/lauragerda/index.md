@@ -1,8 +1,8 @@
 # Laura Gerda
 
-Laura Gerda is a Club and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Carpet Shop, London on Thu, 10 Dec 2026.
+Laura Gerda is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Carpet Shop, London on Thu, 10 Dec 2026.
 
-Laura Gerda is a club and bass artist, with 3 gigs on soundcheck across London. Often billed alongside Ben Suff Donk, Cam Joon and DJ Etiquette. Next up: The Carpet Shop, London on Thu 10 Dec.
+Laura Gerda is a bass and club artist, with 3 gigs on soundcheck across London. Often billed alongside bejeebe, Ben Suff Donk and Cam Joon. Next up: The Carpet Shop, London on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Laura Gerda is a club and bass artist, with 3 gigs on soundcheck across London. 
 
 ## Shares bills with
 
-Ben Suff Donk, Cam Joon, DJ Etiquette
+bejeebe, Ben Suff Donk, Cam Joon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lauragerda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lauragerda/)*

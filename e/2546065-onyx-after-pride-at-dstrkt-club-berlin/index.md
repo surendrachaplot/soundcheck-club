@@ -1,6 +1,6 @@
 # ONYX 'AFTER PRIDE' at DSTRKT Club Berlin
 
-ONYX 'AFTER PRIDE' at DSTRKT Club Berlin on Sat 24 Jul, Berlin. 5 artists: DICE, Dj Schnake, DJ SUSI and HANÀ and 1 more. See the line-up on soundcheck.
+ONYX 'AFTER PRIDE' at DSTRKT Club Berlin on Sat 24 Jul, Berlin. 5 artists: DICE, Dj Schnake, DJ SUSI and HANÀ and 1 more. Trance and Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

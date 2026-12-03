@@ -1,8 +1,8 @@
 # Joya Astou
 
-Joya Astou is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WAS., Utrecht on Sat, 19 Dec 2026.
+Joya Astou is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WAS., Utrecht on Sat, 19 Dec 2026.
 
-Joya Astou is a techno and minimal techno artist based in Netherlands, with 44 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and Utrecht. Often billed alongside Prance, Delano Legito and Mees Javois. Next up: WAS., Utrecht on Sat 19 Dec.
+Joya Astou is a techno and house artist based in Netherlands, with 44 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and Utrecht. Often billed alongside Prance, Delano Legito and Mees Javois. Next up: WAS., Utrecht on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Joya Astou is a techno and minimal techno artist based in Netherlands, with 44 g
 
 Prance, Delano Legito, Mees Javois
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joyaastou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joyaastou/)*

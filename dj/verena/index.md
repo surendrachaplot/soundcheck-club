@@ -1,6 +1,6 @@
 # Verena
 
-Verena is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at halle02, Heidelberg on Sat, 9 Jan 2027.
+Verena is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at halle02, Heidelberg on Sat, 9 Jan 2027.
 
 Verena is a techno and house artist based in Germany, with 9 gigs on soundcheck across Berlin, Copenhagen, Frankfurt and Hamburg and 2 more. Often billed alongside Danjo, Falke and Hardy Heller. Next up: halle02, Heidelberg on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Verena is a techno and house artist based in Germany, with 9 gigs on soundcheck 
 
 Danjo, Falke, Hardy Heller
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/verena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/verena/)*

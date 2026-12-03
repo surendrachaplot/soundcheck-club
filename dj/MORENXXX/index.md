@@ -1,14 +1,15 @@
 # MORENXXX
 
-MORENXXX is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
+MORENXXX is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
 
-MORENXXX is a techno and club artist based in United States of America, with 132 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 11 more. Often billed alongside LOKA (US), Shyboi and Juliana Huxtable. Next up: Nowadays, New York City on Sat 5 Dec.
+MORENXXX is a techno and club artist based in United States of America, with 133 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 11 more. Often billed alongside LOKA (US), Shyboi and Juliana Huxtable. Next up: Nowadays, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Nowadays | New York City |
+| Thu, 24 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Sat, 30 Jan 2027 | TBA | Los Angeles |
 
 ## Recently played
@@ -26,4 +27,4 @@ MORENXXX is a techno and club artist based in United States of America, with 132
 
 LOKA (US), Shyboi, Juliana Huxtable
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/MORENXXX/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/MORENXXX/)*

@@ -1,8 +1,8 @@
 # Ricardo Rodriguez
 
-Ricardo Rodriguez is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Mon, 7 Dec 2026.
+Ricardo Rodriguez is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Mon, 7 Dec 2026.
 
-Ricardo Rodriguez is a techno and house artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside Frankie Flowerz, *Tia* and ANouch. Next up: KitKatClub, Berlin on Mon 7 Dec.
+Ricardo Rodriguez is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside Frankie Flowerz, *Tia* and Alessio Collina. Next up: KitKatClub, Berlin on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Ricardo Rodriguez is a techno and house artist based in Germany, with 13 gigs on
 
 ## Shares bills with
 
-Frankie Flowerz, *Tia*, ANouch
+Frankie Flowerz, *Tia*, Alessio Collina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardorodriguez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardorodriguez/)*

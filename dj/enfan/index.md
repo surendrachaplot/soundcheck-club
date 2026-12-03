@@ -1,6 +1,6 @@
 # ENFAN
 
-ENFAN is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mia Mao, Paris on Sat, 26 Dec 2026.
+ENFAN is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mia Mao, Paris on Sat, 26 Dec 2026.
 
 ENFAN is a techno and hardcore artist based in United States of America, with 35 gigs on soundcheck across Antwerp, Berlin, Cologne and Karlsruhe and 7 more. Often billed alongside KARAH, Cassie Raptor and Lolalita. Next up: Mia Mao, Paris on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ ENFAN is a techno and hardcore artist based in United States of America, with 35
 
 KARAH, Cassie Raptor, Lolalita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enfan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enfan/)*

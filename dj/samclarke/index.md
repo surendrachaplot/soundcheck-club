@@ -1,8 +1,8 @@
 # Sam Clarke
 
-Sam Clarke is a Techno and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Sat, 12 Dec 2026.
+Sam Clarke is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Sat, 12 Dec 2026.
 
-Sam Clarke is a techno and broken beat artist based in United States of America, with 27 gigs on soundcheck across Athens, Berlin, Brussels and Copenhagen and 4 more. Often billed alongside planetperris, Perris and truthspeaker. Next up: Club Rawhide, New York City on Sat 12 Dec.
+Sam Clarke is a techno and ambient artist based in United States of America, with 27 gigs on soundcheck across Athens, Berlin, Brussels and Copenhagen and 4 more. Often billed alongside planetperris, Perris and truthspeaker. Next up: Club Rawhide, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sam Clarke is a techno and broken beat artist based in United States of America,
 
 planetperris, Perris, truthspeaker
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samclarke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samclarke/)*

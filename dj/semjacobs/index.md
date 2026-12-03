@@ -1,6 +1,6 @@
 # Sem Jacobs
 
-Sem Jacobs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Whitehouse, The Hague on Sat, 27 Feb 2027.
+Sem Jacobs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Whitehouse, The Hague on Sat, 27 Feb 2027.
 
 Sem Jacobs is a house and tech house artist based in Netherlands, with 51 gigs on soundcheck across Amsterdam, Athens, Austin and Brisbane and 16 more. Often billed alongside Franky Rizardo, Ranger Trucco and Benny Rodrigues. Next up: Whitehouse, The Hague on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Sem Jacobs is a house and tech house artist based in Netherlands, with 51 gigs o
 
 Franky Rizardo, Ranger Trucco, Benny Rodrigues
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semjacobs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semjacobs/)*

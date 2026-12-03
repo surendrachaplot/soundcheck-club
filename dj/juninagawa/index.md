@@ -1,6 +1,6 @@
 # JUN INAGAWA
 
-JUN INAGAWA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
+JUN INAGAWA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
 
 JUN INAGAWA is a techno and house artist based in Japan, with 202 gigs on soundcheck across Brussels, Hanoi, Ho Chi Minh City and Kyoto and 5 more. Often billed alongside ecec, Eichi Abe and Licaxxx. Next up: MIDNIGHT EAST, Tokyo on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ JUN INAGAWA is a techno and house artist based in Japan, with 202 gigs on soundc
 
 ecec, Eichi Abe, Licaxxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juninagawa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juninagawa/)*

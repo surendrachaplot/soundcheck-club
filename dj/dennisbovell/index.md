@@ -1,8 +1,8 @@
 # Dennis Bovell
 
-Dennis Bovell is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jazz Cafe, London on Sun, 24 Jan 2027.
+Dennis Bovell is a Dub and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jazz Cafe, London on Sun, 24 Jan 2027.
 
-Dennis Bovell is a dub and dancehall artist based in Barbados, with 24 gigs on soundcheck across Barcelona, Berlin, London and Manchester and 3 more. Often billed alongside Alex Kassian, Elijah Minnelli and Emma-Jean Thackray. Next up: The Jazz Cafe, London on Sun 24 Jan.
+Dennis Bovell is a dub and dancehall artist based in Barbados, with 24 gigs on soundcheck across Barcelona, Berlin, London and Manchester and 3 more. Often billed alongside Alex Kassian, babyschön and Elijah Minnelli. Next up: The Jazz Cafe, London on Sun 24 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dennis Bovell is a dub and dancehall artist based in Barbados, with 24 gigs on s
 
 ## Shares bills with
 
-Alex Kassian, Elijah Minnelli, Emma-Jean Thackray
+Alex Kassian, babyschön, Elijah Minnelli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dennisbovell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dennisbovell/)*

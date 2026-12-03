@@ -1,6 +1,6 @@
 # Bella
 
-Bella is a music venue in San Francisco/Oakland with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Daft Disko: NEW YEARS EVE [San Francisco]" on Thu, 31 Dec 2026.
+Bella is a music venue in San Francisco/Oakland with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Daft Disko: NEW YEARS EVE [San Francisco]" on Thu, 31 Dec 2026.
 
 Bella is a music venue in San Francisco/Oakland listed on soundcheck. 1 upcoming gig, with line-ups including DJ Meikee Magnetic. See dates, start times and who's playing. 316 11th St., San Francisco, CA 94103.
 
@@ -14,4 +14,4 @@ Bella is a music venue in San Francisco/Oakland listed on soundcheck. 1 upcoming
 
 316 11th St., San Francisco, CA 94103, San Francisco/Oakland
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/bella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/bella/)*

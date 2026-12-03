@@ -1,8 +1,8 @@
 # P4 (1)
 
-P4 (1) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+P4 (1) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-P4 is a tech house and house artist based in Italy, with 6 gigs on soundcheck across Barcelona, Ibiza, Naples and Thailand. Often billed alongside Afrodite, Aga and Alex Albrecht. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+P4 is a house and tech house artist based in Italy, with 6 gigs on soundcheck across Barcelona, Ibiza, Naples and Thailand. Often billed alongside Afrodite, Aga and Alex Albrecht. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ P4 is a tech house and house artist based in Italy, with 6 gigs on soundcheck ac
 
 Afrodite (2), Aga, Alex Albrecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p4-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p4-1/)*

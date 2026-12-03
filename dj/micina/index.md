@@ -1,8 +1,8 @@
 # micina
 
-micina is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
+micina is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
 
-micina is a techno and trance artist based in Germany, with 17 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Bunny Tsukino, Leeza and Cleo SNK. Next up: Blue Velvet, Berlin on Fri 1 Jan.
+micina is a techno and jungle artist based in Germany, with 17 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Bunny Tsukino, Leeza and Cleo SNK. Next up: Blue Velvet, Berlin on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ micina is a techno and trance artist based in Germany, with 17 gigs on soundchec
 
 Bunny Tsukino, Leeza (2), Cleo SNK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micina/)*

@@ -1,6 +1,6 @@
 # SYMON
 
-SYMON is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
+SYMON is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
 
 SYMON is a techno and house artist based in Germany, with 45 gigs on soundcheck across Amsterdam, Berlin, Lisbon and Mannheim and 2 more. Often billed alongside AHURA, Jannis Maxim and David Löhlein. Next up: Lehmann Club, Stuttgart on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ SYMON is a techno and house artist based in Germany, with 45 gigs on soundcheck 
 
 AHURA, Jannis Maxim, David Löhlein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/symon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/symon/)*

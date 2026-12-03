@@ -1,8 +1,8 @@
 # KABOCANA
 
-KABOCANA is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cupra City Garage Manchester, Manchester on Fri, 4 Dec 2026.
+KABOCANA is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cupra City Garage Manchester, Manchester on Fri, 4 Dec 2026.
 
-KABOCANA is a garage and bass artist based in United Kingdom, with 16 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside FXCKBOUT, BUTCHABOI and LUMIINA. Next up: Cupra City Garage Manchester, Manchester on Fri 4 Dec.
+KABOCANA is a bass and garage artist based in United Kingdom, with 16 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside FXCKBOUT, BUTCHABOI and LUMIINA. Next up: Cupra City Garage Manchester, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KABOCANA is a garage and bass artist based in United Kingdom, with 16 gigs on so
 
 FXCKBOUT, BUTCHABOI, LUMIINA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabocana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kabocana/)*

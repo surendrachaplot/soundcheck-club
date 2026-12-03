@@ -1,8 +1,8 @@
 # Jynx
 
-Jynx is a Techno and Drill artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
+Jynx is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
 
-Jynx is a techno and drill artist, with 5 gigs on soundcheck across Chicago, Leeds, Melbourne and Paris. Often billed alongside Adorio, Aggro and Anthony Nicholson. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
+Jynx is a techno and deep house artist, with 5 gigs on soundcheck across Chicago, Leeds, Melbourne and Paris. Often billed alongside Adorio, Aggro and Anthony Nicholson. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Jynx is a techno and drill artist, with 5 gigs on soundcheck across Chicago, Lee
 
 Adorio, Aggro, Anthony Nicholson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jynx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jynx/)*

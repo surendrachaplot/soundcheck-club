@@ -1,8 +1,8 @@
 # Switch Angel
 
-Switch Angel is a Electronica and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sound House, Dublin on Thu, 10 Dec 2026.
+Switch Angel is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sound House, Dublin on Thu, 10 Dec 2026.
 
-Switch Angel is an electronica and trance artist based in United States of America, with 12 gigs on soundcheck across Austin, Boston, Dublin and London and 5 more. Often billed alongside Wolf Cutt, Alice Longyu Gao and Ava Blank. Next up: The Sound House, Dublin on Thu 10 Dec.
+Switch Angel is an electronica and experimental artist based in United States of America, with 12 gigs on soundcheck across Austin, Boston, Dublin and London and 5 more. Often billed alongside Wolf Cutt, Alice Longyu Gao and Ava Blank. Next up: The Sound House, Dublin on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Switch Angel is an electronica and trance artist based in United States of Ameri
 
 Wolf Cutt, Alice Longyu Gao, Ava Blank
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/switchangel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/switchangel/)*

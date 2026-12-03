@@ -1,6 +1,6 @@
 # Bailey (UK)
 
-Bailey (UK) is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 4 Dec 2026.
+Bailey (UK) is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Notting Hill Arts Club, London on Fri, 4 Dec 2026.
 
 Bailey (UK) is a drum & bass and jungle artist based in United Kingdom, with 53 gigs on soundcheck across Adelaide, Barcelona, Berlin and Brighton and 15 more. Often billed alongside Grooverider, Ray Keith and Fabio. Next up: Notting Hill Arts Club, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Bailey (UK) is a drum & bass and jungle artist based in United Kingdom, with 53 
 
 Grooverider, Ray Keith, Fabio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baileyuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baileyuk/)*

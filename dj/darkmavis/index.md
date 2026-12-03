@@ -1,8 +1,8 @@
 # darkmavis
 
-darkmavis is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slane Castle, Ireland on Thu, 31 Dec 2026.
+darkmavis is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slane Castle, Ireland on Thu, 31 Dec 2026.
 
-darkmavis is a trance and techno artist based in Ireland, with 55 gigs on soundcheck across Cork, Dublin, Edinburgh and Ireland and 3 more. Often billed alongside JWY, Shannen Blessing and Surka. Next up: Slane Castle, Ireland on Thu 31 Dec.
+darkmavis is a trance and techno artist based in Ireland, with 55 gigs on soundcheck across Cork, Dublin, Edinburgh and Ireland and 3 more. Often billed alongside acid dave, JWY and Shannen Blessing. Next up: Slane Castle, Ireland on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ darkmavis is a trance and techno artist based in Ireland, with 55 gigs on soundc
 
 ## Shares bills with
 
-JWY (1), Shannen Blessing, Surka (1)
+acid dave, JWY (1), Shannen Blessing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmavis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkmavis/)*

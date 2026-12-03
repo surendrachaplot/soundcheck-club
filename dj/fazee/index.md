@@ -1,8 +1,8 @@
 # Fazee
 
-Fazee is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zu Mir Oder Zu Dir, Berlin on Thu, 10 Dec 2026.
+Fazee is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zu Mir Oder Zu Dir, Berlin on Thu, 10 Dec 2026.
 
-Fazee is a minimal and tech house artist based in Morocco, with 7 gigs on soundcheck across Berlin. Often billed alongside Fanfarrosa, vico and Alfret. Next up: Zu Mir Oder Zu Dir, Berlin on Thu 10 Dec.
+Fazee is a house and minimal artist based in Morocco, with 7 gigs on soundcheck across Berlin. Often billed alongside Fanfarrosa, vico and Alfret. Next up: Zu Mir Oder Zu Dir, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Fazee is a minimal and tech house artist based in Morocco, with 7 gigs on soundc
 
 Fanfarrosa, vico, Alfret
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fazee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fazee/)*

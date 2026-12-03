@@ -1,6 +1,6 @@
 # Caballeri
 
-Caballeri is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oven Club, Valencia on Fri, 18 Dec 2026.
+Caballeri is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oven Club, Valencia on Fri, 18 Dec 2026.
 
 Caballeri is a house and tech house artist based in Spain, with 22 gigs on soundcheck across Barcelona and Valencia. Often billed alongside Camiel Daamen, Pizzicatto and Varis. Next up: Oven Club, Valencia on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Caballeri is a house and tech house artist based in Spain, with 22 gigs on sound
 
 Camiel Daamen, Pizzicatto, Varis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caballeri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caballeri/)*

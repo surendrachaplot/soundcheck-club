@@ -1,6 +1,6 @@
 # LOPEZ (PT)
 
-LOPEZ (PT) is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
+LOPEZ (PT) is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
 
 LOPEZ (PT) is a tech house and techno artist, with 8 gigs on soundcheck across Berlin and London. Often billed alongside NEFFE, Paulo PG and Andy M. Next up: Der Weiße Hase, Berlin on Sat 19 Dec.
 
@@ -24,4 +24,4 @@ LOPEZ (PT) is a tech house and techno artist, with 8 gigs on soundcheck across B
 
 NEFFE, Paulo PG, Andy M
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lopez-pt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lopez-pt/)*

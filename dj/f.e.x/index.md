@@ -1,8 +1,8 @@
 # F.E.X
 
-F.E.X is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Underclub, Alicante on Fri, 4 Dec 2026.
+F.E.X is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Underclub, Alicante on Fri, 4 Dec 2026.
 
-F.E.X is a tech house and house artist based in France, with 5 gigs on soundcheck across Alicante, Madrid and Paris. Often billed alongside Giorgio Robles, Human Halo and Nemec. Next up: Underclub, Alicante on Fri 4 Dec.
+F.E.X is a house and tech house artist based in France, with 5 gigs on soundcheck across Alicante, Madrid and Paris. Often billed alongside Giorgio Robles, Human Halo and Nemec. Next up: Underclub, Alicante on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ F.E.X is a tech house and house artist based in France, with 5 gigs on soundchec
 
 Giorgio Robles, Human Halo, Nemec
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/f.e.x/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/f.e.x/)*

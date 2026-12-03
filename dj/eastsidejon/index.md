@@ -1,6 +1,6 @@
 # Eastside Jon
 
-Eastside Jon is a Disco and Funk / Soul artist with 16 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiesling, Detroit on Sun, 6 Dec 2026.
+Eastside Jon is a Disco and Funk / Soul artist with 16 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kiesling, Detroit on Sun, 6 Dec 2026.
 
 Eastside Jon is a disco and funk / soul artist based in United States of America, with 179 gigs on soundcheck across Detroit. Often billed alongside ERNO (US), John Collins (US) and Andrés. Next up: Kiesling, Detroit on Sun 6 Dec.
 
@@ -36,4 +36,4 @@ Eastside Jon is a disco and funk / soul artist based in United States of America
 
 ERNO (US), John Collins (US), Andrés
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eastsidejon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eastsidejon/)*

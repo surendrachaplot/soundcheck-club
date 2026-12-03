@@ -1,6 +1,6 @@
 # Marabou
 
-Marabou is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ciao ciao Bar, Berlin on Fri, 4 Dec 2026.
+Marabou is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ciao ciao Bar, Berlin on Fri, 4 Dec 2026.
 
 Marabou is a house artist based in Germany, with 12 gigs on soundcheck across Berlin and Paris. Often billed alongside Cara Carpaccio, Kotelett and Lisbird. Next up: ciao ciao Bar, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Marabou is a house artist based in Germany, with 12 gigs on soundcheck across Be
 
 Cara Carpaccio, Kotelett, Lisbird
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marabou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marabou/)*

@@ -1,8 +1,8 @@
 # HNGVR
 
-HNGVR is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Campidarte Sardegna, Sardinia on Sun, 14 Mar 2027.
+HNGVR is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Campidarte Sardegna, Sardinia on Sun, 14 Mar 2027.
 
-HNGVR is a bass and drum & bass artist based in Italy, with 7 gigs on soundcheck across Berlin, Bologna, London and Sardinia. Often billed alongside Inuza, Pressa and Last Life. Next up: Campidarte Sardegna, Sardinia on Sun 14 Mar.
+HNGVR is a bass and breakbeat artist based in Italy, with 7 gigs on soundcheck across Berlin, Bologna, London and Sardinia. Often billed alongside Inuza, Pressa and alllone. Next up: Campidarte Sardegna, Sardinia on Sun 14 Mar.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ HNGVR is a bass and drum & bass artist based in Italy, with 7 gigs on soundcheck
 
 ## Shares bills with
 
-Inuza, Pressa, Last Life
+Inuza, Pressa, alllone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hngvr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hngvr/)*

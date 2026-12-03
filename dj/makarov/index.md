@@ -1,8 +1,8 @@
 # Makarov
 
-Makarov is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cross Club, Prague on Sat, 5 Dec 2026.
+Makarov is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cross Club, Prague on Sat, 5 Dec 2026.
 
-Makarov is an industrial and techno artist based in Germany, with 3 gigs on soundcheck across Amsterdam and Prague. Often billed alongside Daniel Neighbour, Ejdm and Jøel. Next up: Cross Club, Prague on Sat 5 Dec.
+Makarov is an industrial and techno artist based in Germany, with 3 gigs on soundcheck across Amsterdam and Prague. Often billed alongside Daniel Neighbour, Ejdm and inKKiss. Next up: Cross Club, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Makarov is an industrial and techno artist based in Germany, with 3 gigs on soun
 
 ## Shares bills with
 
-Daniel Neighbour, Ejdm, Jøel
+Daniel Neighbour, Ejdm, inKKiss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makarov/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/makarov/)*

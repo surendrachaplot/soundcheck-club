@@ -1,6 +1,6 @@
 # VIPER BLOND
 
-VIPER BLOND is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Sat, 9 Jan 2027.
+VIPER BLOND is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bambi's, Toronto on Sat, 9 Jan 2027.
 
 VIPER BLOND is a techno and house artist, with 8 gigs on soundcheck across Montreal, New York City, Tokyo and Toronto and 1 more. Often billed alongside Prince Batrick, 3l3d3p and Ard1n. Next up: Bambi's, Toronto on Sat 9 Jan.
 
@@ -24,4 +24,4 @@ VIPER BLOND is a techno and house artist, with 8 gigs on soundcheck across Montr
 
 Prince Batrick, 3l3d3p, Ard1n
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viperblond/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viperblond/)*

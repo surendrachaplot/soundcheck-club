@@ -1,6 +1,6 @@
 # Dizzy & Lance
 
-Dizzy & Lance is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
+Dizzy & Lance is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Thu, 3 Dec 2026.
 
 Dizzy & Lance are a house and techno duo based in Germany, with 17 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Murphy (DE), Esteban De Haro and Jakob Seidensticker. Next up: Golden Gate, Berlin on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Dizzy & Lance are a house and techno duo based in Germany, with 17 gigs on sound
 
 Murphy (DE), Esteban De Haro, Jakob Seidensticker
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dizzylance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dizzylance/)*

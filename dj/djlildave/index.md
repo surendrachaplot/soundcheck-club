@@ -1,6 +1,6 @@
 # DJ lil'dave
 
-DJ lil'dave is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Icebox Project Space, Philadelphia on Sat, 12 Dec 2026.
+DJ lil'dave is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Icebox Project Space, Philadelphia on Sat, 12 Dec 2026.
 
 DJ lil'dave is a funk / soul and house artist based in United States of America, with 21 gigs on soundcheck across Miami and Philadelphia. Often billed alongside DJ Dommis, Rebel Foster and Chris Burrell. Next up: Icebox Project Space, Philadelphia on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DJ lil'dave is a funk / soul and house artist based in United States of America,
 
 DJ Dommis, Rebel Foster, Chris Burrell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlildave/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlildave/)*

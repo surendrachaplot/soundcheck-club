@@ -1,8 +1,8 @@
 # Vex Noir
 
-Vex Noir is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
+Vex Noir is a Industrial and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
 
-Vex Noir is a techno and industrial artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ANFS, GLASSBASS and Nnamael. Next up: TBA, Berlin on Sat 12 Dec.
+Vex Noir is an industrial and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside ANFS, GLASSBASS and Nnamael. Next up: TBA, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Vex Noir is a techno and industrial artist based in Germany, with 8 gigs on soun
 
 ANFS, GLASSBASS, Nnamael
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vexnoir/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vexnoir/)*

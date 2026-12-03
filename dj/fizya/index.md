@@ -1,8 +1,8 @@
 # Fizya
 
-Fizya is a Electronica and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quartiere Intelligente, Naples on Sat, 5 Dec 2026.
+Fizya is a Electronica and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Quartiere Intelligente, Naples on Sat, 5 Dec 2026.
 
-Fizya is an electronica and trance artist based in Italy, with 11 gigs on soundcheck across Milan, Naples and Rome. Often billed alongside Rubina, Ivan Carbone and AIN'T GEORGE. Next up: Quartiere Intelligente, Naples on Sat 5 Dec.
+Fizya is an electronica and acid artist based in Italy, with 11 gigs on soundcheck across Milan, Naples and Rome. Often billed alongside Rubina, Ivan Carbone and Achieh. Next up: Quartiere Intelligente, Naples on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fizya is an electronica and trance artist based in Italy, with 11 gigs on soundc
 
 ## Shares bills with
 
-Rubina, Ivan Carbone, AIN'T GEORGE
+Rubina, Ivan Carbone, Achieh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fizya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fizya/)*

@@ -1,6 +1,6 @@
 # NOYZ
 
-NOYZ is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Onder Hans, Amsterdam on Thu, 3 Dec 2026.
+NOYZ is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Onder Hans, Amsterdam on Thu, 3 Dec 2026.
 
 NOYZ is a house and tech house artist, with 9 gigs on soundcheck across Amsterdam, Los Angeles, Medellin and Paris and 1 more. Often billed alongside ALVARO C, Bownce and CADAVID. Next up: Onder Hans, Amsterdam on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ NOYZ is a house and tech house artist, with 9 gigs on soundcheck across Amsterda
 
 ALVARO C, Bownce, CADAVID
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noyz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noyz/)*

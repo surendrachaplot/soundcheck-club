@@ -1,8 +1,8 @@
 # DeepChord
 
-DeepChord is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Agora Records, Los Angeles on Sat, 13 Feb 2027.
+DeepChord is a Dub Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Agora Records, Los Angeles on Sat, 13 Feb 2027.
 
-DeepChord is a techno and dub techno artist based in United States of America, with 14 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Berlin and 6 more. Often billed alongside Claudio PRC, Helena Hauff and K Wata. Next up: Agora Records, Los Angeles on Sat 13 Feb.
+DeepChord is a dub techno and techno artist based in United States of America, with 14 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Berlin and 6 more. Often billed alongside adobeprincess, aka-Sol and Claudio PRC. Next up: Agora Records, Los Angeles on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DeepChord is a techno and dub techno artist based in United States of America, w
 
 ## Shares bills with
 
-Claudio PRC, Helena Hauff, K Wata
+adobeprincess, aka-Sol, Claudio PRC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepchord/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deepchord/)*

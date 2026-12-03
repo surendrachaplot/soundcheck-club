@@ -1,6 +1,6 @@
 # GO$PEL
 
-GO$PEL is a Techno and Gabber artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 8 Jan 2027.
+GO$PEL is a Techno and Gabber artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 8 Jan 2027.
 
 GO$PEL is a techno and gabber artist based in Germany, with 6 gigs on soundcheck across Cologne, Eindhoven, Glasgow and Nürnberg and 1 more. Often billed alongside LIEKS, Alignment and KRUELTY. Next up: Airport Würzburg, Nürnberg on Fri 8 Jan.
 
@@ -22,4 +22,4 @@ GO$PEL is a techno and gabber artist based in Germany, with 6 gigs on soundcheck
 
 LIEKS, Alignment, KRUELTY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gopel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gopel/)*

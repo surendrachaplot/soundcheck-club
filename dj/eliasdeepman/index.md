@@ -1,6 +1,6 @@
 # Elias Deepman
 
-Elias Deepman is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Delotrolado Club, Santiago on Fri, 11 Dec 2026.
+Elias Deepman is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Delotrolado Club, Santiago on Fri, 11 Dec 2026.
 
 Elias Deepman is a techno and acid artist based in Chile, with 51 gigs on soundcheck across Buenos Aires and Santiago. Often billed alongside NPLNSSS, Leonor Baesler and Daniela Fuzz. Next up: Delotrolado Club, Santiago on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Elias Deepman is a techno and acid artist based in Chile, with 51 gigs on soundc
 
 NPLNSSS, Leonor Baesler, Daniela Fuzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliasdeepman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliasdeepman/)*

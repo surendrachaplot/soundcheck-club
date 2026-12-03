@@ -1,6 +1,6 @@
 # Speedo
 
-Speedo is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Speedo is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 Speedo is a trance and techno artist based in United Kingdom, with 13 gigs on soundcheck across Cologne and Kyoto. Often billed alongside Bounce MC, Atzendent and BabaBass3000. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Speedo is a trance and techno artist based in United Kingdom, with 13 gigs on so
 
 Bounce MC, Atzendent, BabaBass3000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/speedo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/speedo/)*

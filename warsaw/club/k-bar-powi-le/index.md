@@ -1,6 +1,6 @@
 # K-Bar Powiśle
 
-K-Bar Powiśle is a music venue in Warsaw with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RHYTHMITICA" on Fri, 4 Dec 2026.
+K-Bar Powiśle is a music venue in Warsaw with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "RHYTHMITICA" on Fri, 4 Dec 2026.
 
 K-Bar Powiśle is a music venue in Warsaw listed on soundcheck. 6 upcoming gigs, with line-ups including bolo, CRACKD, dd (PL) and Dedenia and 2 more. See dates, start times and who's playing. aleja 3 maja i Leona Kruczkowskiego, 00-380 Warszawa.
 
@@ -19,4 +19,4 @@ K-Bar Powiśle is a music venue in Warsaw listed on soundcheck. 6 upcoming gigs,
 
 aleja 3 maja i Leona Kruczkowskiego, 00-380 Warszawa, Warsaw
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/k-bar-powi-le/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/k-bar-powi-le/)*

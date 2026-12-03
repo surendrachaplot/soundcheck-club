@@ -1,8 +1,8 @@
 # Fortier
 
-Fortier is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pulquería Vacas Verdes, Mexico City on Sat, 12 Dec 2026.
+Fortier is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pulquería Vacas Verdes, Mexico City on Sat, 12 Dec 2026.
 
-Fortier is a techno and gabber artist based in Mexico, with 6 gigs on soundcheck across Mexico City. Often billed alongside Mr. Increible, Ivxn and Alcala. Next up: Pulquería Vacas Verdes, Mexico City on Sat 12 Dec.
+Fortier is a techno and acid artist based in Mexico, with 6 gigs on soundcheck across Mexico City. Often billed alongside Mr. Increible, Ivxn and Alcala. Next up: Pulquería Vacas Verdes, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Fortier is a techno and gabber artist based in Mexico, with 6 gigs on soundcheck
 
 Mr. Increible, Ivxn, Alcala
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fortier/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fortier/)*

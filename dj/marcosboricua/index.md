@@ -1,6 +1,6 @@
 # Marcos Boricua
 
-Marcos Boricua is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at berlinClub, Madrid on Sat, 12 Dec 2026.
+Marcos Boricua is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at berlinClub, Madrid on Sat, 12 Dec 2026.
 
 Marcos Boricua is a house and disco artist based in Spain, with 54 gigs on soundcheck across Madrid. Often billed alongside DJ Marcos Boricua, Dudier and John Morales. Next up: berlinClub, Madrid on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Marcos Boricua is a house and disco artist based in Spain, with 54 gigs on sound
 
 DJ Marcos Boricua, Dudier, John Morales
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcosboricua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcosboricua/)*

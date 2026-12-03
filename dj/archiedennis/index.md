@@ -1,8 +1,8 @@
 # Archie Dennis
 
-Archie Dennis is a Electronica and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Klymax Discotheque, Bali on Fri, 25 Dec 2026.
+Archie Dennis is a Electronica and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Klymax Discotheque, Bali on Fri, 25 Dec 2026.
 
-Archie Dennis is an electronica and disco artist based in Indonesia, with 42 gigs on soundcheck across Bali. Often billed alongside Bagvs, DITA (ID) and Danny. Next up: Klymax Discotheque, Bali on Fri 25 Dec.
+Archie Dennis is an electronica and breakbeat artist based in Indonesia, with 42 gigs on soundcheck across Bali. Often billed alongside Bagvs, DITA (ID) and Danny. Next up: Klymax Discotheque, Bali on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Archie Dennis is an electronica and disco artist based in Indonesia, with 42 gig
 
 Bagvs, DITA (ID), Danny
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/archiedennis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/archiedennis/)*

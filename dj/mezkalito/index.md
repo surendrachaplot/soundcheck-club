@@ -1,8 +1,8 @@
 # Mezkalito
 
-Mezkalito is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Roderich, Berlin on Sun, 6 Dec 2026.
+Mezkalito is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Roderich, Berlin on Sun, 6 Dec 2026.
 
-Mezkalito is an electro and techno artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Aslan Venom, Caillou and DJ STRAIGHT GIRL. Next up: Roderich, Berlin on Sun 6 Dec.
+Mezkalito is an electro and house artist based in Germany, with 2 gigs on soundcheck across Berlin. Often billed alongside Aslan Venom, Caillou and DJ STRAIGHT GIRL. Next up: Roderich, Berlin on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Mezkalito is an electro and techno artist based in Germany, with 2 gigs on sound
 
 Aslan Venom, Caillou, DJ STRAIGHT GIRL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mezkalito/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mezkalito/)*

@@ -1,8 +1,8 @@
 # Hans
 
-Hans is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
+Hans is a Psytrance and IDM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
 
-Hans is a psytrance and trance artist based in Ireland, with 5 gigs on soundcheck across Berlin, Melbourne, Sydney and Tallinn. Often billed alongside $CRAIC, &more and Abdullah Miniawy. Next up: TBA, Sydney on Wed 30 Dec.
+Hans is a psytrance and idm artist based in Ireland, with 5 gigs on soundcheck across Berlin, Melbourne, Sydney and Tallinn. Often billed alongside &more, $CRAIC and Abdullah Miniawy. Next up: TBA, Sydney on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Hans is a psytrance and trance artist based in Ireland, with 5 gigs on soundchec
 
 ## Shares bills with
 
-$CRAIC, &more, Abdullah Miniawy
+&more, $CRAIC, Abdullah Miniawy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hans/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hans/)*

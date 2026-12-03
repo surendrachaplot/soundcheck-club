@@ -1,6 +1,6 @@
 # Jansons
 
-Jansons is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 18 Dec 2026.
+Jansons is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 18 Dec 2026.
 
 Jansons is a house and tech house artist based in United Kingdom, with 51 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Brighton and 12 more. Often billed alongside Prunk, Richy Ahmed and Hot Since 82. Next up: fabric, London on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Jansons is a house and tech house artist based in United Kingdom, with 51 gigs o
 
 Prunk, Richy Ahmed, Hot Since 82
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jansons-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jansons-uk/)*

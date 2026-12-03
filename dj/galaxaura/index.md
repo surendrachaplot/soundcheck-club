@@ -1,8 +1,8 @@
 # Galaxaura
 
-Galaxaura is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spartacus Potsdam, Berlin on Sat, 12 Dec 2026.
+Galaxaura is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spartacus Potsdam, Berlin on Sat, 12 Dec 2026.
 
-Galaxaura is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin, Buenos Aires, Hamburg and Leipzig. Often billed alongside Hanna Baertig, CIKO and Moodrich. Next up: Spartacus Potsdam, Berlin on Sat 12 Dec.
+Galaxaura is a house and techno artist based in Germany, with 23 gigs on soundcheck across Berlin, Buenos Aires, Hamburg and Leipzig. Often billed alongside Hanna Baertig, a:tok and CIKO. Next up: Spartacus Potsdam, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Galaxaura is a house and techno artist based in Germany, with 23 gigs on soundch
 
 ## Shares bills with
 
-Hanna Baertig, CIKO, Moodrich
+Hanna Baertig, a:tok, CIKO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galaxaura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galaxaura/)*

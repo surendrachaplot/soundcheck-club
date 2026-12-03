@@ -1,13 +1,14 @@
 # OneCanChan
 
-OneCanChan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slane Castle, Ireland on Thu, 31 Dec 2026.
+OneCanChan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kyodai, Dublin on Fri, 4 Dec 2026.
 
-OneCanChan is a house and techno artist based in Ireland, with 25 gigs on soundcheck across Cork, Dublin and Ireland. Often billed alongside Katma, Collie and K-LAH. Next up: Slane Castle, Ireland on Thu 31 Dec.
+OneCanChan is a house and techno artist based in Ireland, with 26 gigs on soundcheck across Cork, Dublin and Ireland. Often billed alongside Katma, Collie and K-LAH. Next up: Kyodai, Dublin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Kyodai | Dublin |
 | Thu, 31 Dec 2026 | Slane Castle | Ireland |
 
 ## Recently played
@@ -25,4 +26,4 @@ OneCanChan is a house and techno artist based in Ireland, with 25 gigs on soundc
 
 Katma, Collie (1), K-LAH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onecanchan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onecanchan/)*

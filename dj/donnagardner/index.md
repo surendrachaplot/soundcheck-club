@@ -1,6 +1,6 @@
 # Donna Gardner
 
-Donna Gardner is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
+Donna Gardner is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
 
 Donna Gardner is a house and funk / soul artist based in United States of America, with 101 gigs on soundcheck across Detroit. Often billed alongside DJ Moppy, Isaac Prieto and Jesse Cory. Next up: Spkrbox, Detroit on Wed 2 Dec.
 
@@ -13,6 +13,7 @@ Donna Gardner is a house and funk / soul artist based in United States of Americ
 
 ## Recently played
 
+- Spkrbox, Detroit · Wed, 2 Dec 2026
 - Traverse City Whiskey Co. Outpost, Detroit · Sat, 28 Nov 2026
 - Spkrbox, Detroit · Wed, 4 Nov 2026
 - Traverse City Whiskey Co. Outpost, Detroit · Fri, 30 Oct 2026
@@ -20,10 +21,9 @@ Donna Gardner is a house and funk / soul artist based in United States of Americ
 - TV Lounge, Detroit · Sun, 4 Oct 2026
 - Spkrbox, Detroit · Wed, 2 Sept 2026
 - Traverse City Whiskey Co. Outpost, Detroit · Sat, 29 Aug 2026
-- Spkrbox, Detroit · Wed, 5 Aug 2026
 
 ## Shares bills with
 
 DJ Moppy, Isaac Prieto, Jesse Cory
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donnagardner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donnagardner/)*

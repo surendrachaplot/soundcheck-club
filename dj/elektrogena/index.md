@@ -1,8 +1,8 @@
 # Elektrógena
 
-Elektrógena is a Electro and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 5 Dec 2026.
+Elektrógena is a Electro and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 5 Dec 2026.
 
-Elektrógena is an electro and club artist based in Spain, with 8 gigs on soundcheck across Madrid and Malaga. Often billed alongside Aizikovic, DJ F (ES) and Dan Böhler. Next up: Doggy Klœb, Malaga on Sat 5 Dec.
+Elektrógena is an electro and club artist based in Spain, with 8 gigs on soundcheck across Madrid and Malaga. Often billed alongside Aizikovic, aRDe and Dan Böhler. Next up: Doggy Klœb, Malaga on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Elektrógena is an electro and club artist based in Spain, with 8 gigs on soundc
 
 ## Shares bills with
 
-Aizikovic, DJ F (ES), Dan Böhler
+Aizikovic, aRDe, Dan Böhler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elektrogena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elektrogena/)*

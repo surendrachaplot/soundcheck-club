@@ -1,8 +1,8 @@
 # Arne
 
-Arne is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
+Arne is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
 
-Arne is a minimal and house artist, with 5 gigs on soundcheck across Antwerp, Barcelona, Brussels and Munich. Often billed alongside Calvache, Veebo and A.mo. Next up: Ampere, Antwerp on Sun 27 Dec.
+Arne is a house and minimal artist, with 5 gigs on soundcheck across Antwerp, Barcelona, Brussels and Munich. Often billed alongside Calvache, Veebo and A.mo. Next up: Ampere, Antwerp on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Arne is a minimal and house artist, with 5 gigs on soundcheck across Antwerp, Ba
 
 Calvache, Veebo, A.mo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arne/)*

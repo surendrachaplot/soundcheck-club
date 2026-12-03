@@ -1,6 +1,6 @@
 # BASIS
 
-BASIS is a music venue in Utrecht with 19 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BASIS/ Luca Agnelli/ Jo3y3t/ BP-EM/ ULTIMO" on Fri, 4 Dec 2026.
+BASIS is a music venue in Utrecht with 19 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BASIS/ Luca Agnelli/ Jo3y3t/ BP-EM/ ULTIMO" on Fri, 4 Dec 2026.
 
 BASIS is a music venue in Utrecht listed on soundcheck. 19 upcoming gigs, with line-ups including Afem Syko, Ajuma, AnD and Azzurro and 2 more. See dates, start times and who's playing. Oudegracht aan de Werf 97 3511 AL Utrecht, Netherlands.
 
@@ -23,4 +23,4 @@ BASIS is a music venue in Utrecht listed on soundcheck. 19 upcoming gigs, with l
 
 Oudegracht aan de Werf 97 3511 AL Utrecht, Netherlands, Utrecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/basis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/basis/)*

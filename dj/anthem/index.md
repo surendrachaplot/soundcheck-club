@@ -1,8 +1,8 @@
 # ANTHEM
 
-ANTHEM is a Club and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lark, Berlin on Thu, 3 Dec 2026.
+ANTHEM is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lark, Berlin on Thu, 3 Dec 2026.
 
-ANTHEM is a club and neo perreo artist based in Germany, with 8 gigs on soundcheck across Berlin, London, Montreal and Prague. Often billed alongside blastah, Chickenmilk dot com and Deer park. Next up: Lark, Berlin on Thu 3 Dec.
+ANTHEM is a club and electronica artist based in Germany, with 8 gigs on soundcheck across Berlin, London, Montreal and Prague. Often billed alongside blastah, Chickenmilk dot com and Deer park. Next up: Lark, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ ANTHEM is a club and neo perreo artist based in Germany, with 8 gigs on soundche
 
 blastah, Chickenmilk dot com, Deer park
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthem/)*

@@ -1,6 +1,6 @@
 # Dafunkas
 
-Dafunkas is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Switch Bar, Barcelona on Sat, 5 Dec 2026.
+Dafunkas is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch Bar, Barcelona on Sat, 5 Dec 2026.
 
 Dafunkas is a house and tech house artist based in Spain, with 58 gigs on soundcheck across Barcelona, Buenos Aires and Dresden. Often billed alongside Carlo Rewer, Alice Youngling and Arildo. Next up: Switch Bar, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Dafunkas is a house and tech house artist based in Spain, with 58 gigs on soundc
 
 Carlo Rewer, Alice Youngling, Arildo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dafunkas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dafunkas/)*

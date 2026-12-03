@@ -1,6 +1,6 @@
 # ERRANT
 
-ERRANT is a Deep House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+ERRANT is a Deep House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
 ERRANT is a deep house and afro house artist based in Italy, with 82 gigs on soundcheck across Barcelona, London and Milan. Often billed alongside Althoff, NIIXII and Jazz K. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ ERRANT is a deep house and afro house artist based in Italy, with 82 gigs on sou
 
 Althoff, NIIXII, Jazz K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/errant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/errant/)*

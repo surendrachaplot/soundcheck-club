@@ -1,8 +1,8 @@
 # Malur
 
-Malur is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jago, London on Fri, 11 Dec 2026.
+Malur is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jago, London on Fri, 11 Dec 2026.
 
-Malur is a disco and house artist based in Italy, with 22 gigs on soundcheck across London, Paris and Rome. Often billed alongside ARLYSS, Edible and Groove Boys Project. Next up: The Jago, London on Fri 11 Dec.
+Malur is a disco and house artist based in Italy, with 22 gigs on soundcheck across London, Paris and Rome. Often billed alongside ARLYSS, babydj and Edible. Next up: The Jago, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Malur is a disco and house artist based in Italy, with 22 gigs on soundcheck acr
 
 ## Shares bills with
 
-ARLYSS, Edible, Groove Boys Project
+ARLYSS, babydj, Edible
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malur/)*

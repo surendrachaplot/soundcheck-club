@@ -1,6 +1,6 @@
 # Les Deux
 
-Les Deux is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Sat, 19 Dec 2026.
+Les Deux is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Sat, 19 Dec 2026.
 
 Les Deux is a house and tech house artist based in France, with 14 gigs on soundcheck across Basel and Zurich. Often billed alongside Dejan, Ronny Grauer and PAULI. Next up: Supermarket, Zurich on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Les Deux is a house and tech house artist based in France, with 14 gigs on sound
 
 Dejan, Ronny Grauer, PAULI (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lesdeux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lesdeux/)*

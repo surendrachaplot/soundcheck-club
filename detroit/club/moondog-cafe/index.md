@@ -1,6 +1,6 @@
 # Moondog Cafe
 
-Moondog Cafe is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Minimal Detroit presents: GAS TAX" on Fri, 4 Dec 2026.
+Moondog Cafe is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Minimal Detroit presents: GAS TAX" on Fri, 4 Dec 2026.
 
 Moondog Cafe is a music venue in Detroit listed on soundcheck. 3 upcoming gigs, with line-ups including AIDEL, Cody Hammer, Darryl G and Human Robot and 2 more. See dates, start times and who's playing. 8045 Linwood St #2, Detroit, MI 48206.
 
@@ -16,4 +16,4 @@ Moondog Cafe is a music venue in Detroit listed on soundcheck. 3 upcoming gigs, 
 
 8045 Linwood St #2, Detroit, MI 48206, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/moondog-cafe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/moondog-cafe/)*

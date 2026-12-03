@@ -1,6 +1,6 @@
 # JM Moser
 
-JM Moser is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
+JM Moser is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location Neukolln, Berlin on Fri, 18 Dec 2026.
 
 JM Moser is a techno and club artist, with 16 gigs on soundcheck across Berlin, London, Melbourne and New York City. Often billed alongside DJ Fart in the Club, Paper-Cuts and Bell Towers. Next up: TBA - Secret Location Neukolln, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ JM Moser is a techno and club artist, with 16 gigs on soundcheck across Berlin, 
 
 DJ Fart in the Club, Paper-Cuts, Bell Towers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmmoser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jmmoser/)*

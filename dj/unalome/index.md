@@ -1,6 +1,6 @@
 # Unalome
 
-Unalome is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu, 11 Mar 2027.
+Unalome is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu, 11 Mar 2027.
 
 Unalome is a techno and tech house artist based in Netherlands, with 14 gigs on soundcheck across Amsterdam, Barcelona, Melbourne and Nijmegen and 2 more. Often billed alongside Ivano Tetelepta, Vand and ESHU. Next up: Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu 11 Mar.
 
@@ -25,4 +25,4 @@ Unalome is a techno and tech house artist based in Netherlands, with 14 gigs on 
 
 Ivano Tetelepta, Vand, ESHU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unalome/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unalome/)*

@@ -1,6 +1,6 @@
 # Toolate Groove
 
-Toolate Groove is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 18 Dec 2026.
+Toolate Groove is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 18 Dec 2026.
 
 Toolate Groove is a house and deep house artist based in Belgium, with 39 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 5 more. Often billed alongside Bass Toast, EG and Fiona Zanetti. Next up: Shelter Antwerp, Antwerp on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Toolate Groove is a house and deep house artist based in Belgium, with 39 gigs o
 
 Bass Toast, EG (1), Fiona Zanetti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toolategroove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toolategroove/)*

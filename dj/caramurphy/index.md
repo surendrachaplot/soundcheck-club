@@ -1,6 +1,6 @@
 # Cara Murphy
 
-Cara Murphy is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OneSixOne, Melbourne on Sat, 5 Dec 2026.
+Cara Murphy is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OneSixOne, Melbourne on Sat, 5 Dec 2026.
 
 Cara Murphy is a house and deep house artist based in Australia, with 210 gigs on soundcheck across Amsterdam and Melbourne. Often billed alongside Agent 86, Jay Ramon and BoyBlewe. Next up: OneSixOne, Melbourne on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Cara Murphy is a house and deep house artist based in Australia, with 210 gigs o
 
 Agent 86, Jay Ramon, BoyBlewe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caramurphy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caramurphy/)*

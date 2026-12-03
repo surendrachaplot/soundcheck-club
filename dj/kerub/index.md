@@ -1,8 +1,8 @@
 # KERUB
 
-KERUB is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at St. Anne's Parish Hall, Toronto on Fri, 18 Dec 2026.
+KERUB is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at St. Anne's Parish Hall, Toronto on Fri, 18 Dec 2026.
 
-KERUB is a house and techno artist based in Canada, with 20 gigs on soundcheck across Toronto and Vancouver. Often billed alongside moodyjooly, Hycastle and Sappho.XD. Next up: St. Anne's Parish Hall, Toronto on Fri 18 Dec.
+KERUB is a bass and experimental artist based in Canada, with 20 gigs on soundcheck across Toronto and Vancouver. Often billed alongside moodyjooly, Hycastle and Sappho.XD. Next up: St. Anne's Parish Hall, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KERUB is a house and techno artist based in Canada, with 20 gigs on soundcheck a
 
 moodyjooly, Hycastle, Sappho.XD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerub/)*

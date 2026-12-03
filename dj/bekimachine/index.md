@@ -1,8 +1,8 @@
 # BEKIMACHINE
 
-BEKIMACHINE is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
+BEKIMACHINE is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
 
-BEKIMACHINE is a techno and progressive house artist based in United Kingdom, with 12 gigs on soundcheck across Birmingham, Brighton, London and Manchester and 1 more. Often billed alongside Tris (UK), Azur and Jenkaya. Next up: Hackney Bridge, London on Sat 5 Dec.
+BEKIMACHINE is a techno and deep house artist based in United Kingdom, with 12 gigs on soundcheck across Birmingham, Brighton, London and Manchester and 1 more. Often billed alongside Tris (UK), Azur and Jenkaya. Next up: Hackney Bridge, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BEKIMACHINE is a techno and progressive house artist based in United Kingdom, wi
 
 Tris (UK), Azur, Jenkaya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bekimachine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bekimachine/)*

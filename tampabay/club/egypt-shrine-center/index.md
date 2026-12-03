@@ -1,6 +1,6 @@
 # Egypt Shrine Center
 
-Egypt Shrine Center is a music venue in Tampa Bay with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "FYNITE RAVE" on Fri, 15 Jan 2027.
+Egypt Shrine Center is a music venue in Tampa Bay with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "FYNITE RAVE" on Fri, 15 Jan 2027.
 
 Egypt Shrine Center is a music venue in Tampa Bay listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Egypt Shrine Center is a music venue in Tampa Bay listed on soundcheck. 1 upcomi
 | --- | --- | --- |
 | Fri, 15 Jan 2027 | FYNITE RAVE |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tampabay/club/egypt-shrine-center/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tampabay/club/egypt-shrine-center/)*

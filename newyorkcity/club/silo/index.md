@@ -1,6 +1,6 @@
 # SILO
 
-SILO is a music venue in New York City with 29 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BNYX presents ESC" on Wed, 2 Dec 2026.
+SILO is a music venue in New York City with 29 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BNYX presents ESC" on Wed, 2 Dec 2026.
 
 SILO is a music venue in New York City listed on soundcheck. 29 upcoming gigs, with line-ups including Anthony Romano, Bella Hex, Broken Hill and ceviché and 2 more. See dates, start times and who's playing. 90 Scott Ave, East Williamsburg, Brooklyn.
 
@@ -23,4 +23,4 @@ SILO is a music venue in New York City listed on soundcheck. 29 upcoming gigs, w
 
 90 Scott Ave, East Williamsburg, Brooklyn, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/silo/)*

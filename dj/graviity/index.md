@@ -1,8 +1,8 @@
 # GRAViiTY
 
-GRAViiTY is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Xero Club, Medellin on Sat, 12 Dec 2026.
+GRAViiTY is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Xero Club, Medellin on Sat, 12 Dec 2026.
 
-GRAViiTY is a techno and psytrance artist based in Switzerland, with 26 gigs on soundcheck across Barcelona, Brussels, Dublin and Istanbul and 9 more. Often billed alongside EARGASM GOD, billx and LESSSS. Next up: TBA - Xero Club, Medellin on Sat 12 Dec.
+GRAViiTY is a techno and psytrance artist based in Switzerland, with 26 gigs on soundcheck across Barcelona, Brussels, Dublin and Istanbul and 9 more. Often billed alongside billx, EARGASM GOD and LESSSS. Next up: TBA - Xero Club, Medellin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ GRAViiTY is a techno and psytrance artist based in Switzerland, with 26 gigs on 
 
 ## Shares bills with
 
-EARGASM GOD, billx, LESSSS
+billx, EARGASM GOD, LESSSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/graviity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/graviity/)*

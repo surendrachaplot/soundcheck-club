@@ -1,6 +1,6 @@
 # Olympe4000
 
-Olympe4000 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
+Olympe4000 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
 
 Olympe4000 is a techno and house artist based in France, with 116 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 33 more. Often billed alongside Pablo Bozzi, LB aka LABAT and Belaria. Next up: Le Trabendo, Paris on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Olympe4000 is a techno and house artist based in France, with 116 gigs on soundc
 
 Pablo Bozzi, LB aka LABAT, Belaria
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olympe4000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olympe4000/)*

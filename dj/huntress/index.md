@@ -1,6 +1,6 @@
 # HUNTRESS
 
-HUNTRESS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Glasgow on Thu, 17 Dec 2026.
+HUNTRESS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Glasgow on Thu, 17 Dec 2026.
 
 HUNTRESS is a techno and trance artist based in United Kingdom, with 42 gigs on soundcheck across Dundee, Edinburgh, Glasgow and London. Often billed alongside Miss Cabbage, Babyjaii and Salam Kitty. Next up: Stereo, Glasgow on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ HUNTRESS is a techno and trance artist based in United Kingdom, with 42 gigs on 
 
 Miss Cabbage, Babyjaii, Salam Kitty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/huntress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/huntress/)*

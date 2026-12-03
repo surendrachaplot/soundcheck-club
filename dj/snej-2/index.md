@@ -1,8 +1,8 @@
 # Snej
 
-Snej is a Electro and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jalousy, Brussels on Thu, 31 Dec 2026.
+Snej is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jalousy, Brussels on Thu, 31 Dec 2026.
 
-Snej is an electro and minimal artist based in Belgium, with 26 gigs on soundcheck across Barcelona and Brussels. Often billed alongside PHIL, KAYU and Kappen. Next up: Jalousy, Brussels on Thu 31 Dec.
+Snej is an electro and house artist based in Belgium, with 26 gigs on soundcheck across Barcelona and Brussels. Often billed alongside PHIL, Kappen and KAYU. Next up: Jalousy, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Snej is an electro and minimal artist based in Belgium, with 26 gigs on soundche
 
 ## Shares bills with
 
-PHIL (5), KAYU, Kappen
+PHIL (5), Kappen, KAYU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snej-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snej-2/)*

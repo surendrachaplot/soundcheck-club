@@ -1,6 +1,6 @@
 # Diluet
 
-Diluet is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
+Diluet is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
 
 Diluet is a techno and electronica artist based in Colombia, with 14 gigs on soundcheck across Bogotá. Often billed alongside COBRETTI, Dubnivm and Iris Leidenschaft. Next up: Chapinero, Bogotá on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Diluet is a techno and electronica artist based in Colombia, with 14 gigs on sou
 
 COBRETTI, Dubnivm, Iris Leidenschaft
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diluet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diluet/)*

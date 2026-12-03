@@ -1,6 +1,6 @@
 # EMA (1)
 
-EMA (1) is a Bass and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
+EMA (1) is a Bass and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
 
 EMA is a bass and techno artist based in Ireland, with 122 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 33 more. Often billed alongside Darwin, Beatrice M. and Mia Koden. Next up: RSO.BERLIN, Berlin on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ EMA is a bass and techno artist based in Ireland, with 122 gigs on soundcheck ac
 
 Darwin, Beatrice M., Mia Koden
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ema-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ema-1/)*

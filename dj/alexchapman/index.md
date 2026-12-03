@@ -1,8 +1,8 @@
 # Alex Chapman
 
-Alex Chapman is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
+Alex Chapman is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
 
-Alex Chapman is a club and pop artist based in United States of America, with 29 gigs on soundcheck across Chicago, Ibiza, London and Los Angeles and 6 more. Often billed alongside Zoe Gitter, MALUGI and VTSS. Next up: The Miami Beach Edition, Miami on Thu 3 Dec.
+Alex Chapman is a club and pop artist based in United States of America, with 29 gigs on soundcheck across Chicago, Ibiza, London and Los Angeles and 6 more. Often billed alongside Zoe Gitter, flirty800 and MALUGI. Next up: The Miami Beach Edition, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Alex Chapman is a club and pop artist based in United States of America, with 29
 
 ## Shares bills with
 
-Zoe Gitter, MALUGI, VTSS
+Zoe Gitter, flirty800, MALUGI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexchapman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexchapman/)*

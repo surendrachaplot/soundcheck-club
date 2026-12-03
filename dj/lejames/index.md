@@ -1,6 +1,6 @@
 # Le James
 
-Le James is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Sat, 26 Dec 2026.
+Le James is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dual, Bangkok on Sat, 26 Dec 2026.
 
 Le James is a techno and house artist based in Vietnam, with 16 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Seoul and 2 more. Often billed alongside Jimin, Dusan Nikolic and Jirus (MELA). Next up: Dual, Bangkok on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Le James is a techno and house artist based in Vietnam, with 16 gigs on soundche
 
 Jimin, Dusan Nikolic, Jirus (MELA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lejames/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lejames/)*

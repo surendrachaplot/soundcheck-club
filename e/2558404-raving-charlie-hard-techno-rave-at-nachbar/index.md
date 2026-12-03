@@ -1,10 +1,10 @@
 # RAVING CHARLIE: Hard Techno / Rave at nachbar
 
-RAVING CHARLIE: Hard Techno / Rave at nachbar on Wed 13 Jan, Amsterdam. Techno and Hardcore. See the line-up on soundcheck.
+RAVING CHARLIE: Hard Techno / Rave at nachbar on Wed 3 Mar, Amsterdam. Techno and Hardcore. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Wed, 13 Jan 2027 |
+| Date | Wed, 3 Mar 2027 |
 | Venue | nachbar |
 | City | Amsterdam |
 

@@ -1,8 +1,8 @@
 # nerya
 
-nerya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
+nerya is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Melkweg, Amsterdam on Sat, 12 Dec 2026.
 
-nerya is a techno and house artist based in Turkey, with 11 gigs on soundcheck across Amsterdam, Berlin, Budapest and Istanbul and 1 more. Often billed alongside AINA.KRU, Alex Friday and Alisa Stovik. Next up: Melkweg, Amsterdam on Sat 12 Dec.
+nerya is a techno and house artist based in Turkey, with 11 gigs on soundcheck across Amsterdam, Berlin, Budapest and Istanbul and 1 more. Often billed alongside AINA.KRU, alemiko and Alex Friday. Next up: Melkweg, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ nerya is a techno and house artist based in Turkey, with 11 gigs on soundcheck a
 
 ## Shares bills with
 
-AINA.KRU, Alex Friday, Alisa Stovik
+AINA.KRU, alemiko, Alex Friday
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nerya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nerya/)*

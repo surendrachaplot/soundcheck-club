@@ -1,8 +1,8 @@
 # Noctive
 
-Noctive is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Doggy Klœb, Malaga on Fri, 1 Jan 2027.
+Noctive is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Doggy Klœb, Malaga on Fri, 1 Jan 2027.
 
-Noctive is a techno and house artist based in Spain, with 19 gigs on soundcheck across Madrid and Malaga. Often billed alongside Reisender, Spingel and FLAKØ. Next up: Doggy Klœb, Malaga on Fri 1 Jan.
+Noctive is a techno and club artist based in Spain, with 19 gigs on soundcheck across Madrid and Malaga. Often billed alongside Reisender, Spingel and FLAKØ. Next up: Doggy Klœb, Malaga on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Noctive is a techno and house artist based in Spain, with 19 gigs on soundcheck 
 
 Reisender, Spingel, FLAKØ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noctive/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noctive/)*

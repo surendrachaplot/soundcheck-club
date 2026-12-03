@@ -1,8 +1,8 @@
 # Anna Amato
 
-Anna Amato is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TCQ, Buenos Aires on Sat, 5 Dec 2026.
+Anna Amato is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TCQ, Buenos Aires on Sat, 5 Dec 2026.
 
-Anna Amato is a techno and minimal techno artist based in Italy, with 50 gigs on soundcheck across Amsterdam, Bali, Bangkok and Belgrade and 23 more. Often billed alongside Frank Sonic, Hunter/Game and Palliativ. Next up: TCQ, Buenos Aires on Sat 5 Dec.
+Anna Amato is a techno and minimal techno artist based in Italy, with 50 gigs on soundcheck across Amsterdam, Bali, Bangkok and Belgrade and 23 more. Often billed alongside bruttonetto, Frank Sonic and Hunter/Game. Next up: TCQ, Buenos Aires on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Anna Amato is a techno and minimal techno artist based in Italy, with 50 gigs on
 
 ## Shares bills with
 
-Frank Sonic, Hunter/Game, Palliativ
+bruttonetto, Frank Sonic, Hunter/Game
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annaamato/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annaamato/)*

@@ -1,8 +1,8 @@
 # DiVa Collective
 
-DiVa Collective is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
+DiVa Collective is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Druckerei Solothurn, Bern on Sat, 12 Dec 2026.
 
-DiVa Collective is a techno and psytrance artist based in Switzerland, with 9 gigs on soundcheck across Berlin, Bern, Geneva and Zurich. Often billed alongside Fernando De Matos, Kellerkind and Phonique. Next up: Druckerei Solothurn, Bern on Sat 12 Dec.
+DiVa Collective is a psytrance and techno artist based in Switzerland, with 9 gigs on soundcheck across Berlin, Bern, Geneva and Zurich. Often billed alongside Fernando De Matos, Kellerkind and Phonique. Next up: Druckerei Solothurn, Bern on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DiVa Collective is a techno and psytrance artist based in Switzerland, with 9 gi
 
 Fernando De Matos, Kellerkind, Phonique
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/divacollective/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/divacollective/)*

@@ -1,8 +1,8 @@
 # Kallax
 
-Kallax is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
+Kallax is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 19 Dec 2026.
 
-Kallax is a techno and trance artist based in Italy, with 32 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Vienna. Often billed alongside Holtz, Baby Kallax and Kardinal Bertram. Next up: Den Anden Side, Copenhagen on Sat 19 Dec.
+Kallax is a techno and house artist based in Italy, with 32 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Vienna. Often billed alongside Holtz, Baby Kallax and Kardinal Bertram. Next up: Den Anden Side, Copenhagen on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Kallax is a techno and trance artist based in Italy, with 32 gigs on soundcheck 
 
 Holtz (2), Baby Kallax, Kardinal Bertram
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kallax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kallax/)*

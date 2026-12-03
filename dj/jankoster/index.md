@@ -1,6 +1,6 @@
 # Jan Koster
 
-Jan Koster is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
+Jan Koster is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
 
 Jan Koster is a house and garage artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Bangkok, Manchester and Rotterdam. Often billed alongside EYCEE, Passion DEEZ and Runningman. Next up: SISSI'S Amsterdam, Amsterdam on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Jan Koster is a house and garage artist based in Netherlands, with 58 gigs on so
 
 EYCEE, Passion DEEZ, Runningman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jankoster/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jankoster/)*

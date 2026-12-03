@@ -1,6 +1,6 @@
 # Alex Farell
 
-Alex Farell is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempo, Glasgow on Sat, 12 Dec 2026.
+Alex Farell is a Techno and Trance artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempo, Glasgow on Sat, 12 Dec 2026.
 
 Alex Farell is a techno and trance artist based in United Kingdom, with 137 gigs on soundcheck across Aberdeen, Amsterdam, Athens and Barcelona and 45 more. Often billed alongside SIKOTI, Azyr and Faster Horses. Next up: Tempo, Glasgow on Sat 12 Dec.
 
@@ -32,4 +32,4 @@ Alex Farell is a techno and trance artist based in United Kingdom, with 137 gigs
 
 SIKOTI, Azyr, Faster Horses
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexfarell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexfarell/)*

@@ -1,8 +1,8 @@
 # Kitsta
 
-Kitsta is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Secret Location - North London, London on Fri, 4 Dec 2026.
+Kitsta is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Secret Location - North London, London on Fri, 4 Dec 2026.
 
-Kitsta is a techno and house artist based in United Kingdom, with 58 gigs on soundcheck across Bristol, Edinburgh, London and Manchester and 2 more. Often billed alongside Mystique, DaiSu and Ruby SD. Next up: Secret Location - North London, London on Fri 4 Dec.
+Kitsta is a techno and house artist based in United Kingdom, with 58 gigs on soundcheck across Bristol, Edinburgh, London and Manchester and 2 more. Often billed alongside Mystique, DaiSu and colecta. Next up: Secret Location - North London, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kitsta is a techno and house artist based in United Kingdom, with 58 gigs on sou
 
 ## Shares bills with
 
-Mystique, DaiSu, Ruby SD
+Mystique, DaiSu, colecta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitsta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitsta/)*

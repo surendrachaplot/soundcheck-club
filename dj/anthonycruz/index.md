@@ -1,6 +1,6 @@
 # Anthony Cruz
 
-Anthony Cruz is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Location Sent to Ticket Holders, Chicago on Fri, 18 Dec 2026.
+Anthony Cruz is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Location Sent to Ticket Holders, Chicago on Fri, 18 Dec 2026.
 
 Anthony Cruz is a house and minimal artist based in United States of America, with 32 gigs on soundcheck across Chicago and Detroit. Often billed alongside Double Dipp, Adorio and Buen Viaje. Next up: TBA - Location Sent to Ticket Holders, Chicago on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Anthony Cruz is a house and minimal artist based in United States of America, wi
 
 Double Dipp, Adorio, Buen Viaje
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonycruz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonycruz/)*

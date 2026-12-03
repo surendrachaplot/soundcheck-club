@@ -1,6 +1,6 @@
 # DJ Stingray 313
 
-DJ Stingray 313 is a Techno and Electro artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 4 Dec 2026.
+DJ Stingray 313 is a Techno and Electro artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden, Manchester on Fri, 4 Dec 2026.
 
 DJ Stingray 313 is a techno and electro artist based in United States of America, with 275 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 88 more. Often billed alongside Helena Hauff, DJ MELL G and Akua. Next up: Hidden, Manchester on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ DJ Stingray 313 is a techno and electro artist based in United States of America
 
 Helena Hauff, DJ MELL G, Akua
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstingray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstingray/)*

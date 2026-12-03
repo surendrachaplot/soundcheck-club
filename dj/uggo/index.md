@@ -1,6 +1,6 @@
 # Uggo
 
-Uggo is a IDM and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Next Door Records Two, London on Sat, 12 Dec 2026.
+Uggo is a IDM and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Next Door Records Two, London on Sat, 12 Dec 2026.
 
 Uggo is an idm and techno artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Sydney (SP), Lucie (UK) and Jhumka. Next up: Next Door Records Two, London on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Uggo is an idm and techno artist based in United Kingdom, with 5 gigs on soundch
 
 Sydney (SP), Lucie (UK), Jhumka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uggo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uggo/)*

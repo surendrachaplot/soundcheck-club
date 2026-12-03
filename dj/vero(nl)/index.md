@@ -1,8 +1,8 @@
 # Vero (NL)
 
-Vero (NL) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Sieraad, Amsterdam on Thu, 31 Dec 2026.
+Vero (NL) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Sieraad, Amsterdam on Thu, 31 Dec 2026.
 
-Vero (NL) is a techno and hardcore artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Berlin and Utrecht. Often billed alongside Ninsa, Darlow and Mitch de Klein. Next up: Het Sieraad, Amsterdam on Thu 31 Dec.
+Vero (NL) is a techno and electro artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Berlin and Utrecht. Often billed alongside Ninsa, Darlow and Mitch de Klein. Next up: Het Sieraad, Amsterdam on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vero (NL) is a techno and hardcore artist based in Netherlands, with 20 gigs on 
 
 Ninsa, Darlow, Mitch de Klein
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vero(nl)/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vero(nl)/)*

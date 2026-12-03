@@ -1,6 +1,6 @@
 # lebollet
 
-lebollet is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
+lebollet is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Sat, 5 Dec 2026.
 
 lebollet is a house and electronica artist based in Spain, with 70 gigs on soundcheck across Barcelona, Madrid, Malaga and Mexico City. Often billed alongside Fuentes-Guerra, Kamboya and Toni Aparisi. Next up: TBA, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ lebollet is a house and electronica artist based in Spain, with 70 gigs on sound
 
 Fuentes-Guerra, Kamboya, Toni Aparisi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lebollet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lebollet/)*

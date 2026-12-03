@@ -1,6 +1,6 @@
 # Telematic Visions
 
-Telematic Visions is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at acs,kr, Seoul on Sat, 12 Dec 2026.
+Telematic Visions is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at acs,kr, Seoul on Sat, 12 Dec 2026.
 
 Telematic Visions is a techno and bass artist based in Japan, with 46 gigs on soundcheck across Chubu, Kyoto, Seoul and Tokyo. Often billed alongside illequal, NordOst and lilbesh ramko. Next up: acs,kr, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Telematic Visions is a techno and bass artist based in Japan, with 46 gigs on so
 
 illequal, NordOst, lilbesh ramko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telematicvisions/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telematicvisions/)*

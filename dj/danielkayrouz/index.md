@@ -1,6 +1,6 @@
 # Daniel Kayrouz
 
-Daniel Kayrouz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Post Bar, Helsinki on Thu, 31 Dec 2026.
+Daniel Kayrouz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Post Bar, Helsinki on Thu, 31 Dec 2026.
 
 Daniel Kayrouz is a house and techno artist based in Finland, with 57 gigs on soundcheck across Helsinki and Stockholm. Often billed alongside Justus Valtanen, Joni DJ and Denzel. Next up: Post Bar, Helsinki on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Daniel Kayrouz is a house and techno artist based in Finland, with 57 gigs on so
 
 Justus Valtanen, Joni DJ, Denzel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielkayrouz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielkayrouz/)*

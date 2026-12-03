@@ -1,6 +1,6 @@
 # brvder jakob
 
-brvder jakob is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+brvder jakob is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 brvder jakob is a techno and trance artist based in Germany, with 44 gigs on soundcheck across Berlin, Hamburg, Leipzig and Vienna. Often billed alongside PASSA, alemiko and DJ Blockflöte 2000. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ brvder jakob is a techno and trance artist based in Germany, with 44 gigs on sou
 
 PASSA, alemiko, DJ Blockflöte 2000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brvderjakob/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brvderjakob/)*

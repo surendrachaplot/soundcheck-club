@@ -1,8 +1,8 @@
 # Kasha T
 
-Kasha T is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lido, Vancouver on Thu, 3 Dec 2026.
+Kasha T is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lido, Vancouver on Thu, 3 Dec 2026.
 
-Kasha T is a house and italo disco artist based in Canada, with 5 gigs on soundcheck across Vancouver. Often billed alongside INNEZZ, 2flowers and DF Cuke. Next up: The Lido, Vancouver on Thu 3 Dec.
+Kasha T is a house and balearic artist based in Canada, with 5 gigs on soundcheck across Vancouver. Often billed alongside INNEZZ, 2flowers and DF Cuke. Next up: The Lido, Vancouver on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Kasha T is a house and italo disco artist based in Canada, with 5 gigs on soundc
 
 INNEZZ, 2flowers, DF Cuke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kashat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kashat/)*

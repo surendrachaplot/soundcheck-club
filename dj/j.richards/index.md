@@ -1,6 +1,6 @@
 # J. Richards
 
-J. Richards is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Signal, New York City on Sat, 12 Dec 2026.
+J. Richards is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Signal, New York City on Sat, 12 Dec 2026.
 
 J. Richards is a house and techno artist based in United States of America, with 112 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Detroit and 11 more. Often billed alongside Kurilo, Gian-Paul and Vivian Wang. Next up: Signal, New York City on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ J. Richards is a house and techno artist based in United States of America, with
 
 Kurilo, Gian-Paul, Vivian Wang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j.richards/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/j.richards/)*

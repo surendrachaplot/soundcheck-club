@@ -1,6 +1,6 @@
 # Romance Brothers
 
-Romance Brothers is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Salon, Amsterdam on Fri, 4 Dec 2026.
+Romance Brothers is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Salon, Amsterdam on Fri, 4 Dec 2026.
 
 Romance Brothers is a house and deep house artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam and Stockholm. Often billed alongside Daan Donk, Rolmar and Alexia Glensy. Next up: Het Salon, Amsterdam on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Romance Brothers is a house and deep house artist based in Netherlands, with 10 
 
 Daan Donk, Rolmar, Alexia Glensy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romancebrothers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romancebrothers/)*

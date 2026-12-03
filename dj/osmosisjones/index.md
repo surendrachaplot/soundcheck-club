@@ -1,6 +1,6 @@
 # Osmosis Jones
 
-Osmosis Jones is a Garage and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
+Osmosis Jones is a Garage and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
 
 Osmosis Jones is a garage and house artist based in Australia, with 105 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Austin and 34 more. Often billed alongside IsGwan, WOLTERS and Faster Horses. Next up: Bonython Park, Adelaide on Sat 26 Dec.
 
@@ -31,4 +31,4 @@ Osmosis Jones is a garage and house artist based in Australia, with 105 gigs on 
 
 IsGwan, WOLTERS, Faster Horses
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osmosisjones/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osmosisjones/)*

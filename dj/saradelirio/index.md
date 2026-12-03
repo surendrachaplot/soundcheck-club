@@ -1,6 +1,6 @@
 # Sara Delirio
 
-Sara Delirio is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Estrella, Bogotá on Fri, 4 Dec 2026.
+Sara Delirio is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Estrella, Bogotá on Fri, 4 Dec 2026.
 
 Sara Delirio is a techno and club artist based in Colombia, with 26 gigs on soundcheck across Barcelona, Berlin, Bogot and Bogotá and 7 more. Often billed alongside Jose BB, saradélica and Sophyaa. Next up: Radio Estrella, Bogotá on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Sara Delirio is a techno and club artist based in Colombia, with 26 gigs on soun
 
 Jose BB, saradélica, Sophyaa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saradelirio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saradelirio/)*

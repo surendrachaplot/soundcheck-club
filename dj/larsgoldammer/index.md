@@ -1,6 +1,6 @@
 # Lars Goldammer
 
-Lars Goldammer is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
+Lars Goldammer is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
 
 Lars Goldammer is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Dresden and Leipzig. Often billed alongside Nienein, DJ STIMULA and SPLINTER. Next up: elipamanoke, Leipzig on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Lars Goldammer is a techno and trance artist based in Germany, with 27 gigs on s
 
 Nienein, DJ STIMULA, SPLINTER (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larsgoldammer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larsgoldammer/)*

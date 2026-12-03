@@ -1,8 +1,8 @@
 # Prismer
 
-Prismer is a Breakbeat and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
+Prismer is a Breakbeat and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
 
-Prismer is a breakbeat and garage artist based in India, with 5 gigs on soundcheck across Berlin, Delhi, London and Other Regions and 1 more. Often billed alongside ANSWER (IN), Aiden Francis and Analogue. Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
+Prismer is a breakbeat and drum & bass artist based in India, with 5 gigs on soundcheck across Berlin, Delhi, London and Other Regions and 1 more. Often billed alongside Aiden Francis, Analogue and ANSWER (IN). Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Prismer is a breakbeat and garage artist based in India, with 5 gigs on soundche
 
 ## Shares bills with
 
-ANSWER (IN), Aiden Francis, Analogue
+Aiden Francis, Analogue, ANSWER (IN)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prismer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prismer/)*

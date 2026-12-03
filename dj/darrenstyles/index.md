@@ -1,8 +1,8 @@
 # Darren Styles
 
-Darren Styles is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sat, 12 Dec 2026.
+Darren Styles is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SWG3, Glasgow on Sat, 12 Dec 2026.
 
-Darren Styles is a techno and hardcore artist based in United Kingdom, with 26 gigs on soundcheck across Aberdeen, Birmingham, Brighton and Edinburgh and 12 more. Often billed alongside Hixxy, Coone and Gammer. Next up: SWG3, Glasgow on Sat 12 Dec.
+Darren Styles is a hardcore and techno artist based in United Kingdom, with 26 gigs on soundcheck across Aberdeen, Birmingham, Brighton and Edinburgh and 12 more. Often billed alongside Hixxy, Coone and Gammer. Next up: SWG3, Glasgow on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Darren Styles is a techno and hardcore artist based in United Kingdom, with 26 g
 
 Hixxy, Coone, Gammer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darrenstyles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darrenstyles/)*

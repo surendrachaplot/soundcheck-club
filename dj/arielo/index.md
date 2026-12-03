@@ -1,17 +1,18 @@
 # Arielo
 
-Arielo is a House and EBM artist with 1 upcoming gig listed on soundcheck as of Fri, 27 Nov 2026. Next at Sala Taro, Barcelona on Fri, 27 Nov 2026.
+Arielo is a EBM and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Upload Barcelona, Barcelona on Sat, 19 Dec 2026.
 
-Arielo is a house and ebm artist based in Spain, with 30 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside Keyblow, IVAN POSEIDON and Carmilla Sioux. Next up: Sala Taro, Barcelona on Fri 27 Nov.
+Arielo is an ebm and house artist based in Spain, with 31 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside Keyblow, Carmilla Sioux and IVAN POSEIDON. Next up: Sala Upload Barcelona, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Sala Taro | Barcelona |
+| Sat, 19 Dec 2026 | Sala Upload Barcelona | Barcelona |
 
 ## Recently played
 
+- Sala Taro, Barcelona · Fri, 27 Nov 2026
 - Rouge, Barcelona · Sat, 31 Oct 2026
 - Sala Taro, Barcelona · Sun, 11 Oct 2026
 - Sala Taro, Barcelona · Sat, 3 Oct 2026
@@ -19,10 +20,9 @@ Arielo is a house and ebm artist based in Spain, with 30 gigs on soundcheck acro
 - Sala Taro, Barcelona · Fri, 29 May 2026
 - Rei de Copes, Barcelona · Sun, 17 May 2026
 - Hotel Sofitel Skipper Barcelona, Barcelona · Fri, 15 May 2026
-- Meteoro, Barcelona · Fri, 24 Apr 2026
 
 ## Shares bills with
 
-Keyblow, IVAN POSEIDON, Carmilla Sioux
+Keyblow, Carmilla Sioux, IVAN POSEIDON
 
-*Updated Fri, 27 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/arielo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arielo/)*

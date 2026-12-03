@@ -1,6 +1,6 @@
 # Sino Delgado
 
-Sino Delgado is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alter Schlachthof, Düsseldorf on Thu, 31 Dec 2026.
+Sino Delgado is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Alter Schlachthof, Düsseldorf on Thu, 31 Dec 2026.
 
 Sino Delgado is a tech house and techno artist based in Germany, with 6 gigs on soundcheck across Dortmund / Essen and Düsseldorf. Often billed alongside Capp, FRED&ERIC and Daniel Fritschi. Next up: Alter Schlachthof, Düsseldorf on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Sino Delgado is a tech house and techno artist based in Germany, with 6 gigs on 
 
 Capp, FRED&ERIC, Daniel Fritschi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinodelgado/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinodelgado/)*

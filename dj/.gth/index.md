@@ -1,8 +1,8 @@
 # .g (TH)
 
-.g (TH) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
+.g (TH) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
 
-.g (TH) is a house and techno artist based in Thailand, with 40 gigs on soundcheck across Bangkok. Often billed alongside DMT Disco, IYY (TH) and Genji. Next up: TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri 11 Dec.
+.g (TH) is a house and techno artist based in Thailand, with 40 gigs on soundcheck across Bangkok. Often billed alongside DMT Disco, IYY (TH) and bunnyman.dogs. Next up: TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@
 
 ## Shares bills with
 
-DMT Disco, IYY (TH), Genji
+DMT Disco, IYY (TH), bunnyman.dogs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/.gth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/.gth/)*

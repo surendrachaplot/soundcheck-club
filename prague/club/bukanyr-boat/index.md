@@ -1,6 +1,6 @@
 # Bukanyr Boat
 
-Bukanyr Boat is a music venue in Prague with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Generate w. Arasion, Hugorieri, Kloos (ES), OWLS, " on Fri, 4 Dec 2026.
+Bukanyr Boat is a music venue in Prague with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Generate w. Arasion, Hugorieri, Kloos (ES), OWLS, " on Fri, 4 Dec 2026.
 
 Bukanyr Boat is a music venue in Prague listed on soundcheck. 7 upcoming gigs, with line-ups including Arasion, ASCENDER, Biodan and Blackloud and 2 more. See dates, start times and who's playing. Nábřeží Ludvíka Svobody 1, 110 00 Prague, Czech Republic.
 
@@ -20,4 +20,4 @@ Bukanyr Boat is a music venue in Prague listed on soundcheck. 7 upcoming gigs, w
 
 Nábřeží Ludvíka Svobody 1, 110 00 Prague, Czech Republic, Prague
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bukanyr-boat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/bukanyr-boat/)*

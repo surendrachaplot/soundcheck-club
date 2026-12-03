@@ -1,8 +1,8 @@
 # amachaaan
 
-amachaaan is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Koenji Cave, Tokyo on Sat, 19 Dec 2026.
+amachaaan is a Psytrance and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Koenji Cave, Tokyo on Sat, 19 Dec 2026.
 
-amachaaan is a psytrance and techno artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside BERLINER KINDL and FUJIMON. Next up: Koenji Cave, Tokyo on Sat 19 Dec.
+amachaaan is a psytrance and acid artist based in Japan, with 4 gigs on soundcheck across Tokyo. Often billed alongside BERLINER KINDL and FUJIMON. Next up: Koenji Cave, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ amachaaan is a psytrance and techno artist based in Japan, with 4 gigs on soundc
 
 BERLINER KINDL, FUJIMON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amachaaan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amachaaan/)*

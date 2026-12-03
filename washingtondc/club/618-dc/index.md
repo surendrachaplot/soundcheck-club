@@ -1,6 +1,6 @@
 # 618 DC
 
-618 DC is a music venue in Washington DC with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HDC 3-YEAR ANNIVERSARY (NIGHT ONE)" on Fri, 11 Dec 2026.
+618 DC is a music venue in Washington DC with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HDC 3-YEAR ANNIVERSARY (NIGHT ONE)" on Fri, 11 Dec 2026.
 
 618 DC is a music venue in Washington DC listed on soundcheck. 4 upcoming gigs, with line-ups including Alexandre Docouto, Andy Big, blankphosphenes and dicqbeats and 2 more. See dates, start times and who's playing. 618 H St NW, Floor 2, Washington, DC, 20001.
 
@@ -17,4 +17,4 @@
 
 618 H St NW, Floor 2, Washington, DC, 20001, Washington DC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/618-dc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/618-dc/)*

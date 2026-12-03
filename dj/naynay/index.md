@@ -1,8 +1,8 @@
 # Nay Nay
 
-Nay Nay is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
+Nay Nay is a Club and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
 
-Nay Nay is a techno and house artist based in Australia, with 28 gigs on soundcheck across Birmingham, Manchester, Melbourne and Paris and 1 more. Often billed alongside Zalina, Mon Franco and Casey Leaver. Next up: New Guernica, Melbourne on Fri 11 Dec.
+Nay Nay is a club and house artist based in Australia, with 28 gigs on soundcheck across Birmingham, Manchester, Melbourne and Paris and 1 more. Often billed alongside Zalina, Mon Franco and Casey Leaver. Next up: New Guernica, Melbourne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Nay Nay is a techno and house artist based in Australia, with 28 gigs on soundch
 
 Zalina, Mon Franco, Casey Leaver
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naynay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naynay/)*

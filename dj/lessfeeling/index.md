@@ -1,6 +1,6 @@
 # Less Feeling
 
-Less Feeling is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolis - Kaunas, Lithuania on Fri, 25 Dec 2026.
+Less Feeling is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metropolis - Kaunas, Lithuania on Fri, 25 Dec 2026.
 
 Less Feeling is a house and techno artist based in Lithuania, with 19 gigs on soundcheck across Lithuania, Riga, Vilnius and Warsaw. Often billed alongside Justautas, Mario Moretti and Mountak. Next up: Metropolis - Kaunas, Lithuania on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Less Feeling is a house and techno artist based in Lithuania, with 19 gigs on so
 
 Justautas, Mario Moretti, Mountak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lessfeeling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lessfeeling/)*

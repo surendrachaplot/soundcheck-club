@@ -1,6 +1,6 @@
 # NOIDMATE
 
-NOIDMATE is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Wardrobe, Leeds on Fri, 4 Dec 2026.
+NOIDMATE is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Wardrobe, Leeds on Fri, 4 Dec 2026.
 
 NOIDMATE is a house and tech house artist based in United Kingdom, with 12 gigs on soundcheck across Dubai, Edinburgh, Leeds and London and 1 more. Often billed alongside Quidders, SCCO and Jude Lenihan. Next up: The Wardrobe, Leeds on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ NOIDMATE is a house and tech house artist based in United Kingdom, with 12 gigs 
 
 Quidders, SCCO, Jude Lenihan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noidmate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noidmate/)*

@@ -1,8 +1,8 @@
 # Sam Tbd
 
-Sam Tbd is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Heim Shanghai, Shanghai on Sat, 12 Dec 2026.
+Sam Tbd is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Heim Shanghai, Shanghai on Sat, 12 Dec 2026.
 
-Sam Tbd is a house and techno artist based in United States of America, with 23 gigs on soundcheck across Beijing, Chengdu, Shanghai and Shenzhen. Often billed alongside Cocoonics, DJ Benimaru and Dai Nasty. Next up: Heim Shanghai, Shanghai on Sat 12 Dec.
+Sam Tbd is a house and techno artist based in United States of America, with 23 gigs on soundcheck across Beijing, Chengdu, Shanghai and Shenzhen. Often billed alongside Cocoonics, Dai Nasty and DJ Benimaru. Next up: Heim Shanghai, Shanghai on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sam Tbd is a house and techno artist based in United States of America, with 23 
 
 ## Shares bills with
 
-Cocoonics, DJ Benimaru, Dai Nasty
+Cocoonics, Dai Nasty, DJ Benimaru
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samtbd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samtbd/)*

@@ -1,6 +1,6 @@
 # RHODE (1)
 
-RHODE (1) is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
+RHODE (1) is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
 
 RHODE is a club and baile funk artist based in United States of America, with 10 gigs on soundcheck across London and Seoul. Often billed alongside BILL.E, ANDOW and DJ Co.kr. Next up: Bolero, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ RHODE is a club and baile funk artist based in United States of America, with 10
 
 BILL.E, ANDOW, DJ Co.kr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhode-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhode-1/)*

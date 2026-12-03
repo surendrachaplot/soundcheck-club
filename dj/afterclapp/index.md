@@ -1,8 +1,8 @@
 # Afterclapp
 
-Afterclapp is a Electronica and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tikal Praia Bar, Brazil on Sat, 26 Dec 2026.
+Afterclapp is a Baile Funk and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tikal Praia Bar, Brazil on Sat, 26 Dec 2026.
 
-Afterclapp is an electronica and baile funk artist, with 8 gigs on soundcheck across Barcelona, Brazil, Dublin and London and 2 more. Often billed alongside Jaayology, AEREA and AmadoPeace. Next up: Tikal Praia Bar, Brazil on Sat 26 Dec.
+Afterclapp is a baile funk and electronica artist, with 8 gigs on soundcheck across Barcelona, Brazil, Dublin and London and 2 more. Often billed alongside Jaayology, AEREA and AmadoPeace. Next up: Tikal Praia Bar, Brazil on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Afterclapp is an electronica and baile funk artist, with 8 gigs on soundcheck ac
 
 Jaayology, AEREA, AmadoPeace
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afterclapp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afterclapp/)*

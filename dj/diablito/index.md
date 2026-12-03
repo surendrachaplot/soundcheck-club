@@ -1,6 +1,6 @@
 # Diablito
 
-Diablito is a Neo Perreo and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Melrose House, Los Angeles on Fri, 4 Dec 2026.
+Diablito is a Neo Perreo and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Melrose House, Los Angeles on Fri, 4 Dec 2026.
 
 Diablito is a neo perreo and club artist based in United States of America, with 38 gigs on soundcheck across California, Los Angeles, San Francisco/Oakland and Seattle. Often billed alongside DINABN, BL4ZE and T3KNO. Next up: The Melrose House, Los Angeles on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Diablito is a neo perreo and club artist based in United States of America, with
 
 DINABN, BL4ZE, T3KNO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diablito/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diablito/)*

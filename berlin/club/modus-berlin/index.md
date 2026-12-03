@@ -1,6 +1,6 @@
 # Modus Berlin
 
-Modus Berlin is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ALTÉGO" on Sat, 23 Jan 2027.
+Modus Berlin is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "ALTÉGO" on Sat, 23 Jan 2027.
 
 Modus Berlin is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including ALTÉGO. See dates, start times and who's playing. Ritterstraße 24-27, 10969 Berlin.
 
@@ -15,4 +15,4 @@ Modus Berlin is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, w
 
 Ritterstraße 24-27, 10969 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/modus-berlin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/modus-berlin/)*

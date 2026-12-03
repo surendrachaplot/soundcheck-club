@@ -1,8 +1,8 @@
 # VIRI$$
 
-VIRI$$ is a Club and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 11 Dec 2026.
+VIRI$$ is a Club and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Fri, 11 Dec 2026.
 
-VIRI$$ is a club and afrobeat artist based in United Kingdom, with 26 gigs on soundcheck across Cape Town and London. Often billed alongside Ab.Diablo, WAAW and Imaniii. Next up: Ormside Projects, London on Fri 11 Dec.
+VIRI$$ is a club and afro house artist based in United Kingdom, with 26 gigs on soundcheck across Cape Town and London. Often billed alongside Ab.Diablo, WAAW and Imaniii. Next up: Ormside Projects, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ VIRI$$ is a club and afrobeat artist based in United Kingdom, with 26 gigs on so
 
 Ab.Diablo, WAAW, Imaniii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viri/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viri/)*

@@ -1,8 +1,8 @@
 # Yves B Golden
 
-Yves B Golden is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 90mil, Berlin on Sat, 5 Dec 2026.
+Yves B Golden is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 90mil, Berlin on Sat, 5 Dec 2026.
 
-Yves B Golden is an experimental and electronica artist based in United States of America, with 11 gigs on soundcheck across Berlin, New York City and Utrecht. Often billed alongside Ludwig Wandinger, ARAKAZA and Alada. Next up: 90mil, Berlin on Sat 5 Dec.
+Yves B Golden is an experimental and electronica artist based in United States of America, with 11 gigs on soundcheck across Berlin, New York City and Utrecht. Often billed alongside Ludwig Wandinger, Alada and Alex Savage. Next up: 90mil, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Yves B Golden is an experimental and electronica artist based in United States o
 
 ## Shares bills with
 
-Ludwig Wandinger, ARAKAZA, Alada
+Ludwig Wandinger, Alada, Alex Savage
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvesbgolden/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvesbgolden/)*

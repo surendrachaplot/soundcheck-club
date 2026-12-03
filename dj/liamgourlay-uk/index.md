@@ -1,6 +1,6 @@
 # Gourlay
 
-Gourlay is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Berkeley Suite, Glasgow on Wed, 9 Dec 2026.
+Gourlay is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Berkeley Suite, Glasgow on Wed, 9 Dec 2026.
 
 Gourlay is a house and techno artist based in United Kingdom, with 50 gigs on soundcheck across Edinburgh, Glasgow, Manchester and Milan. Often billed alongside DJ Bz, Doogi and Eubo. Next up: The Berkeley Suite, Glasgow on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Gourlay is a house and techno artist based in United Kingdom, with 50 gigs on so
 
 DJ Bz, Doogi, Eubo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liamgourlay-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liamgourlay-uk/)*

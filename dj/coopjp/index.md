@@ -1,6 +1,6 @@
 # Coop (JP)
 
-Coop (JP) is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 8 Jan 2027.
+Coop (JP) is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 8 Jan 2027.
 
 Coop (JP) is a bass and garage artist based in United States of America, with 4 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Ryota, Zero (UK) and nimino. Next up: Circus Tokyo, Tokyo on Fri 8 Jan.
 
@@ -20,4 +20,4 @@ Coop (JP) is a bass and garage artist based in United States of America, with 4 
 
 Ryota, Zero (UK), nimino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coopjp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coopjp/)*

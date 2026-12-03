@@ -1,14 +1,15 @@
 # Disthene
 
-Disthene is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at St. Anne's Parish Hall, Toronto on Fri, 18 Dec 2026.
+Disthene is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at St. Anne's Parish Hall, Toronto on Fri, 18 Dec 2026.
 
-Disthene is a bass and club artist based in Canada, with 23 gigs on soundcheck across Toronto. Often billed alongside Stella Maise, ESCOBUTT and GRRLCRRSH. Next up: St. Anne's Parish Hall, Toronto on Fri 18 Dec.
+Disthene is a bass and club artist based in Canada, with 24 gigs on soundcheck across Toronto. Often billed alongside Stella Maise, 999ADJ and ESCOBUTT. Next up: St. Anne's Parish Hall, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | St. Anne's Parish Hall | Toronto |
+| Sat, 13 Feb 2027 | The Jama | Toronto |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Disthene is a bass and club artist based in Canada, with 23 gigs on soundcheck a
 
 ## Shares bills with
 
-Stella Maise, ESCOBUTT, GRRLCRRSH
+Stella Maise, 999ADJ, ESCOBUTT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disthene/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disthene/)*

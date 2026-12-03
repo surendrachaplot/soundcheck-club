@@ -1,6 +1,6 @@
 # Very Small Club
 
-Very Small Club is a music venue in Budapest with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Øpus 9 // Very Small Club // ML91, Vítor Flores, Oliver SCH" on Sat, 5 Dec 2026.
+Very Small Club is a music venue in Budapest with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Øpus 9 // Very Small Club // ML91, Vítor Flores, Oliver SCH" on Sat, 5 Dec 2026.
 
 Very Small Club is a music venue in Budapest listed on soundcheck. 2 upcoming gigs, with line-ups including Electric Boutique, ML91, Monoclick and Oliver SCH. See dates, start times and who's playing. Dohány u. 28, 1074.
 
@@ -15,4 +15,4 @@ Very Small Club is a music venue in Budapest listed on soundcheck. 2 upcoming gi
 
 Dohány u. 28, 1074, Budapest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/very-small-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/very-small-club/)*

@@ -1,8 +1,8 @@
 # Porschelane
 
-Porschelane is a Club and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Fri, 11 Dec 2026.
+Porschelane is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Fri, 11 Dec 2026.
 
-Porschelane is a club and r&b artist based in Greece, with 19 gigs on soundcheck across Athens and Berlin. Often billed alongside Nyennea, BABYNYMPH777 and Anthracene. Next up: Sensorium, Berlin on Fri 11 Dec.
+Porschelane is a club and electro artist based in Greece, with 19 gigs on soundcheck across Athens and Berlin. Often billed alongside Nyennea, BABYNYMPH777 and Anthracene. Next up: Sensorium, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Porschelane is a club and r&b artist based in Greece, with 19 gigs on soundcheck
 
 Nyennea, BABYNYMPH777, Anthracene
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/porschelane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/porschelane/)*

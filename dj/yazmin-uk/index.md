@@ -1,8 +1,8 @@
 # Yazmin (UK)
 
-Yazmin (UK) is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
+Yazmin (UK) is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
 
-Yazmin (UK) is a techno and electro artist based in United Kingdom, with 23 gigs on soundcheck across London. Often billed alongside AMAR (UK), bubushko and Adela. Next up: Aaja Basement, London on Fri 11 Dec.
+Yazmin (UK) is a techno and bass artist based in United Kingdom, with 23 gigs on soundcheck across London. Often billed alongside AMAR (UK), bubushko and Adela. Next up: Aaja Basement, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Yazmin (UK) is a techno and electro artist based in United Kingdom, with 23 gigs
 
 AMAR (UK), bubushko, Adela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yazmin-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yazmin-uk/)*

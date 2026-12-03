@@ -1,8 +1,8 @@
 # Ángel Molina
 
-Ángel Molina is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Veta Festival, Barruelo de Santullán, North on Fri, 2 Jul 2027.
+Ángel Molina is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Veta Festival, Barruelo de Santullán, North on Fri, 2 Jul 2027.
 
-Ángel Molina is a techno and industrial artist based in Spain, with 48 gigs on soundcheck across Barcelona, Madrid, Malaga and North and 1 more. Often billed alongside Imox, 30drop and Bicep. Next up: TBA - Veta Festival, Barruelo de Santullán, North on Fri 2 Jul.
+Ángel Molina is a techno and electronica artist based in Spain, with 48 gigs on soundcheck across Barcelona, Madrid, Malaga and North and 1 more. Often billed alongside Imox, 30drop and Bicep. Next up: TBA - Veta Festival, Barruelo de Santullán, North on Fri 2 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Imox, 30drop, Bicep
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelmolina-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelmolina-es/)*

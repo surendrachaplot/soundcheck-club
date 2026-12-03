@@ -1,8 +1,8 @@
 # Thomas Ankersmit
 
-Thomas Ankersmit is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paul-Gerhardt-Kirche, Berlin on Sun, 24 Jan 2027.
+Thomas Ankersmit is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paul-Gerhardt-Kirche, Berlin on Sun, 24 Jan 2027.
 
-Thomas Ankersmit is an experimental and electro artist based in Germany, with 17 gigs on soundcheck across Basel, Berlin, Glasgow and Hamburg and 7 more. Often billed alongside Deena Abdelwahed, Actress and Batu. Next up: Paul-Gerhardt-Kirche, Berlin on Sun 24 Jan.
+Thomas Ankersmit is an experimental and electro artist based in Germany, with 17 gigs on soundcheck across Basel, Berlin, Glasgow and Hamburg and 7 more. Often billed alongside Deena Abdelwahed, Actress and aya. Next up: Paul-Gerhardt-Kirche, Berlin on Sun 24 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Thomas Ankersmit is an experimental and electro artist based in Germany, with 17
 
 ## Shares bills with
 
-Deena Abdelwahed, Actress, Batu
+Deena Abdelwahed, Actress, aya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasankersmit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomasankersmit/)*

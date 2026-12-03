@@ -1,6 +1,6 @@
 # Bonzo (2)
 
-Bonzo (2) is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 22 Jan 2027.
+Bonzo (2) is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Südpol, Hamburg on Fri, 22 Jan 2027.
 
 Bonzo is a trance and techno artist based in Germany, with 24 gigs on soundcheck across Berlin, Bremen, Hamburg and Munich. Often billed alongside DJ Keyframe, ELA E. and HØLLE. Next up: Südpol, Hamburg on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Bonzo is a trance and techno artist based in Germany, with 24 gigs on soundcheck
 
 DJ Keyframe, ELA E., HØLLE (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonzo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonzo-2/)*

@@ -1,6 +1,6 @@
 # Ruby Lou
 
-Ruby Lou is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
+Ruby Lou is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Night Cat, Melbourne on Thu, 3 Dec 2026.
 
 Ruby Lou is a house and techno artist based in Australia, with 46 gigs on soundcheck across Auckland and Melbourne. Often billed alongside Slumdog, With Ess and Mike Callander. Next up: The Night Cat, Melbourne on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ Ruby Lou is a house and techno artist based in Australia, with 46 gigs on soundc
 
 Slumdog, With Ess, Mike Callander
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubylou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubylou/)*

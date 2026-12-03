@@ -1,6 +1,6 @@
 # Xanexx
 
-Xanexx is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nyapi, Seoul on Sat, 26 Dec 2026.
+Xanexx is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nyapi, Seoul on Sat, 26 Dec 2026.
 
 Xanexx is a techno and house artist based in South Korea, with 157 gigs on soundcheck across Barcelona, Gothenburg, Seoul and Tokyo. Often billed alongside Scøpe, Noidman and Sunghoon. Next up: Nyapi, Seoul on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Xanexx is a techno and house artist based in South Korea, with 157 gigs on sound
 
 Scøpe, Noidman, Sunghoon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xanexx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xanexx/)*

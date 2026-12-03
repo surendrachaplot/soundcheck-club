@@ -1,6 +1,6 @@
 # KAAI
 
-KAAI is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Palax Arena - Ferrara Fiere, North on Sat, 19 Dec 2026.
+KAAI is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Palax Arena - Ferrara Fiere, North on Sat, 19 Dec 2026.
 
 KAAI is a techno and dub techno artist based in United Kingdom, with 45 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Cologne and 14 more. Often billed alongside Slam, Kairogen and BØĘRY. Next up: TBA - Palax Arena - Ferrara Fiere, North on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ KAAI is a techno and dub techno artist based in United Kingdom, with 45 gigs on 
 
 Slam, Kairogen, BØĘRY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaai/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaai/)*

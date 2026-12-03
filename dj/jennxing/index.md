@@ -1,8 +1,8 @@
 # Jenn Xing
 
-Jenn Xing is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Social Room, Hong Kong on Sat, 12 Dec 2026.
+Jenn Xing is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Social Room, Hong Kong on Sat, 12 Dec 2026.
 
-Jenn Xing is a house and techno artist, with 11 gigs on soundcheck across Edinburgh, Glasgow and Hong Kong. Often billed alongside Lowree, Alexander Iain and Anyss. Next up: Social Room, Hong Kong on Sat 12 Dec.
+Jenn Xing is a house and techno artist, with 11 gigs on soundcheck across Edinburgh, Glasgow and Hong Kong. Often billed alongside Lowree, acrosstheboard and Alexander Iain. Next up: Social Room, Hong Kong on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jenn Xing is a house and techno artist, with 11 gigs on soundcheck across Edinbu
 
 ## Shares bills with
 
-Lowree, Alexander Iain, Anyss
+Lowree, acrosstheboard, Alexander Iain
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jennxing/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jennxing/)*

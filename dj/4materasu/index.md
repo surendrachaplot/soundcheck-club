@@ -1,8 +1,8 @@
 # 4materasu
 
-4materasu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gala Hala, Ljubljana on Sat, 5 Dec 2026.
+4materasu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gala Hala, Ljubljana on Sat, 5 Dec 2026.
 
-4materasu is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Krakow, Ljubljana, Riga and Stuttgart. Often billed alongside NOTHUSA, Tsukuyomi and maniken05. Next up: Gala Hala, Ljubljana on Sat 5 Dec.
+4materasu is a techno and trance artist based in Germany, with 11 gigs on soundcheck across Krakow, Ljubljana, Riga and Stuttgart. Often billed alongside NOTHUSA, maniken05 and Tsukuyomi. Next up: Gala Hala, Ljubljana on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-NOTHUSA, Tsukuyomi (2), maniken05
+NOTHUSA, maniken05, Tsukuyomi (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/4materasu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/4materasu/)*

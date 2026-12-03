@@ -1,6 +1,6 @@
 # PYR at Astron Club
 
-PYR at Astron Club on Sat 12 Dec, Athens. 2 artists: ANFS and KOKETAMC. See the line-up on soundcheck.
+PYR at Astron Club on Sat 12 Dec, Athens. 3 artists: ANFS, DJ VALENTIMES and KOKETAMC. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,6 +11,7 @@ PYR at Astron Club on Sat 12 Dec, Athens. 2 artists: ANFS and KOKETAMC. See the 
 ## Line-up
 
 - ANFS
+- DJ VALENTIMES
 - KOKETAMC
 
 *Source: [soundcheck](https://soundcheck.club/e/2599281-pyr-at-astron-club/)*

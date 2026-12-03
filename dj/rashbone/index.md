@@ -1,8 +1,8 @@
 # RashBone
 
-RashBone is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
+RashBone is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
 
-RashBone is a bass and garage artist based in Japan, with 14 gigs on soundcheck across Tokyo. Often billed alongside MOOTOE, VECSILLE and kyo. Next up: club asia, Tokyo on Sun 27 Dec.
+RashBone is a bass and garage artist based in Japan, with 14 gigs on soundcheck across Tokyo. Often billed alongside kyo, MOOTOE and VECSILLE. Next up: club asia, Tokyo on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ RashBone is a bass and garage artist based in Japan, with 14 gigs on soundcheck 
 
 ## Shares bills with
 
-MOOTOE, VECSILLE, kyo (3)
+kyo (3), MOOTOE, VECSILLE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rashbone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rashbone/)*

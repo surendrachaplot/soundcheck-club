@@ -1,8 +1,8 @@
 # LockEight
 
-LockEight is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Reverie at the Park, Toronto on Fri, 18 Dec 2026.
+LockEight is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Reverie at the Park, Toronto on Fri, 18 Dec 2026.
 
-LockEight is a house and minimal artist based in Canada, with 14 gigs on soundcheck across New York City and Toronto. Often billed alongside Barbosa, ANDI WALL and Ammo Avenue. Next up: Reverie at the Park, Toronto on Fri 18 Dec.
+LockEight is a house and minimal artist based in Canada, with 14 gigs on soundcheck across New York City and Toronto. Often billed alongside Barbosa, Ammo Avenue and ANDI WALL. Next up: Reverie at the Park, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ LockEight is a house and minimal artist based in Canada, with 14 gigs on soundch
 
 ## Shares bills with
 
-Barbosa, ANDI WALL, Ammo Avenue
+Barbosa, Ammo Avenue, ANDI WALL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lockeight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lockeight/)*

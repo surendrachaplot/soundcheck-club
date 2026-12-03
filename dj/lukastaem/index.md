@@ -1,8 +1,8 @@
 # Luka Staem
 
-Luka Staem is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Longstreet Bar, Zurich on Sat, 5 Dec 2026.
+Luka Staem is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Longstreet Bar, Zurich on Sat, 5 Dec 2026.
 
-Luka Staem is a house and tech house artist based in Switzerland, with 5 gigs on soundcheck across Berlin, Lausanne, Rotterdam and Zurich. Often billed alongside James, Marie Malarie and Maï-Linh. Next up: Longstreet Bar, Zurich on Sat 5 Dec.
+Luka Staem is a house and tech house artist based in Switzerland, with 5 gigs on soundcheck across Berlin, Lausanne, Rotterdam and Zurich. Often billed alongside James, Maï-Linh and Marie Malarie. Next up: Longstreet Bar, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Luka Staem is a house and tech house artist based in Switzerland, with 5 gigs on
 
 ## Shares bills with
 
-James (6), Marie Malarie, Maï-Linh
+James (6), Maï-Linh, Marie Malarie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukastaem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukastaem/)*

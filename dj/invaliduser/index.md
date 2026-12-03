@@ -1,6 +1,6 @@
 # Invalid User
 
-Invalid User is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
+Invalid User is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
 
 Invalid User is an electro and techno artist based in Colombia, with 21 gigs on soundcheck across Bogotá and Medellin. Often billed alongside GAËL, Rpm87 and Bluekim. Next up: Chapinero, Bogotá on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Invalid User is an electro and techno artist based in Colombia, with 21 gigs on 
 
 GAËL, Rpm87, Bluekim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/invaliduser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/invaliduser/)*

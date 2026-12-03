@@ -1,6 +1,6 @@
 # Angel Karel
 
-Angel Karel is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fiducial Asteria, Lyon on Sat, 30 Jan 2027.
+Angel Karel is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fiducial Asteria, Lyon on Sat, 30 Jan 2027.
 
 Angel Karel is a techno and industrial artist based in France, with 79 gigs on soundcheck across Amsterdam, Berlin, Bordeaux and Cologne and 18 more. Often billed alongside Vinka Wydro, LiXaa and Soraä. Next up: Fiducial Asteria, Lyon on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ Angel Karel is a techno and industrial artist based in France, with 79 gigs on s
 
 Vinka Wydro, LiXaa, Soraä
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelkarel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angelkarel/)*

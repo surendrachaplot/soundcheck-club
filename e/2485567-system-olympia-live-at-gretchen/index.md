@@ -1,10 +1,10 @@
 # SYSTEM OLYMPIA *live at Gretchen
 
-SYSTEM OLYMPIA *live at Gretchen on Sun 6 Dec, Berlin. 1 artist: System Olympia. Electronica. See the line-up on soundcheck.
+SYSTEM OLYMPIA *live at Gretchen on Tue 2 Feb, Berlin. 1 artist: System Olympia. Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
-| Date | Sun, 6 Dec 2026 |
+| Date | Tue, 2 Feb 2027 |
 | Venue | Gretchen |
 | City | Berlin |
 

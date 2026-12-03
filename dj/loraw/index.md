@@ -1,8 +1,8 @@
 # Loraw
 
-Loraw is a Techno and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
+Loraw is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Sat, 30 Jan 2027.
 
-Loraw is a techno and hard drum artist based in Germany, with 19 gigs on soundcheck across Barcelona, Berlin, Bogotá and Cologne and 7 more. Often billed alongside Ropemaker, I.D.A and LEDH. Next up: ÆDEN, Berlin on Sat 30 Jan.
+Loraw is a techno and electronica artist based in Germany, with 19 gigs on soundcheck across Barcelona, Berlin, Bogotá and Cologne and 7 more. Often billed alongside Ropemaker, I.D.A and LEDH. Next up: ÆDEN, Berlin on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Loraw is a techno and hard drum artist based in Germany, with 19 gigs on soundch
 
 Ropemaker, I.D.A, LEDH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loraw/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/loraw/)*

@@ -1,8 +1,8 @@
 # Memet Acuma
 
-Memet Acuma is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club U, Vienna on Sat, 5 Dec 2026.
+Memet Acuma is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club U, Vienna on Sat, 5 Dec 2026.
 
-Memet Acuma is a techno and electro artist, with 12 gigs on soundcheck across Vienna. Often billed alongside BØRT, Farr and POLYXENE. Next up: Club U, Vienna on Sat 5 Dec.
+Memet Acuma is an electro and techno artist, with 12 gigs on soundcheck across Vienna. Often billed alongside BØRT, Farr and POLYXENE. Next up: Club U, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Memet Acuma is a techno and electro artist, with 12 gigs on soundcheck across Vi
 
 BØRT, Farr, POLYXENE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memetacuma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memetacuma/)*

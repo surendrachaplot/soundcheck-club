@@ -1,6 +1,6 @@
 # Louie El Ser
 
-Louie El Ser is a Club and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Thee Stork Club, San Francisco/Oakland on Fri, 4 Dec 2026.
+Louie El Ser is a Club and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Thee Stork Club, San Francisco/Oakland on Fri, 4 Dec 2026.
 
 Louie El Ser is a club and neo perreo artist based in United States of America, with 34 gigs on soundcheck across Los Angeles, Mexico City, Portland and San Francisco/Oakland. Often billed alongside Profesito, Femme Jatale and Discnogirl. Next up: Thee Stork Club, San Francisco/Oakland on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Louie El Ser is a club and neo perreo artist based in United States of America, 
 
 Profesito, Femme Jatale, Discnogirl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louieelser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louieelser/)*

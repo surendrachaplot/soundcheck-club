@@ -1,8 +1,8 @@
 # Luca (4)
 
-Luca (4) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 5 Dec 2026.
+Luca (4) is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 5 Dec 2026.
 
-Luca is a house and techno artist based in United States of America, with 18 gigs on soundcheck across Auckland, Barcelona, Berlin and Brussels and 10 more. Often billed alongside IGGY, RIHO ASAEDA and monielu.h. Next up: CGM - Club Giovanile Milano, Milan on Sat 5 Dec.
+Luca is a house and tech house artist based in United States of America, with 18 gigs on soundcheck across Auckland, Barcelona, Berlin and Brussels and 10 more. Often billed alongside IGGY, monielu.h and RIHO ASAEDA. Next up: CGM - Club Giovanile Milano, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Luca is a house and techno artist based in United States of America, with 18 gig
 
 ## Shares bills with
 
-IGGY, RIHO ASAEDA, monielu.h
+IGGY, monielu.h, RIHO ASAEDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luca-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luca-4/)*

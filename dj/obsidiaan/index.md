@@ -1,8 +1,8 @@
 # Øbsidiaän
 
-Øbsidiaän is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Fri, 29 Jan 2027.
+Øbsidiaän is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LAUT, Barcelona on Fri, 29 Jan 2027.
 
-Øbsidiaän is a techno and experimental artist, with 9 gigs on soundcheck across Barcelona and London. Often billed alongside Altinbas, Coàgul and Cyklos. Next up: LAUT, Barcelona on Fri 29 Jan.
+Øbsidiaän is a techno and dub techno artist, with 9 gigs on soundcheck across Barcelona and London. Often billed alongside Altinbas, Coàgul and Cyklos. Next up: LAUT, Barcelona on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Altinbas, Coàgul, Cyklos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obsidiaan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/obsidiaan/)*

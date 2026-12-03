@@ -1,13 +1,14 @@
 # Super8 & Tab
 
-Super8 & Tab is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Outernet Live, London on Sat, 30 Jan 2027.
+Super8 & Tab is a Progressive House and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Outernet Live, London on Sat, 30 Jan 2027.
 
-Super8 & Tab are a progressive house and trance duo based in Finland, with 15 gigs on soundcheck across Auckland, Birmingham, Glasgow and Helsinki and 10 more. Often billed alongside Amy Wiles, Leena Punks and Richard Durand. Next up: Outernet Live, London on Sat 30 Jan.
+Super8 & Tab are a progressive house and trance duo based in Finland, with 16 gigs on soundcheck across Auckland, Birmingham, Glasgow and Helsinki and 10 more. Often billed alongside Richard Durand, Amy Wiles and Leena Punks. Next up: Outernet Live, London on Sat 30 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 30 Jan 2027 | Outernet Live | London |
 | Sat, 30 Jan 2027 | Outernet Live | London |
 
 ## Recently played
@@ -23,6 +24,6 @@ Super8 & Tab are a progressive house and trance duo based in Finland, with 15 gi
 
 ## Shares bills with
 
-Amy Wiles, Leena Punks, Richard Durand
+Richard Durand, Amy Wiles, Leena Punks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/super8tab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/super8tab/)*

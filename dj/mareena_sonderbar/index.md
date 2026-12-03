@@ -1,6 +1,6 @@
 # Mareena
 
-Mareena is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 18 Dec 2026.
+Mareena is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 18 Dec 2026.
 
 Mareena is a techno and house artist based in Germany, with 137 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 42 more. Often billed alongside Kerrie, Stojche and Bloody Mary. Next up: Lehmann Club, Stuttgart on Fri 18 Dec.
 
@@ -29,4 +29,4 @@ Mareena is a techno and house artist based in Germany, with 137 gigs on soundche
 
 Kerrie, Stojche, Bloody Mary
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mareena_sonderbar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mareena_sonderbar/)*

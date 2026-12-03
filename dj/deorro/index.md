@@ -1,8 +1,8 @@
 # Deorro
 
-Deorro is a House and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Panther Island Pavilion, Dallas-fort-worth on Fri, 23 Apr 2027.
+Deorro is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Panther Island Pavilion, Dallas-fort-worth on Fri, 23 Apr 2027.
 
-Deorro is a house and latin bass artist based in United States of America, with 34 gigs on soundcheck across Arizona, Austin, Boston and Charlotte and 14 more. Often billed alongside Kaskade, Nico Moreno and Seven Lions. Next up: Panther Island Pavilion, Dallas Fort Worth on Fri 23 Apr.
+Deorro is a house and electro artist based in United States of America, with 34 gigs on soundcheck across Arizona, Austin, Boston and Charlotte and 14 more. Often billed alongside Kaskade, Nico Moreno and Seven Lions. Next up: Panther Island Pavilion, Dallas Fort Worth on Fri 23 Apr.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Deorro is a house and latin bass artist based in United States of America, with 
 
 Kaskade, Nico Moreno, Seven Lions
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deorro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deorro/)*

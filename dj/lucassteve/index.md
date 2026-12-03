@@ -1,8 +1,8 @@
 # Lucas & Steve
 
-Lucas & Steve is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Cultural Lima, Peru on Sat, 19 Dec 2026.
+Lucas & Steve is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Cultural Lima, Peru on Sat, 19 Dec 2026.
 
-Lucas & Steve are a house and techno duo based in Netherlands, with 19 gigs on soundcheck across Amsterdam, Barcelona, Cologne and London and 9 more. Often billed alongside Afrojack, Quintino and Audien. Next up: Club Cultural Lima, Peru on Sat 19 Dec.
+Lucas & Steve are a house and club duo based in Netherlands, with 19 gigs on soundcheck across Amsterdam, Barcelona, Cologne and London and 9 more. Often billed alongside Afrojack, Quintino and Audien. Next up: Club Cultural Lima, Peru on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Lucas & Steve are a house and techno duo based in Netherlands, with 19 gigs on s
 
 Afrojack, Quintino, Audien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucassteve/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucassteve/)*

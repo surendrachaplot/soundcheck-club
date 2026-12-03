@@ -1,8 +1,8 @@
 # Matsehora
 
-Matsehora is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Fri, 11 Dec 2026.
+Matsehora is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Système, Montreal on Fri, 11 Dec 2026.
 
-Matsehora is a house and electro artist based in Ukraine, with 10 gigs on soundcheck across Montreal and Tbilisi. Often billed alongside Evita, Ada Dielman and Adam Solomon. Next up: Système, Montreal on Fri 11 Dec.
+Matsehora is an electro and house artist based in Ukraine, with 10 gigs on soundcheck across Montreal and Tbilisi. Often billed alongside Evita, Ada Dielman and Adam Solomon. Next up: Système, Montreal on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Matsehora is a house and electro artist based in Ukraine, with 10 gigs on soundc
 
 Evita, Ada Dielman, Adam Solomon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matsehora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matsehora/)*

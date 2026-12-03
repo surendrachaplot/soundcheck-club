@@ -1,6 +1,6 @@
 # Patrick Scuro
 
-Patrick Scuro is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 25 Dec 2026.
+Patrick Scuro is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 25 Dec 2026.
 
 Patrick Scuro is a techno and trance artist based in Germany, with 75 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 6 more. Often billed alongside DJ Jordan, Basstronauten and Epicx. Next up: Der Weiße Hase, Berlin on Fri 25 Dec.
 
@@ -26,4 +26,4 @@ Patrick Scuro is a techno and trance artist based in Germany, with 75 gigs on so
 
 DJ Jordan, Basstronauten, Epicx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickscuro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrickscuro/)*

@@ -1,6 +1,6 @@
 # Reduks
 
-Reduks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Fri, 18 Dec 2026.
+Reduks is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Fri, 18 Dec 2026.
 
 Reduks is a techno and house artist based in Germany, with 39 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Munich and 3 more. Often billed alongside VSSL, Kareem El Morr and Muallem. Next up: Rote Sonne, Munich on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Reduks is a techno and house artist based in Germany, with 39 gigs on soundcheck
 
 VSSL, Kareem El Morr, Muallem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reduks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reduks/)*

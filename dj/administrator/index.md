@@ -1,8 +1,8 @@
 # ADMINISTRATOR
 
-ADMINISTRATOR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
+ADMINISTRATOR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
 
-ADMINISTRATOR is a techno and house artist based in Australia, with 30 gigs on soundcheck across Melbourne, Sydney and Taipei. Often billed alongside Ham, DJ Kiti and Lewis Cancut. Next up: Solace, Melbourne on Thu 3 Dec.
+ADMINISTRATOR is a techno and house artist based in Australia, with 30 gigs on soundcheck across Melbourne, Sydney and Taipei. Often billed alongside Ham, DJ Kiti and anna(n). Next up: Solace, Melbourne on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ADMINISTRATOR is a techno and house artist based in Australia, with 30 gigs on s
 
 ## Shares bills with
 
-Ham (5), DJ Kiti, Lewis Cancut
+Ham (5), DJ Kiti, anna(n)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/administrator/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/administrator/)*

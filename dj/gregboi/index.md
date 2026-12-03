@@ -1,6 +1,6 @@
 # Gregboi
 
-Gregboi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Third Street Bar, Detroit on Fri, 11 Dec 2026.
+Gregboi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Third Street Bar, Detroit on Fri, 11 Dec 2026.
 
 Gregboi is a house and deep house artist based in United States of America, with 28 gigs on soundcheck across Detroit. Often billed alongside Ryan Sadorus, Marcus NF Harris and Czboogie. Next up: Third Street Bar, Detroit on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Gregboi is a house and deep house artist based in United States of America, with
 
 Ryan Sadorus, Marcus NF Harris, Czboogie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregboi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregboi/)*

@@ -1,6 +1,6 @@
 # DONAES
 
-DONAES is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
+DONAES is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
 
 DONAES is a techno and house artist based in Spain, with 10 gigs on soundcheck across Amsterdam, Ibiza and Tokyo. Often billed alongside RYOHEI, SAITO and Blackship. Next up: WOMB, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ DONAES is a techno and house artist based in Spain, with 10 gigs on soundcheck a
 
 RYOHEI, SAITO, Blackship
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donaes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donaes/)*

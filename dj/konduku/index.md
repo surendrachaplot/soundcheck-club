@@ -1,6 +1,6 @@
 # Konduku
 
-Konduku is a Techno and House artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jasna 1, Warsaw on Fri, 11 Dec 2026.
+Konduku is a Techno and House artist with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jasna 1, Warsaw on Fri, 11 Dec 2026.
 
 Konduku is a techno and house artist based in Netherlands, with 207 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 53 more. Often billed alongside DJ Nobu, Kia (AU) and Woody92. Next up: Jasna 1, Warsaw on Fri 11 Dec.
 
@@ -36,4 +36,4 @@ Konduku is a techno and house artist based in Netherlands, with 207 gigs on soun
 
 DJ Nobu, Kia (AU), Woody92
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konduku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konduku/)*

@@ -1,6 +1,6 @@
 # YOSHIROTTEN
 
-YOSHIROTTEN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
+YOSHIROTTEN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
 
 YOSHIROTTEN is a house and techno artist based in Japan, with 34 gigs on soundcheck across Tokyo. Often billed alongside KZA, JUN INAGAWA and Licaxxx. Next up: MIDNIGHT EAST, Tokyo on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ YOSHIROTTEN is a house and techno artist based in Japan, with 34 gigs on soundch
 
 KZA, JUN INAGAWA, Licaxxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshirotten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshirotten/)*

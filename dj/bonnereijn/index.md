@@ -1,6 +1,6 @@
 # Bonne Reijn
 
-Bonne Reijn is a Club and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Bonne Reijn is a Club and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 Bonne Reijn is a club and dub artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam and The Hague. Often billed alongside Not A Fan, dj Lis and Callie Reiff. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Bonne Reijn is a club and dub artist based in Netherlands, with 16 gigs on sound
 
 Not A Fan, dj Lis, Callie Reiff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonnereijn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonnereijn/)*

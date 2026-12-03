@@ -1,8 +1,8 @@
 # Kat La Kat
 
-Kat La Kat is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Castle of Good Hope, Cape-town on Sat, 16 Jan 2027.
+Kat La Kat is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Castle of Good Hope, Cape-town on Sat, 16 Jan 2027.
 
-Kat La Kat is a house and deep house artist based in South Africa, with 5 gigs on soundcheck across Cape Town. Often billed alongside !Sooks, Black Villain and Cody Losper. Next up: The Castle of Good Hope, Cape Town on Sat 16 Jan.
+Kat La Kat is a house and deep house artist based in South Africa, with 5 gigs on soundcheck across Cape Town. Often billed alongside !Sooks, Black Villain and blaqkongo. Next up: The Castle of Good Hope, Cape Town on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Kat La Kat is a house and deep house artist based in South Africa, with 5 gigs o
 
 ## Shares bills with
 
-!Sooks, Black Villain, Cody Losper
+!Sooks, Black Villain, blaqkongo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katlakat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katlakat/)*

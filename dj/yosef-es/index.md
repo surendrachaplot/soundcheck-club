@@ -1,8 +1,8 @@
 # Yosef (ES)
 
-Yosef (ES) is a Garage and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
+Yosef (ES) is a Electronica and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Sat, 12 Dec 2026.
 
-Yosef (ES) is a garage and electronica artist based in Spain, with 125 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Madrid and 2 more. Often billed alongside Diego Armando, Maxvll and Keiranai. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
+Yosef (ES) is an electronica and garage artist based in Spain, with 125 gigs on soundcheck across Amsterdam, Barcelona, Copenhagen and Madrid and 2 more. Often billed alongside Diego Armando, Maxvll and Keiranai. Next up: Razzmatazz, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Yosef (ES) is a garage and electronica artist based in Spain, with 125 gigs on s
 
 Diego Armando, Maxvll, Keiranai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yosef-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yosef-es/)*

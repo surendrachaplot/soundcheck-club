@@ -1,6 +1,6 @@
 # Micfreak
 
-Micfreak is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
+Micfreak is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Washington DC on Sat, 5 Dec 2026.
 
 Micfreak is a house and deep house artist based in United States of America, with 27 gigs on soundcheck across Baltimore, London, Los Angeles and New York City and 3 more. Often billed alongside Benjy Bradshaw, DJ Spen and MAXIMILIANO (US). Next up: TBA, Washington DC on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Micfreak is a house and deep house artist based in United States of America, wit
 
 Benjy Bradshaw, DJ Spen, MAXIMILIANO (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micfreak-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/micfreak-us/)*

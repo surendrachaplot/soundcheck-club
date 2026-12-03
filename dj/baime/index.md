@@ -1,6 +1,6 @@
 # Baime
 
-Baime is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Sat, 5 Dec 2026.
+Baime is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Sat, 5 Dec 2026.
 
 Baime is a techno and house artist based in Denmark, with 115 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 8 more. Often billed alongside Aja Gulris, SCHAARUP and Radio Marrakech. Next up: MODULE, Copenhagen on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Baime is a techno and house artist based in Denmark, with 115 gigs on soundcheck
 
 Aja Gulris, SCHAARUP, Radio Marrakech
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baime/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baime/)*

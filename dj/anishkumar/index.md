@@ -1,8 +1,8 @@
 # Anish Kumar
 
-Anish Kumar is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Knockdown Center, New York City on Sat, 5 Dec 2026.
+Anish Kumar is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Knockdown Center, New York City on Sat, 5 Dec 2026.
 
-Anish Kumar is a house and disco artist based in United Kingdom, with 76 gigs on soundcheck across Barcelona, Berlin, Brighton and Bristol and 15 more. Often billed alongside DJ BORING, Dan Shake and Hagop Tchaparian. Next up: Knockdown Center, New York City on Sat 5 Dec.
+Anish Kumar is a house and disco artist based in United Kingdom, with 76 gigs on soundcheck across Barcelona, Berlin, Brighton and Bristol and 15 more. Often billed alongside Dan Shake, DJ BORING and Hagop Tchaparian. Next up: Knockdown Center, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Anish Kumar is a house and disco artist based in United Kingdom, with 76 gigs on
 
 ## Shares bills with
 
-DJ BORING, Dan Shake, Hagop Tchaparian
+Dan Shake, DJ BORING, Hagop Tchaparian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anishkumar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anishkumar/)*

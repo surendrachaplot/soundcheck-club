@@ -1,8 +1,8 @@
 # Shredy
 
-Shredy is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu, 10 Dec 2026.
+Shredy is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu, 10 Dec 2026.
 
-Shredy is a house and tech house artist based in United States of America, with 25 gigs on soundcheck across Los Angeles. Often billed alongside MAEYO, hombre plata and Araminta. Next up: TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu 10 Dec.
+Shredy is a house and tech house artist based in United States of America, with 25 gigs on soundcheck across Los Angeles. Often billed alongside hombre plata, MAEYO and Araminta. Next up: TBA - INFO ON INSTAGRAM @RECOLLECTUNDERGROUND, Los Angeles on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Shredy is a house and tech house artist based in United States of America, with 
 
 ## Shares bills with
 
-MAEYO, hombre plata, Araminta
+hombre plata, MAEYO, Araminta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shredy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shredy/)*

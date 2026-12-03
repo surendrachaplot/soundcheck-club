@@ -1,6 +1,6 @@
 # Ion Pananides
 
-Ion Pananides is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
+Ion Pananides is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
 
 Ion Pananides is a house and tech house artist based in Spain, with 81 gigs on soundcheck across Barcelona, Ibiza, London and Madrid and 4 more. Often billed alongside Alex Pott, DJ Sandwich and IULS. Next up: Seaseaclub Barcelona, Barcelona on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ion Pananides is a house and tech house artist based in Spain, with 81 gigs on s
 
 Alex Pott, DJ Sandwich, IULS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ionpananides/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ionpananides/)*

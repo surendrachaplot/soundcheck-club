@@ -1,8 +1,8 @@
 # Denso
 
-Denso is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
+Denso is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
 
-Denso is a techno and electronica artist based in Spain, with 18 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Valleyk, MSKS and Kamboya. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
+Denso is an electronica and techno artist based in Spain, with 18 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Valleyk, MSKS and ildec. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Denso is a techno and electronica artist based in Spain, with 18 gigs on soundch
 
 ## Shares bills with
 
-Valleyk, MSKS, Kamboya
+Valleyk, MSKS, ildec
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/denso/)*

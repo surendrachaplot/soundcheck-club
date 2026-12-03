@@ -1,6 +1,6 @@
 # Credit 00
 
-Credit 00 is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Groovestation, Dresden on Sat, 26 Dec 2026.
+Credit 00 is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Groovestation, Dresden on Sat, 26 Dec 2026.
 
 Credit 00 is an electro and techno artist based in Germany, with 34 gigs on soundcheck across Barcelona, Belgrade, Berlin and Dortmund / Essen and 8 more. Often billed alongside ElectroDon, Milan Hermess and Carl Suspect. Next up: Groovestation, Dresden on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Credit 00 is an electro and techno artist based in Germany, with 34 gigs on soun
 
 ElectroDon, Milan Hermess, Carl Suspect
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/credit00/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/credit00/)*

@@ -1,6 +1,6 @@
 # Barebone
 
-Barebone is a Gabber and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
+Barebone is a Gabber and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
 Barebone is a gabber and hardcore artist, with 4 gigs on soundcheck across Berlin and Istanbul. Often billed alongside ALİN, Dagobird and Dj Cvntface. Next up: OXI, Berlin on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ Barebone is a gabber and hardcore artist, with 4 gigs on soundcheck across Berli
 
 ALİN, Dagobird, Dj Cvntface
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barebone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/barebone/)*

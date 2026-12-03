@@ -1,15 +1,15 @@
 # Die Rakete
 
-Die Rakete is a music venue in Nürnberg with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Feierstarter" on Sat, 5 Dec 2026.
+Die Rakete is a music venue in Nürnberg with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Feierstarter" on Sat, 5 Dec 2026.
 
-Die Rakete is a music venue in Nürnberg listed on soundcheck. 7 upcoming gigs, with line-ups including Acid Foxy, Alex Benz, Anna Reusch and Gabu and 2 more. See dates, start times and who's playing. Vogelweiherstraße 64, 90441 Nürnberg.
+Die Rakete is a music venue in Nürnberg listed on soundcheck. 7 upcoming gigs, with line-ups including Acid Foxy, Alex Benz, Anna Reusch and Bernhard Groeger and 2 more. See dates, start times and who's playing. Vogelweiherstraße 64, 90441 Nürnberg.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Feierstarter |  |
-| Sat, 5 Dec 2026 | Nasty Juliet Sikora |  |
+| Sat, 5 Dec 2026 | Nasty Juliet Sikora | Bernhard Groeger, Juliet Sikora, MILAN MILANO, Zwie:Tech |
 | Fri, 11 Dec 2026 | 10 Jahre Bassgeflüster | Gabu, KIM AHLF, Klanglos, Mark Dekoda, OLEA, Sylvie Miles |
 | Sat, 12 Dec 2026 | Die Rakete pres. Tune Girl | Lena Brysch |
 | Sat, 26 Dec 2026 | Feiern wie früher - nur früher! Der DAY RAVE mit Anna Reusch & Thomas Schumacher | Anna Reusch, Sylvie Miles, Thomas Schumacher |
@@ -20,4 +20,4 @@ Die Rakete is a music venue in Nürnberg listed on soundcheck. 7 upcoming gigs, 
 
 Vogelweiherstraße 64, 90441 Nürnberg, Nürnberg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/die-rakete/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/die-rakete/)*

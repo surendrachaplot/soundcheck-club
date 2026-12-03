@@ -1,6 +1,6 @@
 # Sanaz
 
-Sanaz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Sat, 19 Dec 2026.
+Sanaz is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Sat, 19 Dec 2026.
 
 Sanaz is a house and techno artist based in Germany, with 40 gigs on soundcheck across Berlin, Bristol, Cologne and Copenhagen and 4 more. Often billed alongside Immy, Jessica Nightlife and Dornika. Next up: Sameheads, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Sanaz is a house and techno artist based in Germany, with 40 gigs on soundcheck 
 
 Immy, Jessica Nightlife, Dornika
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanaz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanaz/)*

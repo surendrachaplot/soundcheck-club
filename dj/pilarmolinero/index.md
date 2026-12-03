@@ -1,6 +1,6 @@
 # PILAR MOLINERO
 
-PILAR MOLINERO is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
+PILAR MOLINERO is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mad Radio, Barcelona on Fri, 4 Dec 2026.
 
 PILAR MOLINERO is a house and minimal artist based in Argentina, with 69 gigs on soundcheck across Barcelona and Berlin. Often billed alongside PAULA GM, Jo-Sie and FRAXA. Next up: Mad Radio, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ PILAR MOLINERO is a house and minimal artist based in Argentina, with 69 gigs on
 
 PAULA GM, Jo-Sie, FRAXA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pilarmolinero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pilarmolinero/)*

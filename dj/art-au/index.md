@@ -1,8 +1,8 @@
 # Art (AU)
 
-Art (AU) is a Ambient and Downtempo artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tender, Melbourne on Thu, 3 Dec 2026.
+Art (AU) is a Ambient and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tender, Melbourne on Thu, 3 Dec 2026.
 
-Art (AU) is an ambient and downtempo artist based in Australia, with 15 gigs on soundcheck across Bangkok, Berlin, Hobart and Lisbon and 3 more. Often billed alongside Rev Lon, Bex and Billus. Next up: Tender, Melbourne on Thu 3 Dec.
+Art (AU) is an ambient and deep house artist based in Australia, with 15 gigs on soundcheck across Bangkok, Berlin, Hobart and Lisbon and 3 more. Often billed alongside Rev Lon, Bex and Billus. Next up: Tender, Melbourne on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Art (AU) is an ambient and downtempo artist based in Australia, with 15 gigs on 
 
 Rev Lon, Bex, Billus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/art-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/art-au/)*

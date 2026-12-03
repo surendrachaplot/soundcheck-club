@@ -1,6 +1,6 @@
 # Griffin Maxwell Brooks
 
-Griffin Maxwell Brooks is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Green Room NYC, New York City on Fri, 11 Dec 2026.
+Griffin Maxwell Brooks is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Green Room NYC, New York City on Fri, 11 Dec 2026.
 
 Griffin Maxwell Brooks is a house and techno artist based in United States of America, with 69 gigs on soundcheck across Chicago, Los Angeles, Mexico City and Miami and 4 more. Often billed alongside Amber Valentine, Jojo Lorenzo and SKYWALKER (US). Next up: Green Room NYC, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Griffin Maxwell Brooks is a house and techno artist based in United States of Am
 
 Amber Valentine, Jojo Lorenzo, SKYWALKER (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/griffinmaxwellbrooks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/griffinmaxwellbrooks/)*

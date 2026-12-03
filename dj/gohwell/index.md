@@ -1,8 +1,8 @@
 # Goh Well
 
-Goh Well is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
+Goh Well is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
 
-Goh Well is a house and techno artist based in United Kingdom, with 23 gigs on soundcheck across Berlin and London. Often billed alongside Someone Sunny, Ysanne and Jaye Ward. Next up: Ormside Projects, London on Fri 4 Dec.
+Goh Well is a house and bass artist based in United Kingdom, with 23 gigs on soundcheck across Berlin and London. Often billed alongside Someone Sunny, Ysanne and Jaye Ward. Next up: Ormside Projects, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Goh Well is a house and techno artist based in United Kingdom, with 23 gigs on s
 
 Someone Sunny, Ysanne, Jaye Ward
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gohwell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gohwell/)*

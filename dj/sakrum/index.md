@@ -1,6 +1,6 @@
 # Sakrum
 
-Sakrum is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at B-SIDE, Warsaw on Fri, 4 Dec 2026.
+Sakrum is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at B-SIDE, Warsaw on Fri, 4 Dec 2026.
 
 Sakrum is an electro and electronica artist based in Ukraine, with 52 gigs on soundcheck across Berlin, Krakow, Poznan and Warsaw. Often billed alongside Chugajstra, vagt and Aim Ana. Next up: B-SIDE, Warsaw on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Sakrum is an electro and electronica artist based in Ukraine, with 52 gigs on so
 
 Chugajstra, vagt, Aim Ana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakrum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sakrum/)*

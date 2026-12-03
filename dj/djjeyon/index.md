@@ -1,6 +1,6 @@
 # DJ Jeyon
 
-DJ Jeyon is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
+DJ Jeyon is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
 
 DJ Jeyon is a house and club artist based in South Korea, with 41 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside DJ Soulscape, JADA MORAES and Steven Julien. Next up: Bolero, Seoul on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ DJ Jeyon is a house and club artist based in South Korea, with 41 gigs on soundc
 
 DJ Soulscape, JADA MORAES, Steven Julien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjeyon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjeyon/)*

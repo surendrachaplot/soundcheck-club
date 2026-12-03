@@ -1,6 +1,6 @@
 # Surgeon
 
-Surgeon is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lanna Club, North on Fri, 11 Dec 2026.
+Surgeon is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lanna Club, North on Fri, 11 Dec 2026.
 
 Surgeon is a techno and house artist based in United Kingdom, with 139 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 41 more. Often billed alongside Speedy J, DJ Pete and Regis. Next up: Lanna Club, North on Fri 11 Dec.
 
@@ -30,4 +30,4 @@ Surgeon is a techno and house artist based in United Kingdom, with 139 gigs on s
 
 Speedy J, DJ Pete, Regis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/surgeon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/surgeon/)*

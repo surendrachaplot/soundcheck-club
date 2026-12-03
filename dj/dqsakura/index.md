@@ -1,6 +1,6 @@
 # DQ Sakura
 
-DQ Sakura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZUBAR, Tokyo on Sun, 27 Dec 2026.
+DQ Sakura is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZUBAR, Tokyo on Sun, 27 Dec 2026.
 
 DQ Sakura is a house and techno artist based in Japan, with 43 gigs on soundcheck across Taipei and Tokyo. Often billed alongside Luna*, DJ ZiL and DJ ISE. Next up: ZUBAR, Tokyo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ DQ Sakura is a house and techno artist based in Japan, with 43 gigs on soundchec
 
 Luna*, DJ ZiL, DJ ISE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dqsakura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dqsakura/)*

@@ -1,8 +1,8 @@
 # Fabiola
 
-Fabiola is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
+Fabiola is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 5 Dec 2026.
 
-Fabiola is a techno and house artist, with 74 gigs on soundcheck across Berlin, Buenos Aires, Chicago and Detroit and 6 more. Often billed alongside Alexx in Chainss, Carozilla and DJ Etta (US). Next up: Bossa Nova Civic Club, New York City on Sat 5 Dec.
+Fabiola is a techno and acid artist, with 74 gigs on soundcheck across Berlin, Buenos Aires, Chicago and Detroit and 6 more. Often billed alongside Alexx in Chainss, Carozilla and DJ Etta (US). Next up: Bossa Nova Civic Club, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Fabiola is a techno and house artist, with 74 gigs on soundcheck across Berlin, 
 
 Alexx in Chainss, Carozilla, DJ Etta (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabiola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabiola/)*

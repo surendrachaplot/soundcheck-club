@@ -1,8 +1,8 @@
 # Baby Whitz
 
-Baby Whitz is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
+Baby Whitz is a Afro House and Afro Tech artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at And Club, Johannesburg on Fri, 11 Dec 2026.
 
-Baby Whitz is an afro house and house artist based in South Africa, with 5 gigs on soundcheck across Cape Town and Johannesburg. Often billed alongside DESIREE (RSA), Darque and Dokta Ooz. Next up: And Club, Johannesburg on Fri 11 Dec.
+Baby Whitz is an afro house and afro tech artist based in South Africa, with 5 gigs on soundcheck across Cape Town and Johannesburg. Often billed alongside Darque, DESIREE (RSA) and Dokta Ooz. Next up: And Club, Johannesburg on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Baby Whitz is an afro house and house artist based in South Africa, with 5 gigs 
 
 ## Shares bills with
 
-DESIREE (RSA), Darque, Dokta Ooz
+Darque, DESIREE (RSA), Dokta Ooz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babywhitz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babywhitz/)*

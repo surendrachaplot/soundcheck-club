@@ -1,6 +1,6 @@
 # Volnost
 
-Volnost is a music venue in Seoul with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Thursday Volnost" on Thu, 3 Dec 2026.
+Volnost is a music venue in Seoul with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Thursday Volnost" on Thu, 3 Dec 2026.
 
 Volnost is a music venue in Seoul listed on soundcheck. 9 upcoming gigs, with line-ups including ccb, chukimaandal, ComaRobot and Deekay and 2 more. See dates, start times and who's playing. 136-11, Main Street Itaewon, Itaewon-ro, Yongsan-gu, Seoul, Republic of Korea.
 
@@ -22,4 +22,4 @@ Volnost is a music venue in Seoul listed on soundcheck. 9 upcoming gigs, with li
 
 136-11, Main Street Itaewon, Itaewon-ro, Yongsan-gu, Seoul, Republic of Korea, Seoul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/volnost/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/volnost/)*

@@ -1,6 +1,6 @@
 # Paradise Palms
 
-Paradise Palms is a music venue in Edinburgh with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lietzsche" on Fri, 4 Dec 2026.
+Paradise Palms is a music venue in Edinburgh with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Lietzsche" on Fri, 4 Dec 2026.
 
 Paradise Palms is a music venue in Edinburgh listed on soundcheck. 4 upcoming gigs, with line-ups including Gasoline Dance Machine, Lietzsche, LWS and Nikki Guild. See dates, start times and who's playing. 41 Lothian Street, EH6 6BU, Edinburgh, Scotland, United Kingdom.
 
@@ -17,4 +17,4 @@ Paradise Palms is a music venue in Edinburgh listed on soundcheck. 4 upcoming gi
 
 41 Lothian Street, EH6 6BU, Edinburgh, Scotland, United Kingdom, Edinburgh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/paradise-palms/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/paradise-palms/)*

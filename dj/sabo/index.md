@@ -1,8 +1,8 @@
 # Sabo
 
-Sabo is a House and Deep House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ORIGIN, Los Angeles on Sat, 12 Dec 2026.
+Sabo is a Deep House and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ORIGIN, Los Angeles on Sat, 12 Dec 2026.
 
-Sabo is a house and deep house artist based in United States of America, with 62 gigs on soundcheck across Austin, Berlin, Chicago and Denver and 15 more. Often billed alongside Goldcap, ELIF and SATICA. Next up: ORIGIN, Los Angeles on Sat 12 Dec.
+Sabo is a deep house and house artist based in United States of America, with 62 gigs on soundcheck across Austin, Berlin, Chicago and Denver and 15 more. Often billed alongside Goldcap, ELIF and SATICA. Next up: ORIGIN, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -29,4 +29,4 @@ Sabo is a house and deep house artist based in United States of America, with 62
 
 Goldcap, ELIF, SATICA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabo/)*

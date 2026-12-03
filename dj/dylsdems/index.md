@@ -1,8 +1,8 @@
 # Dyls Dems
 
-Dyls Dems is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jumbi, London on Sat, 19 Dec 2026.
+Dyls Dems is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jumbi, London on Sat, 19 Dec 2026.
 
-Dyls Dems is a house and garage artist, with 12 gigs on soundcheck across London. Often billed alongside JaeS, MAKSWA and Rei (UK). Next up: Jumbi, London on Sat 19 Dec.
+Dyls Dems is a garage and house artist, with 12 gigs on soundcheck across London. Often billed alongside JaeS, MAKSWA and Rei (UK). Next up: Jumbi, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dyls Dems is a house and garage artist, with 12 gigs on soundcheck across London
 
 JaeS, MAKSWA, Rei (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylsdems/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylsdems/)*

@@ -1,6 +1,6 @@
 # Semprey
 
-Semprey is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Sat, 12 Dec 2026.
+Semprey is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Sat, 12 Dec 2026.
 
 Semprey is a bass and electro artist based in Poland, with 29 gigs on soundcheck across Gdansk, Krakow, Poznan and Warsaw and 1 more. Often billed alongside j.flo, Kitty Sarcasm and Phunk'ill. Next up: Noce KRK, Krakow on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Semprey is a bass and electro artist based in Poland, with 29 gigs on soundcheck
 
 j.flo, Kitty Sarcasm, Phunk'ill
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semprey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/semprey/)*

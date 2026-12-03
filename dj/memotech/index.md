@@ -1,6 +1,6 @@
 # Memotech
 
-Memotech is a Bass and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
+Memotech is a Bass and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tbili Orgia, Tbilisi on Sat, 5 Dec 2026.
 
 Memotech is a bass and deep house artist based in Georgia, with 106 gigs on soundcheck across Batumi, Cologne, Copenhagen and Istanbul and 2 more. Often billed alongside Kraumur, Ash Scholem and Gio Shengelia. Next up: Tbili Orgia, Tbilisi on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Memotech is a bass and deep house artist based in Georgia, with 106 gigs on soun
 
 Kraumur, Ash Scholem, Gio Shengelia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memotech/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memotech/)*

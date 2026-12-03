@@ -1,8 +1,8 @@
 # notinbed
 
-notinbed is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
+notinbed is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Trabendo, Paris on Fri, 4 Dec 2026.
 
-notinbed is a techno and electro artist based in France, with 22 gigs on soundcheck across Berlin, Lyon, Marseille and Paris and 1 more. Often billed alongside Lisa More, Laze and MCR-T. Next up: Le Trabendo, Paris on Fri 4 Dec.
+notinbed is a techno and electro artist based in France, with 22 gigs on soundcheck across Berlin, Lyon, Marseille and Paris and 1 more. Often billed alongside Lisa More, Laze and amne. Next up: Le Trabendo, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ notinbed is a techno and electro artist based in France, with 22 gigs on soundch
 
 ## Shares bills with
 
-Lisa More, Laze, MCR-T
+Lisa More, Laze, amne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notinbed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notinbed/)*

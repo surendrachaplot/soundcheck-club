@@ -1,8 +1,8 @@
 # TONOTOPI
 
-TONOTOPI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
+TONOTOPI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spice 99, Stockholm on Sat, 12 Dec 2026.
 
-TONOTOPI is a techno and house artist based in Sweden, with 17 gigs on soundcheck across Stockholm. Often billed alongside Jo Bubbles, Mattias El Mansouri and Afonso (PT). Next up: Spice 99, Stockholm on Sat 12 Dec.
+TONOTOPI is a house and techno artist based in Sweden, with 17 gigs on soundcheck across Stockholm. Often billed alongside Jo Bubbles, Mattias El Mansouri and Afonso (PT). Next up: Spice 99, Stockholm on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TONOTOPI is a techno and house artist based in Sweden, with 17 gigs on soundchec
 
 Jo Bubbles, Mattias El Mansouri, Afonso (PT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonotopi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonotopi/)*

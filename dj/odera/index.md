@@ -1,8 +1,8 @@
 # ODERA
 
-ODERA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beneath the Baobabs, Kenya on Wed, 30 Dec 2026.
+ODERA is a Techno and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beneath the Baobabs, Kenya on Wed, 30 Dec 2026.
 
-ODERA is a techno and house artist based in United Kingdom, with 10 gigs on soundcheck across Berlin, Kenya and London. Often billed alongside GUREY, dr. Mazza and fAt-lÏP. Next up: Beneath the Baobabs, Kenya on Wed 30 Dec.
+ODERA is a techno and afrobeats artist based in United Kingdom, with 10 gigs on soundcheck across Berlin, Kenya and London. Often billed alongside dr. Mazza, fAt-lÏP and GUREY. Next up: Beneath the Baobabs, Kenya on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ODERA is a techno and house artist based in United Kingdom, with 10 gigs on soun
 
 ## Shares bills with
 
-GUREY, dr. Mazza, fAt-lÏP
+dr. Mazza, fAt-lÏP, GUREY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/odera/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/odera/)*

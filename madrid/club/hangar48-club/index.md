@@ -1,6 +1,6 @@
 # Hangar48 Club
 
-Hangar48 Club is a music venue in Madrid with 17 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MODULAR MIND" on Fri, 4 Dec 2026.
+Hangar48 Club is a music venue in Madrid with 17 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MODULAR MIND" on Fri, 4 Dec 2026.
 
 Hangar48 Club is a music venue in Madrid listed on soundcheck. 17 upcoming gigs, with line-ups including Accidental, Cley Rox, Danjers and Dimaio and 2 more. See dates, start times and who's playing. C. de Bailén, 24, 28005 Madrid.
 
@@ -23,4 +23,4 @@ Hangar48 Club is a music venue in Madrid listed on soundcheck. 17 upcoming gigs,
 
 C. de Bailén, 24, 28005 Madrid, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/hangar48-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/hangar48-club/)*

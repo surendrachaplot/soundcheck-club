@@ -1,14 +1,14 @@
 # CMD+JAZMINE
 
-CMD+JAZMINE is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Bossa Nova Civic Club, New York City on Thu, 26 Nov 2026.
+CMD+JAZMINE is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Fri, 18 Dec 2026.
 
-CMD+JAZMINE is a club and techno artist based in United States of America, with 67 gigs on soundcheck across New York City. Often billed alongside Petal, DJ girlcrush and actuator. Next up: Bossa Nova Civic Club, New York City on Thu 26 Nov.
+CMD+JAZMINE is a club and techno artist based in United States of America, with 68 gigs on soundcheck across New York City. Often billed alongside Petal, actuator and DJ girlcrush. Next up: Mood Ring, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Thu, 26 Nov 2026 | Bossa Nova Civic Club | New York City |
+| Fri, 18 Dec 2026 | Mood Ring | New York City |
 
 ## Recently played
 
@@ -23,6 +23,6 @@ CMD+JAZMINE is a club and techno artist based in United States of America, with 
 
 ## Shares bills with
 
-Petal, DJ girlcrush, actuator
+Petal, actuator, DJ girlcrush
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/cmdjazmine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cmdjazmine/)*

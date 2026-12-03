@@ -1,8 +1,8 @@
 # saskia laval
 
-saskia laval is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
+saskia laval is a Techno and Gabber artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at John Doe, Amsterdam on Sat, 12 Dec 2026.
 
-saskia laval is a techno and hardcore artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam, The Hague and Utrecht. Often billed alongside Gaya Carmeli, Robin Hastings and SASHE. Next up: John Doe, Amsterdam on Sat 12 Dec.
+saskia laval is a techno and gabber artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam, The Hague and Utrecht. Often billed alongside Gaya Carmeli, Robin Hastings and SASHE. Next up: John Doe, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ saskia laval is a techno and hardcore artist based in Netherlands, with 12 gigs 
 
 Gaya Carmeli, Robin Hastings, SASHE (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saskialaval/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saskialaval/)*

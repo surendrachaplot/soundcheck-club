@@ -1,6 +1,6 @@
 # Yuuara
 
-Yuuara is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 5 Dec 2026.
+Yuuara is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 5 Dec 2026.
 
 Yuuara is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Karlsruhe, Leipzig and Stuttgart. Often billed alongside Stella Muriel, Jaylan and LUIGI323. Next up: Lehmann Club, Stuttgart on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Yuuara is a techno and trance artist based in Germany, with 5 gigs on soundcheck
 
 Stella Muriel, Jaylan, LUIGI323
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuuara/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuuara/)*

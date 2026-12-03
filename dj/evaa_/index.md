@@ -1,8 +1,8 @@
 # Evaa_
 
-Evaa_ is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Off Topic, Turin on Fri, 4 Dec 2026.
+Evaa_ is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Off Topic, Turin on Fri, 4 Dec 2026.
 
-Evaa_ is a house and electro artist based in Italy, with 12 gigs on soundcheck across Berlin, Bologna, Central and Milan and 2 more. Often billed alongside DJ Rou, Achieh and Alexia Glensy. Next up: Off Topic, Turin on Fri 4 Dec.
+Evaa_ is an electro and house artist based in Italy, with 12 gigs on soundcheck across Berlin, Bologna, Central and Milan and 2 more. Often billed alongside DJ Rou, Achieh and Alexia Glensy. Next up: Off Topic, Turin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Evaa_ is a house and electro artist based in Italy, with 12 gigs on soundcheck a
 
 DJ Rou, Achieh, Alexia Glensy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evaa_/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evaa_/)*

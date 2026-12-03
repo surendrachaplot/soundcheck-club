@@ -1,8 +1,8 @@
 # Daniel Alanís
 
-Daniel Alanís is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Thu, 10 Dec 2026.
+Daniel Alanís is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fünk, Mexico City on Thu, 10 Dec 2026.
 
-Daniel Alanís is a techno and house artist based in Mexico, with 14 gigs on soundcheck across Ghent, Mexico City and Montreal. Often billed alongside Yentl., Majo Villalobos and Maseriche. Next up: Fünk, Mexico City on Thu 10 Dec.
+Daniel Alanís is a techno and house artist based in Mexico, with 14 gigs on soundcheck across Ghent, Mexico City and Montreal. Often billed alongside Yentl., a landscape and Majo Villalobos. Next up: Fünk, Mexico City on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Daniel Alanís is a techno and house artist based in Mexico, with 14 gigs on sou
 
 ## Shares bills with
 
-Yentl., Majo Villalobos, Maseriche
+Yentl., a landscape, Majo Villalobos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielalanís/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielalanís/)*

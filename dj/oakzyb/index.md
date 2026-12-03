@@ -1,8 +1,8 @@
 # Oakzy B
 
-Oakzy B is a Hardcore and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
+Oakzy B is a Hardcore and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Classic Grand, Glasgow on Fri, 4 Dec 2026.
 
-Oakzy B is a hardcore and house artist based in United Kingdom, with 8 gigs on soundcheck across Glasgow. Often billed alongside MC Tiny, AISHA and MC Stretch. Next up: The Classic Grand, Glasgow on Fri 4 Dec.
+Oakzy B is a hardcore and house artist based in United Kingdom, with 8 gigs on soundcheck across Glasgow. Often billed alongside MC Tiny, AISHA and Mark Breeze. Next up: The Classic Grand, Glasgow on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Oakzy B is a hardcore and house artist based in United Kingdom, with 8 gigs on s
 
 ## Shares bills with
 
-MC Tiny, AISHA, MC Stretch
+MC Tiny, AISHA, Mark Breeze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oakzyb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oakzyb/)*

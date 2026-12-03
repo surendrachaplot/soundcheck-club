@@ -1,6 +1,6 @@
 # Cadavra
 
-Cadavra is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Answer Code Request (live) at ANFANG" on Thu, 3 Dec 2026.
+Cadavra is a music venue in Madrid with 24 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Answer Code Request (live) at ANFANG" on Thu, 3 Dec 2026.
 
 Cadavra is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, with line-ups including Andrea Zarco, Andrew James Gustav, Angela Grief and Answer Code Request and 2 more. See dates, start times and who's playing. C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain.
 
@@ -23,4 +23,4 @@ Cadavra is a music venue in Madrid listed on soundcheck. 24 upcoming gigs, with 
 
 C. del Caballero de Gracia, 10, Centro, 28013 Madrid, Spain, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/cadavra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/cadavra/)*

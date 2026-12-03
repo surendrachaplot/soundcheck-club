@@ -1,8 +1,8 @@
 # MEANA
 
-MEANA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Siroco, Madrid on Mon, 7 Dec 2026.
+MEANA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Siroco, Madrid on Mon, 7 Dec 2026.
 
-MEANA is a trance and techno artist based in Spain, with 20 gigs on soundcheck across London and Madrid. Often billed alongside ISA (ES), JEFF CUB. and JHONSON.. Next up: Sala Siroco, Madrid on Mon 7 Dec.
+MEANA is a techno and trance artist based in Spain, with 20 gigs on soundcheck across London and Madrid. Often billed alongside ISA (ES), JEFF CUB. and JHONSON.. Next up: Sala Siroco, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MEANA is a trance and techno artist based in Spain, with 20 gigs on soundcheck a
 
 ISA (ES), JEFF CUB., JHONSON.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meana/)*

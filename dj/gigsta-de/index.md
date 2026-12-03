@@ -1,8 +1,8 @@
 # Nono Gigsta
 
-Nono Gigsta is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
+Nono Gigsta is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
 
-Nono Gigsta is a bass and techno artist based in Belgium, with 81 gigs on soundcheck across Amsterdam, Armenia, Bangalore and Berlin and 32 more. Often billed alongside CCL, Minor Science and Nazar. Next up: Unmute, Hanoi on Sat 26 Dec.
+Nono Gigsta is a bass and techno artist based in Belgium, with 81 gigs on soundcheck across Amsterdam, Armenia, Bangalore and Berlin and 32 more. Often billed alongside CCL, gyrofield and Minor Science. Next up: Unmute, Hanoi on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Nono Gigsta is a bass and techno artist based in Belgium, with 81 gigs on soundc
 
 ## Shares bills with
 
-CCL, Minor Science, Nazar
+CCL, gyrofield, Minor Science
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigsta-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigsta-de/)*

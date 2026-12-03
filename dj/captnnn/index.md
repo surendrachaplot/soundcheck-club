@@ -1,6 +1,6 @@
 # CAPTNNN'
 
-CAPTNNN' is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
+CAPTNNN' is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 18 Dec 2026.
 
 CAPTNNN' is a house and techno artist based in Switzerland, with 37 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dublin and 5 more. Often billed alongside Florian Picasso, Miura and Sam Karam. Next up: MODULE, Copenhagen on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ CAPTNNN' is a house and techno artist based in Switzerland, with 37 gigs on soun
 
 Florian Picasso, Miura, Sam Karam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/captnnn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/captnnn/)*

@@ -1,6 +1,6 @@
 # WDM
 
-WDM is a music venue in Hannover with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan" on Fri, 4 Dec 2026.
+WDM is a music venue in Hannover with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan" on Fri, 4 Dec 2026.
 
 WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with line-ups including 2HOT2PLAY, 5euroGoldi, AEREA and Amy Dabbs and 2 more. See dates, start times and who's playing. Weidendamm 8, 30167 Hannover.
 
@@ -11,7 +11,7 @@ WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with li
 | Fri, 4 Dec 2026 | WDM x Raum für Ton Klubnacht w/ Josh Heywood, Alex Hall, Leskus, Tarkan | Josh Heywood, Leskus, MAHA, Tarkan |
 | Sat, 5 Dec 2026 | Klubnacht House | CLAVD, Sascha Bouché |
 | Fri, 11 Dec 2026 | EXIT with FJAAK  | FJAAK, J-DEK, filapa |
-| Sat, 12 Dec 2026 | EXIT with 2HOT2PLAY x L.ZWO x PANTEROS.666 | 2HOT2PLAY, 5euroGoldi, L.zwo, Melushka, Panteros666 |
+| Sat, 12 Dec 2026 | EXIT with 2HOT2PLAY x L.ZWO  | 2HOT2PLAY, 5euroGoldi, L.zwo, Melushka |
 | Fri, 18 Dec 2026 | CODEX Kinky Rave with Teenage Mutants | Oliver Eich, Rausch & Farbe, Stella von Stern, Teenage Mutants |
 | Sat, 19 Dec 2026 | SCHRANZ is BACK Hannover with Felix Kröcher | Felix Kröcher |
 | Thu, 31 Dec 2026 | WDM NYE | Berrin Tan, Brtinzz, CLAVD, DASH (SLO), LUV ATTACK, Paul Meier |
@@ -23,4 +23,4 @@ WDM is a music venue in Hannover listed on soundcheck. 11 upcoming gigs, with li
 
 Weidendamm 8, 30167 Hannover, Hannover
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/wdm/)*

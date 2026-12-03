@@ -1,8 +1,8 @@
 # Cottam
 
-Cottam is a Grime and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 8 Jan 2027.
+Cottam is a Garage and Grime artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 8 Jan 2027.
 
-Cottam is a grime and house artist based in United Kingdom, with 6 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Auramatic, Casnova and Charlie Boon. Next up: Ministry Of Sound, London on Fri 8 Jan.
+Cottam is a garage and grime artist based in United Kingdom, with 6 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Auramatic, Casnova and Charlie Boon. Next up: Ministry Of Sound, London on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Cottam is a grime and house artist based in United Kingdom, with 6 gigs on sound
 
 Auramatic, Casnova, Charlie Boon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cottam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cottam/)*

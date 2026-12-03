@@ -1,8 +1,8 @@
 # Zen (2)
 
-Zen (2) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Socore Factory, Osaka on Mon, 7 Dec 2026.
+Zen (2) is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Socore Factory, Osaka on Mon, 7 Dec 2026.
 
-Zen is a techno and tech house artist based in Italy, with 12 gigs on soundcheck across Berlin, Bristol, Leeds and Milan and 3 more. Often billed alongside BEPPU, YU-S-KE and AllA. Next up: Socore Factory, Osaka on Mon 7 Dec.
+Zen is a techno and tech house artist based in Italy, with 12 gigs on soundcheck across Berlin, Bristol, Leeds and Milan and 3 more. Often billed alongside BEPPU, YU-S-KE and AÆE. Next up: Socore Factory, Osaka on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Zen is a techno and tech house artist based in Italy, with 12 gigs on soundcheck
 
 ## Shares bills with
 
-BEPPU, YU-S-KE, AllA
+BEPPU, YU-S-KE, AÆE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zen-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zen-2/)*

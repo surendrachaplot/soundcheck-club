@@ -1,8 +1,8 @@
 # Phase Line
 
-Phase Line is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K2 Comedy Club, Vilnius on Fri, 19 Feb 2027.
+Phase Line is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K2 Comedy Club, Vilnius on Fri, 19 Feb 2027.
 
-Phase Line is a techno and trance artist based in Lithuania, with 48 gigs on soundcheck across Copenhagen, Lithuania, London and Riga and 1 more. Often billed alongside IP:VIII, Mirror Slave and Valdagger. Next up: K2 Comedy Club, Vilnius on Fri 19 Feb.
+Phase Line is a techno and acid artist based in Lithuania, with 48 gigs on soundcheck across Copenhagen, Lithuania, London and Riga and 1 more. Often billed alongside IP:VIII, Mirror Slave and Valdagger. Next up: K2 Comedy Club, Vilnius on Fri 19 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Phase Line is a techno and trance artist based in Lithuania, with 48 gigs on sou
 
 IP:VIII, Mirror Slave, Valdagger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phaseline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phaseline/)*

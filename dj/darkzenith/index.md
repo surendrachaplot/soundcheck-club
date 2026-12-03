@@ -1,8 +1,8 @@
 # Dark Zenith
 
-Dark Zenith is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
+Dark Zenith is a Drum & Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 9 Jan 2027.
 
-Dark Zenith is a drum & bass and jungle artist based in Germany, with 12 gigs on soundcheck across Berlin and Dresden. Often billed alongside Agem, CP4C and Diaz-Soto. Next up: ://about blank, Berlin on Sat 9 Jan.
+Dark Zenith is a drum & bass and breakbeat artist based in Germany, with 12 gigs on soundcheck across Berlin and Dresden. Often billed alongside Agem, CP4C and Diaz-Soto. Next up: ://about blank, Berlin on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dark Zenith is a drum & bass and jungle artist based in Germany, with 12 gigs on
 
 Agem, CP4C, Diaz-Soto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkzenith/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darkzenith/)*

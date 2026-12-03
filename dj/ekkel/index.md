@@ -1,6 +1,6 @@
 # Ekkel
 
-Ekkel is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Fri, 4 Dec 2026.
+Ekkel is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Fri, 4 Dec 2026.
 
 Ekkel is a techno and trance artist based in Norway, with 70 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside Marius Bø, Mikkel Rev and Kasper Marott. Next up: Bunker, Turin on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Ekkel is a techno and trance artist based in Norway, with 70 gigs on soundcheck 
 
 Marius Bø, Mikkel Rev, Kasper Marott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekkel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekkel/)*

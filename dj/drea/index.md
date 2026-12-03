@@ -1,8 +1,8 @@
 # Drea
 
-Drea is a Hip-Hop and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
+Drea is a Afrobeat and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Sat, 19 Dec 2026.
 
-Drea is a hip-hop and deep house artist based in Switzerland, with 31 gigs on soundcheck across Amsterdam, Barcelona, Geneva and London and 3 more. Often billed alongside Dirti Larita, CRKS290 and Umami. Next up: Ministry Of Sound, London on Sat 19 Dec.
+Drea is an afrobeat and baile funk artist based in Switzerland, with 31 gigs on soundcheck across Amsterdam, Barcelona, Geneva and London and 3 more. Often billed alongside Dirti Larita, CRKS290 and Umami. Next up: Ministry Of Sound, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Drea is a hip-hop and deep house artist based in Switzerland, with 31 gigs on so
 
 Dirti Larita, CRKS290, Umami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drea/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drea/)*

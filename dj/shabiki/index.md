@@ -1,8 +1,8 @@
 # Shabiki
 
-Shabiki is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lieberscholli, Munich on Sat, 19 Dec 2026.
+Shabiki is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lieberscholli, Munich on Sat, 19 Dec 2026.
 
-Shabiki is a techno and tech house artist based in Germany, with 56 gigs on soundcheck across Berlin, Cologne, Copenhagen and Frankfurt and 5 more. Often billed alongside Rad.Lez, Lazykid and Gizmo. Next up: Lieberscholli, Munich on Sat 19 Dec.
+Shabiki is a techno and house artist based in Germany, with 56 gigs on soundcheck across Berlin, Cologne, Copenhagen and Frankfurt and 5 more. Often billed alongside Rad.Lez, Lazykid and Gizmo. Next up: Lieberscholli, Munich on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Shabiki is a techno and tech house artist based in Germany, with 56 gigs on soun
 
 Rad.Lez, Lazykid, Gizmo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabiki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabiki/)*

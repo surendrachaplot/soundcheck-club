@@ -1,8 +1,8 @@
 # Botlkap
 
-Botlkap is a Garage and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Honey's, New York City on Sat, 12 Dec 2026.
+Botlkap is a Disco and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Honey's, New York City on Sat, 12 Dec 2026.
 
-Botlkap is a garage and uk funky artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside Amber Valentine, DJ Houseplants and Gail Force One. Next up: Honey's, New York City on Sat 12 Dec.
+Botlkap is a disco and garage artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside Amber Valentine, DJ Houseplants and Gail Force One. Next up: Honey's, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Botlkap is a garage and uk funky artist based in United States of America, with 
 
 Amber Valentine, DJ Houseplants, Gail Force One
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/botlkap/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/botlkap/)*

@@ -1,8 +1,8 @@
 # VANNA
 
-VANNA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
+VANNA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
-VANNA is a trance and techno artist based in Australia, with 20 gigs on soundcheck across Madrid, Melbourne, New York City and Paris and 1 more. Often billed alongside Afrodisiac, DJ PGZ and Girl Crush. Next up: Barunah Plains, Victoria on Mon 28 Dec.
+VANNA is a techno and trance artist based in Australia, with 20 gigs on soundcheck across Madrid, Melbourne, New York City and Paris and 1 more. Often billed alongside Afrodisiac, dameeeela and DJ PGZ. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ VANNA is a trance and techno artist based in Australia, with 20 gigs on soundche
 
 ## Shares bills with
 
-Afrodisiac, DJ PGZ, Girl Crush
+Afrodisiac, dameeeela, DJ PGZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanna/)*

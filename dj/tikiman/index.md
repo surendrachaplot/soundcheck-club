@@ -1,6 +1,6 @@
 # Tikiman
 
-Tikiman is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
+Tikiman is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
 
 Tikiman is a dub and dub techno artist based in Dominica, with 57 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 20 more. Often billed alongside Richard Akingbehin, Deadbeat and Azu Tiwaline. Next up: Ungdomsøen, Copenhagen on Wed 28 Jul.
 
@@ -25,4 +25,4 @@ Tikiman is a dub and dub techno artist based in Dominica, with 57 gigs on soundc
 
 Richard Akingbehin, Deadbeat, Azu Tiwaline
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tikiman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tikiman/)*

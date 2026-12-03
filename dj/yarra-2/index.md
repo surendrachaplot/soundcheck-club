@@ -1,6 +1,6 @@
 # Yarra (2)
 
-Yarra (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OneSixOne, Melbourne on Fri, 11 Dec 2026.
+Yarra (2) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OneSixOne, Melbourne on Fri, 11 Dec 2026.
 
 Yarra is a house and techno artist based in Australia, with 56 gigs on soundcheck across Melbourne. Often billed alongside Adam Trace, Amber Ferraro and Jay Ramon. Next up: OneSixOne, Melbourne on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Yarra is a house and techno artist based in Australia, with 56 gigs on soundchec
 
 Adam Trace, Amber Ferraro, Jay Ramon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yarra-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yarra-2/)*

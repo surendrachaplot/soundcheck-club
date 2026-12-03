@@ -1,8 +1,8 @@
 # Déandrah
 
-Déandrah is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
+Déandrah is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
 
-Déandrah is a jungle and drum & bass artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam. Often billed alongside Garçon Taupe, Son Of Sesh and Gimmeamfbreakbeat. Next up: OT301, Amsterdam on Thu 10 Dec.
+Déandrah is a drum & bass and jungle artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam. Often billed alongside Garçon Taupe, Son Of Sesh and dj Lis. Next up: OT301, Amsterdam on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Déandrah is a jungle and drum & bass artist based in Netherlands, with 10 gigs 
 
 ## Shares bills with
 
-Garçon Taupe, Son Of Sesh, Gimmeamfbreakbeat
+Garçon Taupe, Son Of Sesh, dj Lis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deandrah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deandrah/)*

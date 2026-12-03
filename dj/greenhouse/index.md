@@ -1,8 +1,8 @@
 # Greenhouse
 
-Greenhouse is a Garage and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Greenhouse is a Garage and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
-Greenhouse is a garage and drum & bass artist based in Romania, with 7 gigs on soundcheck across Amsterdam, Cardiff and Leeds. Often billed alongside Amelia Leigh, Andrew Devine and Apostle. Next up: Beaver Works, Leeds on Fri 11 Dec.
+Greenhouse is a garage and drum & bass artist based in Romania, with 7 gigs on soundcheck across Amsterdam, Cardiff and Leeds. Often billed alongside ad*n, Amelia Leigh and Andrew Devine. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Greenhouse is a garage and drum & bass artist based in Romania, with 7 gigs on s
 
 ## Shares bills with
 
-Amelia Leigh, Andrew Devine, Apostle
+ad*n, Amelia Leigh, Andrew Devine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/greenhouse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/greenhouse/)*

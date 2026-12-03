@@ -1,8 +1,8 @@
 # Eksman
 
-Eksman is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Eksman is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
-Eksman is a drum & bass and jungle artist based in United Kingdom, with 78 gigs on soundcheck across Auckland, Birmingham, Bristol and Cardiff and 12 more. Often billed alongside IC3, Hedex and Logan D. Next up: The Prospect Building, Bristol on Fri 4 Dec.
+Eksman is a drum & bass and jungle artist based in United Kingdom, with 79 gigs on soundcheck across Auckland, Birmingham, Bristol and Cardiff and 12 more. Often billed alongside IC3, Hedex and Logan D. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Eksman is a drum & bass and jungle artist based in United Kingdom, with 78 gigs 
 | Sun, 27 Dec 2026 | E1 | London |
 | Thu, 31 Dec 2026 | Sawmills | Bristol |
 | Thu, 31 Dec 2026 | Fire | London |
+| Sat, 13 Feb 2027 | Blackstone Street Warehouse | Liverpool |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Sat, 5 Jun 2027 | Wollaton Park | Nottingham |
 
@@ -32,4 +33,4 @@ Eksman is a drum & bass and jungle artist based in United Kingdom, with 78 gigs 
 
 IC3, Hedex, Logan D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eksman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eksman/)*

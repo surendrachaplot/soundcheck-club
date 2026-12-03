@@ -1,8 +1,8 @@
 # ASLO
 
-ASLO is a Techno and Psytrance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
+ASLO is a Techno and Acid artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
 
-ASLO is a techno and psytrance artist based in United Kingdom, with 33 gigs on soundcheck across Adelaide, Amsterdam, Birmingham and Brisbane and 10 more. Often billed alongside 6EJOU, Adam Bartas and Darude. Next up: Hidden, Manchester on Fri 1 Jan.
+ASLO is a techno and acid artist based in United Kingdom, with 33 gigs on soundcheck across Adelaide, Amsterdam, Birmingham and Brisbane and 10 more. Often billed alongside 6EJOU, Adam Bartas and Darude. Next up: Hidden, Manchester on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -31,4 +31,4 @@ ASLO is a techno and psytrance artist based in United Kingdom, with 33 gigs on s
 
 6EJOU, Adam Bartas, Darude
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aslo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aslo/)*

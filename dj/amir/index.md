@@ -1,8 +1,8 @@
 # Amir
 
-Amir is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at PIP Den Haag, The Hague on Sat, 5 Dec 2026.
+Amir is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at PIP Den Haag, The Hague on Sat, 5 Dec 2026.
 
-Amir is a techno and house artist based in Germany, with 15 gigs on soundcheck across Amsterdam, Basel, Dubai and Melbourne and 3 more. Often billed alongside Rozaly, A.Well and ARRA. Next up: PIP Den Haag, The Hague on Sat 5 Dec.
+Amir is a techno and acid artist based in Germany, with 15 gigs on soundcheck across Amsterdam, Basel, Dubai and Melbourne and 3 more. Often billed alongside Rozaly, A.Well and Alex Ranzino. Next up: PIP Den Haag, The Hague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Amir is a techno and house artist based in Germany, with 15 gigs on soundcheck a
 
 ## Shares bills with
 
-Rozaly, A.Well, ARRA
+Rozaly, A.Well, Alex Ranzino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amir/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/amir/)*

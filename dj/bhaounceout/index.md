@@ -1,8 +1,8 @@
 # BHAOUNCEOUT
 
-BHAOUNCEOUT is a Dubstep and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
+BHAOUNCEOUT is a Drum & Bass and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
 
-BHAOUNCEOUT is a dubstep and drum & bass artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside Couya, SARITA LINDA and SRI. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
+BHAOUNCEOUT is a drum & bass and dubstep artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and San Francisco/Oakland. Often billed alongside b11nk_, Couya and SARITA LINDA. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ BHAOUNCEOUT is a dubstep and drum & bass artist based in United States of Americ
 
 ## Shares bills with
 
-Couya, SARITA LINDA, SRI (1)
+b11nk_, Couya, SARITA LINDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bhaounceout/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bhaounceout/)*

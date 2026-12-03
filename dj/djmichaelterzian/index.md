@@ -1,8 +1,8 @@
 # DJ Michael Terzian
 
-DJ Michael Terzian is a Hip-Hop and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Sat, 5 Dec 2026.
+DJ Michael Terzian is a Deep House and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Daomé, Montreal on Sat, 5 Dec 2026.
 
-DJ Michael Terzian is a hip-hop and house artist based in Canada, with 15 gigs on soundcheck across Montreal. Often billed alongside Don Barbarino, Kris Guilty and DJ Hidi. Next up: Salon Daomé, Montreal on Sat 5 Dec.
+DJ Michael Terzian is a deep house and hip-hop artist based in Canada, with 15 gigs on soundcheck across Montreal. Often billed alongside Don Barbarino, Kris Guilty and DJ Hidi. Next up: Salon Daomé, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DJ Michael Terzian is a hip-hop and house artist based in Canada, with 15 gigs o
 
 Don Barbarino, Kris Guilty, DJ Hidi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmichaelterzian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmichaelterzian/)*

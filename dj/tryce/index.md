@@ -1,6 +1,6 @@
 # TRYCE
 
-TRYCE is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 11 Dec 2026.
+TRYCE is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 11 Dec 2026.
 
 TRYCE is an experimental and bass artist based in Italy, with 35 gigs on soundcheck across Berlin, Bologna, Budapest and Copenhagen and 7 more. Often billed alongside ALEX WANG, Franarchy and ABADIR. Next up: Le Poisson Volant, Paris on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ TRYCE is an experimental and bass artist based in Italy, with 35 gigs on soundch
 
 ALEX WANG, Franarchy, ABADIR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tryce/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tryce/)*

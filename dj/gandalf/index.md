@@ -1,6 +1,6 @@
 # Gandalf
 
-Gandalf is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
+Gandalf is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
 
 Gandalf is a techno and house artist based in Italy, with 120 gigs on soundcheck across Amsterdam, Berlin, Mexico City and Milan and 3 more. Often billed alongside sizing, Marbox and Polizei. Next up: OIL Club, Shenzhen on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Gandalf is a techno and house artist based in Italy, with 120 gigs on soundcheck
 
 sizing, Marbox, Polizei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gandalf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gandalf/)*

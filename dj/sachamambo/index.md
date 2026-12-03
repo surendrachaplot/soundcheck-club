@@ -1,8 +1,8 @@
 # Sacha Mambo
 
-Sacha Mambo is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmakoma, Belgrade on Sat, 12 Dec 2026.
+Sacha Mambo is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmakoma, Belgrade on Sat, 12 Dec 2026.
 
-Sacha Mambo is a techno and house artist based in France, with 52 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bordeaux and 7 more. Often billed alongside Matej Rusmir, Nicola Mazzetti and Stevie Whisper. Next up: Karmakoma, Belgrade on Sat 12 Dec.
+Sacha Mambo is a techno and electronica artist based in France, with 52 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bordeaux and 7 more. Often billed alongside illillillillill, Matej Rusmir and Nicola Mazzetti. Next up: Karmakoma, Belgrade on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Sacha Mambo is a techno and house artist based in France, with 52 gigs on soundc
 
 ## Shares bills with
 
-Matej Rusmir, Nicola Mazzetti, Stevie Whisper
+illillillillill, Matej Rusmir, Nicola Mazzetti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sachamambo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sachamambo/)*

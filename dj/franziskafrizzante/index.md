@@ -1,6 +1,6 @@
 # Franziska Frizzante
 
-Franziska Frizzante is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grüner Jäger, Hamburg on Fri, 1 Jan 2027.
+Franziska Frizzante is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Grüner Jäger, Hamburg on Fri, 1 Jan 2027.
 
 Franziska Frizzante is a house and techno artist based in Germany, with 59 gigs on soundcheck across Berlin, Hamburg, Heidelberg and Vienna. Often billed alongside Sam Paradise, freesi and Carluschka. Next up: Grüner Jäger, Hamburg on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Franziska Frizzante is a house and techno artist based in Germany, with 59 gigs 
 
 Sam Paradise, freesi, Carluschka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franziskafrizzante/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/franziskafrizzante/)*

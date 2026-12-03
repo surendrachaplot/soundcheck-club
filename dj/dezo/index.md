@@ -1,6 +1,6 @@
 # DEZO
 
-DEZO is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1000fryd, Denmark on Sat, 12 Dec 2026.
+DEZO is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1000fryd, Denmark on Sat, 12 Dec 2026.
 
 DEZO is a techno and industrial artist based in Denmark, with 9 gigs on soundcheck across Berlin, Copenhagen, Denmark and Sydney. Often billed alongside Epicx, Shay and 2LUX. Next up: 1000fryd, Denmark on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DEZO is a techno and industrial artist based in Denmark, with 9 gigs on soundche
 
 Epicx, Shay (4), 2LUX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dezo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dezo/)*

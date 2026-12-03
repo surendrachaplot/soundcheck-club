@@ -1,6 +1,6 @@
 # Mad Rey
 
-Mad Rey is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Mad Rey is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
 Mad Rey is a house and electro artist based in France, with 66 gigs on soundcheck across Amsterdam, Berlin, Geneva and Lisbon and 6 more. Often billed alongside Mézigue, GGGG and Flabaire. Next up: FVTVR, Paris on Fri 4 Dec.
 
@@ -10,7 +10,7 @@ Mad Rey is a house and electro artist based in France, with 66 gigs on soundchec
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | FVTVR | Paris |
 | Fri, 18 Dec 2026 | Petit CAB | Marseille |
-| Fri, 8 Jan 2027 | Rex Club | Paris |
+| Sat, 9 Jan 2027 | Rex Club | Paris |
 
 ## Recently played
 
@@ -27,4 +27,4 @@ Mad Rey is a house and electro artist based in France, with 66 gigs on soundchec
 
 Mézigue, GGGG, Flabaire
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madrey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madrey/)*

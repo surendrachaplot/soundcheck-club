@@ -1,6 +1,6 @@
 # PyjamaMama
 
-PyjamaMama is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Absturz, Leipzig on Sat, 5 Dec 2026.
+PyjamaMama is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Absturz, Leipzig on Sat, 5 Dec 2026.
 
 PyjamaMama is a techno and house artist based in Germany, with 55 gigs on soundcheck across Berlin, Krakow and Leipzig. Often billed alongside Dj Sunflash, DJ Spaßgetränk and Westside Bass. Next up: Absturz, Leipzig on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ PyjamaMama is a techno and house artist based in Germany, with 55 gigs on soundc
 
 Dj Sunflash, DJ Spaßgetränk, Westside Bass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pyjamamama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pyjamamama/)*

@@ -1,6 +1,6 @@
 # Puro Dramma
 
-Puro Dramma is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Thu, 3 Dec 2026.
+Puro Dramma is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Thu, 3 Dec 2026.
 
 Puro Dramma is an electronica and house artist based in Mexico, with 4 gigs on soundcheck across Madrid. Often billed alongside CINCOCEROSEIS, Halluin and OLI BEDIA. Next up: Club Malasaña, Madrid on Thu 3 Dec.
 
@@ -20,4 +20,4 @@ Puro Dramma is an electronica and house artist based in Mexico, with 4 gigs on s
 
 CINCOCEROSEIS, Halluin, OLI BEDIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purodramma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purodramma/)*

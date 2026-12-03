@@ -1,8 +1,8 @@
 # Michael Canitrot
 
-Michael Canitrot is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
+Michael Canitrot is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
 
-Michael Canitrot is a techno and progressive house artist based in France, with 14 gigs on soundcheck across Amsterdam, Basel, Berlin and Dublin and 5 more. Often billed alongside Max Menaged, ANII and ANÆT. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
+Michael Canitrot is a techno and progressive house artist based in France, with 14 gigs on soundcheck across Amsterdam, Basel, Berlin and Dublin and 5 more. Often billed alongside Max Menaged, ANÆT and ANII. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Michael Canitrot is a techno and progressive house artist based in France, with 
 
 ## Shares bills with
 
-Max Menaged, ANII, ANÆT
+Max Menaged, ANÆT, ANII
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelcanitrot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelcanitrot/)*

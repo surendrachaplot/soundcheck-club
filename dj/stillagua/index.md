@@ -1,8 +1,8 @@
 # Still Agua
 
-Still Agua is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
+Still Agua is a House and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BASEMENT, New York City on Fri, 4 Dec 2026.
 
-Still Agua is a house and techno artist based in Italy, with 4 gigs on soundcheck across Berlin, New York City and Rome. Often billed alongside Hitam, 1morning and AGY3NA. Next up: BASEMENT, New York City on Fri 4 Dec.
+Still Agua is a house and breakbeat artist based in Italy, with 4 gigs on soundcheck across Berlin, New York City and Rome. Often billed alongside Hitam, 1morning and Adam Cooke. Next up: BASEMENT, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Still Agua is a house and techno artist based in Italy, with 4 gigs on soundchec
 
 ## Shares bills with
 
-Hitam, 1morning, AGY3NA
+Hitam, 1morning, Adam Cooke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stillagua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stillagua/)*

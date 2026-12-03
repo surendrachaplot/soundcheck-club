@@ -1,6 +1,6 @@
 # Shimza
 
-Shimza is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 1 Jan 2027.
+Shimza is a Afro House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 1 Jan 2027.
 
 Shimza is an afro house and house artist based in South Africa, with 168 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 47 more. Often billed alongside ARODES, Andrea Oliva and Mahmut Orhan. Next up: The Ostrich Farm, Cape Town on Fri 1 Jan.
 
@@ -28,4 +28,4 @@ Shimza is an afro house and house artist based in South Africa, with 168 gigs on
 
 ARODES, Andrea Oliva, Mahmut Orhan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimza/)*

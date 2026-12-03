@@ -1,6 +1,6 @@
 # FedUp
 
-FedUp is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
+FedUp is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
 
 FedUp is a deep house and house artist based in United Kingdom, with 17 gigs on soundcheck across Ibiza and London. Often billed alongside input, Rahbani and VENERE. Next up: The Cross, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ FedUp is a deep house and house artist based in United Kingdom, with 17 gigs on 
 
 input, Rahbani, VENERE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fedup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fedup/)*

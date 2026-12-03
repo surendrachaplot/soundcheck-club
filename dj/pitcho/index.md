@@ -1,14 +1,15 @@
 # Pitcho
 
-Pitcho is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
+Pitcho is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministerium Club, Lisbon on Sat, 5 Dec 2026.
 
-Pitcho is a house and techno artist based in Portugal, with 35 gigs on soundcheck across Ghent, Lisbon and Porto. Often billed alongside Nibius, Fonzi and Billi. Next up: Ministerium Club, Lisbon on Sat 5 Dec.
+Pitcho is a house and techno artist based in Portugal, with 36 gigs on soundcheck across Ghent, Lisbon and Porto. Often billed alongside Nibius, Fonzi and Billi. Next up: Ministerium Club, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Ministerium Club | Lisbon |
+| Fri, 25 Dec 2026 | Collect LX Factory | Lisbon |
 | Thu, 31 Dec 2026 | Collect LX Factory | Lisbon |
 
 ## Recently played
@@ -26,4 +27,4 @@ Pitcho is a house and techno artist based in Portugal, with 35 gigs on soundchec
 
 Nibius, Fonzi (2), Billi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pitcho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pitcho/)*

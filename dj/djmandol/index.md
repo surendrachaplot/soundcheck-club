@@ -1,8 +1,8 @@
 # DJ Mandol
 
-DJ Mandol is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Cafe, Bangkok on Thu, 10 Dec 2026.
+DJ Mandol is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Cafe, Bangkok on Thu, 10 Dec 2026.
 
-DJ Mandol is a house and techno artist based in Spain, with 11 gigs on soundcheck across Bangkok, Barcelona, Lisbon and Rome. Often billed alongside ALISHIA PEAS, Adry Vergé and Alessio Panasiti. Next up: Culture Cafe, Bangkok on Thu 10 Dec.
+DJ Mandol is a house and disco artist based in Spain, with 11 gigs on soundcheck across Bangkok, Barcelona, Lisbon and Rome. Often billed alongside Adry Vergé, Alessio Panasiti and ALISHIA PEAS. Next up: Culture Cafe, Bangkok on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Mandol is a house and techno artist based in Spain, with 11 gigs on soundchec
 
 ## Shares bills with
 
-ALISHIA PEAS, Adry Vergé, Alessio Panasiti
+Adry Vergé, Alessio Panasiti, ALISHIA PEAS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmandol/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmandol/)*

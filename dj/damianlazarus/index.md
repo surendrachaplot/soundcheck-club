@@ -1,6 +1,6 @@
 # Damian Lazarus
 
-Damian Lazarus is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
+Damian Lazarus is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Historic Virginia Key Beach Park, Miami on Thu, 3 Dec 2026.
 
 Damian Lazarus is a house and techno artist based in United Kingdom, with 230 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 42 more. Often billed alongside Black Coffee, Paul Reynolds and Airrica. Next up: Historic Virginia Key Beach Park, Miami on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Damian Lazarus is a house and techno artist based in United Kingdom, with 230 gi
 
 Black Coffee, Paul Reynolds, Airrica
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damianlazarus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damianlazarus/)*

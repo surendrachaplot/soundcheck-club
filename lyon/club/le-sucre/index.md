@@ -1,6 +1,6 @@
 # Le Sucre
 
-Le Sucre is a music venue in Lyon with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "club" on Sat, 5 Dec 2026.
+Le Sucre is a music venue in Lyon with 20 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "club" on Sat, 5 Dec 2026.
 
 Le Sucre is a music venue in Lyon listed on soundcheck. 20 upcoming gigs, with line-ups including 999999999, Justine Perry, Agonis and Akira and 2 more. See dates, start times and who's playing. 50 quai Rambaud, 69002 Lyon, France.
 
@@ -23,4 +23,4 @@ Le Sucre is a music venue in Lyon listed on soundcheck. 20 upcoming gigs, with l
 
 50 quai Rambaud, 69002 Lyon, France, Lyon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lyon/club/le-sucre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/lyon/club/le-sucre/)*

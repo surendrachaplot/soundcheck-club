@@ -1,8 +1,8 @@
 # Hovercat
 
-Hovercat is a Jungle and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
+Hovercat is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 17 Dec 2026.
 
-Hovercat is a jungle and dubstep artist, with 31 gigs on soundcheck across Berlin. Often billed alongside Agem, CP4C and Plugin Ears. Next up: Crack Bellmer, Berlin on Thu 17 Dec.
+Hovercat is a bass and dubstep artist, with 31 gigs on soundcheck across Berlin. Often billed alongside Agem, CP4C and Plugin Ears. Next up: Crack Bellmer, Berlin on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Hovercat is a jungle and dubstep artist, with 31 gigs on soundcheck across Berli
 
 Agem, CP4C, Plugin Ears
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hovercat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hovercat/)*

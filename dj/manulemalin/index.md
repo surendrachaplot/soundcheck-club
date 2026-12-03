@@ -1,8 +1,8 @@
 # Manu Le Malin
 
-Manu Le Malin is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mia Mao, Paris on Fri, 11 Dec 2026.
+Manu Le Malin is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mia Mao, Paris on Fri, 11 Dec 2026.
 
-Manu Le Malin is a techno and hardcore artist based in France, with 43 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bogotá and 12 more. Often billed alongside Thrasher, KRTM and Kilbourne. Next up: Mia Mao, Paris on Fri 11 Dec.
+Manu Le Malin is a techno and hardcore artist based in France, with 43 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Bogotá and 12 more. Often billed alongside Thrasher, Kilbourne and Krista Bourgeois. Next up: Mia Mao, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Manu Le Malin is a techno and hardcore artist based in France, with 43 gigs on s
 
 ## Shares bills with
 
-Thrasher, KRTM, Kilbourne
+Thrasher, Kilbourne, Krista Bourgeois
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manulemalin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manulemalin/)*

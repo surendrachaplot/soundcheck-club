@@ -1,8 +1,8 @@
 # DJ Fabsabs
 
-DJ Fabsabs is a Pop and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soho House Hong Kong, Hong Kong on Sat, 5 Dec 2026.
+DJ Fabsabs is a Pop and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soho House Hong Kong, Hong Kong on Sat, 5 Dec 2026.
 
-DJ Fabsabs is a pop and disco artist, with 9 gigs on soundcheck across Hong Kong, London and Shenzhen. Often billed alongside 1908, Auntie Klockwise and Fold. Next up: Soho House Hong Kong, Hong Kong on Sat 5 Dec.
+DJ Fabsabs is a pop and disco artist, with 9 gigs on soundcheck across Hong Kong, London and Shenzhen. Often billed alongside 1908, Auntie Klockwise and bejeebe. Next up: Soho House Hong Kong, Hong Kong on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Fabsabs is a pop and disco artist, with 9 gigs on soundcheck across Hong Kong
 
 ## Shares bills with
 
-1908, Auntie Klockwise, Fold
+1908, Auntie Klockwise, bejeebe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfabsabs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfabsabs/)*

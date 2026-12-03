@@ -1,6 +1,6 @@
 # Les Castizos
 
-Les Castizos is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitz Club, Madrid on Sat, 19 Dec 2026.
+Les Castizos is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitz Club, Madrid on Sat, 19 Dec 2026.
 
 Les Castizos is an afro house and house artist based in Spain, with 13 gigs on soundcheck across Amsterdam, Bali, Barcelona and Ibiza and 1 more. Often billed alongside Hugel, Dombresky and Miss Monique. Next up: Fitz Club, Madrid on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Les Castizos is an afro house and house artist based in Spain, with 13 gigs on s
 
 Hugel, Dombresky, Miss Monique
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lescastizos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lescastizos/)*

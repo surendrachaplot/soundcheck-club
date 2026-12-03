@@ -1,8 +1,8 @@
 # Charms
 
-Charms is a Bass and Dub artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Collingwood Yards, Melbourne on Sun, 6 Dec 2026.
+Charms is a Bass and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Collingwood Yards, Melbourne on Sun, 6 Dec 2026.
 
-Charms is a bass and dub artist based in United Kingdom, with 32 gigs on soundcheck across London, Manchester and Melbourne. Often billed alongside Moopie, Pugilist and Stormn Norm. Next up: Collingwood Yards, Melbourne on Sun 6 Dec.
+Charms is a bass and deep house artist based in United Kingdom, with 32 gigs on soundcheck across London, Manchester and Melbourne. Often billed alongside Moopie, Pugilist and Stormn Norm. Next up: Collingwood Yards, Melbourne on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Charms is a bass and dub artist based in United Kingdom, with 32 gigs on soundch
 
 Moopie, Pugilist, Stormn Norm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charms/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charms/)*

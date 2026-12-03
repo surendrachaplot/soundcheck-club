@@ -1,8 +1,8 @@
 # MELK
 
-MELK is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The System, Sheffield on Thu, 31 Dec 2026.
+MELK is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The System, Sheffield on Thu, 31 Dec 2026.
 
-MELK is a techno and tech house artist based in France, with 17 gigs on soundcheck across Montreal, North, Paris and Sheffield. Often billed alongside Nonna Fab, Paniolo and Wiltbarn. Next up: The System, Sheffield on Thu 31 Dec.
+MELK is a techno and breakbeat artist based in France, with 17 gigs on soundcheck across Montreal, North, Paris and Sheffield. Often billed alongside Nonna Fab, dawny and Paniolo. Next up: The System, Sheffield on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MELK is a techno and tech house artist based in France, with 17 gigs on soundche
 
 ## Shares bills with
 
-Nonna Fab, Paniolo, Wiltbarn
+Nonna Fab, dawny, Paniolo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melk/)*

@@ -1,6 +1,6 @@
 # TBA - KLUB VIBE
 
-TBA - KLUB VIBE is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "SIXTH ELEMENT presents SOUND" on Fri, 25 Dec 2026.
+TBA - KLUB VIBE is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "SIXTH ELEMENT presents SOUND" on Fri, 25 Dec 2026.
 
 TBA - KLUB VIBE is a music venue in Belgrade listed on soundcheck. 1 upcoming gig, with line-ups including Coeus and Echonomist. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ TBA - KLUB VIBE is a music venue in Belgrade listed on soundcheck. 1 upcoming gi
 | --- | --- | --- |
 | Fri, 25 Dec 2026 | SIXTH ELEMENT presents SOUND | Coeus, Echonomist |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/tba-klub-vibe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/tba-klub-vibe/)*

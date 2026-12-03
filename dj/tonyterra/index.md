@@ -1,6 +1,6 @@
 # Tony Terra
 
-Tony Terra is a Drum & Bass and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cross Club, Prague on Thu, 31 Dec 2026.
+Tony Terra is a Drum & Bass and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cross Club, Prague on Thu, 31 Dec 2026.
 
 Tony Terra is a drum & bass and broken beat artist based in Czech Republic, with 5 gigs on soundcheck across Prague. Often billed alongside AMAR DURGA, Akira and Dasha Fyah. Next up: Cross Club, Prague on Thu 31 Dec.
 
@@ -21,4 +21,4 @@ Tony Terra is a drum & bass and broken beat artist based in Czech Republic, with
 
 AMAR DURGA, Akira, Dasha Fyah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyterra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonyterra/)*

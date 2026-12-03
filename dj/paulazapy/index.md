@@ -1,6 +1,6 @@
 # PAULA ZAPY
 
-PAULA ZAPY is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Subcero Club, Madrid on Fri, 11 Dec 2026.
+PAULA ZAPY is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Subcero Club, Madrid on Fri, 11 Dec 2026.
 
 PAULA ZAPY is a techno and electronica artist based in Spain, with 54 gigs on soundcheck across Barcelona and Madrid. Often billed alongside TEEMON&POOMBA, Null Pointer and Luska. Next up: Subcero Club, Madrid on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ PAULA ZAPY is a techno and electronica artist based in Spain, with 54 gigs on so
 
 TEEMON&POOMBA, Null Pointer, Luska
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulazapy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulazapy/)*

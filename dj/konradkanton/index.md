@@ -1,6 +1,6 @@
 # Konrad Kanton
 
-Konrad Kanton is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grüner Jäger, Hamburg on Fri, 1 Jan 2027.
+Konrad Kanton is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Grüner Jäger, Hamburg on Fri, 1 Jan 2027.
 
 Konrad Kanton is a techno and house artist based in Germany, with 9 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Nina Hepburn, Elon Bass and Stark. Next up: Grüner Jäger, Hamburg on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Konrad Kanton is a techno and house artist based in Germany, with 9 gigs on soun
 
 Nina Hepburn, Elon Bass, Stark
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konradkanton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konradkanton/)*

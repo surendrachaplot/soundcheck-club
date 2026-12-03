@@ -1,8 +1,8 @@
 # gr00vy.cat
 
-gr00vy.cat is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Peer Hat, Manchester on Fri, 11 Dec 2026.
+gr00vy.cat is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Peer Hat, Manchester on Fri, 11 Dec 2026.
 
-gr00vy.cat is a house and garage artist based in United Kingdom, with 21 gigs on soundcheck across Manchester. Often billed alongside Jumbled, krioso and Macy Lancaster. Next up: The Peer Hat, Manchester on Fri 11 Dec.
+gr00vy.cat is a house and garage artist based in United Kingdom, with 21 gigs on soundcheck across Manchester. Often billed alongside Jumbled, krioso and imad:re. Next up: The Peer Hat, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ gr00vy.cat is a house and garage artist based in United Kingdom, with 21 gigs on
 
 ## Shares bills with
 
-Jumbled, krioso, Macy Lancaster
+Jumbled, krioso, imad:re
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gr00vy.cat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gr00vy.cat/)*

@@ -1,8 +1,8 @@
 # Moritz von Oswald
 
-Moritz von Oswald is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
+Moritz von Oswald is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
 
-Moritz von Oswald is a techno and house artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 27 more. Often billed alongside Azu Tiwaline, Lena Willikens and Paquita Gordon. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
+Moritz von Oswald is a techno and experimental artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 27 more. Often billed alongside Azu Tiwaline, Lena Willikens and Paquita Gordon. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Moritz von Oswald is a techno and house artist based in Germany, with 65 gigs on
 
 Azu Tiwaline, Lena Willikens, Paquita Gordon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moritzvonoswald/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moritzvonoswald/)*

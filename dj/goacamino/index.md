@@ -1,8 +1,8 @@
 # Goa Camino
 
-Goa Camino is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kulturbrauerei, Berlin on Thu, 31 Dec 2026.
+Goa Camino is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kulturbrauerei, Berlin on Thu, 31 Dec 2026.
 
-Goa Camino is a techno and psytrance artist based in Germany, with 16 gigs on soundcheck across Berlin. Often billed alongside Enantion, BERLIN and DJ Jordan. Next up: Kulturbrauerei, Berlin on Thu 31 Dec.
+Goa Camino is a psytrance and techno artist based in Germany, with 16 gigs on soundcheck across Berlin. Often billed alongside Enantion, BERLIN and Dion. Next up: Kulturbrauerei, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Goa Camino is a techno and psytrance artist based in Germany, with 16 gigs on so
 
 ## Shares bills with
 
-Enantion, BERLIN, DJ Jordan
+Enantion, BERLIN, Dion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goacamino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goacamino/)*

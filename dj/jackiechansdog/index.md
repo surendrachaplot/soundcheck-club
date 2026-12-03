@@ -1,6 +1,6 @@
 # JACKIECHANSDOG
 
-JACKIECHANSDOG is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 12 Dec 2026.
+JACKIECHANSDOG is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 12 Dec 2026.
 
 JACKIECHANSDOG is a club and ghetto tech artist, with 24 gigs on soundcheck across Philadelphia and Washington DC. Often billed alongside Mooncrumb, CYB3R T0NIN and DJ KORIS. Next up: TRANSMISSION DC, Washington DC on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ JACKIECHANSDOG is a club and ghetto tech artist, with 24 gigs on soundcheck acro
 
 Mooncrumb, CYB3R T0NIN, DJ KORIS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackiechansdog/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jackiechansdog/)*

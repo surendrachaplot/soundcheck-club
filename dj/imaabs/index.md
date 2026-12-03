@@ -1,6 +1,6 @@
 # Imaabs
 
-Imaabs is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Şahika, Istanbul on Thu, 3 Dec 2026.
+Imaabs is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Şahika, Istanbul on Thu, 3 Dec 2026.
 
 Imaabs is an experimental and club artist based in Chile, with 27 gigs on soundcheck across Barcelona, Berlin, Bogotá and Bratislava and 4 more. Often billed alongside Microhm, Tomás Urquieta and Lao (MX). Next up: Şahika, Istanbul on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Imaabs is an experimental and club artist based in Chile, with 27 gigs on soundc
 
 Microhm, Tomás Urquieta, Lao (MX)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imaabs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imaabs/)*

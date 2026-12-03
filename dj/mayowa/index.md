@@ -1,8 +1,8 @@
 # Mayowa
 
-Mayowa is a Ghetto Tech and R&B artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
+Mayowa is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Fri, 11 Dec 2026.
 
-Mayowa is a ghetto tech and r&b artist, with 19 gigs on soundcheck across Birmingham and London. Often billed alongside AyChibs, Donnie Sunshine and ELLADHC. Next up: The Greyhound, London on Fri 11 Dec.
+Mayowa is a club and ghetto tech artist, with 19 gigs on soundcheck across Birmingham and London. Often billed alongside AyChibs, Donnie Sunshine and ELLADHC. Next up: The Greyhound, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mayowa is a ghetto tech and r&b artist, with 19 gigs on soundcheck across Birmin
 
 AyChibs, Donnie Sunshine, ELLADHC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayowa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayowa/)*

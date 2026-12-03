@@ -1,6 +1,6 @@
 # Exit Reality
 
-Exit Reality is a music venue in Singapore with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SZN PARKING PRESENTS: Open Decks // 002" on Sat, 5 Dec 2026.
+Exit Reality is a music venue in Singapore with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SZN PARKING PRESENTS: Open Decks // 002" on Sat, 5 Dec 2026.
 
 Exit Reality is a music venue in Singapore listed on soundcheck. 4 upcoming gigs, with line-ups including Kevin Sy, Leona Jacewska and Lokier. See dates, start times and who's playing.
 
@@ -13,4 +13,4 @@ Exit Reality is a music venue in Singapore listed on soundcheck. 4 upcoming gigs
 | Sat, 12 Dec 2026 | Exit Reality with Leona Jacewska (Wrong Era, PL) | Kevin Sy, Leona Jacewska |
 | Sat, 9 Jan 2027 | House Party |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/exit-reality/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/singapore/club/exit-reality/)*

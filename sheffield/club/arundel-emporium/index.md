@@ -1,6 +1,6 @@
 # Arundel Emporium
 
-Arundel Emporium is a music venue in Sheffield with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Unknown Pleasures.sheffield" on Sat, 19 Dec 2026.
+Arundel Emporium is a music venue in Sheffield with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Unknown Pleasures.sheffield" on Sat, 19 Dec 2026.
 
 Arundel Emporium is a music venue in Sheffield listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 16 Matilda Street, Sheffield City Centre, S1 4QD.
 
@@ -14,4 +14,4 @@ Arundel Emporium is a music venue in Sheffield listed on soundcheck. 1 upcoming 
 
 16 Matilda Street, Sheffield City Centre, S1 4QD, Sheffield
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/arundel-emporium/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/arundel-emporium/)*

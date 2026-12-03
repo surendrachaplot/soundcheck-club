@@ -1,6 +1,6 @@
 # Frappant
 
-Frappant is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Humble Encounters with Margaux Gazur (live)" on Sat, 5 Dec 2026.
+Frappant is a music venue in Hamburg with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Humble Encounters with Margaux Gazur (live)" on Sat, 5 Dec 2026.
 
 Frappant is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with line-ups including ali e., Berní, dj fako and Ludwig Mausberg and 2 more. See dates, start times and who's playing. Bodenstedtstraße 16, 22765 Hamburg, Germany.
 
@@ -16,4 +16,4 @@ Frappant is a music venue in Hamburg listed on soundcheck. 3 upcoming gigs, with
 
 Bodenstedtstraße 16, 22765 Hamburg, Germany, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/frappant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/frappant/)*

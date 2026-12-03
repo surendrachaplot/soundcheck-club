@@ -1,6 +1,6 @@
 # Magrra
 
-Magrra is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
+Magrra is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
 
 Magrra is a house and disco artist based in Georgia, with 28 gigs on soundcheck across Leipzig and Tbilisi. Often billed alongside Teen A Teen, Mocongo and Seqta. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Magrra is a house and disco artist based in Georgia, with 28 gigs on soundcheck 
 
 Teen A Teen, Mocongo, Seqta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magrra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/magrra/)*

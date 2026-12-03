@@ -1,8 +1,8 @@
 # Stevie Cox
 
-Stevie Cox is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club, Glasgow on Sat, 5 Dec 2026.
+Stevie Cox is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sub Club, Glasgow on Sat, 5 Dec 2026.
 
-Stevie Cox is a techno and house artist based in United Kingdom, with 94 gigs on soundcheck across Aberdeen, Berlin, Bristol and Dundee and 6 more. Often billed alongside Telford, Harri & Domenic and Domenic Cappello. Next up: Sub Club, Glasgow on Sat 5 Dec.
+Stevie Cox is a techno and house artist based in United Kingdom, with 93 gigs on soundcheck across Aberdeen, Berlin, Bristol and Dundee and 6 more. Often billed alongside Telford, Harri & Domenic and Domenic Cappello. Next up: Sub Club, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -14,7 +14,6 @@ Stevie Cox is a techno and house artist based in United Kingdom, with 94 gigs on
 | Sun, 27 Dec 2026 | SWG3 | Glasgow |
 | Thu, 31 Dec 2026 | Sub Club | Glasgow |
 | Sat, 23 Jan 2027 | Sub Club | Glasgow |
-| Sat, 13 Feb 2027 | Sub Club | Glasgow |
 
 ## Recently played
 
@@ -31,4 +30,4 @@ Stevie Cox is a techno and house artist based in United Kingdom, with 94 gigs on
 
 Telford, Harri & Domenic, Domenic Cappello
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steviecox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steviecox/)*

@@ -1,8 +1,8 @@
 # DJ Listener
 
-DJ Listener is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The City Pride, London on Sat, 5 Dec 2026.
+DJ Listener is a Garage and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The City Pride, London on Sat, 5 Dec 2026.
 
-DJ Listener is a house and garage artist based in United Kingdom, with 26 gigs on soundcheck across London. Often billed alongside MC CKP, Matt Jam Lamont and Norris Da Boss Windross. Next up: The City Pride, London on Sat 5 Dec.
+DJ Listener is a garage and house artist based in United Kingdom, with 26 gigs on soundcheck across London. Often billed alongside Matt Jam Lamont, MC CKP and Norris Da Boss Windross. Next up: The City Pride, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ DJ Listener is a house and garage artist based in United Kingdom, with 26 gigs o
 
 ## Shares bills with
 
-MC CKP, Matt Jam Lamont, Norris Da Boss Windross
+Matt Jam Lamont, MC CKP, Norris Da Boss Windross
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlistener/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djlistener/)*

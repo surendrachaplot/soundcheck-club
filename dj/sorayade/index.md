@@ -1,8 +1,8 @@
 # soraya (DE)
 
-soraya (DE) is a Bass and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Relais Solidaires, Paris on Fri, 11 Dec 2026.
+soraya (DE) is a Bass and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Relais Solidaires, Paris on Fri, 11 Dec 2026.
 
-soraya (DE) is a bass and dub artist based in Germany, with 32 gigs on soundcheck across Berlin, Brussels, Copenhagen and Paris. Often billed alongside Dmitra, Mama Yha Yha and REBE. Next up: Les Relais Solidaires, Paris on Fri 11 Dec.
+soraya (DE) is a bass and amapiano artist based in Germany, with 32 gigs on soundcheck across Berlin, Brussels, Copenhagen and Paris. Often billed alongside Dmitra, ābnamā and Mama Yha Yha. Next up: Les Relais Solidaires, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ soraya (DE) is a bass and dub artist based in Germany, with 32 gigs on soundchec
 
 ## Shares bills with
 
-Dmitra, Mama Yha Yha, REBE
+Dmitra, ābnamā, Mama Yha Yha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sorayade/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sorayade/)*

@@ -1,6 +1,6 @@
 # Zean
 
-Zean is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
+Zean is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
 
 Zean is a bass and club artist based in China, with 46 gigs on soundcheck across Beijing, Chengdu, Shanghai and Shenzhen and 1 more. Often billed alongside chuan, 33EMYBW and DJ EBP. Next up: 工gong, Chengdu on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Zean is a bass and club artist based in China, with 46 gigs on soundcheck across
 
 chuan, 33EMYBW, DJ EBP
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zean/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zean/)*

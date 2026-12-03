@@ -1,8 +1,8 @@
 # Levi (AU)
 
-Levi (AU) is a Afro House and Deep House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - FAYY Rooftop, Hong Kong, Hong Kong on Sat, 5 Dec 2026.
+Levi (AU) is a Afro House and Deep House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - FAYY Rooftop, Hong Kong, Hong Kong on Sat, 5 Dec 2026.
 
-Levi (AU) is an afro house and deep house artist based in Australia, with 130 gigs on soundcheck across Amsterdam, Athens, Austria and Bali and 52 more. Often billed alongside AJ Christou, Freddy Bello and SARA AFSHAR. Next up: TBA - FAYY Rooftop, Hong Kong, Hong Kong on Sat 5 Dec.
+Levi (AU) is an afro house and deep house artist based in Australia, with 130 gigs on soundcheck across Amsterdam, Athens, Austria and Bali and 52 more. Often billed alongside AJ Christou, Freddy Bello and nachoscoppa. Next up: TBA - FAYY Rooftop, Hong Kong, Hong Kong on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -32,6 +32,6 @@ Levi (AU) is an afro house and deep house artist based in Australia, with 130 gi
 
 ## Shares bills with
 
-AJ Christou, Freddy Bello, SARA AFSHAR
+AJ Christou, Freddy Bello, nachoscoppa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levi-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levi-au/)*

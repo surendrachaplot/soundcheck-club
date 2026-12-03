@@ -1,6 +1,6 @@
 # AZZA
 
-AZZA is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
+AZZA is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cross, London on Thu, 31 Dec 2026.
 
 AZZA is a house and deep house artist based in United Kingdom, with 10 gigs on soundcheck across Auckland and London. Often billed alongside Shervy, venice x and KAYDNCE. Next up: The Cross, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ AZZA is a house and deep house artist based in United Kingdom, with 10 gigs on s
 
 Shervy, venice x, KAYDNCE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/azza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/azza/)*

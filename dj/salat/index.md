@@ -1,6 +1,6 @@
 # Salat
 
-Salat is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
+Salat is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sat, 12 Dec 2026.
 
 Salat is a techno and breakbeat artist, with 77 gigs on soundcheck across Krakow, Poznan and Warsaw. Often billed alongside Pean, Slowmode and zeroday. Next up: Mastak, Warsaw on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Salat is a techno and breakbeat artist, with 77 gigs on soundcheck across Krakow
 
 Pean, Slowmode, zeroday
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salat/)*

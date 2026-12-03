@@ -1,6 +1,6 @@
 # The Pearl
 
-The Pearl is a music venue in Vancouver with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HOUSE PARTY RAVE" on Fri, 11 Dec 2026.
+The Pearl is a music venue in Vancouver with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HOUSE PARTY RAVE" on Fri, 11 Dec 2026.
 
 The Pearl is a music venue in Vancouver listed on soundcheck. 3 upcoming gigs, with line-ups including Luke McKeehan, Mood II Swing, Mr. V and Thomas Workshop. See dates, start times and who's playing. 881 Granville St, Vancouver, BC V6Z 1L1, Canada.
 
@@ -16,4 +16,4 @@ The Pearl is a music venue in Vancouver listed on soundcheck. 3 upcoming gigs, w
 
 881 Granville St, Vancouver, BC V6Z 1L1, Canada, Vancouver
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/the-pearl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/the-pearl/)*

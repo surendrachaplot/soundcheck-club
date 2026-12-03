@@ -1,6 +1,6 @@
 # Bella Claxton
 
-Bella Claxton is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Langley Park, Perth on Mon, 28 Dec 2026.
+Bella Claxton is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Langley Park, Perth on Mon, 28 Dec 2026.
 
 Bella Claxton is a techno and house artist based in Australia, with 142 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 36 more. Often billed alongside Faster Horses, Kyle Starkey and LAMMER. Next up: Langley Park, Perth on Mon 28 Dec.
 
@@ -33,4 +33,4 @@ Bella Claxton is a techno and house artist based in Australia, with 142 gigs on 
 
 Faster Horses, Kyle Starkey, LAMMER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellaclaxton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellaclaxton/)*

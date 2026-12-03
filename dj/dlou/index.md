@@ -1,8 +1,8 @@
 # DLOU
 
-DLOU is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
+DLOU is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
 
-DLOU is a tech house and house artist based in Spain, with 23 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Abdon, DJ Tennis and Freddy Bello. Next up: Florida Park, Madrid on Sun 13 Dec.
+DLOU is a tech house and house artist based in Spain, with 23 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Abdon, DJ Tennis and fajardo. Next up: Florida Park, Madrid on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DLOU is a tech house and house artist based in Spain, with 23 gigs on soundcheck
 
 ## Shares bills with
 
-Abdon, DJ Tennis, Freddy Bello
+Abdon, DJ Tennis, fajardo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dlou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dlou/)*

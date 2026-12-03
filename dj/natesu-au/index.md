@@ -1,8 +1,8 @@
 # Nate S.U
 
-Nate S.U is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
+Nate S.U is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Fri, 1 Jan 2027.
 
-Nate S.U is a house and electro artist based in Australia, with 42 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Elijah Something, Monile and DJ Botermelk. Next up: Seaseaclub Barcelona, Barcelona on Fri 1 Jan.
+Nate S.U is a house and electro artist based in Australia, with 42 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Elijah Something, Monile and arnald. Next up: Seaseaclub Barcelona, Barcelona on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nate S.U is a house and electro artist based in Australia, with 42 gigs on sound
 
 ## Shares bills with
 
-Elijah Something, Monile, DJ Botermelk
+Elijah Something, Monile, arnald
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natesu-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natesu-au/)*

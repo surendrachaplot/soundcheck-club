@@ -1,8 +1,8 @@
 # Matthew Dexter
 
-Matthew Dexter is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Fri, 4 Dec 2026.
+Matthew Dexter is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Fri, 4 Dec 2026.
 
-Matthew Dexter is a trance and techno artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 16 more. Often billed alongside Jane Fitz, Carl H and Accent'. Next up: Hoppetosse, Berlin on Fri 4 Dec.
+Matthew Dexter is a techno and trance artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 16 more. Often billed alongside Jane Fitz, Carl H and Accent'. Next up: Hoppetosse, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Matthew Dexter is a trance and techno artist based in Switzerland, with 42 gigs 
 
 Jane Fitz, Carl H, Accent'
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewdexter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewdexter/)*

@@ -1,8 +1,8 @@
 # Hildisvini
 
-Hildisvini is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Østre, Bergen on Fri, 4 Dec 2026.
+Hildisvini is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Østre, Bergen on Fri, 4 Dec 2026.
 
-Hildisvini is a bass and house artist based in United Kingdom, with 24 gigs on soundcheck across Bergen. Often billed alongside Reckless Kettle, Julie Silset and alskua. Next up: Østre, Bergen on Fri 4 Dec.
+Hildisvini is a bass and house artist based in United Kingdom, with 24 gigs on soundcheck across Bergen. Often billed alongside Reckless Kettle, alskua and Julie Silset. Next up: Østre, Bergen on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hildisvini is a bass and house artist based in United Kingdom, with 24 gigs on s
 
 ## Shares bills with
 
-Reckless Kettle, Julie Silset, alskua
+Reckless Kettle, alskua, Julie Silset
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hildisvini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hildisvini/)*

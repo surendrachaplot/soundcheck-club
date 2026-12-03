@@ -1,6 +1,6 @@
 # Dillinja
 
-Dillinja is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Dillinja is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 Dillinja is a drum & bass and jungle artist based in United Kingdom, with 141 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 41 more. Often billed alongside IC3, Bryan Gee and MC GQ. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ Dillinja is a drum & bass and jungle artist based in United Kingdom, with 141 gi
 
 IC3, Bryan Gee, MC GQ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dillinja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dillinja/)*

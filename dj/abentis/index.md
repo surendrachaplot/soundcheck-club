@@ -1,8 +1,8 @@
 # abentis
 
-abentis is a Bass and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 12 Dec 2026.
+abentis is a Bass and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 12 Dec 2026.
 
-abentis is a bass and downtempo artist, with 12 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside E.O.U, Albino Sound and Oyubi. Next up: Circus Tokyo, Tokyo on Sat 12 Dec.
+abentis is a bass and downtempo artist, with 12 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside E.O.U, Albino Sound and eurlica. Next up: Circus Tokyo, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ abentis is a bass and downtempo artist, with 12 gigs on soundcheck across Kyoto 
 
 ## Shares bills with
 
-E.O.U, Albino Sound, Oyubi
+E.O.U, Albino Sound, eurlica
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abentis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abentis/)*

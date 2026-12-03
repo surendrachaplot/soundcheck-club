@@ -1,8 +1,8 @@
 # fowens
 
-fowens is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 25 Dec 2026.
+fowens is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 25 Dec 2026.
 
-fowens is a house and techno artist based in Lithuania, with 6 gigs on soundcheck across Vilnius. Often billed alongside Simas Boo, chet (UK) and A.Certo. Next up: gallery 1986, Vilnius on Fri 25 Dec.
+fowens is a house and techno artist based in Lithuania, with 6 gigs on soundcheck across Vilnius. Often billed alongside chet (UK), Simas Boo and A.Certo. Next up: gallery 1986, Vilnius on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ fowens is a house and techno artist based in Lithuania, with 6 gigs on soundchec
 
 ## Shares bills with
 
-Simas Boo, chet (UK), A.Certo
+chet (UK), Simas Boo, A.Certo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fowens/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fowens/)*

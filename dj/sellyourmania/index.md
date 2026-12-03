@@ -1,15 +1,14 @@
 # sellyourmania
 
-sellyourmania is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ILLUM, Shanghai on Sat, 5 Dec 2026.
+sellyourmania is a Breakbeat and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ILLUM, Shanghai on Sat, 5 Dec 2026.
 
-sellyourmania is a techno and breakbeat artist based in Switzerland, with 19 gigs on soundcheck across Basel, Beijing, Shanghai and Zurich. Often billed alongside Amygdala, Arutani and Nive. Next up: ILLUM, Shanghai on Sat 5 Dec.
+sellyourmania is a breakbeat and techno artist based in Switzerland, with 18 gigs on soundcheck across Beijing, Shanghai and Zurich. Often billed alongside Amygdala, Arutani and Nive. Next up: ILLUM, Shanghai on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | ILLUM | Shanghai |
-| Sat, 19 Dec 2026 | Elysia | Basel |
 
 ## Recently played
 
@@ -26,4 +25,4 @@ sellyourmania is a techno and breakbeat artist based in Switzerland, with 19 gig
 
 Amygdala, Arutani, Nive
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sellyourmania/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sellyourmania/)*

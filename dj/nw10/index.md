@@ -1,8 +1,8 @@
 # NW10
 
-NW10 is a Ghetto Tech and Amapiano artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
+NW10 is a Ghetto Tech and Amapiano artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seoul Community Radio, Seoul on Thu, 17 Dec 2026.
 
-NW10 is a ghetto tech and amapiano artist based in United Kingdom, with 3 gigs on soundcheck across Seoul. Often billed alongside COOK SWEET, Qemist and Dj Bal-T. Next up: Seoul Community Radio, Seoul on Thu 17 Dec.
+NW10 is a ghetto tech and amapiano artist based in United Kingdom, with 3 gigs on soundcheck across Seoul. Often billed alongside COOK SWEET, Qemist and bojvck. Next up: Seoul Community Radio, Seoul on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ NW10 is a ghetto tech and amapiano artist based in United Kingdom, with 3 gigs o
 
 ## Shares bills with
 
-COOK SWEET, Qemist, Dj Bal-T
+COOK SWEET, Qemist, bojvck
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nw10/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nw10/)*

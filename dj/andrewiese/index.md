@@ -1,8 +1,8 @@
 # andré wiese
 
-andré wiese is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
+andré wiese is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
 
-andré wiese is a techno and trance artist based in Germany, with 12 gigs on soundcheck across Berlin and Cologne. Often billed alongside Dj Bowlz, Kashinski and PATEK. Next up: Odonien, Cologne on Sat 2 Oct.
+andré wiese is a techno and house artist based in Germany, with 12 gigs on soundcheck across Berlin and Cologne. Often billed alongside Dj Bowlz, Kashinski and PATEK. Next up: Odonien, Cologne on Sat 2 Oct.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ andré wiese is a techno and trance artist based in Germany, with 12 gigs on sou
 
 Dj Bowlz, Kashinski, PATEK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewiese/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewiese/)*

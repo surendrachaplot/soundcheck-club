@@ -1,6 +1,6 @@
 # Jody 6
 
-Jody 6 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
+Jody 6 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
 
 Jody 6 is a techno and tech house artist based in Australia, with 6 gigs on soundcheck across Amsterdam, Geneva, Melbourne and Sydney. Often billed alongside Nadine B, Alex White and Anna Reusch. Next up: Abercrombie Hotel, Sydney on Sat 26 Dec.
 
@@ -22,4 +22,4 @@ Jody 6 is a techno and tech house artist based in Australia, with 6 gigs on soun
 
 Nadine B, Alex White, Anna Reusch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jody6/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jody6/)*

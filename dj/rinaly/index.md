@@ -1,8 +1,8 @@
 # Rinaly
 
-Rinaly is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
+Rinaly is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
 
-Rinaly is a trance and techno artist based in Japan, with 9 gigs on soundcheck across Amsterdam, London, Miami and Minneapolis/St Paul and 1 more. Often billed alongside Somna, AMPRS&ND and Adam Beyer. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
+Rinaly is a trance and techno artist based in Japan, with 9 gigs on soundcheck across Amsterdam, London, Miami and Minneapolis/St Paul and 1 more. Often billed alongside Somna, Adam Beyer and Alley Kay. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rinaly is a trance and techno artist based in Japan, with 9 gigs on soundcheck a
 
 ## Shares bills with
 
-Somna, AMPRS&ND, Adam Beyer
+Somna, Adam Beyer, Alley Kay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rinaly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rinaly/)*

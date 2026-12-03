@@ -1,8 +1,8 @@
 # Ghedi
 
-Ghedi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Koda, Nairobi on Fri, 4 Dec 2026.
+Ghedi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Koda, Nairobi on Fri, 4 Dec 2026.
 
-Ghedi is a techno and house artist based in Ethiopia, with 4 gigs on soundcheck across Berlin, Kenya, Los Angeles and Nairobi. Often billed alongside Hiribae, !Sooks and AMÉMÉ. Next up: Koda, Nairobi on Fri 4 Dec.
+Ghedi is a house and techno artist based in Ethiopia, with 4 gigs on soundcheck across Berlin, Kenya, Los Angeles and Nairobi. Often billed alongside Hiribae, !Sooks and AfroKillerz. Next up: Koda, Nairobi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Ghedi is a techno and house artist based in Ethiopia, with 4 gigs on soundcheck 
 
 ## Shares bills with
 
-Hiribae, !Sooks, AMÉMÉ
+Hiribae, !Sooks, AfroKillerz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghedi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghedi/)*

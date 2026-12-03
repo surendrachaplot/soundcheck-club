@@ -1,6 +1,6 @@
 # Sawmills
 
-Sawmills is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "5 Years of Modern Funktion: Bristol" on Sat, 5 Dec 2026.
+Sawmills is a music venue in Bristol with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "5 Years of Modern Funktion: Bristol" on Sat, 5 Dec 2026.
 
 Sawmills is a music venue in Bristol listed on soundcheck. 4 upcoming gigs, with line-ups including ATRIP, Badger (UK), Bladerunner and bullet tooth and 2 more. See dates, start times and who's playing. 30 Pennywell Rd, St Jude's, Bristol BS5 0TH.
 
@@ -17,4 +17,4 @@ Sawmills is a music venue in Bristol listed on soundcheck. 4 upcoming gigs, with
 
 30 Pennywell Rd, St Jude's, Bristol BS5 0TH, Bristol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/sawmills/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bristol/club/sawmills/)*

@@ -1,14 +1,15 @@
 # Silja Ellis
 
-Silja Ellis is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1100011, Stockholm on Fri, 4 Dec 2026.
+Silja Ellis is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1100011, Stockholm on Fri, 4 Dec 2026.
 
-Silja Ellis is a house and deep house artist based in Sweden, with 9 gigs on soundcheck across Paris and Stockholm. Often billed alongside Bogeyman, Ms. Renegade and Antony Szmierek. Next up: 1100011, Stockholm on Fri 4 Dec.
+Silja Ellis is a house and deep house artist based in Sweden, with 10 gigs on soundcheck across Paris and Stockholm. Often billed alongside Bogeyman, Ms. Renegade and Antony Szmierek. Next up: 1100011, Stockholm on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | 1100011 | Stockholm |
+| Fri, 11 Dec 2026 | Banan-Kompaniet | Stockholm |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Silja Ellis is a house and deep house artist based in Sweden, with 9 gigs on sou
 
 Bogeyman, Ms. Renegade, Antony Szmierek
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siljaellis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siljaellis/)*

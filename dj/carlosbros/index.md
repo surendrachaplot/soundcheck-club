@@ -1,8 +1,8 @@
 # Carlos Bros
 
-Carlos Bros is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Luu Bar, Ho Chi Minh City on Fri, 4 Dec 2026.
+Carlos Bros is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Luu Bar, Ho Chi Minh City on Fri, 4 Dec 2026.
 
-Carlos Bros is a house and techno artist based in Spain, with 11 gigs on soundcheck across Bangkok and Ho Chi Minh City. Often billed alongside Pokpong, 1DAN and Carlo Natale. Next up: Luu Bar, Ho Chi Minh City on Fri 4 Dec.
+Carlos Bros is a house and techno artist based in Spain, with 11 gigs on soundcheck across Bangkok and Ho Chi Minh City. Often billed alongside Pokpong, 1DAN and bunnyman.dogs. Next up: Luu Bar, Ho Chi Minh City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Carlos Bros is a house and techno artist based in Spain, with 11 gigs on soundch
 
 ## Shares bills with
 
-Pokpong, 1DAN, Carlo Natale
+Pokpong, 1DAN, bunnyman.dogs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosbros/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlosbros/)*

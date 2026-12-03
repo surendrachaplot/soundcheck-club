@@ -1,6 +1,6 @@
 # Freya
 
-Freya is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
+Freya is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
 
 Freya is a techno and psytrance artist based in Australia, with 11 gigs on soundcheck across Antwerp, Brisbane, Liverpool and London and 3 more. Often billed alongside Aggro, Andrea Guadalupi and Andrew88. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Freya is a techno and psytrance artist based in Australia, with 11 gigs on sound
 
 Aggro, Andrea Guadalupi, Andrew88
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freya/)*

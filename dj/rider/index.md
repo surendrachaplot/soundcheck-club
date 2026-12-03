@@ -1,6 +1,6 @@
 # Rider
 
-Rider is a Electro and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gabriela, New York City on Thu, 3 Dec 2026.
+Rider is a Electro and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gabriela, New York City on Thu, 3 Dec 2026.
 
 Rider is an electro and post-punk artist based in United States of America, with 14 gigs on soundcheck across London and New York City. Often billed alongside Apollo Navigation, Contra and A.M.C.. Next up: Gabriela, New York City on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Rider is an electro and post-punk artist based in United States of America, with
 
 Apollo Navigation, Contra, A.M.C.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rider/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rider/)*

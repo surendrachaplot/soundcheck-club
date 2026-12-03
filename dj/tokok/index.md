@@ -1,6 +1,6 @@
 # Toko k
 
-Toko k is a Trance and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
+Toko k is a Trance and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
 Toko k is a trance and house artist based in Georgia, with 71 gigs on soundcheck across Tbilisi. Often billed alongside Giorgi Devadze, Bero and Gio Shengelia. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Toko k is a trance and house artist based in Georgia, with 71 gigs on soundcheck
 
 Giorgi Devadze, Bero, Gio Shengelia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokok/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokok/)*

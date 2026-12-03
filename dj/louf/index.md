@@ -1,8 +1,8 @@
 # Louf
 
-Louf is a Electronica and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Fri, 11 Dec 2026.
+Louf is a Electronica and IDM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Fri, 11 Dec 2026.
 
-Louf is an electronica and idm artist based in United Kingdom, with 11 gigs on soundcheck across London. Often billed alongside Drum & Lace, Tomas Crow and 1-800 GIRLS. Next up: Not For Sale Gallery, London on Fri 11 Dec.
+Louf is an electronica and idm artist based in United Kingdom, with 11 gigs on soundcheck across London. Often billed alongside Drum & Lace, Tomas Crow and ||||||||||||||||||||. Next up: Not For Sale Gallery, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Louf is an electronica and idm artist based in United Kingdom, with 11 gigs on s
 
 ## Shares bills with
 
-Drum & Lace, Tomas Crow, 1-800 GIRLS
+Drum & Lace, Tomas Crow, ||||||||||||||||||||
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louf/)*

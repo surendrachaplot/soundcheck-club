@@ -1,8 +1,8 @@
 # White Aura
 
-White Aura is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+White Aura is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
-White Aura is a techno and ambient artist based in Greece, with 14 gigs on soundcheck across Athens, Bratislava, Prague and Thessaloniki. Often billed alongside Misha Jaru, Pink Concrete and aláya. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
+White Aura is a techno and ambient artist based in Greece, with 14 gigs on soundcheck across Athens, Bratislava, Prague and Thessaloniki. Often billed alongside aláya, Misha Jaru and Pink Concrete. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ White Aura is a techno and ambient artist based in Greece, with 14 gigs on sound
 
 ## Shares bills with
 
-Misha Jaru, Pink Concrete, aláya
+aláya, Misha Jaru, Pink Concrete
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whiteaura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whiteaura/)*

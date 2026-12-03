@@ -1,6 +1,6 @@
 # Noise Mafia
 
-Noise Mafia is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
+Noise Mafia is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Sat, 5 Dec 2026.
 
 Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belfast and 38 more. Often billed alongside PETERBLUE, Adrian Mills and Afem Syko. Next up: Zenith - Die Kulturhalle, Munich on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Noise Mafia is a techno and trance artist based in Colombia, with 95 gigs on sou
 
 PETERBLUE, Adrian Mills, Afem Syko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noisemafia/)*

@@ -1,6 +1,6 @@
 # Frank Storm
 
-Frank Storm is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Espace Alexandre III / Bridge, Paris on Fri, 11 Dec 2026.
+Frank Storm is a Tech House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Espace Alexandre III / Bridge, Paris on Fri, 11 Dec 2026.
 
 Frank Storm is a tech house and techno artist based in Italy, with 55 gigs on soundcheck across Amsterdam, Bali, Barcelona and Bogotá and 16 more. Often billed alongside Marco Carola, Ale De Tuglie and Ilario Alicante. Next up: Espace Alexandre III / Bridge, Paris on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Frank Storm is a tech house and techno artist based in Italy, with 55 gigs on so
 
 Marco Carola, Ale De Tuglie, Ilario Alicante
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankstorm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankstorm/)*

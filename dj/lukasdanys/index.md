@@ -1,8 +1,8 @@
 # Lukas Danys
 
-Lukas Danys is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
+Lukas Danys is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
 
-Lukas Danys is a techno and progressive house artist based in Lithuania, with 11 gigs on soundcheck across Copenhagen. Often billed alongside Alfredo92, Debbie Sings and Mikkel Ulriksen. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
+Lukas Danys is a techno and bass artist based in Lithuania, with 11 gigs on soundcheck across Copenhagen. Often billed alongside Alfredo92, Debbie Sings and Mikkel Ulriksen. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lukas Danys is a techno and progressive house artist based in Lithuania, with 11
 
 Alfredo92, Debbie Sings, Mikkel Ulriksen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukasdanys/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukasdanys/)*

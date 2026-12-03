@@ -1,8 +1,8 @@
 # Daniela Monroe
 
-Daniela Monroe is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fridas Pier, Stuttgart on Sat, 26 Dec 2026.
+Daniela Monroe is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fridas Pier, Stuttgart on Sat, 26 Dec 2026.
 
-Daniela Monroe is a techno and trance artist based in Germany, with 6 gigs on soundcheck across Hamburg, Stockholm and Stuttgart. Often billed alongside GAAAS, DJ NATZZ and Marcel Locust. Next up: Fridas Pier, Stuttgart on Sat 26 Dec.
+Daniela Monroe is a techno and acid artist based in Germany, with 6 gigs on soundcheck across Hamburg, Stockholm and Stuttgart. Often billed alongside GAAAS, DJ NATZZ and Marcel Locust. Next up: Fridas Pier, Stuttgart on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Daniela Monroe is a techno and trance artist based in Germany, with 6 gigs on so
 
 GAAAS, DJ NATZZ, Marcel Locust
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielamonroe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielamonroe/)*

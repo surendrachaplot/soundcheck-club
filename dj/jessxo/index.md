@@ -1,6 +1,6 @@
 # JESSXO
 
-JESSXO is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jupiter Disco, New York City on Wed, 16 Dec 2026.
+JESSXO is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jupiter Disco, New York City on Wed, 16 Dec 2026.
 
 JESSXO is a techno and hardcore artist based in United States of America, with 40 gigs on soundcheck across Baltimore, Bogotá, Boston and Los Angeles and 8 more. Often billed alongside XXHARDBIT3S, Xana 101 and Nymphostar. Next up: Jupiter Disco, New York City on Wed 16 Dec.
 
@@ -28,4 +28,4 @@ JESSXO is a techno and hardcore artist based in United States of America, with 4
 
 XXHARDBIT3S, Xana 101, Nymphostar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessxo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessxo/)*

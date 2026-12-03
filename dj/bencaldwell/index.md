@@ -1,8 +1,8 @@
 # Ben Caldwell
 
-Ben Caldwell is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Are You Affiliated, Newcastle on Fri, 18 Dec 2026.
+Ben Caldwell is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Are You Affiliated, Newcastle on Fri, 18 Dec 2026.
 
-Ben Caldwell is a techno and electronica artist based in United Kingdom, with 19 gigs on soundcheck across London and Newcastle. Often billed alongside Man Power, Boo and ROSIE. Next up: Are You Affiliated, Newcastle on Fri 18 Dec.
+Ben Caldwell is a techno and acid artist based in United Kingdom, with 19 gigs on soundcheck across London and Newcastle. Often billed alongside Man Power, Boo and ROSIE. Next up: Are You Affiliated, Newcastle on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Ben Caldwell is a techno and electronica artist based in United Kingdom, with 19
 
 Man Power, Boo, ROSIE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bencaldwell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bencaldwell/)*

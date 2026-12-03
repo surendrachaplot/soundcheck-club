@@ -1,8 +1,8 @@
 # VENTRO
 
-VENTRO is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TAG Culture Rome, Rome on Fri, 11 Dec 2026.
+VENTRO is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TAG Culture Rome, Rome on Fri, 11 Dec 2026.
 
-VENTRO is a techno and gabber artist based in Italy, with 5 gigs on soundcheck across Milan, Rome and Sardinia. Often billed alongside ATTA__DJ, Alex Akashi and Arweenn. Next up: TAG Culture Rome, Rome on Fri 11 Dec.
+VENTRO is a techno and gabber artist based in Italy, with 5 gigs on soundcheck across Milan, Rome and Sardinia. Often billed alongside Alex Akashi, Arweenn and ATTA__DJ. Next up: TAG Culture Rome, Rome on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ VENTRO is a techno and gabber artist based in Italy, with 5 gigs on soundcheck a
 
 ## Shares bills with
 
-ATTA__DJ, Alex Akashi, Arweenn
+Alex Akashi, Arweenn, ATTA__DJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ventro-it/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ventro-it/)*

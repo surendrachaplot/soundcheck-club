@@ -1,8 +1,8 @@
 # Hessa
 
-Hessa is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sun, 6 Dec 2026.
+Hessa is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sun, 6 Dec 2026.
 
-Hessa is a house and minimal artist based in Spain, with 30 gigs on soundcheck across Barcelona, Berlin, Ibiza and Madrid and 3 more. Often billed alongside Alffie, Memed Awad and Moruki. Next up: 303 Audiophile Bar, Barcelona on Sun 6 Dec.
+Hessa is a house and electronica artist based in Spain, with 30 gigs on soundcheck across Barcelona, Berlin, Ibiza and Madrid and 3 more. Often billed alongside Alffie, Memed Awad and Moruki. Next up: 303 Audiophile Bar, Barcelona on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Hessa is a house and minimal artist based in Spain, with 30 gigs on soundcheck a
 
 Alffie, Memed Awad, Moruki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hessa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hessa/)*

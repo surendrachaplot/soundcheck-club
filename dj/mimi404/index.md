@@ -1,6 +1,6 @@
 # MIMI404
 
-MIMI404 is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
+MIMI404 is a Trance and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parc del Fòrum, Barcelona on Sat, 5 Dec 2026.
 
 MIMI404 is a trance and techno artist based in Germany, with 78 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 7 more. Often billed alongside e.leptic, E.T. and bbymeister. Next up: Parc del Fòrum, Barcelona on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ MIMI404 is a trance and techno artist based in Germany, with 78 gigs on soundche
 
 e.leptic, E.T., bbymeister
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi404/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimi404/)*

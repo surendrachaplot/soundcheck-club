@@ -1,8 +1,8 @@
 # Modlar
 
-Modlar is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
+Modlar is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
 
-Modlar is a techno and electro artist based in Italy, with 29 gigs on soundcheck across London. Often billed alongside DELARA, CITYTRONIX and SBBS. Next up: Aaja Basement, London on Fri 11 Dec.
+Modlar is a techno and electro artist based in Italy, with 29 gigs on soundcheck across London. Often billed alongside DELARA, CITYTRONIX and nohexcode. Next up: Aaja Basement, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Modlar is a techno and electro artist based in Italy, with 29 gigs on soundcheck
 
 ## Shares bills with
 
-DELARA, CITYTRONIX, SBBS
+DELARA, CITYTRONIX, nohexcode
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modlar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modlar/)*

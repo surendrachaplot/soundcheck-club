@@ -1,6 +1,6 @@
 # Codex
 
-Codex is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modula, Belgrade on Sat, 5 Dec 2026.
+Codex is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modula, Belgrade on Sat, 5 Dec 2026.
 
 Codex is a house and bass artist based in Morocco, with 5 gigs on soundcheck across Belgrade, Hamburg, Medellin and Paris. Often billed alongside Abyss, Anna Reusch and Anomalie. Next up: Modula, Belgrade on Sat 5 Dec.
 
@@ -21,4 +21,4 @@ Codex is a house and bass artist based in Morocco, with 5 gigs on soundcheck acr
 
 Abyss, Anna Reusch, Anomalie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/codex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/codex/)*

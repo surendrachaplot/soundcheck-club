@@ -1,6 +1,6 @@
 # Wheats
 
-Wheats is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Digital, Newcastle on Sat, 12 Dec 2026.
+Wheats is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Digital, Newcastle on Sat, 12 Dec 2026.
 
 Wheats is a tech house and house artist based in United Kingdom, with 136 gigs on soundcheck across Amsterdam, Austin, Barcelona and Birmingham and 28 more. Often billed alongside ALISHA, East End Dubs and wAFF. Next up: Digital, Newcastle on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Wheats is a tech house and house artist based in United Kingdom, with 136 gigs o
 
 ALISHA, East End Dubs, wAFF
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wheats/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wheats/)*

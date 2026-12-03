@@ -1,6 +1,6 @@
 # Spinks
 
-Spinks is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
+Spinks is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
 
 Spinks is a techno and house artist based in United Kingdom, with 60 gigs on soundcheck across Brighton and London. Often billed alongside Atoxyl, Yiota and Acid Carbon. Next up: Electrowerkz, London on Fri 15 Jan.
 
@@ -26,4 +26,4 @@ Spinks is a techno and house artist based in United Kingdom, with 60 gigs on sou
 
 Atoxyl, Yiota, Acid Carbon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spinks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spinks/)*

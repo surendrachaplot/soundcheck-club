@@ -1,6 +1,6 @@
 # Hausu
 
-Hausu is a music venue in London with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Paul Day: All Night Long" on Fri, 4 Dec 2026.
+Hausu is a music venue in London with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Paul Day: All Night Long" on Fri, 4 Dec 2026.
 
 Hausu is a music venue in London listed on soundcheck. 6 upcoming gigs, with line-ups including Big Hands, Emanuel Pavlova, Marie Malarie and Nowt. See dates, start times and who's playing.
 
@@ -15,4 +15,4 @@ Hausu is a music venue in London listed on soundcheck. 6 upcoming gigs, with lin
 | Fri, 18 Dec 2026 | Emanuel Pavlova: All Night Long | Emanuel Pavlova |
 | Sat, 19 Dec 2026 | Big Hands: All Night Long | Big Hands |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/hausu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/hausu/)*

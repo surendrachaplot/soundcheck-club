@@ -1,8 +1,8 @@
 # Discopapi
 
-Discopapi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
+Discopapi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
 
-Discopapi is a techno and house artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Freya K., ALKARLINE and BBetriebswirt. Next up: Kater, Berlin on Sat 19 Dec.
+Discopapi is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Freya K., ALKARLINE and BBetriebswirt. Next up: Kater, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Discopapi is a techno and house artist based in Germany, with 17 gigs on soundch
 
 Freya K., ALKARLINE, BBetriebswirt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discopapi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/discopapi/)*

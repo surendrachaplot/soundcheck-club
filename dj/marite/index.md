@@ -1,13 +1,14 @@
 # Mari.te
 
-Mari.te is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Rotonde Stalingrad, Paris on Sat, 19 Dec 2026.
+Mari.te is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Sat, 12 Dec 2026.
 
-Mari.te is a house and techno artist based in Venezuela, with 178 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 46 more. Often billed alongside Lis Sarroca, Liquid Earth and Penelope. Next up: La Rotonde Stalingrad, Paris on Sat 19 Dec.
+Mari.te is a house and techno artist based in Venezuela, with 179 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 46 more. Often billed alongside Lis Sarroca, Liquid Earth and Penelope. Next up: Tokonoma Club, Frankfurt on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Tokonoma Club | Frankfurt |
 | Sat, 19 Dec 2026 | La Rotonde Stalingrad | Paris |
 | Sat, 26 Dec 2026 | LAUT | Barcelona |
 | Thu, 22 Jul 2027 | Great Fulford | West-wales |
@@ -28,4 +29,4 @@ Mari.te is a house and techno artist based in Venezuela, with 178 gigs on soundc
 
 Lis Sarroca, Liquid Earth, Penelope (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marite/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marite/)*

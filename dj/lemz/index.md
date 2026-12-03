@@ -1,6 +1,6 @@
 # Lemz
 
-Lemz is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Animal, New York City on Sun, 6 Dec 2026.
+Lemz is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Animal, New York City on Sun, 6 Dec 2026.
 
 Lemz is a house and disco artist based in United States of America, with 20 gigs on soundcheck across Miami, New York City and Washington DC. Often billed alongside MAXIMILIANO (US), Keenan Orr and DJ Lisa Frank. Next up: Animal, New York City on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Lemz is a house and disco artist based in United States of America, with 20 gigs
 
 MAXIMILIANO (US), Keenan Orr, DJ Lisa Frank
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemz/)*

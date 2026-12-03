@@ -1,6 +1,6 @@
 # PAWSA
 
-PAWSA is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+PAWSA is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 PAWSA is a house and tech house artist based in United Kingdom, with 159 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 46 more. Often billed alongside Dennis Cruz, Seth Troxler and Silvie Loto. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -15,6 +15,7 @@ PAWSA is a house and tech house artist based in United Kingdom, with 159 gigs on
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Club Space Miami, Miami · Sun, 22 Nov 2026
 - TBA - Arena Norte, Nuñez, Buenos Aires · Sat, 21 Nov 2026
 - Taets Art & Event Park, Amsterdam · Sun, 25 Oct 2026
@@ -22,10 +23,9 @@ PAWSA is a house and tech house artist based in United Kingdom, with 159 gigs on
 - Mana Wynwood, Miami · Fri, 16 Oct 2026
 - Blow, Buenos Aires · Fri, 16 Oct 2026
 - Universidad Autónoma de Madrid (UAM), Madrid · Sat, 12 Sept 2026
-- TBA - Brussels, Brussels · Fri, 11 Sept 2026
 
 ## Shares bills with
 
 Dennis Cruz, Seth Troxler, Silvie Loto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawsa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawsa/)*

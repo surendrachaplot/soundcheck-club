@@ -1,6 +1,6 @@
 # bossy boots
 
-bossy boots is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 2 Jan 2027.
+bossy boots is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 2 Jan 2027.
 
 bossy boots is a club and techno artist based in United States of America, with 84 gigs on soundcheck across Baltimore, Los Angeles and New York City. Often billed alongside KOOXLA, Third Self and BASSBEAR!!. Next up: Bossa Nova Civic Club, New York City on Sat 2 Jan.
 
@@ -26,4 +26,4 @@ bossy boots is a club and techno artist based in United States of America, with 
 
 KOOXLA, Third Self, BASSBEAR!!
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bossyboots/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bossyboots/)*

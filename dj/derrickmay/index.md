@@ -1,6 +1,6 @@
 # Derrick May
 
-Derrick May is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club (o)Utopos, Chubu on Fri, 4 Dec 2026.
+Derrick May is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club (o)Utopos, Chubu on Fri, 4 Dec 2026.
 
 Derrick May is a techno and house artist based in United States of America, with 35 gigs on soundcheck across Barcelona, Belgrade, Bogotá and Chubu and 13 more. Often billed alongside Brunson, D-Wynn and DJ Compufunk. Next up: Club (o)Utopos, Chubu on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Derrick May is a techno and house artist based in United States of America, with
 
 Brunson, D-Wynn, DJ Compufunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickmay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickmay/)*

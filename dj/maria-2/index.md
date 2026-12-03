@@ -1,8 +1,8 @@
 # Maria
 
-Maria is a Drum & Bass and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hootananny Brixton, London on Thu, 10 Dec 2026.
+Maria is a Drum & Bass and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hootananny Brixton, London on Thu, 10 Dec 2026.
 
-Maria is a drum & bass and trance artist based in Germany, with 12 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 6 more. Often billed alongside TILDA, Bakey and OS:MAN. Next up: Hootananny Brixton, London on Thu 10 Dec.
+Maria is a drum & bass and electro artist based in Germany, with 12 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 6 more. Often billed alongside TILDA, Bakey and OS:MAN. Next up: Hootananny Brixton, London on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Maria is a drum & bass and trance artist based in Germany, with 12 gigs on sound
 
 TILDA (2), Bakey, OS:MAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maria-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maria-2/)*

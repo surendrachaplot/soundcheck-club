@@ -1,8 +1,8 @@
 # Modesto
 
-Modesto is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Sun, 27 Dec 2026.
+Modesto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Sun, 27 Dec 2026.
 
-Modesto is a techno and house artist based in Spain, with 48 gigs on soundcheck across Madrid and Munich. Often billed alongside Reitze, Kamboya and Mario Gagliardi. Next up: Skin Club, Madrid on Sun 27 Dec.
+Modesto is a house and techno artist based in Spain, with 48 gigs on soundcheck across Madrid and Munich. Often billed alongside Reitze, Kamboya and Mario Gagliardi. Next up: Skin Club, Madrid on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Modesto is a techno and house artist based in Spain, with 48 gigs on soundcheck 
 
 Reitze, Kamboya, Mario Gagliardi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modesto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/modesto/)*

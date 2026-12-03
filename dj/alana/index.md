@@ -1,8 +1,8 @@
 # A lana
 
-A lana is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
+A lana is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
 
-A lana is a house and techno artist based in United States of America, with 49 gigs on soundcheck across Boston and New York City. Often billed alongside DJ Christmas, Dee Diggs and Interpretive Sound. Next up: public records, New York City on Sat 12 Dec.
+A lana is a house and techno artist based in United States of America, with 49 gigs on soundcheck across Boston and New York City. Often billed alongside DJ Christmas, Dee Diggs and estro. Next up: public records, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ A lana is a house and techno artist based in United States of America, with 49 g
 
 ## Shares bills with
 
-DJ Christmas, Dee Diggs, Interpretive Sound
+DJ Christmas, Dee Diggs, estro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alana/)*

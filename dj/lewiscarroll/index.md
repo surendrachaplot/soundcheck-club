@@ -1,6 +1,6 @@
 # Lewis Carroll
 
-Lewis Carroll is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
+Lewis Carroll is a House and Garage artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
 
 Lewis Carroll is a house and garage artist based in United Kingdom, with 56 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 8 more. Often billed alongside Dan Schofield, Tom Da Silva and Elliot Schooling. Next up: Mint Warehouse, Leeds on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Lewis Carroll is a house and garage artist based in United Kingdom, with 56 gigs
 
 Dan Schofield, Tom Da Silva, Elliot Schooling
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewiscarroll/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lewiscarroll/)*

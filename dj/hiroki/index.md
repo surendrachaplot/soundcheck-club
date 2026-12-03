@@ -1,14 +1,15 @@
 # Hiroki
 
-Hiroki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Piston, Toronto on Thu, 3 Dec 2026.
+Hiroki is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Piston, Toronto on Thu, 3 Dec 2026.
 
-Hiroki is a techno and house artist based in Canada, with 27 gigs on soundcheck across Montreal, Tokyo and Toronto. Often billed alongside florasystem, dj miss and Jaw Jones. Next up: The Piston, Toronto on Thu 3 Dec.
+Hiroki is a techno and house artist based in Canada, with 28 gigs on soundcheck across Montreal, Tokyo and Toronto. Often billed alongside florasystem, dj miss and Jaw Jones. Next up: The Piston, Toronto on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | The Piston | Toronto |
+| Sat, 5 Dec 2026 | The Piston | Toronto |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Hiroki is a techno and house artist based in Canada, with 27 gigs on soundcheck 
 
 florasystem, dj miss, Jaw Jones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hiroki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hiroki/)*

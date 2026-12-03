@@ -1,8 +1,8 @@
 # P1P3
 
-P1P3 is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
+P1P3 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
 
-P1P3 is a trance and techno artist based in Spain, with 26 gigs on soundcheck across Madrid. Often billed alongside Miguel Rivas, NVMB and JRG. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
+P1P3 is a techno and trance artist based in Spain, with 26 gigs on soundcheck across Madrid. Often billed alongside Miguel Rivas, NVMB and jotagee. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ P1P3 is a trance and techno artist based in Spain, with 26 gigs on soundcheck ac
 
 ## Shares bills with
 
-Miguel Rivas, NVMB, JRG
+Miguel Rivas, NVMB, jotagee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p1p3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p1p3/)*

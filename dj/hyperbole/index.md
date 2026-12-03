@@ -1,6 +1,6 @@
 # Hyperbole
 
-Hyperbole is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Süss War Gestern, Berlin on Tue, 29 Dec 2026.
+Hyperbole is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Süss War Gestern, Berlin on Tue, 29 Dec 2026.
 
 Hyperbole is a house and disco artist based in United States of America, with 16 gigs on soundcheck across Berlin. Often billed alongside Mambi Dexter, Tones Mahones and 3ple Kix. Next up: Süss War Gestern, Berlin on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ Hyperbole is a house and disco artist based in United States of America, with 16
 
 Mambi Dexter, Tones Mahones, 3ple Kix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperbole/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperbole/)*

@@ -1,6 +1,6 @@
 # Skatecafe
 
-Skatecafe is a music venue in Amsterdam with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "GROTE NAMEN KLEINE BOOTH" on Fri, 4 Dec 2026.
+Skatecafe is a music venue in Amsterdam with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "GROTE NAMEN KLEINE BOOTH" on Fri, 4 Dec 2026.
 
 Skatecafe is a music venue in Amsterdam listed on soundcheck. 8 upcoming gigs, with line-ups including Amaliah, baby ganoush, Berkan V8 and Bonne Reijn and 2 more. See dates, start times and who's playing. Gedempt Hamerkanaal 42.
 
@@ -21,4 +21,4 @@ Skatecafe is a music venue in Amsterdam listed on soundcheck. 8 upcoming gigs, w
 
 Gedempt Hamerkanaal 42, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/skatecafe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/skatecafe/)*

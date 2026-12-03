@@ -1,8 +1,8 @@
 # SELENA
 
-SELENA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Collingwood Yards, Melbourne on Sun, 6 Dec 2026.
+SELENA is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Collingwood Yards, Melbourne on Sun, 6 Dec 2026.
 
-SELENA is a techno and house artist based in South Korea, with 18 gigs on soundcheck across Barcelona, Dubai, Melbourne and Seoul. Often billed alongside SILVERSTAR OH, Bagagee Viphex13 and Moopie. Next up: Collingwood Yards, Melbourne on Sun 6 Dec.
+SELENA is a techno and house artist based in South Korea, with 18 gigs on soundcheck across Barcelona, Dubai, Melbourne and Seoul. Often billed alongside SILVERSTAR OH, Bagagee Viphex13 and blancat. Next up: Collingwood Yards, Melbourne on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ SELENA is a techno and house artist based in South Korea, with 18 gigs on soundc
 
 ## Shares bills with
 
-SILVERSTAR OH, Bagagee Viphex13, Moopie
+SILVERSTAR OH, Bagagee Viphex13, blancat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selena/)*

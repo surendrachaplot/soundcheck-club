@@ -1,8 +1,8 @@
 # DonTom
 
-DonTom is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 12 Dec 2026.
+DonTom is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 12 Dec 2026.
 
-DonTom is a techno and trance artist, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 1 more. Often billed alongside Frankie Flowerz, Alejandro Molinari and AntZ (AR). Next up: Der Weiße Hase, Berlin on Sat 12 Dec.
+DonTom is a techno and house artist, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Ibiza and 1 more. Often billed alongside Frankie Flowerz, Alejandro Molinari and AntZ (AR). Next up: Der Weiße Hase, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DonTom is a techno and trance artist, with 19 gigs on soundcheck across Amsterda
 
 Frankie Flowerz, Alejandro Molinari, AntZ (AR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dontom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dontom/)*

@@ -1,6 +1,6 @@
 # b3bz
 
-b3bz is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 10 Dec 2026.
+b3bz is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Thu, 10 Dec 2026.
 
 b3bz is a bass and breakbeat artist based in France, with 7 gigs on soundcheck across Paris and West. Often billed alongside Duane, Jacky Jeane and Abajour. Next up: Le Poisson Volant, Paris on Thu 10 Dec.
 
@@ -23,4 +23,4 @@ b3bz is a bass and breakbeat artist based in France, with 7 gigs on soundcheck a
 
 Duane, Jacky Jeane, Abajour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b3bz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b3bz/)*

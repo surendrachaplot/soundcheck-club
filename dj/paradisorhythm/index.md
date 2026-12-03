@@ -1,8 +1,8 @@
 # Paradiso Rhythm
 
-Paradiso Rhythm is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
+Paradiso Rhythm is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
 
-Paradiso Rhythm is a house and acid artist based in Slovakia, with 10 gigs on soundcheck across Dublin, Munich and Prague. Often billed alongside uber_acid, Wuss and duboisi. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
+Paradiso Rhythm is a house and acid artist based in Slovakia, with 10 gigs on soundcheck across Dublin, Munich and Prague. Often billed alongside uber_acid, duboisi and Wuss. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Paradiso Rhythm is a house and acid artist based in Slovakia, with 10 gigs on so
 
 ## Shares bills with
 
-uber_acid, Wuss, duboisi
+uber_acid, duboisi, Wuss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paradisorhythm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paradisorhythm/)*

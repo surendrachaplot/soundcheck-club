@@ -1,6 +1,6 @@
 # LeStrange
 
-LeStrange is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Amnesia, Bangkok on Sat, 5 Dec 2026.
+LeStrange is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Amnesia, Bangkok on Sat, 5 Dec 2026.
 
 LeStrange is a techno and industrial artist based in Australia, with 85 gigs on soundcheck across Amsterdam, Auckland, Bangkok and Barcelona and 16 more. Often billed alongside I-SO, ART IS HARD and Madsync. Next up: Amnesia, Bangkok on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ LeStrange is a techno and industrial artist based in Australia, with 85 gigs on 
 
 I-SO, ART IS HARD, Madsync
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lestrange/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lestrange/)*

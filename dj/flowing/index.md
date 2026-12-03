@@ -1,6 +1,6 @@
 # Flowing
 
-Flowing is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Madre, Valencia on Sat, 12 Dec 2026.
+Flowing is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Madre, Valencia on Sat, 12 Dec 2026.
 
 Flowing is a house and disco artist based in Netherlands, with 14 gigs on soundcheck across Berlin and Valencia. Often billed alongside Flow, Ingy and Robert Estrela. Next up: Madre, Valencia on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Flowing is a house and disco artist based in Netherlands, with 14 gigs on soundc
 
 Flow, Ingy, Robert Estrela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flowing/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flowing/)*

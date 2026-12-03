@@ -1,8 +1,8 @@
 # Nur B
 
-Nur B is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 8 Jan 2027.
+Nur B is a Breakbeat and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 8 Jan 2027.
 
-Nur B is a techno and breakbeat artist based in United Kingdom, with 13 gigs on soundcheck across Amsterdam and London. Often billed alongside BARB-DJ, Ben Paul and AmyElle. Next up: Ministry Of Sound, London on Fri 8 Jan.
+Nur B is a breakbeat and broken beat artist based in United Kingdom, with 13 gigs on soundcheck across Amsterdam and London. Often billed alongside BARB-DJ, Ben Paul and AmyElle. Next up: Ministry Of Sound, London on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nur B is a techno and breakbeat artist based in United Kingdom, with 13 gigs on 
 
 BARB-DJ, Ben Paul, AmyElle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nurb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nurb/)*

@@ -1,6 +1,6 @@
 # NEU
 
-NEU is a music venue in Stockholm with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Raresh" on Fri, 4 Dec 2026.
+NEU is a music venue in Stockholm with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Raresh" on Fri, 4 Dec 2026.
 
 NEU is a music venue in Stockholm listed on soundcheck. 5 upcoming gigs, with line-ups including Cesare vs Disorder, Dirty Hands, OLING and Per Hammar and 1 more. See dates, start times and who's playing. Näckströmsgatan 8, 111 47, Stockholm. Sweden.
 
@@ -18,4 +18,4 @@ NEU is a music venue in Stockholm listed on soundcheck. 5 upcoming gigs, with li
 
 Näckströmsgatan 8, 111 47, Stockholm. Sweden, Stockholm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/neu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/stockholm/club/neu/)*

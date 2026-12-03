@@ -1,8 +1,8 @@
 # paul victim
 
-paul victim is a Electro and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bal Chavaux, Paris on Sat, 12 Dec 2026.
+paul victim is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bal Chavaux, Paris on Sat, 12 Dec 2026.
 
-paul victim is an electro and club artist based in France, with 5 gigs on soundcheck across Brussels and Paris. Often billed alongside Intercostal Croisière, Yolande and Comperi. Next up: Bal Chavaux, Paris on Sat 12 Dec.
+paul victim is a club and electro artist based in France, with 5 gigs on soundcheck across Brussels and Paris. Often billed alongside Intercostal Croisière, Yolande and bambinodj. Next up: Bal Chavaux, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ paul victim is an electro and club artist based in France, with 5 gigs on soundc
 
 ## Shares bills with
 
-Intercostal Croisière, Yolande, Comperi
+Intercostal Croisière, Yolande, bambinodj
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulvictim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulvictim/)*

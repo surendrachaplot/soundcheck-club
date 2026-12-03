@@ -1,8 +1,8 @@
 # The Advent
 
-The Advent is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
+The Advent is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 5 Dec 2026.
 
-The Advent is a techno and electro artist based in United Kingdom, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 45 more. Often billed alongside Nastia, Philippa Pacho and STERAC. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
+The Advent is a techno and electro artist based in United Kingdom, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 45 more. Often billed alongside Nastia, Philippa Pacho and Stef Mendesidis. Next up: RSO.BERLIN, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ The Advent is a techno and electro artist based in United Kingdom, with 112 gigs
 
 ## Shares bills with
 
-Nastia, Philippa Pacho, STERAC
+Nastia, Philippa Pacho, Stef Mendesidis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theadvent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theadvent/)*

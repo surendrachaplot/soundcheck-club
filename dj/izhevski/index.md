@@ -1,8 +1,8 @@
 # Izhevski
 
-Izhevski is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at St Kilda Bowling Club, Melbourne on Sun, 21 Feb 2027.
+Izhevski is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at St Kilda Bowling Club, Melbourne on Sun, 21 Feb 2027.
 
-Izhevski is a progressive house and house artist, with 6 gigs on soundcheck across Amsterdam, Bali, Bucharest and Melbourne and 2 more. Often billed alongside AOKI takamasa, Alain Pauwels and Alexisphere. Next up: St Kilda Bowling Club, Melbourne on Sun 21 Feb.
+Izhevski is a progressive house and deep house artist, with 6 gigs on soundcheck across Amsterdam, Bali, Bucharest and Melbourne and 2 more. Often billed alongside Alain Pauwels, Alexisphere and AOKI takamasa. Next up: St Kilda Bowling Club, Melbourne on Sun 21 Feb.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Izhevski is a progressive house and house artist, with 6 gigs on soundcheck acro
 
 ## Shares bills with
 
-AOKI takamasa, Alain Pauwels, Alexisphere
+Alain Pauwels, Alexisphere, AOKI takamasa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izhevski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/izhevski/)*

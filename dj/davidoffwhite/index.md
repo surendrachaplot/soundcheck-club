@@ -1,8 +1,8 @@
 # DAVIDOFFWHITE
 
-DAVIDOFFWHITE is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
+DAVIDOFFWHITE is a Techno and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
 
-DAVIDOFFWHITE is a techno and electro artist based in Czech Republic, with 11 gigs on soundcheck across Czech Republic and Prague. Often billed alongside Nøteleks, 2NDRA and NEUWERTH. Next up: Pekelné Doly, Cvikov, Czech Republic on Sat 15 May.
+DAVIDOFFWHITE is a techno and baile funk artist based in Czech Republic, with 11 gigs on soundcheck across Czech Republic and Prague. Often billed alongside Nøteleks, 2NDRA and NEUWERTH. Next up: Pekelné Doly, Cvikov, Czech Republic on Sat 15 May.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DAVIDOFFWHITE is a techno and electro artist based in Czech Republic, with 11 gi
 
 Nøteleks, 2NDRA, NEUWERTH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidoffwhite/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidoffwhite/)*

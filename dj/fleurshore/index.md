@@ -1,6 +1,6 @@
 # Fleur Shore
 
-Fleur Shore is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitz Mallorca, Mallorca on Sat, 5 Dec 2026.
+Fleur Shore is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitz Mallorca, Mallorca on Sat, 5 Dec 2026.
 
 Fleur Shore is a house and tech house artist based in United Kingdom, with 202 gigs on soundcheck across Amsterdam, Bali, Barcelona and Basel and 49 more. Often billed alongside Jamie Jones, Archie Hamilton and Prunk. Next up: Fitz Mallorca, Mallorca on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Fleur Shore is a house and tech house artist based in United Kingdom, with 202 g
 
 Jamie Jones, Archie Hamilton, Prunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fleurshore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fleurshore/)*

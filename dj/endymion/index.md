@@ -1,6 +1,6 @@
 # Endymion
 
-Endymion is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Endymion is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
 Endymion is a hardcore and gabber artist based in Netherlands, with 15 gigs on soundcheck across Barcelona, Budapest, Frankfurt and Glasgow and 2 more. Often billed alongside Korsakoff, Art of Fighters and Dimitri K. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Endymion is a hardcore and gabber artist based in Netherlands, with 15 gigs on s
 
 Korsakoff, Art of Fighters, Dimitri K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/endymion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/endymion/)*

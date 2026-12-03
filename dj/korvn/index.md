@@ -1,8 +1,8 @@
 # KORVN
 
-KORVN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 23 Jan 2027.
+KORVN is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 23 Jan 2027.
 
-KORVN is a techno and trance artist based in France, with 28 gigs on soundcheck across Montreal. Often billed alongside BitterCaress, Omar Hamdi and Xaviera. Next up: Société des arts technologiques, Montreal on Sat 23 Jan.
+KORVN is a techno and acid artist based in France, with 28 gigs on soundcheck across Montreal. Often billed alongside BitterCaress, Omar Hamdi and Xaviera. Next up: Société des arts technologiques, Montreal on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KORVN is a techno and trance artist based in France, with 28 gigs on soundcheck 
 
 BitterCaress, Omar Hamdi, Xaviera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/korvn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/korvn/)*

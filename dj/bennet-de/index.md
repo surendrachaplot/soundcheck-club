@@ -1,6 +1,6 @@
 # Bennet (DE)
 
-Bennet (DE) is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Fri, 4 Dec 2026.
+Bennet (DE) is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Fri, 4 Dec 2026.
 
 Bennet (DE) is a house and techno artist based in Germany, with 95 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 20 more. Often billed alongside dj sweet6teen, Fais Le Beau and Bambounou. Next up: Golden Pudel Club, Hamburg on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Bennet (DE) is a house and techno artist based in Germany, with 95 gigs on sound
 
 dj sweet6teen, Fais Le Beau, Bambounou
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bennet-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bennet-de/)*

@@ -1,6 +1,6 @@
 # Plastician
 
-Plastician is a Dubstep and Grime artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Plastician is a Dubstep and Grime artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Plastician is a dubstep and grime artist based in United Kingdom, with 81 gigs on soundcheck across Auckland, Birmingham, Bristol and Chicago and 20 more. Often billed alongside Skream, JAZ IMSKY and Just Jane. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Plastician is a dubstep and grime artist based in United Kingdom, with 81 gigs o
 
 Skream, JAZ IMSKY, Just Jane
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plastician/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plastician/)*

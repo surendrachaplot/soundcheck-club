@@ -1,8 +1,8 @@
 # Jane Remover
 
-Jane Remover is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at smartbar, Chicago on Wed, 16 Dec 2026.
+Jane Remover is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at smartbar, Chicago on Wed, 16 Dec 2026.
 
-Jane Remover is an electronica and house artist based in United States of America, with 5 gigs on soundcheck across Chicago, Los Angeles, Miami and New York City and 1 more. Often billed alongside 619!, 999999999 and AABEL. Next up: smartbar, Chicago on Wed 16 Dec.
+Jane Remover is an electronica and house artist based in United States of America, with 5 gigs on soundcheck across Chicago, Los Angeles, Miami and New York City and 1 more. Often billed alongside ¥ØU$UK€ ¥UK1MAT$U, 619! and 999999999. Next up: smartbar, Chicago on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Jane Remover is an electronica and house artist based in United States of Americ
 
 ## Shares bills with
 
-619!, 999999999, AABEL
+¥ØU$UK€ ¥UK1MAT$U, 619!, 999999999
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janeremover/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janeremover/)*

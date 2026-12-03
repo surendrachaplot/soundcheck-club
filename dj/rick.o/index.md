@@ -1,8 +1,8 @@
 # Rick.O
 
-Rick.O is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Sat, 1 Jul 2028.
+Rick.O is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Sat, 1 Jul 2028.
 
-Rick.O is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Match Hoffman, NILU and RedtomCat. Next up: TBA, Berlin on Sat 1 Jul.
+Rick.O is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Match Hoffman, Ėrrør.A and NILU. Next up: TBA, Berlin on Sat 1 Jul.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rick.O is a house and techno artist based in Germany, with 15 gigs on soundcheck
 
 ## Shares bills with
 
-Match Hoffman, NILU, RedtomCat
+Match Hoffman, Ėrrør.A, NILU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rick.o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rick.o/)*

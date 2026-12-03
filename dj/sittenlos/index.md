@@ -1,6 +1,6 @@
 # SITTENLOS
 
-SITTENLOS is a Gabber and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+SITTENLOS is a Gabber and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
 SITTENLOS is a gabber and techno artist based in Germany, with 17 gigs on soundcheck across Cologne and Frankfurt. Often billed alongside LIEKS, ADEMES and FUMI. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ SITTENLOS is a gabber and techno artist based in Germany, with 17 gigs on soundc
 
 LIEKS, ADEMES, FUMI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sittenlos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sittenlos/)*

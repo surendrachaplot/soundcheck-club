@@ -1,8 +1,8 @@
 # Sam Madi
 
-Sam Madi is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Sat, 23 Jan 2027.
+Sam Madi is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Sat, 23 Jan 2027.
 
-Sam Madi is an electronica and techno artist based in Switzerland, with 9 gigs on soundcheck across Berlin and Zurich. Often billed alongside Carol Fernandez, Patrick Ruprecht and ARTËM. Next up: Supermarket, Zurich on Sat 23 Jan.
+Sam Madi is an electronica and techno artist based in Switzerland, with 9 gigs on soundcheck across Berlin and Zurich. Often billed alongside Carol Fernandez, Patrick Ruprecht and Adana Twins. Next up: Supermarket, Zurich on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sam Madi is an electronica and techno artist based in Switzerland, with 9 gigs o
 
 ## Shares bills with
 
-Carol Fernandez, Patrick Ruprecht, ARTËM
+Carol Fernandez, Patrick Ruprecht, Adana Twins
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammadi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammadi/)*

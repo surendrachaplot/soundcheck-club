@@ -1,8 +1,8 @@
 # Erykah
 
-Erykah is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
+Erykah is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, Croatia on Thu, 19 Aug 2027.
 
-Erykah is a bass and breakbeat artist based in Belgium, with 69 gigs on soundcheck across Amsterdam, Antwerp, Bristol and Brussels and 6 more. Often billed alongside gguusstt, AliA and Vers. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
+Erykah is a bass and breakbeat artist based in Belgium, with 69 gigs on soundcheck across Amsterdam, Antwerp, Bristol and Brussels and 6 more. Often billed alongside gguusstt, AliA and ojoo. Next up: The Garden Tisno, Croatia on Thu 19 Aug.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Erykah is a bass and breakbeat artist based in Belgium, with 69 gigs on soundche
 
 ## Shares bills with
 
-gguusstt, AliA, Vers
+gguusstt, AliA, ojoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erykah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erykah/)*

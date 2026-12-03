@@ -1,6 +1,6 @@
 # Kvrt
 
-Kvrt is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
+Kvrt is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
 
 Kvrt is a techno and industrial artist based in Germany, with 22 gigs on soundcheck across Sydney. Often billed alongside pretzelz, Bleach and ARTISAH. Next up: The Flinders, Sydney on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Kvrt is a techno and industrial artist based in Germany, with 22 gigs on soundch
 
 pretzelz, Bleach, ARTISAH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kvrt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kvrt/)*

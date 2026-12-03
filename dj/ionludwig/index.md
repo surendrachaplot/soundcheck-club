@@ -1,6 +1,6 @@
 # Ion Ludwig
 
-Ion Ludwig is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
+Ion Ludwig is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
 
 Ion Ludwig is a minimal and house artist based in Germany, with 99 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 28 more. Often billed alongside Rhadoo, Aline (CH) and BILA. Next up: Ampere, Antwerp on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Ion Ludwig is a minimal and house artist based in Germany, with 99 gigs on sound
 
 Rhadoo, Aline (CH), BILA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ionludwig/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ionludwig/)*

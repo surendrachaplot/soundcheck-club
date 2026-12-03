@@ -1,8 +1,8 @@
 # lali:
 
-lali: is a Experimental and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Cuts Barbershop , London on Sun, 20 Dec 2026.
+lali: is a Experimental and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Cuts Barbershop , London on Sun, 20 Dec 2026.
 
-lali: is an experimental and house artist based in United Kingdom, with 14 gigs on soundcheck across London, Manchester and Tokyo. Often billed alongside A Psychic Yes, YELLOWUHURU and YAMARCHY. Next up: TBA - Cuts Barbershop , London on Sun 20 Dec.
+lali: is an experimental and acid artist based in United Kingdom, with 14 gigs on soundcheck across London, Manchester and Tokyo. Often billed alongside A Psychic Yes, YELLOWUHURU and YAMARCHY. Next up: TBA - Cuts Barbershop , London on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ lali: is an experimental and house artist based in United Kingdom, with 14 gigs 
 
 A Psychic Yes, YELLOWUHURU, YAMARCHY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lali/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lali/)*

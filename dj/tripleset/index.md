@@ -1,8 +1,8 @@
 # Tripleset
 
-Tripleset is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at IO Music Academy SF, San Francisco/Oakland on Sat, 12 Dec 2026.
+Tripleset is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at IO Music Academy SF, San Francisco/Oakland on Sat, 12 Dec 2026.
 
-Tripleset is a garage and house artist based in United States of America, with 19 gigs on soundcheck across Denver and San Francisco/Oakland. Often billed alongside That Franco, Alex Edward and Neumonic. Next up: IO Music Academy SF, San Francisco/Oakland on Sat 12 Dec.
+Tripleset is a garage and house artist based in United States of America, with 19 gigs on soundcheck across Denver and San Francisco/Oakland. Often billed alongside That Franco, Alex Edward and cstr. Next up: IO Music Academy SF, San Francisco/Oakland on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tripleset is a garage and house artist based in United States of America, with 1
 
 ## Shares bills with
 
-That Franco, Alex Edward, Neumonic
+That Franco, Alex Edward, cstr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tripleset/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tripleset/)*

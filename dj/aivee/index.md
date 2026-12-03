@@ -1,6 +1,6 @@
 # Aivee
 
-Aivee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Fri, 18 Dec 2026.
+Aivee is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Fri, 18 Dec 2026.
 
 Aivee is a techno and house artist, with 25 gigs on soundcheck across Berlin, Leipzig and Munich. Often billed alongside Nienein, clju_2k and ANKA. Next up: elipamanoke, Leipzig on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Aivee is a techno and house artist, with 25 gigs on soundcheck across Berlin, Le
 
 Nienein, clju_2k, ANKA (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aivee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aivee/)*

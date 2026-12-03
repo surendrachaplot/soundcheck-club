@@ -1,6 +1,6 @@
 # Telesforo
 
-Telesforo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 14 Dec 2026.
+Telesforo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 14 Dec 2026.
 
 Telesforo is a techno and house artist based in United States of America, with 131 gigs on soundcheck across Mexico City, Newcastle and New York City. Often billed alongside Simge, Interpretive Sound and STEEN. Next up: Bossa Nova Civic Club, New York City on Mon 14 Dec.
 
@@ -25,4 +25,4 @@ Telesforo is a techno and house artist based in United States of America, with 1
 
 Simge, Interpretive Sound, STEEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telesforo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telesforo/)*

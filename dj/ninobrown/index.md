@@ -1,8 +1,8 @@
 # Nino Brown
 
-Nino Brown is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Igloofest, Montreal on Fri, 22 Jan 2027.
+Nino Brown is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Igloofest, Montreal on Fri, 22 Jan 2027.
 
-Nino Brown is a techno and house artist based in Australia, with 9 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside Young Teesh, 999ADJ and Bambii. Next up: Igloofest, Montreal on Fri 22 Jan.
+Nino Brown is a techno and club artist based in Australia, with 9 gigs on soundcheck across Montreal, New York City and Toronto. Often billed alongside Young Teesh, 999ADJ and Bambii. Next up: Igloofest, Montreal on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nino Brown is a techno and house artist based in Australia, with 9 gigs on sound
 
 Young Teesh, 999ADJ, Bambii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninobrown/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninobrown/)*

@@ -1,8 +1,8 @@
 # MZKN
 
-MZKN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 6 Dec 2026.
+MZKN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aoyama Hachi, Tokyo on Sun, 6 Dec 2026.
 
-MZKN is a techno and house artist based in Japan, with 10 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), Torus and ki. Next up: Aoyama Hachi, Tokyo on Sun 6 Dec.
+MZKN is a techno and house artist based in Japan, with 10 gigs on soundcheck across Tokyo. Often billed alongside SIGNAL (JP), ki and Torus. Next up: Aoyama Hachi, Tokyo on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MZKN is a techno and house artist based in Japan, with 10 gigs on soundcheck acr
 
 ## Shares bills with
 
-SIGNAL (JP), Torus, ki (43)
+SIGNAL (JP), ki (43), Torus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mzkn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mzkn/)*

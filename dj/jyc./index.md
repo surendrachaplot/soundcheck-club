@@ -1,8 +1,8 @@
 # jyc.
 
-jyc. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lass O'Gowrie Hotel, Sydney on Fri, 18 Dec 2026.
+jyc. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lass O'Gowrie Hotel, Sydney on Fri, 18 Dec 2026.
 
-jyc. is a techno and house artist based in Australia, with 16 gigs on soundcheck across Sydney. Often billed alongside Mozz, DAVYROE and JAVIER VIDELA. Next up: The Lass O'Gowrie Hotel, Sydney on Fri 18 Dec.
+jyc. is a house and techno artist based in Australia, with 16 gigs on soundcheck across Sydney. Often billed alongside Mozz, DAVYROE and JAVIER VIDELA. Next up: The Lass O'Gowrie Hotel, Sydney on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ jyc. is a techno and house artist based in Australia, with 16 gigs on soundcheck
 
 Mozz, DAVYROE, JAVIER VIDELA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jyc./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jyc./)*

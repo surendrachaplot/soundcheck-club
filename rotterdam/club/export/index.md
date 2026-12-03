@@ -1,6 +1,6 @@
 # export
 
-export is a music venue in Rotterdam with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ARK X Anchor" on Fri, 4 Dec 2026.
+export is a music venue in Rotterdam with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "ARK X Anchor" on Fri, 4 Dec 2026.
 
 export is a music venue in Rotterdam listed on soundcheck. 8 upcoming gigs, with line-ups including Ansjowvis, Da Gremlin, De Sluwe Vos and Gizmo and 2 more. See dates, start times and who's playing. Keilestraat 7E, 3029 BP, Rotterdam.
 
@@ -21,4 +21,4 @@ export is a music venue in Rotterdam listed on soundcheck. 8 upcoming gigs, with
 
 Keilestraat 7E, 3029 BP, Rotterdam, Rotterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/export/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/export/)*

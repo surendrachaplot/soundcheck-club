@@ -1,6 +1,6 @@
 # Boss Priester
 
-Boss Priester is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Barrack Street Jetty, Perth on Fri, 18 Dec 2026.
+Boss Priester is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Barrack Street Jetty, Perth on Fri, 18 Dec 2026.
 
 Boss Priester is a house and tech house artist based in Netherlands, with 116 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 20 more. Often billed alongside Michel de Hey, Benny Rodrigues and Hidde van Wee. Next up: TBA - Barrack Street Jetty, Perth on Fri 18 Dec.
 
@@ -28,4 +28,4 @@ Boss Priester is a house and tech house artist based in Netherlands, with 116 gi
 
 Michel de Hey, Benny Rodrigues, Hidde van Wee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bosspriester/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bosspriester/)*

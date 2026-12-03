@@ -1,8 +1,8 @@
 # Bero
 
-Bero is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 4 Dec 2026.
+Bero is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 4 Dec 2026.
 
-Bero is a techno and experimental artist based in Georgia, with 60 gigs on soundcheck across Rome and Tbilisi. Often billed alongside Gio Shengelia, Toko k and Giorgi Devadze. Next up: Mtkvarze, Tbilisi on Fri 4 Dec.
+Bero is a techno and bass artist based in Georgia, with 60 gigs on soundcheck across Rome and Tbilisi. Often billed alongside Gio Shengelia, Toko k and Giorgi Devadze. Next up: Mtkvarze, Tbilisi on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bero is a techno and experimental artist based in Georgia, with 60 gigs on sound
 
 Gio Shengelia, Toko k, Giorgi Devadze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bero/)*

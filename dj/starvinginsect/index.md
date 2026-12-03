@@ -1,8 +1,8 @@
 # Starving Insect
 
-Starving Insect is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mia Mao, Paris on Fri, 15 Jan 2027.
+Starving Insect is a Hardcore and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mia Mao, Paris on Fri, 15 Jan 2027.
 
-Starving Insect is a techno and hardcore artist based in Sweden, with 8 gigs on soundcheck across Montreal, Paris, Rotterdam and Stockholm and 2 more. Often billed alongside Miyuki Omura, Ophidian and SOVA_. Next up: Mia Mao, Paris on Fri 15 Jan.
+Starving Insect is a hardcore and industrial artist based in Sweden, with 8 gigs on soundcheck across Montreal, Paris, Rotterdam and Stockholm and 2 more. Often billed alongside Miyuki Omura, Ophidian and Sinister Souls. Next up: Mia Mao, Paris on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Starving Insect is a techno and hardcore artist based in Sweden, with 8 gigs on 
 
 ## Shares bills with
 
-Miyuki Omura, Ophidian, SOVA_
+Miyuki Omura, Ophidian, Sinister Souls
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/starvinginsect/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/starvinginsect/)*

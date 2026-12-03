@@ -1,6 +1,6 @@
 # Patision65
 
-Patision65 is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SOTA 4" on Sat, 5 Dec 2026.
+Patision65 is a music venue in Athens with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SOTA 4" on Sat, 5 Dec 2026.
 
 Patision65 is a music venue in Athens listed on soundcheck. 2 upcoming gigs, with line-ups including Devika, DJ NOT I, FITD and Unified Method. See dates, start times and who's playing. 28is Oktovriou 65, Athina 104 33, Greece.
 
@@ -15,4 +15,4 @@ Patision65 is a music venue in Athens listed on soundcheck. 2 upcoming gigs, wit
 
 28is Oktovriou 65, Athina 104 33, Greece, Athens
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/patision65/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/athens/club/patision65/)*

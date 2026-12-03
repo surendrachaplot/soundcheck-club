@@ -1,8 +1,8 @@
 # Person A
 
-Person A is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Turbina, Budapest on Sat, 19 Dec 2026.
+Person A is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Turbina, Budapest on Sat, 19 Dec 2026.
 
-Person A is a techno and acid artist based in Germany, with 6 gigs on soundcheck across Basel, Budapest, Prague and Santiago. Often billed alongside Amphibian, Axis Alpha and Katamii. Next up: Turbina, Budapest on Sat 19 Dec.
+Person A is a techno and acid artist based in Germany, with 6 gigs on soundcheck across Basel, Budapest, Prague and Santiago. Often billed alongside Amphibian, Axis Alpha and fleika. Next up: Turbina, Budapest on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Person A is a techno and acid artist based in Germany, with 6 gigs on soundcheck
 
 ## Shares bills with
 
-Amphibian, Axis Alpha, Katamii
+Amphibian, Axis Alpha, fleika
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/persona-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/persona-uk/)*

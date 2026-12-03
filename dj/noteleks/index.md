@@ -1,6 +1,6 @@
 # Nøteleks
 
-Nøteleks is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
+Nøteleks is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pekelné Doly, Cvikov, Czech-republic on Sat, 15 May 2027.
 
 Nøteleks is a techno and industrial artist based in Czech Republic, with 31 gigs on soundcheck across Czech Republic and Prague. Often billed alongside NEUWERTH, 2NDRA and DAVIDOFFWHITE. Next up: Pekelné Doly, Cvikov, Czech Republic on Sat 15 May.
 
@@ -25,4 +25,4 @@ Nøteleks is a techno and industrial artist based in Czech Republic, with 31 gig
 
 NEUWERTH, 2NDRA, DAVIDOFFWHITE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noteleks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noteleks/)*

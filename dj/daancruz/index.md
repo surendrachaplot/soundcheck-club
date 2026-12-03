@@ -1,8 +1,8 @@
 # Daan Cruz
 
-Daan Cruz is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Ardiente Rooftop Metepec, Estado-de-m-xico on Sat, 5 Dec 2026.
+Daan Cruz is a electronic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Ardiente Rooftop Metepec, Estado-de-m-xico on Sat, 5 Dec 2026.
 
-Daan Cruz is an electronic artist based in Mexico, with 3 gigs on soundcheck across Estado De M Xico and Mexico City. Often billed alongside Cabe, Octoptic and Ramiel II. Next up: TBA - Ardiente Rooftop Metepec, Estado De M Xico on Sat 5 Dec.
+Daan Cruz is an electronic artist based in Mexico, with 3 gigs on soundcheck across Estado De M Xico and Mexico City. Often billed alongside Cabe, jose monsalve and Octoptic. Next up: TBA - Ardiente Rooftop Metepec, Estado De M Xico on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Daan Cruz is an electronic artist based in Mexico, with 3 gigs on soundcheck acr
 
 ## Shares bills with
 
-Cabe, Octoptic, Ramiel II
+Cabe, jose monsalve, Octoptic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daancruz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daancruz/)*

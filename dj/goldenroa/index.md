@@ -1,6 +1,6 @@
 # GOLDEN ROA
 
-GOLDEN ROA is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - VELVET Lounge, Tokyo on Fri, 11 Dec 2026.
+GOLDEN ROA is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - VELVET Lounge, Tokyo on Fri, 11 Dec 2026.
 
 GOLDEN ROA is a techno and tech house artist based in Japan, with 16 gigs on soundcheck across Tokyo. Often billed alongside Shogo Ito, JURI HOSHINO and Drunken Kong. Next up: TBA - VELVET Lounge, Tokyo on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ GOLDEN ROA is a techno and tech house artist based in Japan, with 16 gigs on sou
 
 Shogo Ito, JURI HOSHINO, Drunken Kong
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goldenroa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goldenroa/)*

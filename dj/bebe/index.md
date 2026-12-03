@@ -1,6 +1,6 @@
 # Bebé
 
-Bebé is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
+Bebé is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kult, Belgrade on Wed, 30 Dec 2026.
 
 Bebé is a house and techno artist based in Serbia, with 8 gigs on soundcheck across Belgrade. Often billed alongside Bonita, Djordje Bastovanovic 1 and KidEye. Next up: Kult, Belgrade on Wed 30 Dec.
 
@@ -24,4 +24,4 @@ Bebé is a house and techno artist based in Serbia, with 8 gigs on soundcheck ac
 
 Bonita, Djordje Bastovanovic 1, KidEye
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bebe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bebe/)*

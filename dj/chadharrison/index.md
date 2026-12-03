@@ -1,6 +1,6 @@
 # Chad Harrison
 
-Chad Harrison is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Studios, Sheffield on Sat, 19 Dec 2026.
+Chad Harrison is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Studios, Sheffield on Sat, 19 Dec 2026.
 
 Chad Harrison is a bass and garage artist based in United Kingdom, with 32 gigs on soundcheck across Birmingham, Leeds, London and Manchester and 1 more. Often billed alongside Jamie Duggan, DJ Pantha and DJ Q. Next up: Electric Studios, Sheffield on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Chad Harrison is a bass and garage artist based in United Kingdom, with 32 gigs 
 
 Jamie Duggan, DJ Pantha, DJ Q
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chadharrison/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chadharrison/)*

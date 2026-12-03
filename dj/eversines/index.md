@@ -1,8 +1,8 @@
 # Eversines
 
-Eversines is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RADION, Amsterdam on Fri, 1 Jan 2027.
+Eversines is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RADION, Amsterdam on Fri, 1 Jan 2027.
 
-Eversines is a techno and house artist based in Netherlands, with 105 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 24 more. Often billed alongside Marie K, Pieter Jansen and RDS. Next up: RADION, Amsterdam on Fri 1 Jan.
+Eversines is a house and techno artist based in Netherlands, with 105 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 24 more. Often billed alongside Marie K, Pieter Jansen and RDS. Next up: RADION, Amsterdam on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Eversines is a techno and house artist based in Netherlands, with 105 gigs on so
 
 Marie K (1), Pieter Jansen, RDS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eversines/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eversines/)*

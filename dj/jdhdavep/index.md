@@ -1,8 +1,8 @@
 # JDH & Dave P
 
-JDH & Dave P is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sat, 5 Dec 2026.
+JDH & Dave P is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sat, 5 Dec 2026.
 
-JDH & Dave P are a techno and house duo based in United States of America, with 46 gigs on soundcheck across Austin and New York City. Often billed alongside Ivan Berko, Alex McCracken and Cosmo (NY). Next up: Good Room, New York City on Sat 5 Dec.
+JDH & Dave P are a house and techno duo based in United States of America, with 46 gigs on soundcheck across Austin and New York City. Often billed alongside Ivan Berko, Alex McCracken and beewack. Next up: Good Room, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ JDH & Dave P are a techno and house duo based in United States of America, with 
 
 ## Shares bills with
 
-Ivan Berko, Alex McCracken, Cosmo (NY)
+Ivan Berko, Alex McCracken, beewack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jdhdavep/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jdhdavep/)*

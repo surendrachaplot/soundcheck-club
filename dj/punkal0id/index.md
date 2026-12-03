@@ -1,6 +1,6 @@
 # PUNKAL0ID
 
-PUNKAL0ID is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trans-Pecos, New York City on Thu, 17 Dec 2026.
+PUNKAL0ID is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Trans-Pecos, New York City on Thu, 17 Dec 2026.
 
 PUNKAL0ID is a techno and club artist based in United States of America, with 14 gigs on soundcheck across Chicago and New York City. Often billed alongside Soo Intoit, Xana 101 and ARCHANGEL (US). Next up: Trans-Pecos, New York City on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ PUNKAL0ID is a techno and club artist based in United States of America, with 14
 
 Soo Intoit, Xana 101, ARCHANGEL (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkal0id/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkal0id/)*

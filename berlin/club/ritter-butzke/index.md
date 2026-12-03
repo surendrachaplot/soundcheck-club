@@ -1,8 +1,8 @@
 # Ritter Butzke
 
-Ritter Butzke is a music venue in Berlin with 19 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "KOLLEGIAL pres. by BSTHP - with Felix Raphael [ hybrid LiVE ] and many more" on Fri, 4 Dec 2026.
+Ritter Butzke is a music venue in Berlin with 20 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "KOLLEGIAL pres. by BSTHP - with Felix Raphael [ hybrid LiVE ] and many more" on Fri, 4 Dec 2026.
 
-Ritter Butzke is a music venue in Berlin listed on soundcheck. 19 upcoming gigs, with line-ups including Aaron Hibell, Alex Wann, Alle Farben and anamē and 2 more. See dates, start times and who's playing. Ritterstrasse 26; Kreuzberg; 10969 Berlin; Germany.
+Ritter Butzke is a music venue in Berlin listed on soundcheck. 20 upcoming gigs, with line-ups including Aaron Hibell, Alex Wann, Alle Farben and anamē and 2 more. See dates, start times and who's playing. Ritterstrasse 26; Kreuzberg; 10969 Berlin; Germany.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Ritter Butzke is a music venue in Berlin listed on soundcheck. 19 upcoming gigs,
 
 Ritterstrasse 26; Kreuzberg; 10969 Berlin; Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ritter-butzke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/ritter-butzke/)*

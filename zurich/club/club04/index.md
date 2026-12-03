@@ -1,6 +1,6 @@
 # Club04
 
-Club04 is a music venue in Zurich with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Club04 PRESENTS: ZAPRAVKA" on Sat, 12 Dec 2026.
+Club04 is a music venue in Zurich with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Club04 PRESENTS: ZAPRAVKA" on Sat, 12 Dec 2026.
 
 Club04 is a music venue in Zurich listed on soundcheck. 6 upcoming gigs, with line-ups including LEØN. See dates, start times and who's playing. Brauerstrasse 37, 8004 Zürich.
 
@@ -19,4 +19,4 @@ Club04 is a music venue in Zurich listed on soundcheck. 6 upcoming gigs, with li
 
 Brauerstrasse 37, 8004 Zürich, Zurich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/club04/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/club04/)*

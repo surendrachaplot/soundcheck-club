@@ -1,6 +1,6 @@
 # PAZ WAZ HERE
 
-PAZ WAZ HERE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mad Radio Barcelona, Barcelona on Sun, 6 Dec 2026.
+PAZ WAZ HERE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mad Radio Barcelona, Barcelona on Sun, 6 Dec 2026.
 
 PAZ WAZ HERE is a house and techno artist based in Portugal, with 65 gigs on soundcheck across Barcelona, Lisbon and Porto. Often billed alongside Rele, Alexxx and XipNoize. Next up: Mad Radio Barcelona, Barcelona on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ PAZ WAZ HERE is a house and techno artist based in Portugal, with 65 gigs on sou
 
 Rele, Alexxx, XipNoize
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pazwazhere/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pazwazhere/)*

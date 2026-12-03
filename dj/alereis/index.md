@@ -1,8 +1,8 @@
 # Ale Reis
 
-Ale Reis is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Matiz, Sao Paulo on Sat, 5 Dec 2026.
+Ale Reis is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Matiz, Sao Paulo on Sat, 5 Dec 2026.
 
-Ale Reis is a house and electro artist, with 6 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside RHR, Beto Chuquer and Cashu. Next up: Matiz, Sao Paulo on Sat 5 Dec.
+Ale Reis is a house and deep house artist, with 6 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside RHR, Beto Chuquer and Cashu. Next up: Matiz, Sao Paulo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Ale Reis is a house and electro artist, with 6 gigs on soundcheck across Rio de 
 
 RHR, Beto Chuquer, Cashu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alereis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alereis/)*

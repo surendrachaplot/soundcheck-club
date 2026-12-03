@@ -1,6 +1,6 @@
 # Badenscher Hof Jazzclub
 
-Badenscher Hof Jazzclub is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lionel Haas' BLOWING FRONT" on Fri, 4 Dec 2026.
+Badenscher Hof Jazzclub is a music venue in Berlin with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Lionel Haas' BLOWING FRONT" on Fri, 4 Dec 2026.
 
 Badenscher Hof Jazzclub is a music venue in Berlin listed on soundcheck. 13 upcoming gigs. See dates, start times and who's playing. Badensche Str. 29, 10715 Berlin, Deutschland.
 
@@ -23,4 +23,4 @@ Badenscher Hof Jazzclub is a music venue in Berlin listed on soundcheck. 13 upco
 
 Badensche Str. 29, 10715 Berlin, Deutschland, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/badenscher-hof-jazzclub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/badenscher-hof-jazzclub/)*

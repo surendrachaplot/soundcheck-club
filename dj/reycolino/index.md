@@ -1,6 +1,6 @@
 # Rey Colino
 
-Rey Colino is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Compufunk Records, Osaka on Sat, 5 Dec 2026.
+Rey Colino is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Compufunk Records, Osaka on Sat, 5 Dec 2026.
 
 Rey Colino is a techno and house artist based in Belgium, with 123 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bangkok and 42 more. Often billed alongside Spray, Roza Terenzi and Naone. Next up: Compufunk Records, Osaka on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Rey Colino is a techno and house artist based in Belgium, with 123 gigs on sound
 
 Spray, Roza Terenzi, Naone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reycolino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reycolino/)*

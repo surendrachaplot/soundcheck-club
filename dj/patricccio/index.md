@@ -1,8 +1,8 @@
 # patricccio
 
-patricccio is a Techno and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
+patricccio is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Thu, 31 Dec 2026.
 
-patricccio is a techno and latin bass artist based in Mexico, with 50 gigs on soundcheck across Berlin, Bratislava and Prague. Often billed alongside Atch22, Yan (CZ) and Alfred Czital. Next up: Ankali & Planeta Za, Prague on Thu 31 Dec.
+patricccio is a techno and house artist based in Mexico, with 50 gigs on soundcheck across Berlin, Bratislava and Prague. Often billed alongside Atch22, Yan (CZ) and Alfred Czital. Next up: Ankali & Planeta Za, Prague on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ patricccio is a techno and latin bass artist based in Mexico, with 50 gigs on so
 
 Atch22, Yan (CZ), Alfred Czital
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patricccio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patricccio/)*

@@ -1,6 +1,6 @@
 # Young Duif
 
-Young Duif is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paradiso, Amsterdam on Thu, 3 Dec 2026.
+Young Duif is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paradiso, Amsterdam on Thu, 3 Dec 2026.
 
 Young Duif is a deep house and tech house artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam. Often billed alongside Kazerne Records, Piepotelli and All Dave. Next up: Paradiso, Amsterdam on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Young Duif is a deep house and tech house artist based in Netherlands, with 9 gi
 
 Kazerne Records, Piepotelli, All Dave
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngduif/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youngduif/)*

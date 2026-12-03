@@ -1,8 +1,8 @@
 # Skudge
 
-Skudge is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spice 99, Stockholm on Fri, 11 Dec 2026.
+Skudge is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spice 99, Stockholm on Fri, 11 Dec 2026.
 
-Skudge is a techno and house artist based in Sweden, with 12 gigs on soundcheck across Amsterdam, Berlin, London and Munich and 1 more. Often billed alongside David Hornung, MARRØN and Richard Akingbehin. Next up: Spice 99, Stockholm on Fri 11 Dec.
+Skudge is a house and techno artist based in Sweden, with 12 gigs on soundcheck across Amsterdam, Berlin, London and Munich and 1 more. Often billed alongside David Hornung, MARRØN and Richard Akingbehin. Next up: Spice 99, Stockholm on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Skudge is a techno and house artist based in Sweden, with 12 gigs on soundcheck 
 
 David Hornung, MARRØN, Richard Akingbehin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skudge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skudge/)*

@@ -1,8 +1,8 @@
 # El Beso Verde
 
-El Beso Verde is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
+El Beso Verde is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
 
-El Beso Verde is a techno and house artist, with 5 gigs on soundcheck across Denver. Often billed alongside AGXXISTENCE_DJ, Collin McKenna and DJ PurRpLeXeD. Next up: TBA, Denver on Fri 18 Dec.
+El Beso Verde is a techno and breakbeat artist, with 5 gigs on soundcheck across Denver. Often billed alongside AGXXISTENCE_DJ, Collin McKenna and DJ PurRpLeXeD. Next up: TBA, Denver on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ El Beso Verde is a techno and house artist, with 5 gigs on soundcheck across Den
 
 AGXXISTENCE_DJ, Collin McKenna, DJ PurRpLeXeD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elbesoverde/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elbesoverde/)*

@@ -1,6 +1,6 @@
 # Space 92
 
-Space 92 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
+Space 92 is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
 
 Space 92 is a techno and house artist based in France, with 155 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 63 more. Often billed alongside Popof, Lilly Palmer and Marie Vaunt. Next up: EXPO XXI, Warsaw on Thu 31 Dec.
 
@@ -29,4 +29,4 @@ Space 92 is a techno and house artist based in France, with 155 gigs on soundche
 
 Popof, Lilly Palmer, Marie Vaunt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/space92/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/space92/)*

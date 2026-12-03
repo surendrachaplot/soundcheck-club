@@ -1,8 +1,8 @@
 # Soa420
 
-Soa420 is a Dubstep and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 19 Dec 2026.
+Soa420 is a Dubstep and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Sat, 19 Dec 2026.
 
-Soa420 is a dubstep and techno artist based in France, with 29 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 6 more. Often billed alongside Beatrice M., Tash LC and Tim Reaper. Next up: Garage Noord, Amsterdam on Sat 19 Dec.
+Soa420 is a dubstep and techno artist based in France, with 29 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 6 more. Often billed alongside Beatrice M., gyrofield and ojoo. Next up: Garage Noord, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Soa420 is a dubstep and techno artist based in France, with 29 gigs on soundchec
 
 ## Shares bills with
 
-Beatrice M., Tash LC, Tim Reaper
+Beatrice M., gyrofield, ojoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soa420/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soa420/)*

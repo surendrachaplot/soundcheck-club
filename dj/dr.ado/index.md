@@ -1,6 +1,6 @@
 # Dr. ADO
 
-Dr. ADO is a Afro House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Symphonie, Mexico City on Fri, 11 Dec 2026.
+Dr. ADO is a Afro House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Symphonie, Mexico City on Fri, 11 Dec 2026.
 
 Dr. ADO is an afro house and amapiano artist based in United Kingdom, with 41 gigs on soundcheck across London, Lyon and Mexico City. Often billed alongside IYE YIN DAE, SAMIA and GOLDEN PINEAPPLE. Next up: Symphonie, Mexico City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Dr. ADO is an afro house and amapiano artist based in United Kingdom, with 41 gi
 
 IYE YIN DAE, SAMIA, GOLDEN PINEAPPLE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.ado/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dr.ado/)*

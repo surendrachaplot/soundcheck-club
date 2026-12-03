@@ -1,8 +1,8 @@
 # Appleblim
 
-Appleblim is a Bass and Dub artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Open Ground, North-rhine-westphalia on Sat, 6 Feb 2027.
+Appleblim is a Bass and Dub artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Open Ground, North-rhine-westphalia on Sat, 6 Feb 2027.
 
-Appleblim is a bass and dub artist based in United Kingdom, with 60 gigs on soundcheck across Berlin, Bristol, Galway and Istanbul and 5 more. Often billed alongside Low End Activist, DJ Regret and Demdike Stare. Next up: Open Ground, North Rhine Westphalia on Sat 6 Feb.
+Appleblim is a bass and dub artist based in United Kingdom, with 60 gigs on soundcheck across Berlin, Bristol, Galway and Istanbul and 5 more. Often billed alongside Low End Activist, Demdike Stare and DJ Regret. Next up: Open Ground, North Rhine Westphalia on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Appleblim is a bass and dub artist based in United Kingdom, with 60 gigs on soun
 
 ## Shares bills with
 
-Low End Activist, DJ Regret, Demdike Stare
+Low End Activist, Demdike Stare, DJ Regret
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/appleblim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/appleblim/)*

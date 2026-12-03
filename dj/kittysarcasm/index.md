@@ -1,8 +1,8 @@
 # Kitty Sarcasm
 
-Kitty Sarcasm is a Bass and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 5 Dec 2026.
+Kitty Sarcasm is a Bass and Latin Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 5 Dec 2026.
 
-Kitty Sarcasm is a bass and latin bass artist based in Poland, with 44 gigs on soundcheck across Krakow, Prague, Warsaw and Wroclaw. Often billed alongside Vicky Nasty, anymati and Fourth World Music. Next up: K-Bar Powiśle, Warsaw on Sat 5 Dec.
+Kitty Sarcasm is a bass and latin bass artist based in Poland, with 44 gigs on soundcheck across Krakow, Prague, Warsaw and Wroclaw. Often billed alongside Vicky Nasty, anymati and androgienia. Next up: K-Bar Powiśle, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Kitty Sarcasm is a bass and latin bass artist based in Poland, with 44 gigs on s
 
 ## Shares bills with
 
-Vicky Nasty, anymati, Fourth World Music
+Vicky Nasty, anymati, androgienia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittysarcasm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittysarcasm/)*

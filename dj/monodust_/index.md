@@ -1,6 +1,6 @@
 # Mono Dust_
 
-Mono Dust_ is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Sat, 19 Dec 2026.
+Mono Dust_ is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Sat, 19 Dec 2026.
 
 Mono Dust_ is a house and minimal artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Andrea Giudice, Larry Cadge and Irren. Next up: Colour Factory, London on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Mono Dust_ is a house and minimal artist based in United Kingdom, with 7 gigs on
 
 Andrea Giudice, Larry Cadge, Irren
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monodust_/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monodust_/)*

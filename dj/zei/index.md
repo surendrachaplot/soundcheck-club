@@ -1,8 +1,8 @@
 # Zei
 
-Zei is a Rio Funk and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mercado Livre Arena Pacaembu, Sao-paulo on Fri, 9 Apr 2027.
+Zei is a Experimental and Rio Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mercado Livre Arena Pacaembu, Sao-paulo on Fri, 9 Apr 2027.
 
-Zei is a rio funk and techno artist based in Georgia, with 15 gigs on soundcheck across Rio de Janeiro, Sao Paulo and Tbilisi. Often billed alongside Cobert, DJ Delorean and Minerali. Next up: Mercado Livre Arena Pacaembu, Sao Paulo on Fri 9 Apr.
+Zei is an experimental and rio funk artist based in Georgia, with 15 gigs on soundcheck across Rio de Janeiro, Sao Paulo and Tbilisi. Often billed alongside Cobert, DJ Delorean and Minerali. Next up: Mercado Livre Arena Pacaembu, Sao Paulo on Fri 9 Apr.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Zei is a rio funk and techno artist based in Georgia, with 15 gigs on soundcheck
 
 Cobert, DJ Delorean, Minerali
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zei/)*

@@ -1,6 +1,6 @@
 # Rafael (IS)
 
-Rafael (IS) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Rafael (IS) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Rafael (IS) is a tech house and house artist based in Israel, with 29 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 17 more. Often billed alongside Jamie Jones, Dennis Cruz and Mason Collective. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -13,6 +13,7 @@ Rafael (IS) is a tech house and house artist based in Israel, with 29 gigs on so
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - The Penthouse Dubai, Dubai · Sat, 28 Nov 2026
 - Parque Fundidora, Monterrey · Fri, 13 Nov 2026
 - [UNVRS], Ibiza · Sat, 10 Oct 2026
@@ -20,10 +21,9 @@ Rafael (IS) is a tech house and house artist based in Israel, with 29 gigs on so
 - Luz De Gas, Barcelona · Sat, 22 Aug 2026
 - Coda, Toronto · Fri, 31 Jul 2026
 - The Cause, London · Fri, 26 Jun 2026
-- Sunday Sunday, Mexico City · Sat, 20 Jun 2026
 
 ## Shares bills with
 
 Jamie Jones, Dennis Cruz, Mason Collective
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafael-IS/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rafael-IS/)*

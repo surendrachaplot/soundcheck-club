@@ -1,8 +1,8 @@
 # 2FEL
 
-2FEL is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
+2FEL is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hidden, Manchester on Fri, 1 Jan 2027.
 
-2FEL is a techno and industrial artist based in Germany, with 10 gigs on soundcheck across Budapest, Manchester, Münster and Prague and 3 more. Often billed alongside VRODAK, FUMI and KIRSTY. Next up: Hidden, Manchester on Fri 1 Jan.
+2FEL is a techno and industrial artist based in Germany, with 10 gigs on soundcheck across Budapest, Manchester, Münster and Prague and 3 more. Often billed alongside VRODAK, FUMI and harder danny. Next up: Hidden, Manchester on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-VRODAK, FUMI, KIRSTY
+VRODAK, FUMI, harder danny
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2fel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2fel/)*

@@ -1,8 +1,8 @@
 # Dante Scaglione
 
-Dante Scaglione is a Italo Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 17 Dec 2026.
+Dante Scaglione is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 17 Dec 2026.
 
-Dante Scaglione is an italo disco and house artist based in United States of America, with 50 gigs on soundcheck across Berlin, Dublin, New York City and Osaka and 1 more. Often billed alongside Frantz, Danny Ramos and IBM Doily. Next up: Bossa Nova Civic Club, New York City on Thu 17 Dec.
+Dante Scaglione is a house and italo disco artist based in United States of America, with 50 gigs on soundcheck across Berlin, Dublin, New York City and Osaka and 1 more. Often billed alongside Frantz, Danny Ramos and IBM Doily. Next up: Bossa Nova Civic Club, New York City on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dante Scaglione is an italo disco and house artist based in United States of Ame
 
 Frantz, Danny Ramos, IBM Doily
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dantescaglione/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dantescaglione/)*

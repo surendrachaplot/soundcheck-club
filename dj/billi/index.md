@@ -1,6 +1,6 @@
 # Billi
 
-Billi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
+Billi is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
 
 Billi is a house and techno artist based in Portugal, with 23 gigs on soundcheck across Barcelona, Lisbon and Madrid. Often billed alongside Francisca Urbano, Pitcho and Guigas. Next up: Casa Capitão, Lisbon on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Billi is a house and techno artist based in Portugal, with 23 gigs on soundcheck
 
 Francisca Urbano, Pitcho, Guigas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/billi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/billi/)*

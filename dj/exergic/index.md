@@ -1,8 +1,8 @@
 # Exergic
 
-Exergic is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gate Milano, Milan on Fri, 15 Jan 2027.
+Exergic is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gate Milano, Milan on Fri, 15 Jan 2027.
 
-Exergic is a techno and electronica artist based in Colombia, with 8 gigs on soundcheck across Milan. Often billed alongside Ditzy, 7CIRCLE and ARMANDO. Next up: Gate Milano, Milan on Fri 15 Jan.
+Exergic is a techno and electronica artist based in Colombia, with 8 gigs on soundcheck across Milan. Often billed alongside Ditzy, 7CIRCLE and Arkan. Next up: Gate Milano, Milan on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Exergic is a techno and electronica artist based in Colombia, with 8 gigs on sou
 
 ## Shares bills with
 
-Ditzy, 7CIRCLE, ARMANDO
+Ditzy, 7CIRCLE, Arkan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/exergic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/exergic/)*

@@ -1,6 +1,6 @@
 # Julian Gomez
 
-Julian Gomez is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
+Julian Gomez is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
 
 Julian Gomez is a house and techno artist based in Colombia, with 52 gigs on soundcheck across Bogotá and Medellin. Often billed alongside Niebla, Bruno Anthony and Memek. Next up: Video Club, Bogotá on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Julian Gomez is a house and techno artist based in Colombia, with 52 gigs on sou
 
 Niebla, Bruno Anthony, Memek
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliangomez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliangomez/)*

@@ -1,8 +1,8 @@
 # LAVO (2)
 
-LAVO (2) is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tagada, Vienna on Thu, 17 Dec 2026.
+LAVO (2) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tagada, Vienna on Thu, 17 Dec 2026.
 
-LAVO is a house and progressive house artist based in Spain, with 11 gigs on soundcheck across Barcelona and Vienna. Often billed alongside Fede Frostl, INESSA and Tash. Next up: Tagada, Vienna on Thu 17 Dec.
+LAVO is a house and deep house artist based in Spain, with 11 gigs on soundcheck across Barcelona and Vienna. Often billed alongside Fede Frostl, INESSA and Tash. Next up: Tagada, Vienna on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ LAVO is a house and progressive house artist based in Spain, with 11 gigs on sou
 
 Fede Frostl, INESSA, Tash
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lavo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lavo-2/)*

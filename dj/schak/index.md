@@ -1,6 +1,6 @@
 # Schak
 
-Schak is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NX Newcastle, Newcastle on Fri, 18 Dec 2026.
+Schak is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NX Newcastle, Newcastle on Fri, 18 Dec 2026.
 
 Schak is a house and techno artist based in United Kingdom, with 47 gigs on soundcheck across Aberdeen, Belfast, Brighton and Bristol and 14 more. Often billed alongside Hannah Laing, Ben Hemsley and Claptone. Next up: NX Newcastle, Newcastle on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Schak is a house and techno artist based in United Kingdom, with 47 gigs on soun
 
 Hannah Laing, Ben Hemsley, Claptone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schak/)*

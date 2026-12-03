@@ -1,8 +1,8 @@
 # Jonathan Will
 
-Jonathan Will is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+Jonathan Will is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-Jonathan Will is a house and disco artist, with 5 gigs on soundcheck across Denver, Ho Chi Minh City, San Francisco/Oakland and Tokyo. Often billed alongside Tara Brooks, 3kelves and ALEX GOODCAT. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+Jonathan Will is a house and deep house artist, with 5 gigs on soundcheck across Denver, Ho Chi Minh City, San Francisco/Oakland and Tokyo. Often billed alongside Tara Brooks, 3kelves and ALEX GOODCAT. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Jonathan Will is a house and disco artist, with 5 gigs on soundcheck across Denv
 
 Tara Brooks, 3kelves, ALEX GOODCAT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonathanwill/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonathanwill/)*

@@ -1,8 +1,8 @@
 # Mati Espina
 
-Mati Espina is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
+Mati Espina is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
 
-Mati Espina is a house and electro artist based in Argentina, with 12 gigs on soundcheck across Barcelona, Berlin and Lisbon. Often billed alongside Catania, Cavilla and Hubz. Next up: Collect LX Factory, Lisbon on Fri 11 Dec.
+Mati Espina is a house and breakbeat artist based in Argentina, with 12 gigs on soundcheck across Barcelona, Berlin and Lisbon. Often billed alongside Catania, Cavilla and Hubz. Next up: Collect LX Factory, Lisbon on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mati Espina is a house and electro artist based in Argentina, with 12 gigs on so
 
 Catania, Cavilla, Hubz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matiespina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matiespina/)*

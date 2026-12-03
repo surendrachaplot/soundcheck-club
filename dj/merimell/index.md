@@ -1,6 +1,6 @@
 # Merimell
 
-Merimell is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at París 15, Malaga on Sun, 6 Dec 2026.
+Merimell is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at París 15, Malaga on Sun, 6 Dec 2026.
 
 Merimell is a techno and drum & bass artist based in Estonia, with 43 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 9 more. Often billed alongside Cly/Suva, Fok Yee and Suva. Next up: París 15, Malaga on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Merimell is a techno and drum & bass artist based in Estonia, with 43 gigs on so
 
 Cly/Suva, Fok Yee, Suva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merimell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merimell/)*

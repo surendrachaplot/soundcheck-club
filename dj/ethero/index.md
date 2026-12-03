@@ -1,8 +1,8 @@
 # ( ether o )
 
-( ether o ) is a Ambient and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zemin Art Gallery, Berlin on Thu, 10 Dec 2026.
+( ether o ) is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zemin Art Gallery, Berlin on Thu, 10 Dec 2026.
 
-( ether o ) is an ambient and techno artist based in Taiwan, with 9 gigs on soundcheck across Berlin. Often billed alongside Slow Moon, Andrea Burelli and Andrea D'Arsié. Next up: Zemin Art Gallery, Berlin on Thu 10 Dec.
+( ether o ) is an ambient and downtempo artist based in Taiwan, with 9 gigs on soundcheck across Berlin. Often billed alongside Slow Moon, alizé.e and Andrea Burelli. Next up: Zemin Art Gallery, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-Slow Moon, Andrea Burelli, Andrea D'Arsié
+Slow Moon, alizé.e, Andrea Burelli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethero/)*

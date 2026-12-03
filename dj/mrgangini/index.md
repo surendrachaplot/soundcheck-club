@@ -1,6 +1,6 @@
 # Mr Gangini
 
-Mr Gangini is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
+Mr Gangini is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toekomstmuziek, Amsterdam on Sat, 23 Jan 2027.
 
 Mr Gangini is a techno and disco artist based in Italy, with 6 gigs on soundcheck across Amsterdam. Often billed alongside Caelestis, rebrånded and Federico Patafi. Next up: Toekomstmuziek, Amsterdam on Sat 23 Jan.
 
@@ -22,4 +22,4 @@ Mr Gangini is a techno and disco artist based in Italy, with 6 gigs on soundchec
 
 Caelestis, rebrånded, Federico Patafi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrgangini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrgangini/)*

@@ -1,6 +1,6 @@
 # Upzet
 
-Upzet is a Drum & Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Sat, 5 Dec 2026.
+Upzet is a Drum & Bass and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Sat, 5 Dec 2026.
 
 Upzet is a drum & bass and techno artist based in Germany, with 285 gigs on soundcheck across Berlin. Often billed alongside Anton Quasi, Aynaet and Honschu Lee. Next up: Void Club, Berlin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Upzet is a drum & bass and techno artist based in Germany, with 285 gigs on soun
 
 Anton Quasi, Aynaet, Honschu Lee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/upzet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/upzet/)*

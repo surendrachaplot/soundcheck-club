@@ -1,6 +1,6 @@
 # Champagnemuma
 
-Champagnemuma is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Night Cat, Melbourne on Thu, 10 Dec 2026.
+Champagnemuma is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Night Cat, Melbourne on Thu, 10 Dec 2026.
 
 Champagnemuma is a garage and house artist based in Australia, with 16 gigs on soundcheck across Melbourne. Often billed alongside Bethany, Safe and With Ess. Next up: The Night Cat, Melbourne on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Champagnemuma is a garage and house artist based in Australia, with 16 gigs on s
 
 Bethany (1), Safe, With Ess
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/champagnemuma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/champagnemuma/)*

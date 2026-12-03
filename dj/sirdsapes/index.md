@@ -1,8 +1,8 @@
 # SIRDSAPES
 
-SIRDSAPES is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Laska V21, Riga on Fri, 4 Dec 2026.
+SIRDSAPES is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Laska V21, Riga on Fri, 4 Dec 2026.
 
-SIRDSAPES is a techno and electro artist based in Latvia, with 50 gigs on soundcheck across Bratislava, Prague, Riga and Tallinn and 3 more. Often billed alongside Taiga (LV), maniken05 and Queer On Acid. Next up: Laska V21, Riga on Fri 4 Dec.
+SIRDSAPES is a techno and electro artist based in Latvia, with 50 gigs on soundcheck across Bratislava, Prague, Riga and Tallinn and 3 more. Often billed alongside maniken05, Taiga (LV) and hitomori. Next up: Laska V21, Riga on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SIRDSAPES is a techno and electro artist based in Latvia, with 50 gigs on soundc
 
 ## Shares bills with
 
-Taiga (LV), maniken05, Queer On Acid
+maniken05, Taiga (LV), hitomori
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirdsapes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sirdsapes/)*

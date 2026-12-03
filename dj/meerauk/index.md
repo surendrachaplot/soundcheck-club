@@ -1,8 +1,8 @@
 # MEERA (UK)
 
-MEERA (UK) is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
+MEERA (UK) is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
 
-MEERA (UK) is a house and garage artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, London and Manchester. Often billed alongside Picep, Simon Alfred and Bradley Skeng. Next up: Union Club, Vauxhall, London on Fri 4 Dec.
+MEERA (UK) is a house and afro house artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, London and Manchester. Often billed alongside Picep, Simon Alfred and Bradley Skeng. Next up: Union Club, Vauxhall, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MEERA (UK) is a house and garage artist based in United Kingdom, with 30 gigs on
 
 Picep, Simon Alfred, Bradley Skeng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meerauk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meerauk/)*

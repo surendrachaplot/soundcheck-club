@@ -1,8 +1,8 @@
 # gyrofield
 
-gyrofield is a Drum & Bass and Experimental artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri, 11 Dec 2026.
+gyrofield is a Drum & Bass and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri, 11 Dec 2026.
 
-gyrofield is a drum & bass and experimental artist based in Netherlands, with 86 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 33 more. Often billed alongside KAVARI, DjRUM and Mala. Next up: TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri 11 Dec.
+gyrofield is a drum & bass and bass artist based in Netherlands, with 86 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 33 more. Often billed alongside KAVARI, DjRUM and Mala. Next up: TBA - A TRANSCENDENTAL SECRET LOCATION !!! , Philadelphia on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ gyrofield is a drum & bass and experimental artist based in Netherlands, with 86
 
 KAVARI, DjRUM, Mala
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gyrofield/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gyrofield/)*

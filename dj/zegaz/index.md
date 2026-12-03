@@ -1,6 +1,6 @@
 # Zegaz
 
-Zegaz is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nido Marseille, Marseille on Fri, 18 Dec 2026.
+Zegaz is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nido Marseille, Marseille on Fri, 18 Dec 2026.
 
 Zegaz is an electro and house artist based in France, with 16 gigs on soundcheck across Barcelona, Lyon and Marseille. Often billed alongside Camu, Loctop and Baptiste Coppel. Next up: Nido Marseille, Marseille on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Zegaz is an electro and house artist based in France, with 16 gigs on soundcheck
 
 Camu, Loctop, Baptiste Coppel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zegaz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zegaz/)*

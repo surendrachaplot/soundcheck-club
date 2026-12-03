@@ -1,14 +1,15 @@
 # Saulo Pisa
 
-Saulo Pisa is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Sat, 5 Dec 2026.
+Saulo Pisa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at LAUT, Barcelona on Sat, 5 Dec 2026.
 
-Saulo Pisa is a techno and house artist based in Spain, with 121 gigs on soundcheck across Barcelona and Freiburg. Often billed alongside Keyblow, ONIVID and Miguel Silva. Next up: LAUT, Barcelona on Sat 5 Dec.
+Saulo Pisa is a house and techno artist based in Spain, with 122 gigs on soundcheck across Barcelona and Freiburg. Often billed alongside Keyblow, ONIVID and Miguel Silva. Next up: LAUT, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | LAUT | Barcelona |
+| Sat, 12 Dec 2026 | Sala Recreo | Barcelona |
 | Wed, 16 Dec 2026 | Macarena Club | Barcelona |
 | Thu, 17 Dec 2026 | TBA | Barcelona |
 
@@ -27,4 +28,4 @@ Saulo Pisa is a techno and house artist based in Spain, with 121 gigs on soundch
 
 Keyblow, ONIVID, Miguel Silva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saulopisa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saulopisa/)*

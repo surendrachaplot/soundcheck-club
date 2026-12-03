@@ -1,6 +1,6 @@
 # Jacq Jill
 
-Jacq Jill is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Compound, Baltimore on Sat, 12 Dec 2026.
+Jacq Jill is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Compound, Baltimore on Sat, 12 Dec 2026.
 
 Jacq Jill is a techno and house artist based in United States of America, with 106 gigs on soundcheck across Amsterdam, Atlanta, Baltimore and Los Angeles and 6 more. Often billed alongside Kade Young, Joyce Lim and Baronhawk Poitier. Next up: The Compound, Baltimore on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Jacq Jill is a techno and house artist based in United States of America, with 1
 
 Kade Young, Joyce Lim, Baronhawk Poitier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacqjill/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacqjill/)*

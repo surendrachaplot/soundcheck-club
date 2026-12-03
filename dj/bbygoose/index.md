@@ -1,8 +1,8 @@
 # BBY GOOSE
 
-BBY GOOSE is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Plaza Camden, London on Sat, 30 Jan 2027.
+BBY GOOSE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Plaza Camden, London on Sat, 30 Jan 2027.
 
-BBY GOOSE is a trance and techno artist based in United Kingdom, with 11 gigs on soundcheck across Bristol, Cardiff, Leeds and London. Often billed alongside ROWANA, ASHTYLR and Amy Wiles. Next up: Plaza Camden, London on Sat 30 Jan.
+BBY GOOSE is a techno and trance artist based in United Kingdom, with 11 gigs on soundcheck across Bristol, Cardiff, Leeds and London. Often billed alongside ROWANA, Amy Wiles and Anop. Next up: Plaza Camden, London on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ BBY GOOSE is a trance and techno artist based in United Kingdom, with 11 gigs on
 
 ## Shares bills with
 
-ROWANA, ASHTYLR, Amy Wiles
+ROWANA, Amy Wiles, Anop
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bbygoose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bbygoose/)*

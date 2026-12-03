@@ -1,0 +1,17 @@
+# Bussifame
+
+Bussifame is a music venue in Mexico City with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "amor a mar" on Thu, 3 Dec 2026.
+
+Bussifame is a music venue in Mexico City listed on soundcheck. 1 upcoming gig, with line-ups including Mighty Mick. See dates, start times and who's playing. C. Dinamarca 75, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX.
+
+## What's on
+
+| Date | Gig | Line-up |
+| --- | --- | --- |
+| Thu, 3 Dec 2026 | amor a mar | Mighty Mick |
+
+## Address
+
+C. Dinamarca 75, Juárez, Cuauhtémoc, 06600 Ciudad de México, CDMX, Mexico City
+
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/bussifame/)*

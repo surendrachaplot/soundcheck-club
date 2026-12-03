@@ -1,6 +1,6 @@
 # Al Wootton
 
-Al Wootton is a Techno and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dopo?Space, Milan on Sat, 12 Dec 2026.
+Al Wootton is a Techno and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dopo?Space, Milan on Sat, 12 Dec 2026.
 
 Al Wootton is a techno and dub artist based in United Kingdom, with 68 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 25 more. Often billed alongside Valentina Magaletti, Azu Tiwaline and upsammy. Next up: Dopo?Space, Milan on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Al Wootton is a techno and dub artist based in United Kingdom, with 68 gigs on s
 
 Valentina Magaletti, Azu Tiwaline, upsammy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alwootton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alwootton/)*

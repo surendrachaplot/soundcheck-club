@@ -1,6 +1,6 @@
 # boomroom
 
-boomroom is a music venue in Perth with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "André Zimmer (ca) + cool girl" on Fri, 4 Dec 2026.
+boomroom is a music venue in Perth with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "André Zimmer (ca) + cool girl" on Fri, 4 Dec 2026.
 
 boomroom is a music venue in Perth listed on soundcheck. 7 upcoming gigs, with line-ups including Andre Zimmer, Jennifer Loveless, Melanie Havens and Merve and 2 more. See dates, start times and who's playing. Rear Laneway, 224 William Street, Northbridge.
 
@@ -20,4 +20,4 @@ boomroom is a music venue in Perth listed on soundcheck. 7 upcoming gigs, with l
 
 Rear Laneway, 224 William Street, Northbridge, Perth
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/perth/club/boomroom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/perth/club/boomroom/)*

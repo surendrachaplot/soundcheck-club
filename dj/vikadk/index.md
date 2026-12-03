@@ -1,6 +1,6 @@
 # Vika (DK)
 
-Vika (DK) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
+Vika (DK) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
 
 Vika (DK) is a techno and house artist based in Denmark, with 26 gigs on soundcheck across Copenhagen, Leipzig and Malmo. Often billed alongside Anders Dahl, Alin and Kasper Marott. Next up: Ungdomsøen, Copenhagen on Wed 28 Jul.
 
@@ -25,4 +25,4 @@ Vika (DK) is a techno and house artist based in Denmark, with 26 gigs on soundch
 
 Anders Dahl, Alin, Kasper Marott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vikadk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vikadk/)*

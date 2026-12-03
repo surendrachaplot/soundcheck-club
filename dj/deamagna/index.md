@@ -1,8 +1,8 @@
 # DEA MAGNA
 
-DEA MAGNA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pier 80 Warehouse, San Francisco/Oakland on Sat, 2 Jan 2027.
+DEA MAGNA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pier 80 Warehouse, San Francisco/Oakland on Sat, 2 Jan 2027.
 
-DEA MAGNA is a techno and hardcore artist based in United States of America, with 16 gigs on soundcheck across Amsterdam, Barcelona, Dallas/Fort Worth and Los Angeles and 5 more. Often billed alongside Fatima Hajji, A.Knives and ARCHON. Next up: Pier 80 Warehouse, San Francisco/Oakland on Sat 2 Jan.
+DEA MAGNA is a techno and hardcore artist based in United States of America, with 16 gigs on soundcheck across Amsterdam, Barcelona, Dallas/Fort Worth and Los Angeles and 5 more. Often billed alongside Fatima Hajji, A.Knives and Alex Sharp. Next up: Pier 80 Warehouse, San Francisco/Oakland on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DEA MAGNA is a techno and hardcore artist based in United States of America, wit
 
 ## Shares bills with
 
-Fatima Hajji, A.Knives, ARCHON
+Fatima Hajji, A.Knives, Alex Sharp
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deamagna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/deamagna/)*

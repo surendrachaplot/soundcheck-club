@@ -1,8 +1,8 @@
 # RUIZ OSC1
 
-RUIZ OSC1 is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Cargö, West on Sat, 5 Dec 2026.
+RUIZ OSC1 is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Cargö, West on Sat, 5 Dec 2026.
 
-RUIZ OSC1 is a techno and house artist based in Colombia, with 184 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 54 more. Often billed alongside Carmen Electro, Tarkno and slin. Next up: Le Cargö, West on Sat 5 Dec.
+RUIZ OSC1 is a techno and house artist based in Colombia, with 183 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 53 more. Often billed alongside Carmen Electro, slin and Tarkno. Next up: Le Cargö, West on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,7 +10,6 @@ RUIZ OSC1 is a techno and house artist based in Colombia, with 184 gigs on sound
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Le Cargö | West |
 | Sat, 12 Dec 2026 | Weskg | Thessaloniki |
-| Sat, 19 Dec 2026 | Elysia | Basel |
 | Thu, 31 Dec 2026 | Dojo de Paris | Paris |
 | Fri, 15 Jan 2027 | fabric | London |
 | Fri, 22 Jan 2027 | Le Sucre | Lyon |
@@ -29,6 +28,6 @@ RUIZ OSC1 is a techno and house artist based in Colombia, with 184 gigs on sound
 
 ## Shares bills with
 
-Carmen Electro, Tarkno, slin
+Carmen Electro, slin, Tarkno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruizosc1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruizosc1/)*

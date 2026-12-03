@@ -1,6 +1,6 @@
 # Puro Tono
 
-Puro Tono is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Mon, 7 Dec 2026.
+Puro Tono is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Mon, 7 Dec 2026.
 
 Puro Tono is a house and club artist based in Colombia, with 29 gigs on soundcheck across Bogotá. Often billed alongside Aguirre, Carlos Rizzi and Mav Nuhels. Next up: Video Club, Bogotá on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Puro Tono is a house and club artist based in Colombia, with 29 gigs on soundche
 
 Aguirre, Carlos Rizzi, Mav Nuhels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purotono/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purotono/)*

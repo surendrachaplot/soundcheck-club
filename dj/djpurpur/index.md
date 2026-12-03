@@ -1,8 +1,8 @@
 # DJ Purpur
 
-DJ Purpur is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
+DJ Purpur is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
 
-DJ Purpur is a techno and trance artist based in Germany, with 23 gigs on soundcheck across Barcelona, Berlin, Hamburg and Leipzig and 2 more. Often billed alongside tamarawrx3, Pavelo Promillo and fatmuska. Next up: elipamanoke, Leipzig on Sat 12 Dec.
+DJ Purpur is a techno and breakbeat artist based in Germany, with 23 gigs on soundcheck across Barcelona, Berlin, Hamburg and Leipzig and 2 more. Often billed alongside tamarawrx3, fatmuska and Pavelo Promillo. Next up: elipamanoke, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Purpur is a techno and trance artist based in Germany, with 23 gigs on soundc
 
 ## Shares bills with
 
-tamarawrx3, Pavelo Promillo, fatmuska
+tamarawrx3, fatmuska, Pavelo Promillo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpurpur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpurpur/)*

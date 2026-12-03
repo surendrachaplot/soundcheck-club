@@ -1,6 +1,6 @@
 # Joe Davies
 
-Joe Davies is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 19 Dec 2026.
+Joe Davies is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 19 Dec 2026.
 
 Joe Davies is an electronic artist based in Germany, with 10 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Karl Kobs, Kat Davids and Lawrence. Next up: Renate, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Joe Davies is an electronic artist based in Germany, with 10 gigs on soundcheck 
 
 Karl Kobs, Kat Davids, Lawrence
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joedavies/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joedavies/)*

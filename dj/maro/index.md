@@ -1,6 +1,6 @@
 # maro
 
-maro is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Lucia, Vienna on Sat, 5 Dec 2026.
+maro is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Lucia, Vienna on Sat, 5 Dec 2026.
 
 maro is a techno and trance artist based in Germany, with 38 gigs on soundcheck across Melbourne, Seoul and Vienna. Often billed alongside Max Wagner, Kat Ze and GOLDI (AT). Next up: Club Lucia, Vienna on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ maro is a techno and trance artist based in Germany, with 38 gigs on soundcheck 
 
 Max Wagner, Kat Ze, GOLDI (AT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maro/)*

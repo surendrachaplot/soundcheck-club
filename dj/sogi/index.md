@@ -1,6 +1,6 @@
 # SOGI
 
-SOGI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
+SOGI is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
 
 SOGI is a techno and house artist based in Japan, with 92 gigs on soundcheck across Kyoto and Tokyo. Often billed alongside arow, Rickshinmi and kuniii. Next up: Oath, Tokyo on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ SOGI is a techno and house artist based in Japan, with 92 gigs on soundcheck acr
 
 arow, Rickshinmi, kuniii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sogi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sogi/)*

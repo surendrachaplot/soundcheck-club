@@ -1,6 +1,6 @@
 # Hermes Disco Eterno
 
-Hermes Disco Eterno is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slow Club, Barcelona on Sat, 26 Dec 2026.
+Hermes Disco Eterno is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slow Club, Barcelona on Sat, 26 Dec 2026.
 
 Hermes Disco Eterno is a house and progressive house artist, with 61 gigs on soundcheck across Barcelona. Often billed alongside Icey, Navider and D.T.H.. Next up: Slow Club, Barcelona on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Hermes Disco Eterno is a house and progressive house artist, with 61 gigs on sou
 
 Icey, Navider, D.T.H.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hermesdiscoeterno/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hermesdiscoeterno/)*

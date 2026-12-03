@@ -1,13 +1,14 @@
 # Kulage
 
-Kulage is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Z Maruyama, Tokyo on Sat, 12 Dec 2026.
+Kulage is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DeTour, Tokyo on Wed, 9 Dec 2026.
 
-Kulage is a techno and house artist based in Japan, with 119 gigs on soundcheck across Seoul and Tokyo. Often billed alongside WAKA XINXI, DJ AKi and YELLOCK. Next up: Z Maruyama, Tokyo on Sat 12 Dec.
+Kulage is a techno and house artist based in Japan, with 120 gigs on soundcheck across Seoul and Tokyo. Often billed alongside WAKA XINXI, DJ AKi and YELLOCK. Next up: DeTour, Tokyo on Wed 9 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 9 Dec 2026 | DeTour | Tokyo |
 | Sat, 12 Dec 2026 | Z Maruyama | Tokyo |
 | Sat, 19 Dec 2026 | Yodobashi Ikebukuro Hall | Tokyo |
 | Thu, 31 Dec 2026 | or | Tokyo |
@@ -27,4 +28,4 @@ Kulage is a techno and house artist based in Japan, with 119 gigs on soundcheck 
 
 WAKA XINXI, DJ AKi, YELLOCK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kulage/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kulage/)*

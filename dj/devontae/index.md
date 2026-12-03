@@ -1,8 +1,8 @@
 # Devontae
 
-Devontae is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 19 Dec 2026.
+Devontae is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Sat, 19 Dec 2026.
 
-Devontae is a techno and minimal artist, with 18 gigs on soundcheck across Barcelona and London. Often billed alongside Beezo, Shenin Amara and JAYDAA. Next up: Egg London, London on Sat 19 Dec.
+Devontae is a minimal and techno artist based in United Kingdom, with 18 gigs on soundcheck across Barcelona and London. Often billed alongside Beezo, Shenin Amara and JAYDAA. Next up: Egg London, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Devontae is a techno and minimal artist, with 18 gigs on soundcheck across Barce
 
 Beezo, Shenin Amara, JAYDAA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devontae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devontae/)*

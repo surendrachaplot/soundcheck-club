@@ -1,6 +1,6 @@
 # ://about blank
 
-://about blank is a music venue in Berlin with 22 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "★ LOWKEY STARS ☆" on Fri, 4 Dec 2026.
+://about blank is a music venue in Berlin with 22 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "★ LOWKEY STARS ☆" on Fri, 4 Dec 2026.
 
 ://about blank is a music venue in Berlin listed on soundcheck. 22 upcoming gigs, with line-ups including 9LALEY, alemiko, Alex.Do and Alexa Fluor and 2 more. See dates, start times and who's playing. Markgrafendamm 24c, 10245 Berlin, Germany.
 
@@ -23,4 +23,4 @@
 
 Markgrafendamm 24c, 10245 Berlin, Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/about-blank/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/about-blank/)*

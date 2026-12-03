@@ -1,8 +1,8 @@
 # LinkCity
 
-LinkCity is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sun, 20 Dec 2026.
+LinkCity is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sun, 20 Dec 2026.
 
-LinkCity is a techno and garage artist based in United Kingdom, with 31 gigs on soundcheck across Edinburgh, Glasgow and Melbourne. Often billed alongside Jodie Mooney, JI_2001 and Lara Sinclair. Next up: Sneaky Pete's, Edinburgh on Sun 20 Dec.
+LinkCity is a techno and garage artist based in United Kingdom, with 31 gigs on soundcheck across Edinburgh, Glasgow and Melbourne. Often billed alongside Jodie Mooney, amhailt.xox and JI_2001. Next up: Sneaky Pete's, Edinburgh on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ LinkCity is a techno and garage artist based in United Kingdom, with 31 gigs on 
 
 ## Shares bills with
 
-Jodie Mooney, JI_2001, Lara Sinclair
+Jodie Mooney, amhailt.xox, JI_2001
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linkcity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/linkcity/)*

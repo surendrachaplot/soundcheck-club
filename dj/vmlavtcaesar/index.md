@@ -1,6 +1,6 @@
 # VMLAVT CAESAR
 
-VMLAVT CAESAR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Szimpla Kert, Budapest on Wed, 16 Dec 2026.
+VMLAVT CAESAR is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Szimpla Kert, Budapest on Wed, 16 Dec 2026.
 
 VMLAVT CAESAR is a techno and house artist based in Hungary, with 19 gigs on soundcheck across Berlin and Budapest. Often billed alongside ARGO (HU), PERSONA and sqto. Next up: Szimpla Kert, Budapest on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ VMLAVT CAESAR is a techno and house artist based in Hungary, with 19 gigs on sou
 
 ARGO (HU), PERSONA, sqto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vmlavtcaesar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vmlavtcaesar/)*

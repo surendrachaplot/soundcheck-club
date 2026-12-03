@@ -1,8 +1,8 @@
 # xupid
 
-xupid is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+xupid is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-xupid is a techno and house artist based in Belgium, with 17 gigs on soundcheck across Berlin. Often billed alongside JD Typo, Lyo. and eric.a. Next up: Renate, Berlin on Thu 31 Dec.
+xupid is a house and techno artist based in Belgium, with 17 gigs on soundcheck across Berlin. Often billed alongside eric.a, JD Typo and Lyo.. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ xupid is a techno and house artist based in Belgium, with 17 gigs on soundcheck 
 
 ## Shares bills with
 
-JD Typo, Lyo., eric.a
+eric.a, JD Typo, Lyo.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xupid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xupid/)*

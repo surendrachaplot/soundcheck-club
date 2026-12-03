@@ -1,6 +1,6 @@
 # Diffrent
 
-Diffrent is a Garage and House artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, London on Thu, 3 Dec 2026.
+Diffrent is a Garage and House artist with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, London on Thu, 3 Dec 2026.
 
 Diffrent is a garage and house artist based in Germany, with 170 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 53 more. Often billed alongside Kyle Starkey, Pegassi and SAIDAH. Next up: TBA - Secret Location, London on Thu 3 Dec.
 
@@ -35,4 +35,4 @@ Diffrent is a garage and house artist based in Germany, with 170 gigs on soundch
 
 Kyle Starkey, Pegassi, SAIDAH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diffrent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diffrent/)*

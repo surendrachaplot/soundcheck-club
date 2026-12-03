@@ -1,6 +1,6 @@
 # anamē
 
-anamē is a Progressive House and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Q Nightclub, Seattle on Fri, 15 Jan 2027.
+anamē is a Progressive House and Trance artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Q Nightclub, Seattle on Fri, 15 Jan 2027.
 
 anamē is a progressive house and trance artist based in Sweden, with 35 gigs on soundcheck across Adelaide, Amsterdam, Austin and Baltimore and 22 more. Often billed alongside Above & Beyond, Amy Wiles and SONATA. Next up: Q Nightclub, Seattle on Fri 15 Jan.
 
@@ -30,4 +30,4 @@ anamē is a progressive house and trance artist based in Sweden, with 35 gigs on
 
 Above & Beyond, Amy Wiles, SONATA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aname/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aname/)*

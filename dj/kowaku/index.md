@@ -1,8 +1,8 @@
 # kowaku
 
-kowaku is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WPU Hotel Shinjuku, Tokyo on Tue, 8 Dec 2026.
+kowaku is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WPU Hotel Shinjuku, Tokyo on Tue, 8 Dec 2026.
 
-kowaku is a techno and house artist based in Japan, with 23 gigs on soundcheck across Tokyo. Often billed alongside JUN INAGAWA, E.O.U and HAYATE. Next up: WPU Hotel Shinjuku, Tokyo on Tue 8 Dec.
+kowaku is a techno and house artist based in Japan, with 23 gigs on soundcheck across Tokyo. Often billed alongside JUN INAGAWA, ast midori and E.O.U. Next up: WPU Hotel Shinjuku, Tokyo on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ kowaku is a techno and house artist based in Japan, with 23 gigs on soundcheck a
 
 ## Shares bills with
 
-JUN INAGAWA, E.O.U, HAYATE
+JUN INAGAWA, ast midori, E.O.U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kowaku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kowaku/)*

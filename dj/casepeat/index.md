@@ -1,6 +1,6 @@
 # Casepeat
 
-Casepeat is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
+Casepeat is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lion Super Club, Seoul on Fri, 4 Dec 2026.
 
 Casepeat is a trance and techno artist based in South Korea, with 37 gigs on soundcheck across Seoul, South Korea and Tokyo. Often billed alongside Kataploks, Kago Pengchi and Purple Rabbit. Next up: Lion Super Club, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Casepeat is a trance and techno artist based in South Korea, with 37 gigs on sou
 
 Kataploks, Kago Pengchi, Purple Rabbit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casepeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casepeat/)*

@@ -1,6 +1,6 @@
 # Ruben Ganev
 
-Ruben Ganev is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
+Ruben Ganev is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
 
 Ruben Ganev is a techno and experimental artist based in Bulgaria, with 27 gigs on soundcheck across Amsterdam, Berlin, Cologne and Liverpool and 4 more. Often billed alongside Reneta, riccard.o0 and AMY (BG). Next up: Backstage Sofia, Sofia on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Ruben Ganev is a techno and experimental artist based in Bulgaria, with 27 gigs 
 
 Reneta, riccard.o0, AMY (BG)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenganev/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenganev/)*

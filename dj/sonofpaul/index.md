@@ -1,8 +1,8 @@
 # Son of Paul
 
-Son of Paul is a Minimal Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
+Son of Paul is a Minimal Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Sat, 12 Dec 2026.
 
-Son of Paul is a minimal techno and tech house artist based in United Kingdom, with 34 gigs on soundcheck across London. Often billed alongside Thom Parris, Gabriel Finch and Phact (UK). Next up: The Greyhound, London on Sat 12 Dec.
+Son of Paul is a minimal techno and electro artist based in United Kingdom, with 34 gigs on soundcheck across London. Often billed alongside Thom Parris, Gabriel Finch and Phact (UK). Next up: The Greyhound, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Son of Paul is a minimal techno and tech house artist based in United Kingdom, w
 
 Thom Parris, Gabriel Finch, Phact (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonofpaul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonofpaul/)*

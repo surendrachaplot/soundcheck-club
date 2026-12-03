@@ -1,13 +1,14 @@
 # Gabi Bury
 
-Gabi Bury is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Krakow on Fri, 11 Dec 2026.
+Gabi Bury is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Sat, 5 Dec 2026.
 
-Gabi Bury is a techno and electronica artist based in Poland, with 44 gigs on soundcheck across Bratislava, Krakow and Warsaw. Often billed alongside Aetha, Hellix and Eta Hox. Next up: TBA, Krakow on Fri 11 Dec.
+Gabi Bury is a techno and electronica artist based in Poland, with 45 gigs on soundcheck across Bratislava, Krakow and Warsaw. Often billed alongside Aetha, Hellix and Eta Hox. Next up: Noce KRK, Krakow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Noce KRK | Krakow |
 | Fri, 11 Dec 2026 | TBA | Krakow |
 | Thu, 31 Dec 2026 | Noce KRK | Krakow |
 
@@ -26,4 +27,4 @@ Gabi Bury is a techno and electronica artist based in Poland, with 44 gigs on so
 
 Aetha, Hellix, Eta Hox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabibury/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabibury/)*

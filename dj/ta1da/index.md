@@ -1,8 +1,8 @@
 # Ta1da
 
-Ta1da is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gehør, Oslo on Fri, 4 Dec 2026.
+Ta1da is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gehør, Oslo on Fri, 4 Dec 2026.
 
-Ta1da is a house and garage artist based in Norway, with 12 gigs on soundcheck across Gothenburg, Helsinki and Oslo. Often billed alongside Loveshy, Morstaq and NASHA. Next up: Gehør, Oslo on Fri 4 Dec.
+Ta1da is a house and bass artist based in Norway, with 12 gigs on soundcheck across Gothenburg, Helsinki and Oslo. Often billed alongside dark0wa, Loveshy and Morstaq. Next up: Gehør, Oslo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ta1da is a house and garage artist based in Norway, with 12 gigs on soundcheck a
 
 ## Shares bills with
 
-Loveshy, Morstaq, NASHA
+dark0wa, Loveshy, Morstaq
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ta1da/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ta1da/)*

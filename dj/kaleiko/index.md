@@ -1,8 +1,8 @@
 # Kaleiko
 
-Kaleiko is a Techno and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basso, Basel on Fri, 4 Dec 2026.
+Kaleiko is a Deep House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Basso, Basel on Fri, 4 Dec 2026.
 
-Kaleiko is a techno and deep house artist, with 42 gigs on soundcheck across Basel. Often billed alongside Michel Sacher, Comzy and Twenny5. Next up: Basso, Basel on Fri 4 Dec.
+Kaleiko is a deep house and techno artist, with 42 gigs on soundcheck across Basel. Often billed alongside Michel Sacher, Comzy and Twenny5. Next up: Basso, Basel on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kaleiko is a techno and deep house artist, with 42 gigs on soundcheck across Bas
 
 Michel Sacher, Comzy, Twenny5
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaleiko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaleiko/)*

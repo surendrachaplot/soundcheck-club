@@ -1,6 +1,6 @@
 # Sekta Selekta
 
-Sekta Selekta is a music venue in Krakow with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sekta Selekta: trip, Fonix" on Thu, 3 Dec 2026.
+Sekta Selekta is a music venue in Krakow with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sekta Selekta: trip, Fonix" on Thu, 3 Dec 2026.
 
 Sekta Selekta is a music venue in Krakow listed on soundcheck. 4 upcoming gigs, with line-ups including Alien Fugitiv, Badalian, Batozsky and Boreichuk and 2 more. See dates, start times and who's playing. Nowa, 31-056 Kraków, Poland.
 
@@ -17,4 +17,4 @@ Sekta Selekta is a music venue in Krakow listed on soundcheck. 4 upcoming gigs, 
 
 Nowa, 31-056 Kraków, Poland, Krakow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/sekta-selekta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/sekta-selekta/)*

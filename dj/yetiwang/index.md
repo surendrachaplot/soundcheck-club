@@ -1,6 +1,6 @@
 # Yeti Wang
 
-Yeti Wang is a Balearic and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
+Yeti Wang is a Balearic and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
 
 Yeti Wang is a balearic and deep house artist based in China, with 21 gigs on soundcheck across Bangkok, Chengdu, Liverpool and Shanghai. Often billed alongside Snoodman Deejay, CicE and Josh Aitman. Next up: 12 x 12, Bangkok on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ Yeti Wang is a balearic and deep house artist based in China, with 21 gigs on so
 
 Snoodman Deejay, CicE, Josh Aitman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetiwang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yetiwang/)*

@@ -1,6 +1,6 @@
 # Konca
 
-Konca is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moon Warsaw, Warsaw on Sat, 12 Dec 2026.
+Konca is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moon Warsaw, Warsaw on Sat, 12 Dec 2026.
 
 Konca is a house and afro house artist based in Poland, with 34 gigs on soundcheck across Warsaw. Often billed alongside Kuvau, Angelo Mike and NuCasa. Next up: Moon Warsaw, Warsaw on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Konca is a house and afro house artist based in Poland, with 34 gigs on soundche
 
 Kuvau, Angelo Mike, NuCasa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konca/)*

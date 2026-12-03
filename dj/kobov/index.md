@@ -1,6 +1,6 @@
 # KOBOV
 
-KOBOV is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sacre Coeur Prague, Prague on Thu, 31 Dec 2026.
+KOBOV is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sacre Coeur Prague, Prague on Thu, 31 Dec 2026.
 
 KOBOV is a techno and trance artist based in Czech Republic, with 27 gigs on soundcheck across Bratislava, Krakow and Prague. Often billed alongside Paul Krist, NONSENSE (CZ) and RiVid. Next up: Sacre Coeur Prague, Prague on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ KOBOV is a techno and trance artist based in Czech Republic, with 27 gigs on sou
 
 Paul Krist, NONSENSE (CZ), RiVid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kobov/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kobov/)*

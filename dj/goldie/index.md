@@ -1,14 +1,15 @@
 # Goldie
 
-Goldie is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Goldie is a Drum & Bass and Jungle artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Goldie is a drum & bass and jungle artist based in United Kingdom, with 181 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 62 more. Often billed alongside Ant TC1, Doc Scott and Diverge. Next up: Factory Town, Miami on Thu 3 Dec.
+Goldie is a drum & bass and jungle artist based in United Kingdom, with 182 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 63 more. Often billed alongside Ant TC1, Doc Scott and Diverge. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Factory Town | Miami |
+| Fri, 4 Dec 2026 | Baltimore Soundstage | Baltimore |
 | Sat, 5 Dec 2026 | TRANSMISSION DC | Washington DC |
 | Thu, 10 Dec 2026 | Ductwork Dallas | Dallas-fort-worth |
 | Fri, 11 Dec 2026 | TBA - Los Angeles (Warehouse) | Los Angeles |
@@ -32,4 +33,4 @@ Goldie is a drum & bass and jungle artist based in United Kingdom, with 181 gigs
 
 Ant TC1, Doc Scott, Diverge
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goldie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goldie/)*

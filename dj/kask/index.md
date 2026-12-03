@@ -1,6 +1,6 @@
 # KASK
 
-KASK is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wigwam, Dublin on Sat, 26 Dec 2026.
+KASK is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wigwam, Dublin on Sat, 26 Dec 2026.
 
 KASK is a techno and house artist based in Ireland, with 14 gigs on soundcheck across Berlin, Cork and Dublin. Often billed alongside Doiléir, Jack Devine and Tr One. Next up: Wigwam, Dublin on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ KASK is a techno and house artist based in Ireland, with 14 gigs on soundcheck a
 
 Doiléir, Jack Devine, Tr One
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kask/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kask/)*

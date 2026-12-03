@@ -1,6 +1,6 @@
 # Mario Polanco
 
-Mario Polanco is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 14 Dec 2026.
+Mario Polanco is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 14 Dec 2026.
 
 Mario Polanco is a house and techno artist based in United States of America, with 26 gigs on soundcheck across New York City. Often billed alongside Miss Gypsy, Martín Y Corazón and Greg Paulus. Next up: Bossa Nova Civic Club, New York City on Mon 14 Dec.
 
@@ -25,4 +25,4 @@ Mario Polanco is a house and techno artist based in United States of America, wi
 
 Miss Gypsy, Martín Y Corazón, Greg Paulus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariopolanco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariopolanco/)*

@@ -1,8 +1,8 @@
 # DJ Service
 
-DJ Service is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
+DJ Service is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-DJ Service is a house and electro artist based in Spain, with 60 gigs on soundcheck across Barcelona, Berlin, Lisbon and London and 1 more. Often billed alongside CMYK, Nick (IT) and Perro Jimbo. Next up: Seaseaclub Barcelona, Barcelona on Sat 5 Dec.
+DJ Service is a house and electro artist based in Spain, with 60 gigs on soundcheck across Barcelona, Berlin, Lisbon and London and 1 more. Often billed alongside CMYK, giac. and Nick (IT). Next up: Seaseaclub Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ DJ Service is a house and electro artist based in Spain, with 60 gigs on soundch
 
 ## Shares bills with
 
-CMYK, Nick (IT), Perro Jimbo
+CMYK, giac., Nick (IT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djservice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djservice/)*

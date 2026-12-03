@@ -1,6 +1,6 @@
 # roelien
 
-roelien is a Acid and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+roelien is a Acid and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 roelien is an acid and electronica artist, with 16 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Marco Dakic, Bonne Reijn and Cristel Ball. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ roelien is an acid and electronica artist, with 16 gigs on soundcheck across Ams
 
 Marco Dakic, Bonne Reijn, Cristel Ball
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roelien/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roelien/)*

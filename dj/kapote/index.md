@@ -1,6 +1,6 @@
 # Kapote
 
-Kapote is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio1111, Berlin on Fri, 4 Dec 2026.
+Kapote is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio1111, Berlin on Fri, 4 Dec 2026.
 
 Kapote is a house and disco artist based in Germany, with 243 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 43 more. Often billed alongside Sam Ruffillo, Gee Lane and Cody Currie. Next up: Studio1111, Berlin on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Kapote is a house and disco artist based in Germany, with 243 gigs on soundcheck
 
 Sam Ruffillo, Gee Lane, Cody Currie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kapote/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kapote/)*

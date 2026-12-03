@@ -1,6 +1,6 @@
 # David A-P
 
-David A-P is a Deep House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Thu, 3 Dec 2026.
+David A-P is a Deep House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BAR Inc, Osaka on Thu, 3 Dec 2026.
 
 David A-P is a deep house and balearic artist based in United States of America, with 35 gigs on soundcheck across Chubu, Detroit and Osaka. Often billed alongside Peter Croce, John Beltran and Eddie Logix. Next up: BAR Inc, Osaka on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ David A-P is a deep house and balearic artist based in United States of America,
 
 Peter Croce, John Beltran, Eddie Logix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davida-p/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davida-p/)*

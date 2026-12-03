@@ -1,14 +1,15 @@
 # Yudai Sugiyama
 
-Yudai Sugiyama is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Mon, 14 Dec 2026.
+Yudai Sugiyama is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BAR Inc, Osaka on Mon, 14 Dec 2026.
 
-Yudai Sugiyama is a house and techno artist based in Japan, with 33 gigs on soundcheck across Osaka. Often billed alongside DJ Compufunk, Cine and DJ KAZUMA. Next up: BAR Inc, Osaka on Mon 14 Dec.
+Yudai Sugiyama is a house and techno artist based in Japan, with 34 gigs on soundcheck across Osaka. Often billed alongside DJ Compufunk, AOKI takamasa and Cine. Next up: BAR Inc, Osaka on Mon 14 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 14 Dec 2026 | BAR Inc | Osaka |
+| Fri, 8 Jan 2027 | Compufunk Records | Osaka |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Yudai Sugiyama is a house and techno artist based in Japan, with 33 gigs on soun
 
 ## Shares bills with
 
-DJ Compufunk, Cine, DJ KAZUMA
+DJ Compufunk, AOKI takamasa, Cine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yudaisugiyama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yudaisugiyama/)*

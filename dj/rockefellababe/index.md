@@ -1,8 +1,8 @@
 # Rockefellababe
 
-Rockefellababe is a Dancehall and R&B artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 12 Dec 2026.
+Rockefellababe is a Dancehall and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 12 Dec 2026.
 
-Rockefellababe is a dancehall and r&b artist based in Netherlands, with 15 gigs on soundcheck across Amsterdam, Antwerp, Rotterdam and Utrecht. Often billed alongside Benny Rodrigues, MELV!EE and WaxFiend. Next up: Skatecafe, Amsterdam on Sat 12 Dec.
+Rockefellababe is a dancehall and hip-hop artist based in Netherlands, with 15 gigs on soundcheck across Amsterdam, Antwerp, Rotterdam and Utrecht. Often billed alongside Benny Rodrigues, MELV!EE and WaxFiend. Next up: Skatecafe, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Rockefellababe is a dancehall and r&b artist based in Netherlands, with 15 gigs 
 
 Benny Rodrigues, MELV!EE, WaxFiend
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rockefellababe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rockefellababe/)*

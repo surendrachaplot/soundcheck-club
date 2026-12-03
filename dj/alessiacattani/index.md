@@ -1,8 +1,8 @@
 # Alessia Cattani
 
-Alessia Cattani is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bizarradies, Munich on Sat, 26 Dec 2026.
+Alessia Cattani is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bizarradies, Munich on Sat, 26 Dec 2026.
 
-Alessia Cattani is a techno and house artist based in Germany, with 8 gigs on soundcheck across Berlin, Munich and Stuttgart. Often billed alongside DJ PayPaul, KEN (DE) and DJ Francis. Next up: Bizarradies, Munich on Sat 26 Dec.
+Alessia Cattani is a techno and house artist based in Germany, with 8 gigs on soundcheck across Berlin, Munich and Stuttgart. Often billed alongside DJ PayPaul, KEN (DE) and Daryl Johnson. Next up: Bizarradies, Munich on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Alessia Cattani is a techno and house artist based in Germany, with 8 gigs on so
 
 ## Shares bills with
 
-DJ PayPaul, KEN (DE), DJ Francis
+DJ PayPaul, KEN (DE), Daryl Johnson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alessiacattani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alessiacattani/)*

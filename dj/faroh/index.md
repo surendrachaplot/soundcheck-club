@@ -1,6 +1,6 @@
 # FAROH
 
-FAROH is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dual, Bangkok on Fri, 4 Dec 2026.
+FAROH is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Dual, Bangkok on Fri, 4 Dec 2026.
 
 FAROH is a techno and house artist based in Thailand, with 20 gigs on soundcheck across Bangkok and Ho Chi Minh City. Often billed alongside IYY (TH), Takky and Biliguudei. Next up: Dual, Bangkok on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ FAROH is a techno and house artist based in Thailand, with 20 gigs on soundcheck
 
 IYY (TH), Takky, Biliguudei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faroh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faroh/)*

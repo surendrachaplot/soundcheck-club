@@ -1,6 +1,6 @@
 # Dungeon Meat
 
-Dungeon Meat is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loft, Manchester on Fri, 18 Dec 2026.
+Dungeon Meat is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Loft, Manchester on Fri, 18 Dec 2026.
 
 Dungeon Meat is a house and minimal artist based in United Kingdom, with 66 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Chicago and 17 more. Often billed alongside Tristan da Cunha, Brawther and Samuel Deep. Next up: The Loft, Manchester on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Dungeon Meat is a house and minimal artist based in United Kingdom, with 66 gigs
 
 Tristan da Cunha, Brawther, Samuel Deep
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dungeonmeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dungeonmeat/)*

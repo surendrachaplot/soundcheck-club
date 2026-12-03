@@ -1,6 +1,6 @@
 # Prom Night
 
-Prom Night is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Prom Night is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Prom Night is a house and disco artist based in Denmark, with 86 gigs on soundcheck across Bangkok, Belfast, Berlin and Cologne and 4 more. Often billed alongside Kawun, Harrison Heat and Kasper Bjorke. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Prom Night is a house and disco artist based in Denmark, with 86 gigs on soundch
 
 Kawun, Harrison Heat, Kasper Bjorke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/promnight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/promnight/)*

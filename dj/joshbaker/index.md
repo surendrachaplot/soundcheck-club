@@ -1,6 +1,6 @@
 # Josh Baker
 
-Josh Baker is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at New City Gas, Montreal on Tue, 29 Dec 2026.
+Josh Baker is a House and Tech House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at New City Gas, Montreal on Tue, 29 Dec 2026.
 
 Josh Baker is a house and tech house artist based in United Kingdom, with 248 gigs on soundcheck across Aberdeen, Amsterdam, Atlanta and Austin and 61 more. Often billed alongside Max Dean, Prospa and Rossi. Next up: New City Gas, Montreal on Tue 29 Dec.
 
@@ -31,4 +31,4 @@ Josh Baker is a house and tech house artist based in United Kingdom, with 248 gi
 
 Max Dean, Prospa, Rossi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshbaker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshbaker/)*

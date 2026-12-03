@@ -1,6 +1,6 @@
 # Mo Wrights
 
-Mo Wrights is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 5 Dec 2026.
+Mo Wrights is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 5 Dec 2026.
 
 Mo Wrights is a house and disco artist based in Netherlands, with 36 gigs on soundcheck across Amsterdam and London. Often billed alongside Lucas Benjamin, Razzmic and Pelanoir. Next up: SISSI'S Amsterdam, Amsterdam on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mo Wrights is a house and disco artist based in Netherlands, with 36 gigs on sou
 
 Lucas Benjamin, Razzmic, Pelanoir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mowrights/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mowrights/)*

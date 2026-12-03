@@ -1,8 +1,8 @@
 # Naďa
 
-Naďa is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
+Naďa is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
 
-Naďa is a techno and electro artist based in Slovakia, with 14 gigs on soundcheck across Bratislava. Often billed alongside PIA8, BBK and BALI G. Next up: Subdeck, Bratislava on Sat 5 Dec.
+Naďa is an electro and techno artist based in Slovakia, with 14 gigs on soundcheck across Bratislava. Often billed alongside PIA8, BBK and Bad Mojo. Next up: Subdeck, Bratislava on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Naďa is a techno and electro artist based in Slovakia, with 14 gigs on soundche
 
 ## Shares bills with
 
-PIA8, BBK, BALI G
+PIA8, BBK, Bad Mojo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nada-bt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nada-bt/)*

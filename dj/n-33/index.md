@@ -1,8 +1,8 @@
 # N (33)
 
-N (33) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Sat, 12 Dec 2026.
+N (33) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UTOPIA / DYSTOPIA, Tokyo on Sat, 12 Dec 2026.
 
-N is a techno and house artist based in Germany, with 7 gigs on soundcheck across Berlin and Tokyo. Often billed alongside SIGNAL (JP), ecec and fotprt. Next up: UTOPIA / DYSTOPIA, Tokyo on Sat 12 Dec.
+N is a techno and house artist based in Germany, with 7 gigs on soundcheck across Berlin and Tokyo. Often billed alongside ecec, fotprt and SIGNAL (JP). Next up: UTOPIA / DYSTOPIA, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ N is a techno and house artist based in Germany, with 7 gigs on soundcheck acros
 
 ## Shares bills with
 
-SIGNAL (JP), ecec, fotprt
+ecec, fotprt, SIGNAL (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n-33/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n-33/)*

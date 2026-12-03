@@ -1,6 +1,6 @@
 # Marie Posa
 
-Marie Posa is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
+Marie Posa is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
 
 Marie Posa is a house and deep house artist based in United States of America, with 41 gigs on soundcheck across Miami, New York City, Rome and San Francisco/Oakland. Often billed alongside IZIK, HIDRA and Syd Gris. Next up: Boho House Wynwood, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Marie Posa is a house and deep house artist based in United States of America, w
 
 IZIK, HIDRA, Syd Gris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marieposa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marieposa/)*

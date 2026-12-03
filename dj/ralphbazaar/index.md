@@ -1,8 +1,8 @@
 # Ralph Bazaar
 
-Ralph Bazaar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
+Ralph Bazaar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
 
-Ralph Bazaar is a house and techno artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Midnight Runner, Addsound and DREY (UK). Next up: Hackney Bridge, London on Fri 4 Dec.
+Ralph Bazaar is a house and techno artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Midnight Runner, Addsound and blissy e. Next up: Hackney Bridge, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Ralph Bazaar is a house and techno artist based in United Kingdom, with 5 gigs o
 
 ## Shares bills with
 
-Midnight Runner, Addsound, DREY (UK)
+Midnight Runner, Addsound, blissy e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ralphbazaar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ralphbazaar/)*

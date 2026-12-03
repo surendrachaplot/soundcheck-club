@@ -1,8 +1,8 @@
 # Pawlowski (UK)
 
-Pawlowski (UK) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phantom, Paris, Paris on Sat, 30 Jan 2027.
+Pawlowski (UK) is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phantom, Paris, Paris on Sat, 30 Jan 2027.
 
-Pawlowski (UK) is a techno and trance artist based in Poland, with 36 gigs on soundcheck across Amsterdam, Antwerp, Basel and Berlin and 20 more. Often billed alongside Alignment, NOVAH and Nico Moreno. Next up: Phantom, Paris, Paris on Sat 30 Jan.
+Pawlowski (UK) is a techno and trance artist based in Poland, with 36 gigs on soundcheck across Amsterdam, Antwerp, Basel and Berlin and 20 more. Often billed alongside Alignment, Nico Moreno and NOVAH. Next up: Phantom, Paris, Paris on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Pawlowski (UK) is a techno and trance artist based in Poland, with 36 gigs on so
 
 ## Shares bills with
 
-Alignment, NOVAH, Nico Moreno
+Alignment, Nico Moreno, NOVAH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawlowski-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pawlowski-uk/)*

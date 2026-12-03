@@ -1,8 +1,8 @@
 # Roman Flügel
 
-Roman Flügel is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Faith in Strangers, South-east on Fri, 4 Dec 2026.
+Roman Flügel is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Faith in Strangers, South-east on Fri, 4 Dec 2026.
 
-Roman Flügel is a techno and house artist based in Germany, with 239 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 80 more. Often billed alongside Gerd Janson, Sven Vath and Ivan Smagghe. Next up: Faith in Strangers, South East on Fri 4 Dec.
+Roman Flügel is a techno and house artist based in Germany, with 239 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 80 more. Often billed alongside Gerd Janson, Sven Vath and Âme. Next up: Faith in Strangers, South East on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -32,6 +32,6 @@ Roman Flügel is a techno and house artist based in Germany, with 239 gigs on so
 
 ## Shares bills with
 
-Gerd Janson, Sven Vath, Ivan Smagghe
+Gerd Janson, Sven Vath, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romanflugel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romanflugel/)*

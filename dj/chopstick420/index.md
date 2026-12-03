@@ -1,6 +1,6 @@
 # chopstick420
 
-chopstick420 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri, 25 Dec 2026.
+chopstick420 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri, 25 Dec 2026.
 
 chopstick420 is a techno and trance artist based in Germany, with 19 gigs on soundcheck across Berlin, Budapest, Cologne and Ho Chi Minh City and 3 more. Often billed alongside DJ Achim Feuervogel, zwilling. and fumi (DE). Next up: TBA - Halo Saigon Skybar, Ho Chi Minh City on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ chopstick420 is a techno and trance artist based in Germany, with 19 gigs on sou
 
 DJ Achim Feuervogel, zwilling., fumi (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chopstick420/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chopstick420/)*

@@ -1,8 +1,8 @@
 # Nusheen
 
-Nusheen is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 4 Dec 2026.
+Nusheen is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 4 Dec 2026.
 
-Nusheen is a club and house artist based in United Kingdom, with 28 gigs on soundcheck across Glasgow, London and Manchester. Often billed alongside Hometown Sound, Kahn and Naone. Next up: EXIT Glasgow, Glasgow on Fri 4 Dec.
+Nusheen is a club and house artist based in United Kingdom, with 28 gigs on soundcheck across Glasgow, London and Manchester. Often billed alongside dithering, fka boursin and Hometown Sound. Next up: EXIT Glasgow, Glasgow on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nusheen is a club and house artist based in United Kingdom, with 28 gigs on soun
 
 ## Shares bills with
 
-Hometown Sound, Kahn, Naone
+dithering, fka boursin, Hometown Sound
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nusheen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nusheen/)*

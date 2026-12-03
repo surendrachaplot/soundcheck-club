@@ -1,6 +1,6 @@
 # Flux
 
-Flux is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
+Flux is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Sat, 19 Dec 2026.
 
 Flux is a drum & bass and jungle artist based in Italy, with 16 gigs on soundcheck across Amsterdam, London, Manchester and Melbourne and 1 more. Often billed alongside Ray Keith, DJ Hype and IC3. Next up: TBA - Il Mercato Centrale, Melbourne on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Flux is a drum & bass and jungle artist based in Italy, with 16 gigs on soundche
 
 Ray Keith, DJ Hype, IC3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flux/)*

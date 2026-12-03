@@ -1,6 +1,6 @@
 # DSNGDMANN
 
-DSNGDMANN is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DETROIT CLUB, Barcelona on Sun, 13 Dec 2026.
+DSNGDMANN is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DETROIT CLUB, Barcelona on Sun, 13 Dec 2026.
 
 DSNGDMANN is a techno artist based in Spain, with 2 gigs on soundcheck across Barcelona. Often billed alongside Daryl Kaplan, FDZ (ES) and Freeka. Next up: DETROIT CLUB, Barcelona on Sun 13 Dec.
 
@@ -15,4 +15,4 @@ DSNGDMANN is a techno artist based in Spain, with 2 gigs on soundcheck across Ba
 
 Daryl Kaplan, FDZ (ES), Freeka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dsngdmann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dsngdmann/)*

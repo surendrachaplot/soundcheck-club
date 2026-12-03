@@ -1,8 +1,8 @@
 # Afroasis
 
-Afroasis is a R&B and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Village Underground, London on Thu, 3 Dec 2026.
+Afroasis is a Afrobeats and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Village Underground, London on Thu, 3 Dec 2026.
 
-Afroasis is a r&b and afrobeats artist based in Germany, with 8 gigs on soundcheck across London. Often billed alongside BABY JACKZ, ABIMBOLA and AKAYCANTDJAY. Next up: Village Underground, London on Thu 3 Dec.
+Afroasis is an afrobeats and amapiano artist based in Germany, with 8 gigs on soundcheck across London. Often billed alongside BABY JACKZ, ABIMBOLA and Akabema. Next up: Village Underground, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Afroasis is a r&b and afrobeats artist based in Germany, with 8 gigs on soundche
 
 ## Shares bills with
 
-BABY JACKZ, ABIMBOLA, AKAYCANTDJAY
+BABY JACKZ, ABIMBOLA, Akabema
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afroasis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afroasis/)*

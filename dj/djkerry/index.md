@@ -1,8 +1,8 @@
 # Dj Kerry
 
-Dj Kerry is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Compound, Los Angeles on Sat, 5 Dec 2026.
+Dj Kerry is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Compound, Los Angeles on Sat, 5 Dec 2026.
 
-Dj Kerry is a house and disco artist based in United States of America, with 58 gigs on soundcheck across Ho Chi Minh City, Los Angeles, New York City and Osaka and 2 more. Often billed alongside Stacy Christine, Heidi Lawden and Masha Mar. Next up: TBA - Compound, Los Angeles on Sat 5 Dec.
+Dj Kerry is a house and disco artist based in United States of America, with 59 gigs on soundcheck across Ho Chi Minh City, Los Angeles, New York City and Osaka and 2 more. Often billed alongside Stacy Christine, Heidi Lawden and Masha Mar. Next up: TBA - Compound, Los Angeles on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Dj Kerry is a house and disco artist based in United States of America, with 58 
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA - Compound | Los Angeles |
 | Sat, 12 Dec 2026 | TBA | Los Angeles |
+| Sat, 19 Dec 2026 | Bar Franca | Los Angeles |
 | Thu, 31 Dec 2026 | Belasco Theater | Los Angeles |
 
 ## Recently played
@@ -27,4 +28,4 @@ Dj Kerry is a house and disco artist based in United States of America, with 58 
 
 Stacy Christine, Heidi Lawden, Masha Mar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkerry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkerry/)*

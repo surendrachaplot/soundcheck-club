@@ -1,6 +1,6 @@
 # Franky Jones
 
-Franky Jones is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlatan, Ghent on Fri, 4 Dec 2026.
+Franky Jones is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlatan, Ghent on Fri, 4 Dec 2026.
 
 Franky Jones is a techno and acid artist based in Belgium, with 27 gigs on soundcheck across Amsterdam, Berlin, Cologne and Ghent. Often billed alongside Alexander Koning, Erick E and Remy Unger. Next up: Charlatan, Ghent on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Franky Jones is a techno and acid artist based in Belgium, with 27 gigs on sound
 
 Alexander Koning, Erick E, Remy Unger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankyjones/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankyjones/)*

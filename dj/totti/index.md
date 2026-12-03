@@ -1,6 +1,6 @@
 # TOTTI
 
-TOTTI is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Independance Club, Madrid on Thu, 24 Dec 2026.
+TOTTI is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Independance Club, Madrid on Thu, 24 Dec 2026.
 
 TOTTI is a techno and trance artist based in Spain, with 30 gigs on soundcheck across Barcelona and Madrid. Often billed alongside CUTIE, Ruben XXL and Sandwicho. Next up: Sala Independance Club, Madrid on Thu 24 Dec.
 
@@ -26,4 +26,4 @@ TOTTI is a techno and trance artist based in Spain, with 30 gigs on soundcheck a
 
 CUTIE, Ruben XXL, Sandwicho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/totti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/totti/)*

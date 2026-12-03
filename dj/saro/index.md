@@ -1,8 +1,8 @@
 # Saro
 
-Saro is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
+Saro is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gaffe, London on Sat, 5 Dec 2026.
 
-Saro is a techno and electro artist based in United Kingdom, with 5 gigs on soundcheck across Berlin and London. Often billed alongside Richard Gregory, Aton and Binh. Next up: Gaffe, London on Sat 5 Dec.
+Saro is an electro and techno artist based in United Kingdom, with 5 gigs on soundcheck across Berlin and London. Often billed alongside Richard Gregory, Aton and Binh. Next up: Gaffe, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Saro is a techno and electro artist based in United Kingdom, with 5 gigs on soun
 
 Richard Gregory, Aton, Binh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/saro/)*

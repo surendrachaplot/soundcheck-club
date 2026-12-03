@@ -1,6 +1,6 @@
 # INTIMÄT 10 YR ANNIVERSARY // feat. John Templeton: L'ASTRA COSMO at TBA
 
-INTIMÄT 10 YR ANNIVERSARY // feat. John Templeton: L'ASTRA COSMO at TBA on Fri 18 Dec, Denver. 11 artists: AGXXISTENCE_DJ, DJ PurRpLeXeD, El Beso Verde and Fiat Luxx and 7 more. IDM and Electronica. See the line-up on soundcheck.
+INTIMÄT 10 YR ANNIVERSARY // feat. John Templeton: L'ASTRA COSMO at TBA on Fri 18 Dec, Denver. 12 artists: AGXXISTENCE_DJ, DJ PurRpLeXeD, El Beso Verde and Fiat Luxx and 8 more. IDM and Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -19,6 +19,7 @@ INTIMÄT 10 YR ANNIVERSARY // feat. John Templeton: L'ASTRA COSMO at TBA on Fri 
 - Kyle Kerns
 - Laru
 - Metaphysiq
+- Mr. Frick
 - Normal Ones
 - Selah
 

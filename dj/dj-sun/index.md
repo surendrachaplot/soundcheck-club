@@ -1,6 +1,6 @@
 # DJ-SUN
 
-DJ-SUN is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Thu, 31 Dec 2026.
+DJ-SUN is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Thu, 31 Dec 2026.
 
 DJ-SUN is a club and house artist based in United States of America, with 73 gigs on soundcheck across Baltimore, Chicago, Los Angeles and New Orleans and 4 more. Often billed alongside Tromac, flotussin and CalvoMusic. Next up: TRANSMISSION DC, Washington DC on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ DJ-SUN is a club and house artist based in United States of America, with 73 gig
 
 Tromac, flotussin, CalvoMusic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-sun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj-sun/)*

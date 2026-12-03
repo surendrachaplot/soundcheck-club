@@ -1,14 +1,15 @@
 # Mario Lui
 
-Mario Lui is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
+Mario Lui is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Harbor Island, San Diego on Thu, 31 Dec 2026.
 
-Mario Lui is a house and afro house artist based in Venezuela, with 28 gigs on soundcheck across Los Angeles, Miami and San Diego. Often billed alongside Julean, Langdon J and Pro-K. Next up: Harbor Island, San Diego on Thu 31 Dec.
+Mario Lui is a house and afro house artist based in Venezuela, with 29 gigs on soundcheck across Los Angeles, Miami and San Diego. Often billed alongside Julean, Langdon J and Pro-K. Next up: Harbor Island, San Diego on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Harbor Island | San Diego |
+| Fri, 1 Jan 2027 | TBA - Private Location | San Diego |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Mario Lui is a house and afro house artist based in Venezuela, with 28 gigs on s
 
 Julean, Langdon J, Pro-K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariolui/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariolui/)*

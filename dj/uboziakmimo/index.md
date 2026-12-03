@@ -1,6 +1,6 @@
 # uboziakmimo
 
-uboziakmimo is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 19 Dec 2026.
+uboziakmimo is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 19 Dec 2026.
 
 uboziakmimo is a techno and dub techno artist, with 11 gigs on soundcheck across Bratislava and Prague. Often billed alongside Madeleine, Uma Durman and MIKLEI. Next up: Ankali & Planeta Za, Prague on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ uboziakmimo is a techno and dub techno artist, with 11 gigs on soundcheck across
 
 Madeleine, Uma Durman, MIKLEI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uboziakmimo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uboziakmimo/)*

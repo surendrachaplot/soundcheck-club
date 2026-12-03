@@ -1,6 +1,6 @@
 # Rubenus
 
-Rubenus is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NIX Barcelona, Barcelona on Fri, 18 Dec 2026.
+Rubenus is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NIX Barcelona, Barcelona on Fri, 18 Dec 2026.
 
 Rubenus is a tech house and house artist based in Spain, with 66 gigs on soundcheck across Barcelona, Basel, London and Medellin. Often billed alongside DIROS, Jon Peña and Pau Guilera. Next up: NIX Barcelona, Barcelona on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Rubenus is a tech house and house artist based in Spain, with 66 gigs on soundch
 
 DIROS, Jon Peña, Pau Guilera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubenus/)*

@@ -1,6 +1,6 @@
 # Luisa
 
-Luisa is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 宀 Club, Hong Kong on Fri, 4 Dec 2026.
+Luisa is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 宀 Club, Hong Kong on Fri, 4 Dec 2026.
 
 Luisa is a techno and house artist based in Portugal, with 114 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 18 more. Often billed alongside Solid-Funk, Worm Class and Cruz (PT). Next up: 宀 Club, Hong Kong on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Luisa is a techno and house artist based in Portugal, with 114 gigs on soundchec
 
 Solid-Funk, Worm Class, Cruz (PT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luisa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luisa/)*

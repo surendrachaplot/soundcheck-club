@@ -1,8 +1,8 @@
 # Bianchetti
 
-Bianchetti is a House and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at De Fik Garden, Amsterdam on Sat, 5 Dec 2026.
+Bianchetti is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at De Fik Garden, Amsterdam on Sat, 5 Dec 2026.
 
-Bianchetti is a house and uk funky artist based in Chile, with 8 gigs on soundcheck across Amsterdam, Barcelona and Berlin. Often billed alongside JP Hernández, ADEZ and DJ Vivona. Next up: De Fik Garden, Amsterdam on Sat 5 Dec.
+Bianchetti is a house and club artist based in Chile, with 8 gigs on soundcheck across Amsterdam, Barcelona and Berlin. Often billed alongside JP Hernández, ADEZ and DJ Vivona. Next up: De Fik Garden, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Bianchetti is a house and uk funky artist based in Chile, with 8 gigs on soundch
 
 JP Hernández, ADEZ, DJ Vivona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bianchetti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bianchetti/)*

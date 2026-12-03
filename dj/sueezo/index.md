@@ -1,6 +1,6 @@
 # Sueezo
 
-Sueezo is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pacha Ibiza, Ibiza on Sat, 5 Dec 2026.
+Sueezo is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pacha Ibiza, Ibiza on Sat, 5 Dec 2026.
 
 Sueezo is a house and tech house artist based in Spain, with 83 gigs on soundcheck across Barcelona, Berlin, Budapest and Dublin and 9 more. Often billed alongside Pau Pérez, Pin and Varis. Next up: Pacha Ibiza, Ibiza on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Sueezo is a house and tech house artist based in Spain, with 83 gigs on soundche
 
 Pau Pérez, Pin, Varis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sueezo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sueezo/)*

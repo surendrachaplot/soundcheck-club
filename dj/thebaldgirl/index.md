@@ -1,6 +1,6 @@
 # the bald girl
 
-the bald girl is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
+the bald girl is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
 
 the bald girl is a hardcore and gabber artist based in Canada, with 46 gigs on soundcheck across Montreal and Toronto. Often billed alongside Outback, Mowie and Baby Bimbo. Next up: ESC, Montreal on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ the bald girl is a hardcore and gabber artist based in Canada, with 46 gigs on s
 
 Outback, Mowie (2), Baby Bimbo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebaldgirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebaldgirl/)*

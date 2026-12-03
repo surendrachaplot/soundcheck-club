@@ -1,8 +1,8 @@
 # Vū
 
-Vū is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio dB, Berlin on Fri, 18 Dec 2026.
+Vū is a Experimental and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio dB, Berlin on Fri, 18 Dec 2026.
 
-Vū is a techno and experimental artist based in Germany, with 24 gigs on soundcheck across Berlin. Often billed alongside Mina Lord, Skrei and Fangarm. Next up: Studio dB, Berlin on Fri 18 Dec.
+Vū is an experimental and techno artist based in Germany, with 24 gigs on soundcheck across Berlin. Often billed alongside Mina Lord, Skrei and Fangarm. Next up: Studio dB, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Vū is a techno and experimental artist based in Germany, with 24 gigs on soundc
 
 Mina Lord, Skrei, Fangarm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vu/)*

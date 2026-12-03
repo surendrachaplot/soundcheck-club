@@ -1,8 +1,8 @@
 # Gischt
 
-Gischt is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
+Gischt is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
 
-Gischt is a hardcore and techno artist based in Austria, with 5 gigs on soundcheck across Austria, Berlin and Vienna. Often billed alongside Abdullah Miniawy, Alpha Tracks and Ark. Next up: Dom im Berg, Austria on Thu 4 Mar.
+Gischt is an electronica and experimental artist based in Austria, with 5 gigs on soundcheck across Austria, Berlin and Vienna. Often billed alongside ¥ØU$UK€ ¥UK1MAT$U, Abdullah Miniawy and Alpha Tracks. Next up: Dom im Berg, Austria on Thu 4 Mar.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Gischt is a hardcore and techno artist based in Austria, with 5 gigs on soundche
 
 ## Shares bills with
 
-Abdullah Miniawy, Alpha Tracks, Ark
+¥ØU$UK€ ¥UK1MAT$U, Abdullah Miniawy, Alpha Tracks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gischt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gischt/)*

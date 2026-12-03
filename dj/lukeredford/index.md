@@ -1,6 +1,6 @@
 # Luke Redford
 
-Luke Redford is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 1 Jan 2027.
+Luke Redford is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 1 Jan 2027.
 
 Luke Redford is a house and techno artist based in Switzerland, with 8 gigs on soundcheck across Zurich. Often billed alongside Rearte, Bonnie OK and DJ Equipment. Next up: Kauz, Zurich on Fri 1 Jan.
 
@@ -24,4 +24,4 @@ Luke Redford is a house and techno artist based in Switzerland, with 8 gigs on s
 
 Rearte, Bonnie OK, DJ Equipment
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeredford/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeredford/)*

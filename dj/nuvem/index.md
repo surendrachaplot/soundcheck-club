@@ -1,6 +1,6 @@
 # Nuvem
 
-Nuvem is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
+Nuvem is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
 
 Nuvem is a techno and house artist based in Portugal, with 7 gigs on soundcheck across Lisbon. Often billed alongside Elless & Benn, Billi and Bernardo Vaz. Next up: Casa Capitão, Lisbon on Sat 12 Dec.
 
@@ -23,4 +23,4 @@ Nuvem is a techno and house artist based in Portugal, with 7 gigs on soundcheck 
 
 Elless & Benn, Billi, Bernardo Vaz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuvem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuvem/)*

@@ -1,6 +1,6 @@
 # Richard Rozen
 
-Richard Rozen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
+Richard Rozen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
 
 Richard Rozen is a house and techno artist based in United States of America, with 7 gigs on soundcheck across Amsterdam, Barcelona and Miami. Often billed alongside ChillOhm, Eddy Romero and Pier Mood. Next up: T Bag Records, Miami on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Richard Rozen is a house and techno artist based in United States of America, wi
 
 ChillOhm, Eddy Romero, Pier Mood
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardrozen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardrozen/)*

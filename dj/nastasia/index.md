@@ -1,6 +1,6 @@
 # Nastasia
 
-Nastasia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Sat, 5 Dec 2026.
+Nastasia is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Sat, 5 Dec 2026.
 
 Nastasia is a techno and house artist based in Germany, with 21 gigs on soundcheck across Ibiza, Munich and Tokyo. Often billed alongside Gerald VDH, MCMLXXXV and SLANY. Next up: Rote Sonne, Munich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nastasia is a techno and house artist based in Germany, with 21 gigs on soundche
 
 Gerald VDH, MCMLXXXV, SLANY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastasia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nastasia/)*

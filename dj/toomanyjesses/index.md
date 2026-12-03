@@ -1,8 +1,8 @@
 # too many Jesses
 
-too many Jesses is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bike Jesus, Prague on Sat, 19 Dec 2026.
+too many Jesses is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bike Jesus, Prague on Sat, 19 Dec 2026.
 
-too many Jesses is a techno and house artist based in Czech Republic, with 8 gigs on soundcheck across Prague. Often billed alongside Feenicks, ishka machina and ASCENDER. Next up: Bike Jesus, Prague on Sat 19 Dec.
+too many Jesses is a techno and house artist based in Czech Republic, with 8 gigs on soundcheck across Prague. Often billed alongside Feenicks, ishka machina and Adamatron. Next up: Bike Jesus, Prague on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ too many Jesses is a techno and house artist based in Czech Republic, with 8 gig
 
 ## Shares bills with
 
-Feenicks, ishka machina, ASCENDER
+Feenicks, ishka machina, Adamatron
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toomanyjesses/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toomanyjesses/)*

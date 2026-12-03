@@ -1,14 +1,13 @@
 # La Station - Gare des Mines
 
-La Station - Gare des Mines is a music venue in Paris with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "J-Zbel Release Party" on Wed, 2 Dec 2026.
+La Station - Gare des Mines is a music venue in Paris with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "LA CREOLE" on Fri, 4 Dec 2026.
 
-La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 12 upcoming gigs, with line-ups including Angel D'lite, Blaxad, carin kelly and Claude Murder and 2 more. See dates, start times and who's playing. 29 avenue de la Porte d’Aubervilliers Paris.
+La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 11 upcoming gigs, with line-ups including Angel D'lite, Blaxad, carin kelly and Claude Murder and 2 more. See dates, start times and who's playing. 29 avenue de la Porte d’Aubervilliers Paris.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | J-Zbel Release Party | Eiger Drums Propaganda, Fatale Furylax, J-Zbel, Jonquera, Joseph, Lia Catreux, Lisa More, Lux18, Modern Collapse |
 | Fri, 4 Dec 2026 | LA CREOLE |  |
 | Sat, 5 Dec 2026 | la Culottée | Roe Deers |
 | Fri, 11 Dec 2026 | subtyl x La Station — iels ressuscitent | CVNSUMED, Gloria Rose, Sina XX, carin kelly |
@@ -18,9 +17,10 @@ La Station - Gare des Mines is a music venue in Paris listed on soundcheck. 12 u
 | Fri, 18 Dec 2026 | AÏE DES MINES - Les prolongations |  |
 | Sat, 19 Dec 2026 | Club Humide - CLOSING 2026 | Angel D'lite, Lucifer, SXCL |
 | Sun, 20 Dec 2026 | soirée de soutien loveletter | Inès Cherifi, KVKN, PEPIITA, SKRMA |
+| Sun, 20 Dec 2026 | Soirée de soutien Love Letter | Inès Cherifi, KVKN, PEPIITA, SKRMA |
 
 ## Address
 
 29 avenue de la Porte d’Aubervilliers Paris, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-station-gare-des-mines/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-station-gare-des-mines/)*

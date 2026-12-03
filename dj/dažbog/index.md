@@ -1,8 +1,8 @@
 # Dažbog
 
-Dažbog is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
+Dažbog is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Thu, 31 Dec 2026.
 
-Dažbog is a techno and electronica artist based in Serbia, with 17 gigs on soundcheck across Belgrade and Bosnia And Herzegovina. Often billed alongside Balša, Impedance and Čevut. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
+Dažbog is a techno and electronica artist based in Serbia, with 17 gigs on soundcheck across Belgrade and Bosnia And Herzegovina. Often billed alongside Balša, Čevut and Impedance. Next up: Drugstore Beograd, Belgrade on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dažbog is a techno and electronica artist based in Serbia, with 17 gigs on soun
 
 ## Shares bills with
 
-Balša, Impedance, Čevut
+Balša, Čevut, Impedance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dažbog/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dažbog/)*

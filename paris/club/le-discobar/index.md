@@ -1,6 +1,6 @@
 # Le Discobar
 
-Le Discobar is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "DiscoDiscoDisco" on Fri, 15 Jan 2027.
+Le Discobar is a music venue in Paris with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "DiscoDiscoDisco" on Fri, 15 Jan 2027.
 
 Le Discobar is a music venue in Paris listed on soundcheck. 1 upcoming gig, with line-ups including Jeanne. See dates, start times and who's playing. 92 rue Rébeval, 75019, Paris.
 
@@ -14,4 +14,4 @@ Le Discobar is a music venue in Paris listed on soundcheck. 1 upcoming gig, with
 
 92 rue Rébeval, 75019, Paris, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-discobar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/le-discobar/)*

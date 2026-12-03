@@ -1,8 +1,8 @@
 # David August
 
-David August is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+David August is a Electronica and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
-David August is an experimental and electronica artist, with 39 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside DE:MA, Sofia Kourtesis and Bendik Giske. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
+David August is an electronica and experimental artist, with 39 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside DE:MA, Sofia Kourtesis and Bendik Giske. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ David August is an experimental and electronica artist, with 39 gigs on soundche
 
 DE:MA, Sofia Kourtesis, Bendik Giske
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidaugust/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidaugust/)*

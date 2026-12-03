@@ -1,6 +1,6 @@
 # Indogma
 
-Indogma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 50 | 50, Medellin on Sat, 5 Dec 2026.
+Indogma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 50 | 50, Medellin on Sat, 5 Dec 2026.
 
 Indogma is a techno and house artist based in Colombia, with 46 gigs on soundcheck across Bogotá, Medellin and Mexico City. Often billed alongside Jose BB, Julianna and Aguirre. Next up: 50 | 50, Medellin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Indogma is a techno and house artist based in Colombia, with 46 gigs on soundche
 
 Jose BB, Julianna, Aguirre
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indogma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indogma/)*

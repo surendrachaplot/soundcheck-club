@@ -1,6 +1,6 @@
 # erroneous
 
-erroneous is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Union Club, Vauxhall, London on Sun, 6 Dec 2026.
+erroneous is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Union Club, Vauxhall, London on Sun, 6 Dec 2026.
 
 erroneous is a tech house and house artist based in United Kingdom, with 32 gigs on soundcheck across Cologne and London. Often billed alongside Diana Loredana, Francesco Poggi and Thomas Galbardi. Next up: Union Club, Vauxhall, London on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ erroneous is a tech house and house artist based in United Kingdom, with 32 gigs
 
 Diana Loredana, Francesco Poggi, Thomas Galbardi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erroneous/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erroneous/)*

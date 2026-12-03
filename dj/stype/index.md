@@ -1,8 +1,8 @@
 # Stype
 
-Stype is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spartacus Potsdam, Berlin on Sat, 12 Dec 2026.
+Stype is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spartacus Potsdam, Berlin on Sat, 12 Dec 2026.
 
-Stype is a techno and house artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Klex, HKS97 and Wasn & Wunderwaffel. Next up: Spartacus Potsdam, Berlin on Sat 12 Dec.
+Stype is a house and techno artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Klex, eterna_l and evah. Next up: Spartacus Potsdam, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Stype is a techno and house artist based in Germany, with 6 gigs on soundcheck a
 
 ## Shares bills with
 
-Klex, HKS97, Wasn & Wunderwaffel
+Klex, eterna_l, evah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stype/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stype/)*

@@ -1,6 +1,6 @@
 # Audio Club
 
-Audio Club is a music venue in Geneva with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Louie Vega · DJ Deep · DJ Reas" on Fri, 4 Dec 2026.
+Audio Club is a music venue in Geneva with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Louie Vega · DJ Deep · DJ Reas" on Fri, 4 Dec 2026.
 
 Audio Club is a music venue in Geneva listed on soundcheck. 6 upcoming gigs, with line-ups including Adam Beyer, Bouquet, Chloe Martinez and Christelle Angela and 2 more. See dates, start times and who's playing. Boissonnas 20,  1227 Les Acacias - Genève.
 
@@ -19,4 +19,4 @@ Audio Club is a music venue in Geneva listed on soundcheck. 6 upcoming gigs, wit
 
 Boissonnas 20,  1227 Les Acacias - Genève, Geneva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/audio-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/geneva/club/audio-club/)*

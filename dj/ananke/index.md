@@ -1,6 +1,6 @@
 # ananke
 
-ananke is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Sat, 26 Dec 2026.
+ananke is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Sat, 26 Dec 2026.
 
 ananke is a techno and electronica artist based in Spain, with 4 gigs on soundcheck across Madrid. Often billed alongside Dr Kielmannsegge, Esther Summer and LUIS MIRANDA. Next up: Specka, Madrid on Sat 26 Dec.
 
@@ -20,4 +20,4 @@ ananke is a techno and electronica artist based in Spain, with 4 gigs on soundch
 
 Dr Kielmannsegge, Esther Summer, LUIS MIRANDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ananke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ananke/)*

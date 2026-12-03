@@ -1,13 +1,14 @@
 # Hunkut
 
-Hunkut is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Fri, 18 Dec 2026.
+Hunkut is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kockiri, Seoul on Sat, 5 Dec 2026.
 
-Hunkut is a techno and house artist based in France, with 18 gigs on soundcheck across Bangkok, Beijing, Berlin and Chengdu and 4 more. Often billed alongside Feroui, Nymed and Mars O10C. Next up: Pawnshop, Taipei on Fri 18 Dec.
+Hunkut is a techno and house artist based in France, with 19 gigs on soundcheck across Bangkok, Beijing, Berlin and Chengdu and 5 more. Often billed alongside Feroui, Nymed and Mars O10C. Next up: Kockiri, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Kockiri | Seoul |
 | Fri, 18 Dec 2026 | Pawnshop | Taipei |
 
 ## Recently played
@@ -25,4 +26,4 @@ Hunkut is a techno and house artist based in France, with 18 gigs on soundcheck 
 
 Feroui, Nymed, Mars O10C
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hunkut/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hunkut/)*

@@ -1,8 +1,8 @@
 # Joselito
 
-Joselito is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Sun, 13 Dec 2026.
+Joselito is a Club and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Sun, 13 Dec 2026.
 
-Joselito is a house and club artist based in Spain, with 13 gigs on soundcheck across Berlin, Ibiza and Madrid. Often billed alongside Pomboklap, Toni Maravillas and Animal Trainer. Next up: Akasha Las Dalias Club - Ibiza, Ibiza on Sun 13 Dec.
+Joselito is a club and downtempo artist based in Spain, with 13 gigs on soundcheck across Berlin, Ibiza and Madrid. Often billed alongside Pomboklap, Toni Maravillas and Animal Trainer. Next up: Akasha Las Dalias Club - Ibiza, Ibiza on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Joselito is a house and club artist based in Spain, with 13 gigs on soundcheck a
 
 Pomboklap, Toni Maravillas, Animal Trainer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joselito/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joselito/)*

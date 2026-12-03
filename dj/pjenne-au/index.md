@@ -1,8 +1,8 @@
 # Pjenné
 
-Pjenné is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
+Pjenné is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
 
-Pjenné is a techno and tech house artist based in Australia, with 82 gigs on soundcheck across Amsterdam, Athens, Berlin and London and 7 more. Often billed alongside Millú, Andy Hart and Alex Albrecht. Next up: Club 77, Sydney on Sat 5 Dec.
+Pjenné is a techno and house artist based in Australia, with 82 gigs on soundcheck across Amsterdam, Athens, Berlin and London and 7 more. Often billed alongside Millú, Andy Hart and Alex Albrecht. Next up: Club 77, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Pjenné is a techno and tech house artist based in Australia, with 82 gigs on so
 
 Millú, Andy Hart, Alex Albrecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pjenne-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pjenne-au/)*

@@ -1,8 +1,8 @@
 # Lea Jessen
 
-Lea Jessen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 12 Dec 2026.
+Lea Jessen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 12 Dec 2026.
 
-Lea Jessen is a techno and house artist based in Germany, with 14 gigs on soundcheck across Leipzig. Often billed alongside Dorsch, Robag Wruhme and noxsonos. Next up: Distillery, Leipzig on Sat 12 Dec.
+Lea Jessen is a techno and house artist based in Germany, with 14 gigs on soundcheck across Leipzig. Often billed alongside Dorsch, noxsonos and Robag Wruhme. Next up: Distillery, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lea Jessen is a techno and house artist based in Germany, with 14 gigs on soundc
 
 ## Shares bills with
 
-Dorsch, Robag Wruhme, noxsonos
+Dorsch, noxsonos, Robag Wruhme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leajessen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leajessen/)*

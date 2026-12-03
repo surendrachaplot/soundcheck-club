@@ -1,8 +1,8 @@
 # Almuedo
 
-Almuedo is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Fri, 25 Dec 2026.
+Almuedo is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Fri, 25 Dec 2026.
 
-Almuedo is a house and electro artist based in Spain, with 26 gigs on soundcheck across Barcelona, London and Madrid. Often billed alongside Vilalta, arnald and PAULA GM. Next up: Macarena Club, Barcelona on Fri 25 Dec.
+Almuedo is a house and electro artist based in Spain, with 26 gigs on soundcheck across Barcelona, London and Madrid. Often billed alongside arnald, Vilalta and kctus.wav. Next up: Macarena Club, Barcelona on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Almuedo is a house and electro artist based in Spain, with 26 gigs on soundcheck
 
 ## Shares bills with
 
-Vilalta, arnald, PAULA GM
+arnald, Vilalta, kctus.wav
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almuedo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almuedo/)*

@@ -1,6 +1,6 @@
 # Garage Noord
 
-Garage Noord is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Techno with Attitude - Noord Takeover" on Thu, 3 Dec 2026.
+Garage Noord is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Techno with Attitude - Noord Takeover" on Thu, 3 Dec 2026.
 
 Garage Noord is a music venue in Amsterdam listed on soundcheck. 11 upcoming gigs, with line-ups including Aidan, Ambu Bambu, Andrea Costanza and Antilogic and 2 more. See dates, start times and who's playing. Gedempt Hamerkanaal 40, 1012 KM Amsterdam.
 
@@ -23,4 +23,4 @@ Garage Noord is a music venue in Amsterdam listed on soundcheck. 11 upcoming gig
 
 Gedempt Hamerkanaal 40, 1012 KM Amsterdam, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/garage-noord/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/garage-noord/)*

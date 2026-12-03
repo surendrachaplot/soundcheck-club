@@ -1,8 +1,8 @@
 # SDEM
 
-SDEM is a Experimental and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Mon, 28 Dec 2026.
+SDEM is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Mon, 28 Dec 2026.
 
-SDEM is an experimental and idm artist based in United Kingdom, with 10 gigs on soundcheck across Bristol, Leeds, London and Manchester and 2 more. Often billed alongside Rob Hall, Silver Waves and edv3ctor. Next up: The White Hotel, Manchester on Mon 28 Dec.
+SDEM is an experimental and bass artist based in United Kingdom, with 10 gigs on soundcheck across Bristol, Leeds, London and Manchester and 2 more. Often billed alongside edv3ctor, Rob Hall and Silver Waves. Next up: The White Hotel, Manchester on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SDEM is an experimental and idm artist based in United Kingdom, with 10 gigs on 
 
 ## Shares bills with
 
-Rob Hall, Silver Waves, edv3ctor
+edv3ctor, Rob Hall, Silver Waves
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sdem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sdem/)*

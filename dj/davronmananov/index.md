@@ -1,8 +1,8 @@
 # Davron Mananov
 
-Davron Mananov is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Time Out On Pine, Philadelphia on Sat, 5 Dec 2026.
+Davron Mananov is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Time Out On Pine, Philadelphia on Sat, 5 Dec 2026.
 
-Davron Mananov is a house and tech house artist, with 6 gigs on soundcheck across Philadelphia. Often billed alongside Nicole Fiallo and TPATT. Next up: Time Out On Pine, Philadelphia on Sat 5 Dec.
+Davron Mananov is a house and afro house artist, with 6 gigs on soundcheck across Philadelphia. Often billed alongside Nicole Fiallo and TPATT. Next up: Time Out On Pine, Philadelphia on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Davron Mananov is a house and tech house artist, with 6 gigs on soundcheck acros
 
 Nicole Fiallo, TPATT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davronmananov/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davronmananov/)*

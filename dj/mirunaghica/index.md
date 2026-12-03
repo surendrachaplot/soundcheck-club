@@ -1,8 +1,8 @@
 # Miruna Ghica
 
-Miruna Ghica is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Thu, 31 Dec 2026.
+Miruna Ghica is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Joshua Brooks, Manchester on Thu, 31 Dec 2026.
 
-Miruna Ghica is a house and tech house artist based in United Kingdom, with 15 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bristol and 4 more. Often billed alongside Darius Syrossian, Kellie Allen and Dale Hart. Next up: Joshua Brooks, Manchester on Thu 31 Dec.
+Miruna Ghica is a house and garage artist based in United Kingdom, with 15 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bristol and 4 more. Often billed alongside Darius Syrossian, Kellie Allen and Dale Hart. Next up: Joshua Brooks, Manchester on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Miruna Ghica is a house and tech house artist based in United Kingdom, with 15 g
 
 Darius Syrossian, Kellie Allen, Dale Hart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirunaghica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirunaghica/)*

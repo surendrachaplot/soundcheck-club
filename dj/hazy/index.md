@@ -1,6 +1,6 @@
 # Hazy
 
-Hazy is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Private Location, Los Angeles on Sat, 19 Dec 2026.
+Hazy is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Private Location, Los Angeles on Sat, 19 Dec 2026.
 
 Hazy is a house and deep house artist based in United States of America, with 53 gigs on soundcheck across Berlin, Bucharest, Lausanne and London and 5 more. Often billed alongside Chemtrail Johnny, Capes and H.U.D.L. Next up: TBA - Private Location, Los Angeles on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Hazy is a house and deep house artist based in United States of America, with 53
 
 Chemtrail Johnny, Capes, H.U.D.L
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hazy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hazy/)*

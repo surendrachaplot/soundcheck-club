@@ -1,6 +1,6 @@
 # Priku
 
-Priku is a House and Minimal artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
+Priku is a House and Minimal artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
 
 Priku is a house and minimal artist based in Romania, with 194 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 47 more. Often billed alongside Arapu, Sossa and Seth Troxler. Next up: Sable Miami, Miami on Thu 3 Dec.
 
@@ -30,4 +30,4 @@ Priku is a house and minimal artist based in Romania, with 194 gigs on soundchec
 
 Arapu, Sossa, Seth Troxler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/priku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/priku/)*

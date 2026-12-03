@@ -1,6 +1,6 @@
 # Be Svendsen
 
-Be Svendsen is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gazebo, Stockholm on Sat, 27 Feb 2027.
+Be Svendsen is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gazebo, Stockholm on Sat, 27 Feb 2027.
 
 Be Svendsen is a house and afro house artist based in Denmark, with 4 gigs on soundcheck across Amsterdam, Rio de Janeiro and Stockholm. Often billed alongside Monolink, &ME and AMÉMÉ. Next up: Gazebo, Stockholm on Sat 27 Feb.
 
@@ -20,4 +20,4 @@ Be Svendsen is a house and afro house artist based in Denmark, with 4 gigs on so
 
 Monolink, &ME, AMÉMÉ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/besvendsen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/besvendsen/)*

@@ -1,8 +1,8 @@
 # Fideshi
 
-Fideshi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
+Fideshi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
 
-Fideshi is a house and techno artist based in Poland, with 29 gigs on soundcheck across Poznan, Warsaw and Wroclaw. Often billed alongside Easy Audio, Jellin and KinkyOutsider. Next up: Ciało, Wroclaw on Fri 11 Dec.
+Fideshi is a house and techno artist based in Poland, with 29 gigs on soundcheck across Poznan, Warsaw and Wroclaw. Often billed alongside Easy Audio, espoff and Jellin. Next up: Ciało, Wroclaw on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fideshi is a house and techno artist based in Poland, with 29 gigs on soundcheck
 
 ## Shares bills with
 
-Easy Audio, Jellin, KinkyOutsider
+Easy Audio, espoff, Jellin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fideshi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fideshi/)*

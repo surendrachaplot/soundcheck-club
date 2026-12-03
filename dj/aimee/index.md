@@ -1,8 +1,8 @@
 # Aimee
 
-Aimee is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, North on Sat, 23 Jan 2027.
+Aimee is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, North on Sat, 23 Jan 2027.
 
-Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck across Bogotá, Colombia and North. Often billed alongside Alejandra Rosales, AMÉMÉ and Abstract Division. Next up: TBA, North on Sat 23 Jan.
+Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck across Bogotá, Colombia and North. Often billed alongside Alejandra Rosales, Abstract Division and Ado. Next up: TBA, North on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Aimee is a house and techno artist based in Germany, with 9 gigs on soundcheck a
 
 ## Shares bills with
 
-Alejandra Rosales, AMÉMÉ, Abstract Division
+Alejandra Rosales, Abstract Division, Ado
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aimee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aimee/)*

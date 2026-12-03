@@ -1,8 +1,8 @@
 # Pulsum
 
-Pulsum is a Techno and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
+Pulsum is a Techno and Post-Punk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
 
-Pulsum is a techno and post-punk artist based in Canada, with 20 gigs on soundcheck across Montreal. Often billed alongside BUYMEFLOVVERS, CPR Annie and Casa Kobrae. Next up: Bar Datcha, Montreal on Thu 17 Dec.
+Pulsum is a techno and post-punk artist based in Canada, with 20 gigs on soundcheck across Montreal. Often billed alongside BUYMEFLOVVERS, Casa Kobrae and CPR Annie. Next up: Bar Datcha, Montreal on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Pulsum is a techno and post-punk artist based in Canada, with 20 gigs on soundch
 
 ## Shares bills with
 
-BUYMEFLOVVERS, CPR Annie, Casa Kobrae
+BUYMEFLOVVERS, Casa Kobrae, CPR Annie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pulsum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pulsum/)*

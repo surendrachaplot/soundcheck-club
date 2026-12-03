@@ -1,14 +1,15 @@
 # Portable
 
-Portable is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 23 Jan 2027.
+Portable is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 23 Jan 2027.
 
-Portable is a house and techno artist based in France, with 32 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Leipzig and 9 more. Often billed alongside Map.ache, .VRIL and Edward. Next up: ://about blank, Berlin on Sat 23 Jan.
+Portable is a house and techno artist based in France, with 33 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Leipzig and 9 more. Often billed alongside Map.ache, Konstantin and Leafar Legov. Next up: ://about blank, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 23 Jan 2027 | ://about blank | Berlin |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Portable is a house and techno artist based in France, with 32 gigs on soundchec
 
 ## Shares bills with
 
-Map.ache, .VRIL, Edward
+Map.ache, Konstantin, Leafar Legov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/portable/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/portable/)*

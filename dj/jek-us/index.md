@@ -1,8 +1,8 @@
 # Jek (US)
 
-Jek (US) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
+Jek (US) is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - San Francisco, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-Jek (US) is a techno and house artist based in United States of America, with 80 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bogotá and 21 more. Often billed alongside djfix, Matas and adobeprincess. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
+Jek (US) is a techno and house artist based in United States of America, with 80 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bogotá and 21 more. Often billed alongside djfix, adobeprincess and Matas. Next up: TBA - San Francisco, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Jek (US) is a techno and house artist based in United States of America, with 80
 
 ## Shares bills with
 
-djfix, Matas, adobeprincess
+djfix, adobeprincess, Matas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jek-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jek-us/)*

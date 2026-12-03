@@ -1,8 +1,8 @@
 # ME.N.U.
 
-ME.N.U. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Waterhouse Studios, Amsterdam on Thu, 31 Dec 2026.
+ME.N.U. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Waterhouse Studios, Amsterdam on Thu, 31 Dec 2026.
 
-ME.N.U. is a techno and house artist based in North Macedonia, with 7 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside After Affair, BOHNCKE and GLF's. Next up: Waterhouse Studios, Amsterdam on Thu 31 Dec.
+ME.N.U. is a techno and house artist based in North Macedonia, with 7 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside After Affair, almostDan and BOHNCKE. Next up: Waterhouse Studios, Amsterdam on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ ME.N.U. is a techno and house artist based in North Macedonia, with 7 gigs on so
 
 ## Shares bills with
 
-After Affair, BOHNCKE, GLF's
+After Affair, almostDan, BOHNCKE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/me.n.u./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/me.n.u./)*

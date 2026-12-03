@@ -1,6 +1,6 @@
 # Morgan Seatree
 
-Morgan Seatree is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Vaag, Antwerp on Fri, 4 Dec 2026.
+Morgan Seatree is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Vaag, Antwerp on Fri, 4 Dec 2026.
 
 Morgan Seatree is a house and tech house artist based in United Kingdom, with 100 gigs on soundcheck across Amsterdam, Antwerp, Belfast and Birmingham and 28 more. Often billed alongside Kyle Starkey, Diffrent and DART. Next up: Club Vaag, Antwerp on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Morgan Seatree is a house and tech house artist based in United Kingdom, with 10
 
 Kyle Starkey, Diffrent, DART
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morganseatree/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morganseatree/)*

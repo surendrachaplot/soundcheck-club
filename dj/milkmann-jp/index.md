@@ -1,8 +1,8 @@
 # MILKMANN
 
-MILKMANN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tengu Shokudo, Tokyo on Fri, 4 Dec 2026.
+MILKMANN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tengu Shokudo, Tokyo on Fri, 4 Dec 2026.
 
-MILKMANN is a house and techno artist based in Japan, with 12 gigs on soundcheck across Tokyo. Often billed alongside Aoi Kurihara, DJ Flexure and Ippei. Next up: Tengu Shokudo, Tokyo on Fri 4 Dec.
+MILKMANN is a house and techno artist based in Japan, with 12 gigs on soundcheck across Tokyo. Often billed alongside Aoi Kurihara, cirra and DJ Flexure. Next up: Tengu Shokudo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MILKMANN is a house and techno artist based in Japan, with 12 gigs on soundcheck
 
 ## Shares bills with
 
-Aoi Kurihara, DJ Flexure, Ippei
+Aoi Kurihara, cirra, DJ Flexure
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milkmann-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milkmann-jp/)*

@@ -1,6 +1,6 @@
 # Efdemin
 
-Efdemin is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jimmy Jazz, North on Fri, 18 Dec 2026.
+Efdemin is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jimmy Jazz, North on Fri, 18 Dec 2026.
 
 Efdemin is a techno and house artist based in Germany, with 138 gigs on soundcheck across Amsterdam, Athens, Bangkok and Barcelona and 37 more. Often billed alongside Polygonia, Steffi and Virginia. Next up: Jimmy Jazz, North on Fri 18 Dec.
 
@@ -29,4 +29,4 @@ Efdemin is a techno and house artist based in Germany, with 138 gigs on soundche
 
 Polygonia, Steffi, Virginia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/efdemin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/efdemin/)*

@@ -1,6 +1,6 @@
 # Ugo Leone
 
-Ugo Leone is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Millenium Club, Bologna on Sat, 19 Dec 2026.
+Ugo Leone is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Millenium Club, Bologna on Sat, 19 Dec 2026.
 
 Ugo Leone is a house and techno artist based in Italy, with 16 gigs on soundcheck across Barcelona, Bologna and Brussels. Often billed alongside Goodjacobbe, DJ Rou and Matisa. Next up: Millenium Club, Bologna on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ugo Leone is a house and techno artist based in Italy, with 16 gigs on soundchec
 
 Goodjacobbe, DJ Rou, Matisa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ugoleone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ugoleone/)*

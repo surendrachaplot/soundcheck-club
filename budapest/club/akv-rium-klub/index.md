@@ -1,6 +1,6 @@
 # Akvárium Klub
 
-Akvárium Klub is a music venue in Budapest with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Marie Vaunt & more" on Fri, 4 Dec 2026.
+Akvárium Klub is a music venue in Budapest with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Marie Vaunt & more" on Fri, 4 Dec 2026.
 
 Akvárium Klub is a music venue in Budapest listed on soundcheck. 11 upcoming gigs, with line-ups including Alignment, Belocca, Emily Makis and goddard. and 2 more. See dates, start times and who's playing. Budapest Erzsébet tér, 1051 Hungary.
 
@@ -23,4 +23,4 @@ Akvárium Klub is a music venue in Budapest listed on soundcheck. 11 upcoming gi
 
 Budapest Erzsébet tér, 1051 Hungary, Budapest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/akv-rium-klub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/akv-rium-klub/)*

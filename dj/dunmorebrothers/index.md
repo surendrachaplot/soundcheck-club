@@ -1,6 +1,6 @@
 # Dunmore Brothers
 
-Dunmore Brothers is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
+Dunmore Brothers is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
 
 Dunmore Brothers is a house and tech house artist based in United Kingdom, with 61 gigs on soundcheck across Amsterdam, Barcelona, Bristol and Ibiza and 6 more. Often billed alongside Darius Syrossian, Sam Divine and Melé. Next up: Ministry Of Sound, London on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Dunmore Brothers is a house and tech house artist based in United Kingdom, with 
 
 Darius Syrossian, Sam Divine, Melé
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dunmorebrothers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dunmorebrothers/)*

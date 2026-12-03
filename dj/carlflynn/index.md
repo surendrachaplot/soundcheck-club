@@ -1,8 +1,8 @@
 # Carl Flynn
 
-Carl Flynn is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Curveball, Dublin on Fri, 18 Dec 2026.
+Carl Flynn is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Curveball, Dublin on Fri, 18 Dec 2026.
 
-Carl Flynn is a garage and house artist based in Ireland, with 6 gigs on soundcheck across Dublin. Often billed alongside Jalana, Micknasty and angel tabris. Next up: Curveball, Dublin on Fri 18 Dec.
+Carl Flynn is a garage and house artist based in Ireland, with 6 gigs on soundcheck across Dublin. Often billed alongside angel tabris, Jalana and Micknasty. Next up: Curveball, Dublin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Carl Flynn is a garage and house artist based in Ireland, with 6 gigs on soundch
 
 ## Shares bills with
 
-Jalana, Micknasty, angel tabris
+angel tabris, Jalana, Micknasty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlflynn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlflynn/)*

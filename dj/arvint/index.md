@@ -1,6 +1,6 @@
 # Arvin T
 
-Arvin T is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
+Arvin T is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
 
 Arvin T is a techno and house artist based in United States of America, with 101 gigs on soundcheck across Berlin, Chicago, Detroit and Los Angeles and 7 more. Often billed alongside Andi, Eli Escobar and G I N A. Next up: Bossa Nova Civic Club, New York City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Arvin T is a techno and house artist based in United States of America, with 101
 
 Andi, Eli Escobar, G I N A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arvint/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arvint/)*

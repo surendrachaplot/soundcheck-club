@@ -1,8 +1,8 @@
 # Gathaspar
 
-Gathaspar is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 5 Dec 2026.
+Gathaspar is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-Gathaspar is a house and electro artist based in Poland, with 6 gigs on soundcheck across Barcelona, Berlin, Ghent and Munich. Often billed alongside Buzé, Tobi Neumann and Alexey Orlov. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat 5 Dec.
+Gathaspar is an electro and house artist based in Poland, with 6 gigs on soundcheck across Barcelona, Berlin, Ghent and Munich. Often billed alongside Buzé, Tobi Neumann and Alexey Orlov. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Gathaspar is a house and electro artist based in Poland, with 6 gigs on soundche
 
 Buzé, Tobi Neumann, Alexey Orlov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gathaspar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gathaspar/)*

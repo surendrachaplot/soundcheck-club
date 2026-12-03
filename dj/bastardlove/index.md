@@ -1,6 +1,6 @@
 # Bastard Love
 
-Bastard Love is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 26 Dec 2026.
+Bastard Love is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat, 26 Dec 2026.
 
 Bastard Love is a house and electro artist based in Mexico, with 82 gigs on soundcheck across Barcelona, Berlin, Calgary and Guadalajara and 6 more. Often billed alongside Mejia, Ossios and Oliverio Segura. Next up: TBA - Studio Stereo, close to pl. Catalunya, 08007, Barcelona, Barcelona on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Bastard Love is a house and electro artist based in Mexico, with 82 gigs on soun
 
 Mejia, Ossios, Oliverio Segura
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bastardlove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bastardlove/)*

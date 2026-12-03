@@ -1,6 +1,6 @@
 # Ryan Santelises
 
-Ryan Santelises is a Afro House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
+Ryan Santelises is a Afro House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
 
 Ryan Santelises is an afro house and deep house artist based in United States of America, with 11 gigs on soundcheck across Miami and New York City. Often billed alongside Goa'98, Marie Posa and AbueKev. Next up: Boho House Wynwood, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ryan Santelises is an afro house and deep house artist based in United States of
 
 Goa'98, Marie Posa, AbueKev
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryansantelises/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryansantelises/)*

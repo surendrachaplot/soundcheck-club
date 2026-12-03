@@ -1,8 +1,8 @@
 # John Wick
 
-John Wick is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Village Underground Lisboa, Lisbon on Sat, 19 Dec 2026.
+John Wick is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Village Underground Lisboa, Lisbon on Sat, 19 Dec 2026.
 
-John Wick is a techno and club artist based in Portugal, with 21 gigs on soundcheck across Lisbon, London and Los Angeles. Often billed alongside John-E, Alex Pereira and Brianathegemini. Next up: Village Underground Lisboa, Lisbon on Sat 19 Dec.
+John Wick is a techno and club artist based in Portugal, with 21 gigs on soundcheck across Lisbon, London and Los Angeles. Often billed alongside John-E, aalice and Alex Pereira. Next up: Village Underground Lisboa, Lisbon on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ John Wick is a techno and club artist based in Portugal, with 21 gigs on soundch
 
 ## Shares bills with
 
-John-E, Alex Pereira, Brianathegemini
+John-E, aalice, Alex Pereira
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnwick/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnwick/)*

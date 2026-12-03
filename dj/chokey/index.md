@@ -1,8 +1,8 @@
 # Chokey
 
-Chokey is a Garage and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
+Chokey is a Garage and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KC Grad, Belgrade on Fri, 11 Dec 2026.
 
-Chokey is a garage and techno artist based in Serbia, with 8 gigs on soundcheck across Belgrade. Often billed alongside Matkec, SAUD and C-Motion. Next up: KC Grad, Belgrade on Fri 11 Dec.
+Chokey is a garage and techno artist based in Serbia, with 8 gigs on soundcheck across Belgrade. Often billed alongside Matkec, SAUD and agap. Next up: KC Grad, Belgrade on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Chokey is a garage and techno artist based in Serbia, with 8 gigs on soundcheck 
 
 ## Shares bills with
 
-Matkec, SAUD, C-Motion
+Matkec, SAUD, agap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chokey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chokey/)*

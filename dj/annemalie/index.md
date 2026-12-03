@@ -1,14 +1,15 @@
 # Annemalie
 
-Annemalie is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Cologne on Sat, 12 Dec 2026.
+Annemalie is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Cologne on Sat, 12 Dec 2026.
 
-Annemalie is a techno and trance artist based in Germany, with 33 gigs on soundcheck across Berlin, Cologne and Münster. Often billed alongside lollo, HiHat and Ariel (DE). Next up: TBA, Cologne on Sat 12 Dec.
+Annemalie is a techno and trance artist based in Germany, with 34 gigs on soundcheck across Berlin, Cologne and Münster. Often billed alongside lollo, HiHat and Ariel (DE). Next up: TBA, Cologne on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA | Cologne |
+| Mon, 8 Feb 2027 | Gewölbe | Cologne |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Annemalie is a techno and trance artist based in Germany, with 33 gigs on soundc
 
 lollo, HiHat, Ariel (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annemalie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annemalie/)*

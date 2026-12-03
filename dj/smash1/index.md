@@ -1,8 +1,8 @@
 # s:mash
 
-s:mash is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 12 Dec 2026.
+s:mash is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 12 Dec 2026.
 
-s:mash is a techno artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside Jasmin Giovanazzi, DEN!SE and Dave Mech. Next up: ://about blank, Berlin on Sat 12 Dec.
+s:mash is a techno artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside Jasmin Giovanazzi, Dave Mech and DEN!SE. Next up: ://about blank, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ s:mash is a techno artist based in Germany, with 11 gigs on soundcheck across Be
 
 ## Shares bills with
 
-Jasmin Giovanazzi, DEN!SE, Dave Mech
+Jasmin Giovanazzi, Dave Mech, DEN!SE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smash1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smash1/)*

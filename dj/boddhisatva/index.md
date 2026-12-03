@@ -1,6 +1,6 @@
 # Boddhi Satva
 
-Boddhi Satva is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
+Boddhi Satva is a Afro House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 5 Dec 2026.
 
 Boddhi Satva is an afro house and house artist based in Central African Republic, with 31 gigs on soundcheck across Amsterdam, Dortmund / Essen, Ghana and Lisbon and 5 more. Often billed alongside Manoo, Mr Silk and Kapela. Next up: Casa Capitão, Lisbon on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Boddhi Satva is an afro house and house artist based in Central African Republic
 
 Manoo, Mr Silk, Kapela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boddhisatva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boddhisatva/)*

@@ -1,8 +1,8 @@
 # Achille Lombardi
 
-Achille Lombardi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NEO CLUB ROMA, Rome on Fri, 4 Dec 2026.
+Achille Lombardi is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NEO CLUB ROMA, Rome on Fri, 4 Dec 2026.
 
-Achille Lombardi is a house and club artist based in Italy, with 24 gigs on soundcheck across Rome. Often billed alongside Marco Rea, Max Beat and Flavio Rago. Next up: NEO CLUB ROMA, Rome on Fri 4 Dec.
+Achille Lombardi is a club and house artist based in Italy, with 24 gigs on soundcheck across Rome. Often billed alongside Marco Rea, Max Beat and Flavio Rago. Next up: NEO CLUB ROMA, Rome on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Achille Lombardi is a house and club artist based in Italy, with 24 gigs on soun
 
 Marco Rea, Max Beat, Flavio Rago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achillelombardi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achillelombardi/)*

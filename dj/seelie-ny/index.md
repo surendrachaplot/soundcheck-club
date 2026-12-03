@@ -1,8 +1,8 @@
 # SEELIE.
 
-SEELIE. is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn, New-york-city on Sat, 5 Dec 2026.
+SEELIE. is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Brooklyn, New-york-city on Sat, 5 Dec 2026.
 
-SEELIE. is a techno and trance artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside stress tess, Noctus and R-DNA. Next up: TBA - Brooklyn, New York City on Sat 5 Dec.
+SEELIE. is a techno and trance artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside stress tess, masha latte and Noctus. Next up: TBA - Brooklyn, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ SEELIE. is a techno and trance artist based in United States of America, with 5 
 
 ## Shares bills with
 
-stress tess, Noctus, R-DNA
+stress tess, masha latte, Noctus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seelie-ny/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seelie-ny/)*

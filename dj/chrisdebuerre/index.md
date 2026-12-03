@@ -1,14 +1,15 @@
 # Chris de Buerre
 
-Chris de Buerre is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Sat, 5 Dec 2026.
+Chris de Buerre is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Sat, 5 Dec 2026.
 
-Chris de Buerre is a house and disco artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Wildblood and Queenie, S_STEELE and Sam Londt. Next up: Electrowerkz, London on Sat 5 Dec.
+Chris de Buerre is a disco and house artist based in United Kingdom, with 9 gigs on soundcheck across London. Often billed alongside Wildblood and Queenie, S_STEELE and Sam Londt. Next up: Electrowerkz, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Electrowerkz | London |
+| Fri, 11 Dec 2026 | Electrowerkz | London |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ Chris de Buerre is a house and disco artist based in United Kingdom, with 8 gigs
 
 Wildblood and Queenie, S_STEELE, Sam Londt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisdebuerre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chrisdebuerre/)*

@@ -1,8 +1,8 @@
 # Oxia
 
-Oxia is a Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Belle Électrique, South-east on Sat, 19 Dec 2026.
+Oxia is a Techno and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Belle Électrique, South-east on Sat, 19 Dec 2026.
 
-Oxia is a techno and minimal artist based in France, with 35 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 17 more. Often billed alongside Nicolas Masseyeff, Julian Prince and AWEN. Next up: La Belle Électrique, South East on Sat 19 Dec.
+Oxia is a techno and minimal artist based in France, with 35 gigs on soundcheck across Amsterdam, Austin, Barcelona and Belgrade and 17 more. Often billed alongside Nicolas Masseyeff, Julian Prince and Adam Beyer. Next up: La Belle Électrique, South East on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Oxia is a techno and minimal artist based in France, with 35 gigs on soundcheck 
 
 ## Shares bills with
 
-Nicolas Masseyeff, Julian Prince, AWEN
+Nicolas Masseyeff, Julian Prince, Adam Beyer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oxia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oxia/)*

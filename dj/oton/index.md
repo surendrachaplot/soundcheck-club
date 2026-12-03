@@ -1,6 +1,6 @@
 # OTON
 
-OTON is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
+OTON is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Buda BXL, Brussels on Thu, 31 Dec 2026.
 
 OTON is a techno and trance artist based in Belgium, with 58 gigs on soundcheck across Antwerp, Beijing, Berlin and Brussels and 11 more. Often billed alongside Onohno, CAAG and Clara D. Next up: Buda BXL, Brussels on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ OTON is a techno and trance artist based in Belgium, with 58 gigs on soundcheck 
 
 Onohno, CAAG, Clara D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oton/)*

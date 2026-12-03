@@ -1,8 +1,8 @@
 # Tombgirl
 
-Tombgirl is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Fri, 11 Dec 2026.
+Tombgirl is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Mondo, Baltimore on Fri, 11 Dec 2026.
 
-Tombgirl is a techno and hardcore artist based in United States of America, with 5 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Trinity Forever, Babypufff and GOkibstarGO. Next up: Le Mondo, Baltimore on Fri 11 Dec.
+Tombgirl is a hardcore and techno artist based in United States of America, with 5 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Trinity Forever, Babypufff and blankphosphenes. Next up: Le Mondo, Baltimore on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Tombgirl is a techno and hardcore artist based in United States of America, with
 
 ## Shares bills with
 
-Trinity Forever, Babypufff, GOkibstarGO
+Trinity Forever, Babypufff, blankphosphenes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tombgirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tombgirl/)*

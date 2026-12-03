@@ -1,8 +1,8 @@
 # Théo Muller
 
-Théo Muller is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sun, 20 Dec 2026.
+Théo Muller is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sun, 20 Dec 2026.
 
-Théo Muller is a techno and trance artist based in France, with 12 gigs on soundcheck across Lisbon, Lyon, Marseille and Nantes and 1 more. Often billed alongside ojoo, NVST and Salma Rosa. Next up: Macadam, Nantes on Sun 20 Dec.
+Théo Muller is a techno and house artist based in France, with 12 gigs on soundcheck across Lisbon, Lyon, Marseille and Nantes and 1 more. Often billed alongside ojoo, NVST and Salma Rosa. Next up: Macadam, Nantes on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Théo Muller is a techno and trance artist based in France, with 12 gigs on soun
 
 ojoo, NVST, Salma Rosa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theomuller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theomuller/)*

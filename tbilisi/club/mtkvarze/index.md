@@ -1,6 +1,6 @@
 # Mtkvarze
 
-Mtkvarze is a music venue in Tbilisi with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bero • Nikakoi (Live) • Tomma B2B Gio Shengelia • 666uba • cup cup • Natashaforever • jzx000" on Fri, 4 Dec 2026.
+Mtkvarze is a music venue in Tbilisi with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Bero • Nikakoi (Live) • Tomma B2B Gio Shengelia • 666uba • cup cup • Natashaforever • jzx000" on Fri, 4 Dec 2026.
 
 Mtkvarze is a music venue in Tbilisi listed on soundcheck. 4 upcoming gigs, with line-ups including 2ciu, Anketa, Bero and DJ Delorean and 2 more. See dates, start times and who's playing. Left riverbank of Mtkvari (Kura) river, Agladze str.2.
 
@@ -17,4 +17,4 @@ Mtkvarze is a music venue in Tbilisi listed on soundcheck. 4 upcoming gigs, with
 
 Left riverbank of Mtkvari (Kura) river, Agladze str.2, Tbilisi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/mtkvarze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tbilisi/club/mtkvarze/)*

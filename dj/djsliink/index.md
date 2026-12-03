@@ -1,8 +1,8 @@
 # Dj Sliink
 
-Dj Sliink is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
+Dj Sliink is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
 
-Dj Sliink is a club and house artist based in United States of America, with 50 gigs on soundcheck across Atlanta, Austin, Baltimore and Boston and 14 more. Often billed alongside AceMo, Sinistarr and Suzi Analogue. Next up: Paragon, New York City on Fri 22 Jan.
+Dj Sliink is a club and house artist based in United States of America, with 50 gigs on soundcheck across Atlanta, Austin, Baltimore and Boston and 14 more. Often billed alongside AceMo, Sinistarr and ariellenyc. Next up: Paragon, New York City on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dj Sliink is a club and house artist based in United States of America, with 50 
 
 ## Shares bills with
 
-AceMo, Sinistarr, Suzi Analogue
+AceMo, Sinistarr, ariellenyc
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsliink/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsliink/)*

@@ -1,6 +1,6 @@
 # LSB
 
-LSB is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flash, Washington DC on Thu, 10 Dec 2026.
+LSB is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Flash, Washington DC on Thu, 10 Dec 2026.
 
 LSB is a drum & bass and jungle artist based in United Kingdom, with 77 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 33 more. Often billed alongside DRS, Workforce and MC Fox. Next up: Flash, Washington DC on Thu 10 Dec.
 
@@ -28,4 +28,4 @@ LSB is a drum & bass and jungle artist based in United Kingdom, with 77 gigs on 
 
 DRS, Workforce, MC Fox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lsb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lsb/)*

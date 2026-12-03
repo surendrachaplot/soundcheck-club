@@ -1,6 +1,6 @@
 # The Underbank
 
-The Underbank is a music venue in Manchester with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Moovement Open Decks" on Thu, 3 Dec 2026.
+The Underbank is a music venue in Manchester with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Moovement Open Decks" on Thu, 3 Dec 2026.
 
 The Underbank is a music venue in Manchester listed on soundcheck. 7 upcoming gigs, with line-ups including Joey T, KURLZ, Mix-Stress and Moodymanc and 1 more. See dates, start times and who's playing. 27 Great Underbank, Stockport, SK1 1LN.
 
@@ -20,4 +20,4 @@ The Underbank is a music venue in Manchester listed on soundcheck. 7 upcoming gi
 
 27 Great Underbank, Stockport, SK1 1LN, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-underbank/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-underbank/)*

@@ -1,13 +1,14 @@
 # Battygyal
 
-Battygyal is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DIY GREENPOINT, New York City on Thu, 7 Jan 2027.
+Battygyal is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 10 WILSON AVE, New York City on Sat, 12 Dec 2026.
 
-Battygyal is a techno and club artist based in United States of America, with 66 gigs on soundcheck across Baltimore, New York City, Richmond and Washington DC. Often billed alongside znorthy, Heartbreaker and DILUVIA. Next up: TBA - DIY GREENPOINT, New York City on Thu 7 Jan.
+Battygyal is a techno and club artist based in United States of America, with 67 gigs on soundcheck across Baltimore, New York City, Richmond and Washington DC. Often billed alongside znorthy, Heartbreaker and DILUVIA. Next up: TBA - 10 WILSON AVE, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | TBA - 10 WILSON AVE | New York City |
 | Thu, 7 Jan 2027 | TBA - DIY GREENPOINT | New York City |
 
 ## Recently played
@@ -25,4 +26,4 @@ Battygyal is a techno and club artist based in United States of America, with 66
 
 znorthy, Heartbreaker, DILUVIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/battygyal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/battygyal/)*

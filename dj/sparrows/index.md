@@ -1,8 +1,8 @@
 # sparrows
 
-sparrows is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
+sparrows is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
 
-sparrows is a club and experimental artist based in United Kingdom, with 8 gigs on soundcheck across Manchester. Often billed alongside NeoLeo, imyzuli and Lapalace. Next up: The White Hotel, Manchester on Wed 16 Dec.
+sparrows is a club and experimental artist based in United Kingdom, with 8 gigs on soundcheck across Manchester. Often billed alongside imyzuli, NeoLeo and abejisama. Next up: The White Hotel, Manchester on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ sparrows is a club and experimental artist based in United Kingdom, with 8 gigs 
 
 ## Shares bills with
 
-NeoLeo, imyzuli, Lapalace
+imyzuli, NeoLeo, abejisama
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sparrows/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sparrows/)*

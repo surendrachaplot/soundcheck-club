@@ -1,6 +1,6 @@
 # Bread and Butter
 
-Bread and Butter is a music venue in London with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "B.side - Bread & Butter" on Fri, 4 Dec 2026.
+Bread and Butter is a music venue in London with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "B.side - Bread & Butter" on Fri, 4 Dec 2026.
 
 Bread and Butter is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including Any Koh, Carl Rowlinson and EVSKA. See dates, start times and who's playing. 72 rivington street London EC2A 3AY.
 
@@ -15,4 +15,4 @@ Bread and Butter is a music venue in London listed on soundcheck. 2 upcoming gig
 
 72 rivington street London EC2A 3AY, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/bread-and-butter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/bread-and-butter/)*

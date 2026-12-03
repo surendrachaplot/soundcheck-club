@@ -1,6 +1,6 @@
 # Michael Scheppert
 
-Michael Scheppert is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
+Michael Scheppert is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Abercrombie Hotel, Sydney on Sat, 26 Dec 2026.
 
 Michael Scheppert is a techno and psytrance artist based in Australia, with 30 gigs on soundcheck across Melbourne and Sydney. Often billed alongside Bryan Ro, JNTN and Kurly. Next up: Abercrombie Hotel, Sydney on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Michael Scheppert is a techno and psytrance artist based in Australia, with 30 g
 
 Bryan Ro, JNTN, Kurly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelscheppert/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelscheppert/)*

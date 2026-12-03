@@ -1,8 +1,8 @@
 # Fhionn
 
-Fhionn is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hen's Teeth, Dublin on Wed, 23 Dec 2026.
+Fhionn is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hen's Teeth, Dublin on Wed, 23 Dec 2026.
 
-Fhionn is a progressive house and trance artist based in Ireland, with 28 gigs on soundcheck across Berlin and Dublin. Often billed alongside Cashper, Aidan and Asa Tate. Next up: Hen's Teeth, Dublin on Wed 23 Dec.
+Fhionn is a progressive house and trance artist based in Ireland, with 28 gigs on soundcheck across Berlin and Dublin. Often billed alongside Cashper, Aidan and David Diamond. Next up: Hen's Teeth, Dublin on Wed 23 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fhionn is a progressive house and trance artist based in Ireland, with 28 gigs o
 
 ## Shares bills with
 
-Cashper, Aidan, Asa Tate
+Cashper, Aidan, David Diamond
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fhionn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fhionn/)*

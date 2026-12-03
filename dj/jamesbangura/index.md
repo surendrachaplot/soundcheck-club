@@ -1,6 +1,6 @@
 # James Bangura
 
-James Bangura is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at feedbk, New York City on Fri, 4 Dec 2026.
+James Bangura is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at feedbk, New York City on Fri, 4 Dec 2026.
 
 James Bangura is a techno and house artist based in United States of America, with 76 gigs on soundcheck across Amsterdam, Austin, Baltimore and Boston and 20 more. Often billed alongside Nativesun, Black Rave Culture and Amal. Next up: feedbk, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ James Bangura is a techno and house artist based in United States of America, wi
 
 Nativesun, Black Rave Culture, Amal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesbangura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesbangura/)*

@@ -1,6 +1,6 @@
 # Moon Warsaw
 
-Moon Warsaw is a music venue in Warsaw with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MOON PRESENTS: Tripolism" on Sat, 5 Dec 2026.
+Moon Warsaw is a music venue in Warsaw with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MOON PRESENTS: Tripolism" on Sat, 5 Dec 2026.
 
 Moon Warsaw is a music venue in Warsaw listed on soundcheck. 2 upcoming gigs, with line-ups including Konca, Tripolism and WEIKUM. See dates, start times and who's playing. Wioślarska 6, 00-411 Warszawa.
 
@@ -15,4 +15,4 @@ Moon Warsaw is a music venue in Warsaw listed on soundcheck. 2 upcoming gigs, wi
 
 Wioślarska 6, 00-411 Warszawa, Warsaw
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/moon-warsaw/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/moon-warsaw/)*

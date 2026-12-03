@@ -1,6 +1,6 @@
 # EtOH
 
-EtOH is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gorg-O-Mish, Vancouver on Sun, 6 Dec 2026.
+EtOH is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gorg-O-Mish, Vancouver on Sun, 6 Dec 2026.
 
 EtOH is a techno and hardcore artist based in Canada, with 74 gigs on soundcheck across Calgary and Vancouver. Often billed alongside TR4CK ID?, ANTI-NOTHING and ANGEL CANNON. Next up: Gorg-O-Mish, Vancouver on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ EtOH is a techno and hardcore artist based in Canada, with 74 gigs on soundcheck
 
 TR4CK ID?, ANTI-NOTHING, ANGEL CANNON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etoh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etoh/)*

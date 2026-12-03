@@ -1,8 +1,8 @@
 # Seksu
 
-Seksu is a Baile Funk and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Fri, 4 Dec 2026.
+Seksu is a Baile Funk and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Fri, 4 Dec 2026.
 
-Seksu is a baile funk and house artist based in United Kingdom, with 13 gigs on soundcheck across Brighton, London and Manchester. Often billed alongside 3MR., Disco Monde and 3DMA. Next up: Colour Factory, London on Fri 4 Dec.
+Seksu is a baile funk and electro artist based in United Kingdom, with 13 gigs on soundcheck across Brighton, London and Manchester. Often billed alongside 3MR., Disco Monde and 3DMA. Next up: Colour Factory, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Seksu is a baile funk and house artist based in United Kingdom, with 13 gigs on 
 
 3MR., Disco Monde, 3DMA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seksu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seksu/)*

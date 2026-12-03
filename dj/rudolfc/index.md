@@ -1,6 +1,6 @@
 # Rudolf C
 
-Rudolf C is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
+Rudolf C is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mitsuki, Tokyo on Tue, 15 Dec 2026.
 
 Rudolf C is a house and techno artist based in Germany, with 44 gigs on soundcheck across Adelaide, Beijing, Berlin and Chongqing and 13 more. Often billed alongside Alfred Czital, Ashikaga and Balthazar Martinez. Next up: Mitsuki, Tokyo on Tue 15 Dec.
 
@@ -26,4 +26,4 @@ Rudolf C is a house and techno artist based in Germany, with 44 gigs on soundche
 
 Alfred Czital, Ashikaga, Balthazar Martinez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rudolfc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rudolfc/)*

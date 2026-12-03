@@ -1,6 +1,6 @@
 # Helena Guedes
 
-Helena Guedes is a Disco and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Paloma, Barcelona on Thu, 31 Dec 2026.
+Helena Guedes is a Disco and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Paloma, Barcelona on Thu, 31 Dec 2026.
 
 Helena Guedes is a disco and club artist based in Portugal, with 25 gigs on soundcheck across Barcelona, Lisbon, Porto and Rome. Often billed alongside Craig Smith, DJ Spen and Ella Knight. Next up: La Paloma, Barcelona on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Helena Guedes is a disco and club artist based in Portugal, with 25 gigs on soun
 
 Craig Smith, DJ Spen, Ella Knight
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenaguedes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenaguedes/)*

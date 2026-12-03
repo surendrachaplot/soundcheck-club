@@ -1,8 +1,8 @@
 # Rocko Garoni
 
-Rocko Garoni is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
+Rocko Garoni is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
 
-Rocko Garoni is a techno and trance artist based in Germany, with 36 gigs on soundcheck across Berlin, Brussels, Cologne and Dresden and 5 more. Often billed alongside KLING&KLANG, alemiko and CIKO. Next up: ://about blank, Berlin on Sat 19 Dec.
+Rocko Garoni is a techno and trance artist based in Germany, with 36 gigs on soundcheck across Berlin, Brussels, Cologne and Dresden and 5 more. Often billed alongside alemiko, KLING&KLANG and CIKO. Next up: ://about blank, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rocko Garoni is a techno and trance artist based in Germany, with 36 gigs on sou
 
 ## Shares bills with
 
-KLING&KLANG, alemiko, CIKO
+alemiko, KLING&KLANG, CIKO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rockogaroni/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rockogaroni/)*

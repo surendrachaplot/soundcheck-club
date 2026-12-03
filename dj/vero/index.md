@@ -1,8 +1,8 @@
 # Vero
 
-Vero is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Am Hawerkamp, Münster on Fri, 11 Dec 2026.
+Vero is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Am Hawerkamp, Münster on Fri, 11 Dec 2026.
 
-Vero is a techno and tech house artist based in Ukraine, with 17 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Freiburg and 4 more. Often billed alongside Ben Dust, AMBAM and ASLO. Next up: Am Hawerkamp, Münster on Fri 11 Dec.
+Vero is a techno and tech house artist based in Ukraine, with 17 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Freiburg and 4 more. Often billed alongside Ben Dust, Aio and Alexis Hera. Next up: Am Hawerkamp, Münster on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Vero is a techno and tech house artist based in Ukraine, with 17 gigs on soundch
 
 ## Shares bills with
 
-Ben Dust, AMBAM, ASLO
+Ben Dust, Aio, Alexis Hera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vero/)*

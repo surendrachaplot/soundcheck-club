@@ -1,8 +1,8 @@
 # Sammy Legs
 
-Sammy Legs is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Bushwick Location , New York City on Sat, 5 Dec 2026.
+Sammy Legs is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Bushwick Location , New York City on Sat, 5 Dec 2026.
 
-Sammy Legs is a techno and tech house artist based in United States of America, with 15 gigs on soundcheck across Chicago, Melbourne, New York City and San Diego and 4 more. Often billed alongside Chillosophy, Kaipora and Torie. Next up: TBA - Secret Bushwick Location , New York City on Sat 5 Dec.
+Sammy Legs is a techno and house artist based in United States of America, with 15 gigs on soundcheck across Chicago, Melbourne, New York City and San Diego and 4 more. Often billed alongside baby-g, Chillosophy and Kaipora. Next up: TBA - Secret Bushwick Location , New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Sammy Legs is a techno and tech house artist based in United States of America, 
 
 ## Shares bills with
 
-Chillosophy, Kaipora, Torie
+baby-g, Chillosophy, Kaipora
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammylegs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sammylegs/)*

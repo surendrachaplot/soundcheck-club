@@ -1,8 +1,8 @@
 # Fiorella
 
-Fiorella is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Fiorella is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
-Fiorella is a tech house and techno artist based in Italy, with 31 gigs on soundcheck across Austria, Buenos Aires, London and Madrid and 6 more. Often billed alongside Nicola Gavino, YOUniverse and ANXHELA. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
+Fiorella is a tech house and techno artist based in Italy, with 31 gigs on soundcheck across Austria, Buenos Aires, London and Madrid and 6 more. Often billed alongside Nicola Gavino, YOUniverse and Adiel. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fiorella is a tech house and techno artist based in Italy, with 31 gigs on sound
 
 ## Shares bills with
 
-Nicola Gavino, YOUniverse, ANXHELA
+Nicola Gavino, YOUniverse, Adiel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiorella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fiorella/)*

@@ -1,6 +1,6 @@
 # Kasra V
 
-Kasra V is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 12 Dec 2026.
+Kasra V is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Sat, 12 Dec 2026.
 
 Kasra V is a techno and house artist, with 79 gigs on soundcheck across Amsterdam, Antwerp, Beijing and Berlin and 26 more. Often billed alongside Angel D'lite, Marie Malarie and 131bpm. Next up: FOLD, London on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Kasra V is a techno and house artist, with 79 gigs on soundcheck across Amsterda
 
 Angel D'lite, Marie Malarie, 131bpm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kasrav/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kasrav/)*

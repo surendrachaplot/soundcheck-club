@@ -1,8 +1,8 @@
 # Pharma (1)
 
-Pharma (1) is a Electro and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Pharma (1) is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Pharma is an electro and drum & bass artist, with 7 gigs on soundcheck across Barcelona, Denver, Ghent and London and 2 more. Often billed alongside 11th Hour, ASIAN BRAT and Addison Groove. Next up: The Garden Tisno, London on Thu 22 Jul.
+Pharma is a bass and breakbeat artist, with 7 gigs on soundcheck across Barcelona, Denver, Ghent and London and 2 more. Often billed alongside 11th Hour, Addison Groove and Alexandre Laeddis. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Pharma is an electro and drum & bass artist, with 7 gigs on soundcheck across Ba
 
 ## Shares bills with
 
-11th Hour, ASIAN BRAT, Addison Groove
+11th Hour, Addison Groove, Alexandre Laeddis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pharma-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pharma-1/)*

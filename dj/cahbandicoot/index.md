@@ -1,6 +1,6 @@
 # Ca$h Bandicoot
 
-Ca$h Bandicoot is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri, 18 Dec 2026.
+Ca$h Bandicoot is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri, 18 Dec 2026.
 
 Ca$h Bandicoot is a techno and club artist based in United States of America, with 17 gigs on soundcheck across London, Manila, New York City and Seattle and 1 more. Often billed alongside DJ WIFI, Jason Code and Sepha. Next up: Kremwerk-Timbre Room-Cherry Complex, Seattle on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Ca$h Bandicoot is a techno and club artist based in United States of America, wi
 
 DJ WIFI, Jason Code, Sepha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cahbandicoot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cahbandicoot/)*

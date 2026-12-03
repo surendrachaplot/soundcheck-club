@@ -1,6 +1,6 @@
 # ast midori
 
-ast midori is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+ast midori is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
 ast midori is a techno and electro artist based in Japan, with 83 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside 春麗 Chun Li, E.O.U and HSC. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ ast midori is a techno and electro artist based in Japan, with 83 gigs on soundc
 
 春麗 Chun Li, E.O.U, HSC (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astmidori/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/astmidori/)*

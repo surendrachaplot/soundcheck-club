@@ -1,6 +1,6 @@
 # Viot
 
-Viot is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Viot is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Viot is a tech house and house artist based in Brazil, with 37 gigs on soundcheck across Buenos Aires, Chicago, Ibiza and Lisbon and 10 more. Often billed alongside Analu, Antdot and Carl Cox. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -15,6 +15,7 @@ Viot is a tech house and house artist based in Brazil, with 37 gigs on soundchec
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - D-EDGE, Sao Paulo · Fri, 30 Oct 2026
 - TBA - Aeródromo Vilar de Luz - LPVL, 4425 Folgosa, Portugal, Porto · Fri, 18 Sept 2026
 - 77, London · Fri, 11 Sept 2026
@@ -22,10 +23,9 @@ Viot is a tech house and house artist based in Brazil, with 37 gigs on soundchec
 - The William Vale, New York City · Sun, 12 Jul 2026
 - Jolene Downtown Miami, Miami · Fri, 3 Jul 2026
 - TBA - Jet Club, Costanera, Buenos Aires · Sun, 14 Jun 2026
-- Autódromo de Interlagos, Sao Paulo · Fri, 5 Jun 2026
 
 ## Shares bills with
 
 Analu, Antdot, Carl Cox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viot/)*

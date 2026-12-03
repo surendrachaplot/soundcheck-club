@@ -1,8 +1,8 @@
 # Bonza
 
-Bonza is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lanificio 159, Rome on Sat, 5 Dec 2026.
+Bonza is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lanificio 159, Rome on Sat, 5 Dec 2026.
 
-Bonza is a house and techno artist based in Italy, with 33 gigs on soundcheck across Berlin, Bucharest and Rome. Often billed alongside Orli, FRANKIEE and Fabrizio Sala. Next up: Lanificio 159, Rome on Sat 5 Dec.
+Bonza is a house and techno artist based in Italy, with 33 gigs on soundcheck across Berlin, Bucharest and Rome. Often billed alongside Orli, Fabrizio Sala and FRANKIEE. Next up: Lanificio 159, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bonza is a house and techno artist based in Italy, with 33 gigs on soundcheck ac
 
 ## Shares bills with
 
-Orli, FRANKIEE, Fabrizio Sala
+Orli, Fabrizio Sala, FRANKIEE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonza/)*

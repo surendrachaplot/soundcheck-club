@@ -1,8 +1,8 @@
 # rerekat
 
-rerekat is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter, Seoul on Sat, 5 Dec 2026.
+rerekat is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter, Seoul on Sat, 5 Dec 2026.
 
-rerekat is a techno and electro artist based in South Korea, with 48 gigs on soundcheck across Manila, Seoul and Tokyo. Often billed alongside Honn, Yomi and MOVIN.KR. Next up: Shelter, Seoul on Sat 5 Dec.
+rerekat is a techno and electro artist based in South Korea, with 48 gigs on soundcheck across Manila, Seoul and Tokyo. Often billed alongside Honn, Yomi and bumv. Next up: Shelter, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ rerekat is a techno and electro artist based in South Korea, with 48 gigs on sou
 
 ## Shares bills with
 
-Honn, Yomi, MOVIN.KR
+Honn, Yomi, bumv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rerekat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rerekat/)*

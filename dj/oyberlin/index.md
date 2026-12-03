@@ -1,8 +1,8 @@
 # O/Y
 
-O/Y is a Deep House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Thu, 17 Dec 2026.
+O/Y is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Thu, 17 Dec 2026.
 
-O/Y is a deep house and techno artist based in Germany, with 70 gigs on soundcheck across Amsterdam, Basel, Berlin and Dortmund / Essen and 11 more. Often billed alongside Black Mirror Park, Telva and aantz. Next up: Kauz, Zurich on Thu 17 Dec.
+O/Y is a deep house and house artist based in Germany, with 70 gigs on soundcheck across Amsterdam, Basel, Berlin and Dortmund / Essen and 11 more. Often billed alongside aantz, Black Mirror Park and Telva. Next up: Kauz, Zurich on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ O/Y is a deep house and techno artist based in Germany, with 70 gigs on soundche
 
 ## Shares bills with
 
-Black Mirror Park, Telva, aantz
+aantz, Black Mirror Park, Telva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyberlin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oyberlin/)*

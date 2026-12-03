@@ -1,6 +1,6 @@
 # Casa Capitão
 
-Casa Capitão is a music venue in Lisbon with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Boddhi Satva" on Sat, 5 Dec 2026.
+Casa Capitão is a music venue in Lisbon with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Boddhi Satva" on Sat, 5 Dec 2026.
 
 Casa Capitão is a music venue in Lisbon listed on soundcheck. 2 upcoming gigs, with line-ups including Batida, Bernardo Vaz, Billi and Boddhi Satva and 2 more. See dates, start times and who's playing. RUA DO GRILO, 119. 1950-144 LISBOA, PORTUGAL.
 
@@ -15,4 +15,4 @@ Casa Capitão is a music venue in Lisbon listed on soundcheck. 2 upcoming gigs, 
 
 RUA DO GRILO, 119. 1950-144 LISBOA, PORTUGAL, Lisbon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/casa-capit-o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/casa-capit-o/)*

@@ -1,8 +1,8 @@
 # swisherman
 
-swisherman is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 8 Jan 2027.
+swisherman is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 8 Jan 2027.
 
-swisherman is a techno and bass artist based in Australia, with 12 gigs on soundcheck across Canberra and Sydney. Often billed alongside Fashionably Late, Ebony Willis and Karmel Jäger. Next up: Oxford Art Factory, Sydney on Fri 8 Jan.
+swisherman is a bass and techno artist based in Australia, with 12 gigs on soundcheck across Canberra and Sydney. Often billed alongside Fashionably Late, Ebony Willis and Karmel Jäger. Next up: Oxford Art Factory, Sydney on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ swisherman is a techno and bass artist based in Australia, with 12 gigs on sound
 
 Fashionably Late, Ebony Willis, Karmel Jäger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swisherman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/swisherman/)*

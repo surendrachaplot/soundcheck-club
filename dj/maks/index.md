@@ -1,6 +1,6 @@
 # Maks
 
-Maks is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Pawn Shop, Dubai on Fri, 4 Dec 2026.
+Maks is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Pawn Shop, Dubai on Fri, 4 Dec 2026.
 
 Maks is a house and minimal artist based in United Kingdom, with 25 gigs on soundcheck across Bucharest, Dubai, Sofia and Tbilisi and 2 more. Often billed alongside Gescu, BILA and Cap. Next up: Electric Pawn Shop, Dubai on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Maks is a house and minimal artist based in United Kingdom, with 25 gigs on soun
 
 Gescu, BILA, Cap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maks/)*

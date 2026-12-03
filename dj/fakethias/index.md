@@ -1,14 +1,15 @@
 # Fakethias
 
-Fakethias is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blå, Oslo on Fri, 4 Dec 2026.
+Fakethias is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blå, Oslo on Fri, 4 Dec 2026.
 
-Fakethias is a techno and club artist based in Norway, with 33 gigs on soundcheck across Beijing, Berlin, Brussels and Copenhagen and 8 more. Often billed alongside Onleash, sport7000 and TOXE. Next up: Blå, Oslo on Fri 4 Dec.
+Fakethias is a techno and club artist based in Norway, with 34 gigs on soundcheck across Beijing, Berlin, Brussels and Copenhagen and 8 more. Often billed alongside Onleash, sport7000 and TOXE. Next up: Blå, Oslo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Blå | Oslo |
+| Wed, 30 Dec 2026 | H0L0 | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Fakethias is a techno and club artist based in Norway, with 33 gigs on soundchec
 
 Onleash, sport7000, TOXE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakethias/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakethias/)*

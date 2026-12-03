@@ -1,6 +1,6 @@
 # DAV3
 
-DAV3 is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 17 Dec 2026.
+DAV3 is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 17 Dec 2026.
 
 DAV3 is a techno and tech house artist based in Germany, with 134 gigs on soundcheck across Berlin. Often billed alongside ED2000, Bisk and Wiebe Roose. Next up: Der Weiße Hase, Berlin on Thu 17 Dec.
 
@@ -26,4 +26,4 @@ DAV3 is a techno and tech house artist based in Germany, with 134 gigs on soundc
 
 ED2000, Bisk, Wiebe Roose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dav3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dav3/)*

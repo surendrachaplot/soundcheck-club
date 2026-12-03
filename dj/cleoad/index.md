@@ -1,8 +1,8 @@
 # Cleo AD
 
-Cleo AD is a Bass and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Panke, Berlin on Sat, 5 Dec 2026.
+Cleo AD is a Bass and Broken Beat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Panke, Berlin on Sat, 5 Dec 2026.
 
-Cleo AD is a bass and electro artist based in Germany, with 5 gigs on soundcheck across Berlin, Leipzig and Prague. Often billed alongside Monibi, Amy Dabbs and BUKEZ FINEZT. Next up: Panke, Berlin on Sat 5 Dec.
+Cleo AD is a bass and broken beat artist based in Germany, with 5 gigs on soundcheck across Berlin, Leipzig and Prague. Often billed alongside Monibi, Amy Dabbs and audite. Next up: Panke, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Cleo AD is a bass and electro artist based in Germany, with 5 gigs on soundcheck
 
 ## Shares bills with
 
-Monibi, Amy Dabbs, BUKEZ FINEZT
+Monibi, Amy Dabbs, audite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleoad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleoad/)*

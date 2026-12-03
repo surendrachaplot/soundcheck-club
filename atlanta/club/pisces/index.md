@@ -1,6 +1,6 @@
 # Pisces
 
-Pisces is a music venue in Atlanta with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HAAi" on Fri, 4 Dec 2026.
+Pisces is a music venue in Atlanta with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HAAi" on Fri, 4 Dec 2026.
 
 Pisces is a music venue in Atlanta listed on soundcheck. 6 upcoming gigs, with line-ups including Ben UFO, HAAi, juicy and Lilith and 2 more. See dates, start times and who's playing. 483 Edgewood Ave SE, Atlanta Ga 30312.
 
@@ -19,4 +19,4 @@ Pisces is a music venue in Atlanta listed on soundcheck. 6 upcoming gigs, with l
 
 483 Edgewood Ave SE, Atlanta Ga 30312, Atlanta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/atlanta/club/pisces/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/atlanta/club/pisces/)*

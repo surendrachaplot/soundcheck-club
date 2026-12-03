@@ -1,6 +1,6 @@
 # Teo Harouda
 
-Teo Harouda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depo Klub, Zagreb on Sat, 5 Dec 2026.
+Teo Harouda is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depo Klub, Zagreb on Sat, 5 Dec 2026.
 
 Teo Harouda is a techno and house artist based in Croatia, with 95 gigs on soundcheck across Amsterdam, Bratislava, Ibiza and London and 1 more. Often billed alongside Teychee, Fabian Jakopetz and Pavle Phial. Next up: Depo Klub, Zagreb on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Teo Harouda is a techno and house artist based in Croatia, with 95 gigs on sound
 
 Teychee, Fabian Jakopetz, Pavle Phial
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teoharouda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teoharouda/)*

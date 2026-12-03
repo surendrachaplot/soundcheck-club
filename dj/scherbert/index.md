@@ -1,8 +1,8 @@
 # Scherbert
 
-Scherbert is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
+Scherbert is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
 
-Scherbert is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Philipp Rmke, 50PHIE and ATEQ. Next up: Neue Welle, Leipzig on Sat 12 Dec.
+Scherbert is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Philipp Rmke, 50PHIE and aitch. Next up: Neue Welle, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Scherbert is a house and techno artist based in Germany, with 8 gigs on soundche
 
 ## Shares bills with
 
-Philipp Rmke, 50PHIE, ATEQ
+Philipp Rmke, 50PHIE, aitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scherbert/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scherbert/)*

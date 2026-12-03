@@ -1,8 +1,8 @@
 # Catalina (2)
 
-Catalina (2) is a Electronica and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Post Bar, Helsinki on Fri, 11 Dec 2026.
+Catalina (2) is a Bass and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Post Bar, Helsinki on Fri, 11 Dec 2026.
 
-Catalina is an electronica and electro artist based in Argentina, with 6 gigs on soundcheck across Barcelona and Helsinki. Often billed alongside Ana Alves, COULIN and PAULA ZAPY. Next up: Post Bar, Helsinki on Fri 11 Dec.
+Catalina is a bass and breakbeat artist based in Argentina, with 6 gigs on soundcheck across Barcelona and Helsinki. Often billed alongside Ana Alves, COULIN and PAULA ZAPY. Next up: Post Bar, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Catalina is an electronica and electro artist based in Argentina, with 6 gigs on
 
 Ana Alves, COULIN, PAULA ZAPY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catalina-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catalina-2/)*

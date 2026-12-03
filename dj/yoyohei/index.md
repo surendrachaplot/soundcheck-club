@@ -1,6 +1,6 @@
 # YOYOHEI
 
-YOYOHEI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
+YOYOHEI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
 
 YOYOHEI is a house and techno artist based in Japan, with 36 gigs on soundcheck across Tokyo. Often billed alongside Chihoshi, kRs and TORAO. Next up: Oath, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ YOYOHEI is a house and techno artist based in Japan, with 36 gigs on soundcheck 
 
 Chihoshi, kRs (2), TORAO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoyohei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoyohei/)*

@@ -1,6 +1,6 @@
 # Ben Jenkins
 
-Ben Jenkins is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat, 5 Dec 2026.
+Ben Jenkins is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat, 5 Dec 2026.
 
 Ben Jenkins is an acid and house artist based in United States of America, with 8 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Associate, Jackson Lee and Blue Angel. Next up: Jimmy Valentine's Lonely Hearts Club, Washington DC on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ Ben Jenkins is an acid and house artist based in United States of America, with 
 
 Associate, Jackson Lee, Blue Angel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjenkins/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjenkins/)*

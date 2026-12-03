@@ -1,8 +1,8 @@
 # Fredfades
 
-Fredfades is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Siltanen, Helsinki on Fri, 11 Dec 2026.
+Fredfades is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Siltanen, Helsinki on Fri, 11 Dec 2026.
 
-Fredfades is a house and disco artist based in Norway, with 60 gigs on soundcheck across Amsterdam, Bergen, Berlin and Bucharest and 9 more. Often billed alongside Barbara Boeing, CHEWCHEW and DJ Aleksi. Next up: Siltanen, Helsinki on Fri 11 Dec.
+Fredfades is a house and disco artist based in Norway, with 60 gigs on soundcheck across Amsterdam, Bergen, Berlin and Bucharest and 9 more. Often billed alongside Barbara Boeing, CHEWCHEW and Darone Sassounian. Next up: Siltanen, Helsinki on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Fredfades is a house and disco artist based in Norway, with 60 gigs on soundchec
 
 ## Shares bills with
 
-Barbara Boeing, CHEWCHEW, DJ Aleksi
+Barbara Boeing, CHEWCHEW, Darone Sassounian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredfades/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fredfades/)*

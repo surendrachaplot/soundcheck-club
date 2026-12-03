@@ -1,8 +1,8 @@
 # Katra
 
-Katra is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Fri, 4 Dec 2026.
+Katra is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Astron Club, Athens on Fri, 4 Dec 2026.
 
-Katra is a techno and downtempo artist based in Greece, with 54 gigs on soundcheck across Athens, Prague and Tbilisi. Often billed alongside Cirkle, a.metz and ANFS. Next up: Astron Club, Athens on Fri 4 Dec.
+Katra is a techno and downtempo artist based in Greece, with 54 gigs on soundcheck across Athens, Prague and Tbilisi. Often billed alongside a.metz, Cirkle and ANFS. Next up: Astron Club, Athens on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Katra is a techno and downtempo artist based in Greece, with 54 gigs on soundche
 
 ## Shares bills with
 
-Cirkle, a.metz, ANFS
+a.metz, Cirkle, ANFS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katra/)*

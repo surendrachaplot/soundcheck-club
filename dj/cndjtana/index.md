@@ -1,8 +1,8 @@
 # CN DJ TANA
 
-CN DJ TANA is a Afro House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DreamBags Jaguarshoes, London on Wed, 9 Dec 2026.
+CN DJ TANA is a Afro House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DreamBags Jaguarshoes, London on Wed, 9 Dec 2026.
 
-CN DJ TANA is an afro house and amapiano artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside DJ Decimal, Diggz and Toad. Next up: DreamBags Jaguarshoes, London on Wed 9 Dec.
+CN DJ TANA is an afro house and amapiano artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Diggz, DJ Decimal and Toad. Next up: DreamBags Jaguarshoes, London on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ CN DJ TANA is an afro house and amapiano artist based in United Kingdom, with 7 
 
 ## Shares bills with
 
-DJ Decimal, Diggz, Toad
+Diggz, DJ Decimal, Toad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cndjtana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cndjtana/)*

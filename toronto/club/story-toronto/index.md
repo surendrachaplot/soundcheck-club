@@ -1,6 +1,6 @@
 # Story Toronto
 
-Story Toronto is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Paul Thomas - Toronto" on Sat, 5 Dec 2026.
+Story Toronto is a music venue in Toronto with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Paul Thomas - Toronto" on Sat, 5 Dec 2026.
 
 Story Toronto is a music venue in Toronto listed on soundcheck. 1 upcoming gig, with line-ups including Paul Thomas. See dates, start times and who's playing. 214 Adelaide St W, Toronto, ON M5H 1W7, Canada.
 
@@ -14,4 +14,4 @@ Story Toronto is a music venue in Toronto listed on soundcheck. 1 upcoming gig, 
 
 214 Adelaide St W, Toronto, ON M5H 1W7, Canada, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/story-toronto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/story-toronto/)*

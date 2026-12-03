@@ -1,8 +1,8 @@
 # OLEA
 
-OLEA is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Live-Club Bamberg, Nürnberg on Fri, 4 Dec 2026.
+OLEA is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Live-Club Bamberg, Nürnberg on Fri, 4 Dec 2026.
 
-OLEA is a techno and house artist based in Germany, with 64 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Hamburg and 12 more. Often billed alongside Mark Dekoda, Sylvie Miles and Klanglos. Next up: Live-Club Bamberg, Nürnberg on Fri 4 Dec.
+OLEA is a techno and house artist based in Germany, with 65 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Hamburg and 13 more. Often billed alongside Mark Dekoda, Sylvie Miles and Klanglos. Next up: Live-Club Bamberg, Nürnberg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ OLEA is a techno and house artist based in Germany, with 64 gigs on soundcheck a
 | Fri, 4 Dec 2026 | Live-Club Bamberg | Nürnberg |
 | Fri, 11 Dec 2026 | Die Rakete | Nürnberg |
 | Sat, 6 Feb 2027 | Fusion Club | Münster |
+| Sat, 5 Feb 2028 | Fusion Club | M-nster |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ OLEA is a techno and house artist based in Germany, with 64 gigs on soundcheck a
 
 Mark Dekoda, Sylvie Miles, Klanglos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olea/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olea/)*

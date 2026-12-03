@@ -1,6 +1,6 @@
 # Per Pleks
 
-Per Pleks is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar, Belgrade on Sat, 5 Dec 2026.
+Per Pleks is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hangar, Belgrade on Sat, 5 Dec 2026.
 
 Per Pleks is a techno and industrial artist based in Germany, with 118 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 48 more. Often billed alongside Luciid, Alignment and Aphøtic. Next up: Hangar, Belgrade on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Per Pleks is a techno and industrial artist based in Germany, with 118 gigs on s
 
 Luciid, Alignment, Aphøtic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perpleks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perpleks/)*

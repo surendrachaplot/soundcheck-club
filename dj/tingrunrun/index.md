@@ -1,6 +1,6 @@
 # Ting Run Run
 
-Ting Run Run is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
+Ting Run Run is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
 
 Ting Run Run is a house and techno artist based in United Kingdom, with 47 gigs on soundcheck across London and Toronto. Often billed alongside ADRIAN LECA, Deejay Nye and LaAng. Next up: The Greyhound, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Ting Run Run is a house and techno artist based in United Kingdom, with 47 gigs 
 
 ADRIAN LECA, Deejay Nye, LaAng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tingrunrun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tingrunrun/)*

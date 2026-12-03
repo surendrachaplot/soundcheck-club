@@ -1,6 +1,6 @@
 # Stenny
 
-Stenny is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at C115, Berlin on Sat, 5 Dec 2026.
+Stenny is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at C115, Berlin on Sat, 5 Dec 2026.
 
 Stenny is a techno and house artist based in Italy, with 142 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belfast and 29 more. Often billed alongside Zenker Brothers, Tasha and Skee Mask. Next up: C115, Berlin on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Stenny is a techno and house artist based in Italy, with 142 gigs on soundcheck 
 
 Zenker Brothers, Tasha, Skee Mask
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stenny/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stenny/)*

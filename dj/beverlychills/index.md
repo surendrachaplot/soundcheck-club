@@ -1,6 +1,6 @@
 # Beverly Chills
 
-Beverly Chills is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 11 Dec 2026.
+Beverly Chills is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 11 Dec 2026.
 
 Beverly Chills is a techno and house artist, with 70 gigs on soundcheck across Chicago, Los Angeles, San Francisco/Oakland and Seattle. Often billed alongside nonsuit, likeholywine and Papa Xanny. Next up: The Great Northern, San Francisco/Oakland on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Beverly Chills is a techno and house artist, with 70 gigs on soundcheck across C
 
 nonsuit, likeholywine, Papa Xanny
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beverlychills/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beverlychills/)*

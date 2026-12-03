@@ -1,8 +1,8 @@
 # ceviché
 
-ceviché is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Honey's, New York City on Fri, 4 Dec 2026.
+ceviché is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Honey's, New York City on Fri, 4 Dec 2026.
 
-ceviché is a techno and house artist based in United States of America, with 66 gigs on soundcheck across New York City and Tokyo. Often billed alongside SHRAY, Sam Valle and Choo Choo. Next up: Honey's, New York City on Fri 4 Dec.
+ceviché is a house and techno artist based in United States of America, with 66 gigs on soundcheck across New York City and Tokyo. Often billed alongside SHRAY, Sam Valle and Choo Choo. Next up: Honey's, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ ceviché is a techno and house artist based in United States of America, with 66
 
 SHRAY, Sam Valle, Choo Choo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceviche/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceviche/)*

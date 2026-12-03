@@ -1,8 +1,8 @@
 # DIORA
 
-DIORA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 4 Dec 2026.
+DIORA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 4 Dec 2026.
 
-DIORA is a techno and house artist based in South Africa, with 74 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cape Town and 9 more. Often billed alongside Slimfit, BARROSKINI and angelboy. Next up: CLUB RAUM, Amsterdam on Fri 4 Dec.
+DIORA is a techno and house artist based in South Africa, with 74 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cape Town and 9 more. Often billed alongside Slimfit, angelboy and BARROSKINI. Next up: CLUB RAUM, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DIORA is a techno and house artist based in South Africa, with 74 gigs on soundc
 
 ## Shares bills with
 
-Slimfit, BARROSKINI, angelboy
+Slimfit, angelboy, BARROSKINI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diora/)*

@@ -1,6 +1,6 @@
 # Ines Cartas
 
-Ines Cartas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
+Ines Cartas is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
 
 Ines Cartas is a house and techno artist based in Mexico, with 53 gigs on soundcheck across Barcelona, Berlin, Bogotá and Hannover and 5 more. Often billed alongside SENERGI, Fabbs on and Bastard Love. Next up: TBA - Secret Location, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Ines Cartas is a house and techno artist based in Mexico, with 53 gigs on soundc
 
 SENERGI, Fabbs on, Bastard Love
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inescartas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inescartas/)*

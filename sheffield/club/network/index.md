@@ -1,6 +1,6 @@
 # Network
 
-Network is a music venue in Sheffield with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Billy Daniel Bunter & Friends" on Sat, 5 Dec 2026.
+Network is a music venue in Sheffield with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Billy Daniel Bunter & Friends" on Sat, 5 Dec 2026.
 
 Network is a music venue in Sheffield listed on soundcheck. 2 upcoming gigs, with line-ups including Big Ang, DJ SS, DJ Vibes and General Levy and 1 more. See dates, start times and who's playing. 32 Cambridge Street, S1 4HP, Sheffield.
 
@@ -15,4 +15,4 @@ Network is a music venue in Sheffield listed on soundcheck. 2 upcoming gigs, wit
 
 32 Cambridge Street, S1 4HP, Sheffield, Sheffield
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/network/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sheffield/club/network/)*

@@ -1,6 +1,6 @@
 # Brian Smith
 
-Brian Smith is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
+Brian Smith is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 93 Feet East, London on Sat, 12 Dec 2026.
 
 Brian Smith is a tech house and house artist based in United Kingdom, with 86 gigs on soundcheck across Ibiza, London and Malta. Often billed alongside Jerome Six, JAYDAA and Steven Cee. Next up: 93 Feet East, London on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ Brian Smith is a tech house and house artist based in United Kingdom, with 86 gi
 
 Jerome Six, JAYDAA, Steven Cee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/briansmith/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/briansmith/)*

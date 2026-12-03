@@ -1,6 +1,6 @@
 # Kit Kat
 
-Kit Kat is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Fri, 18 Dec 2026.
+Kit Kat is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Fri, 18 Dec 2026.
 
 Kit Kat is a techno and industrial artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside I-SO, Slater (UK) and Almo. Next up: The Flinders, Sydney on Fri 18 Dec.
 
@@ -22,4 +22,4 @@ Kit Kat is a techno and industrial artist based in Australia, with 6 gigs on sou
 
 I-SO, Slater (UK), Almo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitkat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitkat/)*

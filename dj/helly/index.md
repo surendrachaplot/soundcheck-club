@@ -1,8 +1,8 @@
 # Helly
 
-Helly is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at feedbk, New York City on Fri, 11 Dec 2026.
+Helly is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at feedbk, New York City on Fri, 11 Dec 2026.
 
-Helly is a house and techno artist, with 55 gigs on soundcheck across Amsterdam, Athens, Baden W Rttemberg and Barcelona and 21 more. Often billed alongside DJ Tjizza, DJ Senc and Jacopo Latini. Next up: feedbk, New York City on Fri 11 Dec.
+Helly is a house and tech house artist, with 55 gigs on soundcheck across Amsterdam, Athens, Baden W Rttemberg and Barcelona and 21 more. Often billed alongside DJ Tjizza, DJ Senc and Jacopo Latini. Next up: feedbk, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Helly is a house and techno artist, with 55 gigs on soundcheck across Amsterdam,
 
 DJ Tjizza, DJ Senc, Jacopo Latini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helly/)*

@@ -1,6 +1,6 @@
 # Zacharias Tiempo
 
-Zacharias Tiempo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 12 Dec 2026.
+Zacharias Tiempo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Delgalleria - Espa, Helsinki on Sat, 12 Dec 2026.
 
 Zacharias Tiempo is a techno and house artist based in Finland, with 6 gigs on soundcheck across Helsinki. Often billed alongside Ozzy Sahin, VLT (FI) and AKITEK. Next up: Delgalleria - Espa, Helsinki on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ Zacharias Tiempo is a techno and house artist based in Finland, with 6 gigs on s
 
 Ozzy Sahin, VLT (FI), AKITEK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zachariastiempo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zachariastiempo/)*

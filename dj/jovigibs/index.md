@@ -1,6 +1,6 @@
 # JOVIGIBS
 
-JOVIGIBS is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
+JOVIGIBS is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mad Radio Miami, Miami on Fri, 4 Dec 2026.
 
 JOVIGIBS is a house and disco artist based in United States of America, with 40 gigs on soundcheck across Barcelona, Madrid, Mexico City and Miami. Often billed alongside Mutant Pete, True Vine and Bort. Next up: Mad Radio Miami, Miami on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ JOVIGIBS is a house and disco artist based in United States of America, with 40 
 
 Mutant Pete, True Vine, Bort
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jovigibs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jovigibs/)*

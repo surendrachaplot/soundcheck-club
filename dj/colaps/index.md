@@ -1,8 +1,8 @@
 # Colaps
 
-Colaps is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Eleven Hoxton Square, London on Thu, 3 Dec 2026.
+Colaps is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Eleven Hoxton Square, London on Thu, 3 Dec 2026.
 
-Colaps is a house and techno artist based in United Kingdom, with 43 gigs on soundcheck across Barcelona, Ibiza, London and Madrid and 2 more. Often billed alongside Gefra, Jo Cruz and John's. Next up: Eleven Hoxton Square, London on Thu 3 Dec.
+Colaps is a house and disco artist based in United Kingdom, with 43 gigs on soundcheck across Barcelona, Ibiza, London and Madrid and 2 more. Often billed alongside Gefra, Jo Cruz and John's. Next up: Eleven Hoxton Square, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Colaps is a house and techno artist based in United Kingdom, with 43 gigs on sou
 
 Gefra, Jo Cruz, John's
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/colaps/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/colaps/)*

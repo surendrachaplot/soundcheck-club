@@ -1,8 +1,8 @@
 # Victoria Engel
 
-Victoria Engel is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crobar - Buenos Aires, Buenos Aires on Sat, 19 Dec 2026.
+Victoria Engel is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crobar - Buenos Aires, Buenos Aires on Sat, 19 Dec 2026.
 
-Victoria Engel is a techno and tech house artist based in Argentina, with 23 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 2 more. Often billed alongside Chris Liebing, Alessandra Fierro and BYØRN. Next up: Crobar - Buenos Aires, Buenos Aires on Sat 19 Dec.
+Victoria Engel is a techno and tech house artist based in Argentina, with 23 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Buenos Aires and 2 more. Often billed alongside Chris Liebing, alemiko and Alessandra Fierro. Next up: Crobar - Buenos Aires, Buenos Aires on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Victoria Engel is a techno and tech house artist based in Argentina, with 23 gig
 
 ## Shares bills with
 
-Chris Liebing, Alessandra Fierro, BYØRN
+Chris Liebing, alemiko, Alessandra Fierro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/victoriaengel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/victoriaengel/)*

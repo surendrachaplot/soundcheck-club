@@ -1,8 +1,8 @@
 # Human Space Machine
 
-Human Space Machine is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
+Human Space Machine is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
 
-Human Space Machine is a techno and dub techno artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Eversines, Cobahn and Kaap. Next up: UMI, Brussels on Sat 5 Dec.
+Human Space Machine is a techno and ambient artist based in Netherlands, with 58 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 13 more. Often billed alongside Eversines, Cobahn and Kaap. Next up: UMI, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Human Space Machine is a techno and dub techno artist based in Netherlands, with
 
 Eversines, Cobahn, Kaap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humanspacemachine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/humanspacemachine/)*

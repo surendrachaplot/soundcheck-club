@@ -1,8 +1,8 @@
 # Robby East
 
-Robby East is a Progressive House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Petco Park, San-diego on Thu, 31 Dec 2026.
+Robby East is a House and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Petco Park, San-diego on Thu, 31 Dec 2026.
 
-Robby East is a progressive house and house artist based in Netherlands, with 19 gigs on soundcheck across Amsterdam, Chicago, Denver and London and 5 more. Often billed alongside MYRNE, Lane 8 and Rinzen. Next up: Petco Park, San Diego on Thu 31 Dec.
+Robby East is a house and progressive house artist based in Netherlands, with 19 gigs on soundcheck across Amsterdam, Chicago, Denver and London and 5 more. Often billed alongside MYRNE, Lane 8 and Rinzen. Next up: Petco Park, San Diego on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Robby East is a progressive house and house artist based in Netherlands, with 19
 
 MYRNE, Lane 8, Rinzen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robbyeast/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robbyeast/)*

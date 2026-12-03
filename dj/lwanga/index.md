@@ -1,8 +1,8 @@
 # LWANGA
 
-LWANGA is a House and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Fri, 11 Dec 2026.
+LWANGA is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Fri, 11 Dec 2026.
 
-LWANGA is a house and broken beat artist based in United Kingdom, with 9 gigs on soundcheck across London and Nottingham. Often billed alongside Steffi Bricks, Faro and Blue Soup DJ. Next up: Colour Factory, London on Fri 11 Dec.
+LWANGA is a broken beat and house artist based in United Kingdom, with 9 gigs on soundcheck across London and Nottingham. Often billed alongside Steffi Bricks, Faro and Blue Soup DJ. Next up: Colour Factory, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ LWANGA is a house and broken beat artist based in United Kingdom, with 9 gigs on
 
 Steffi Bricks, Faro, Blue Soup DJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lwanga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lwanga/)*

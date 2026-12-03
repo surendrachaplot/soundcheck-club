@@ -1,6 +1,6 @@
 # Freeka
 
-Freeka is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bridge 48, Barcelona on Thu, 3 Dec 2026.
+Freeka is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bridge 48, Barcelona on Thu, 3 Dec 2026.
 
 Freeka is a techno and acid artist based in Italy, with 45 gigs on soundcheck across Barcelona. Often billed alongside ROSS z, DD.MATTS and IZAN CRAMER. Next up: Bridge 48, Barcelona on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Freeka is a techno and acid artist based in Italy, with 45 gigs on soundcheck ac
 
 ROSS z, DD.MATTS, IZAN CRAMER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freeka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freeka/)*

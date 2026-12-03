@@ -1,6 +1,6 @@
 # GET FACE
 
-GET FACE is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
+GET FACE is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
 
 GET FACE is a club and techno artist based in United States of America, with 45 gigs on soundcheck across Baltimore, Miami, New York City and Washington DC. Often billed alongside Franxx, Gabberbitch69 and znorthy. Next up: 618 DC, Washington DC on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ GET FACE is a club and techno artist based in United States of America, with 45 
 
 Franxx, Gabberbitch69, znorthy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/getface/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/getface/)*

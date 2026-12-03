@@ -1,6 +1,6 @@
 # shimosoma
 
-shimosoma is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
+shimosoma is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Fri, 18 Dec 2026.
 
 shimosoma is a techno and house artist based in Japan, with 64 gigs on soundcheck across Tokyo. Often billed alongside Rikuto Shibazaki, Rikuto and Kotaro Shimizu. Next up: HVEN, Tokyo on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ shimosoma is a techno and house artist based in Japan, with 64 gigs on soundchec
 
 Rikuto Shibazaki, Rikuto, Kotaro Shimizu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimosoma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimosoma/)*

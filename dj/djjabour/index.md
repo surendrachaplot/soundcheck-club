@@ -1,6 +1,6 @@
 # DJ Jabour
 
-DJ Jabour is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRAUMA, Rio de Janeiro on Fri, 4 Dec 2026.
+DJ Jabour is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRAUMA, Rio de Janeiro on Fri, 4 Dec 2026.
 
 DJ Jabour is a house and techno artist based in Brazil, with 9 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside NORA (BR), ZEI (Br) and Ananda (BR). Next up: TRAUMA, Rio de Janeiro on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ DJ Jabour is a house and techno artist based in Brazil, with 9 gigs on soundchec
 
 NORA (BR), ZEI (Br), Ananda (BR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjabour/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djjabour/)*

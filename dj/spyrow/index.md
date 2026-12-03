@@ -1,6 +1,6 @@
 # Spyrow
 
-Spyrow is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Twiga Milano, Milan on Thu, 3 Dec 2026.
+Spyrow is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Twiga Milano, Milan on Thu, 3 Dec 2026.
 
 Spyrow is a house and tech house artist based in Italy, with 23 gigs on soundcheck across London, Madrid, Milan and Paris. Often billed alongside Ddcmp, Dante (H501) and Edoardo Tadini. Next up: Twiga Milano, Milan on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Spyrow is a house and tech house artist based in Italy, with 23 gigs on soundche
 
 Ddcmp, Dante (H501), Edoardo Tadini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spyrow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spyrow/)*

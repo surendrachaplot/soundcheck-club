@@ -1,8 +1,8 @@
 # catchycrew
 
-catchycrew is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Donna, Leipzig on Sat, 19 Dec 2026.
+catchycrew is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Donna, Leipzig on Sat, 19 Dec 2026.
 
-catchycrew is a tech house and house artist based in Germany, with 14 gigs on soundcheck across Leipzig. Often billed alongside PERISinLE. Next up: Donna, Leipzig on Sat 19 Dec.
+catchycrew is a house and tech house artist based in Germany, with 14 gigs on soundcheck across Leipzig. Often billed alongside PERISinLE. Next up: Donna, Leipzig on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ catchycrew is a tech house and house artist based in Germany, with 14 gigs on so
 
 PERISinLE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catchycrew/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catchycrew/)*

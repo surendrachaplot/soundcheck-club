@@ -1,6 +1,6 @@
 # Safira
 
-Safira is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Smelteverket, Oslo on Sat, 19 Dec 2026.
+Safira is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Smelteverket, Oslo on Sat, 19 Dec 2026.
 
 Safira is a techno and psytrance artist based in Norway, with 22 gigs on soundcheck across Berlin, Hamburg, Lisbon and Melbourne and 2 more. Often billed alongside Ebony Willis, Bryan Ro and Gwyn. Next up: Smelteverket, Oslo on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Safira is a techno and psytrance artist based in Norway, with 22 gigs on soundch
 
 Ebony Willis, Bryan Ro, Gwyn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/safira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/safira/)*

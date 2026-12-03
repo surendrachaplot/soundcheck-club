@@ -1,8 +1,8 @@
 # ØLMØ
 
-ØLMØ is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
+ØLMØ is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
 
-ØLMØ is a techno and trance artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and Sofia. Often billed alongside Juan San Lucas, Lenny (UK) and Lockhart. Next up: M.O.T, London on Sat 23 Jan.
+ØLMØ is a techno and electro artist based in United Kingdom, with 15 gigs on soundcheck across London, Manchester and Sofia. Often billed alongside gjp81, Juan San Lucas and Lenny (UK). Next up: M.O.T, London on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-Juan San Lucas, Lenny (UK), Lockhart
+gjp81, Juan San Lucas, Lenny (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olmo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olmo-2/)*

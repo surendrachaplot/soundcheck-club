@@ -1,6 +1,6 @@
 # Goa'98
 
-Goa'98 is a Progressive House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
+Goa'98 is a Progressive House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
 
 Goa'98 is a progressive house and afro house artist based in United States of America, with 26 gigs on soundcheck across Miami and Philadelphia. Often billed alongside Ryan Santelises, Kobza and Conosur. Next up: Boho House Wynwood, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Goa'98 is a progressive house and afro house artist based in United States of Am
 
 Ryan Santelises, Kobza, Conosur
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goa98/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/goa98/)*

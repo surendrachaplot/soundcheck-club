@@ -1,13 +1,14 @@
 # FUKCNORMAL
 
-FUKCNORMAL is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Magno, Madrid on Fri, 1 Jan 2027.
+FUKCNORMAL is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Fri, 4 Dec 2026.
 
-FUKCNORMAL is a techno and club artist based in Spain, with 51 gigs on soundcheck across Barcelona, Berlin, Helsinki and Lisbon and 4 more. Often billed alongside Olvido, DJ Final Boss and LVL1. Next up: Club Magno, Madrid on Fri 1 Jan.
+FUKCNORMAL is a techno and club artist based in Spain, with 52 gigs on soundcheck across Barcelona, Berlin, Helsinki and Lisbon and 4 more. Often billed alongside Olvido, DJ Final Boss and lesbiannette. Next up: Core, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Core | Madrid |
 | Fri, 1 Jan 2027 | Club Magno | Madrid |
 
 ## Recently played
@@ -23,6 +24,6 @@ FUKCNORMAL is a techno and club artist based in Spain, with 51 gigs on soundchec
 
 ## Shares bills with
 
-Olvido, DJ Final Boss, LVL1
+Olvido, DJ Final Boss, lesbiannette
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fukcnormal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fukcnormal/)*

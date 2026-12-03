@@ -1,6 +1,6 @@
 # AddlyMuff
 
-AddlyMuff is a Guaracha and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Barba Azul, Mexico City on Fri, 4 Dec 2026.
+AddlyMuff is a Guaracha and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Barba Azul, Mexico City on Fri, 4 Dec 2026.
 
 AddlyMuff is a guaracha and electronica artist based in Mexico, with 18 gigs on soundcheck across Barcelona, Madrid, Mexico City and Prague. Often billed alongside Choi, Amapola Rose and Iris Estefanía. Next up: Barba Azul, Mexico City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ AddlyMuff is a guaracha and electronica artist based in Mexico, with 18 gigs on 
 
 Choi, Amapola Rose, Iris Estefanía
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/addlymuff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/addlymuff/)*

@@ -1,13 +1,14 @@
 # Z.I.P.P.O
 
-Z.I.P.P.O is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Z.I.P.P.O is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OHM, Berlin on Fri, 4 Dec 2026.
 
-Z.I.P.P.O is a techno and house artist based in Italy, with 72 gigs on soundcheck across Athens, Berlin, Boston and Brussels and 17 more. Often billed alongside Asymptote, Fireground and Stephanie Sykes. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
+Z.I.P.P.O is a techno and house artist based in Italy, with 73 gigs on soundcheck across Athens, Berlin, Boston and Brussels and 17 more. Often billed alongside Asymptote, Fireground and Stephanie Sykes. Next up: OHM, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | OHM | Berlin |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Thu, 31 Dec 2026 | Tresor / Globus | Berlin |
 
@@ -26,4 +27,4 @@ Z.I.P.P.O is a techno and house artist based in Italy, with 72 gigs on soundchec
 
 Asymptote, Fireground, Stephanie Sykes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/z.i.p.p.o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/z.i.p.p.o/)*

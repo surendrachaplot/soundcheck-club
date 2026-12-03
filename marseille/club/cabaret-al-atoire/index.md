@@ -1,6 +1,6 @@
 # Cabaret  Aléatoire
 
-Cabaret  Aléatoire is a music venue in Marseille with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dakeez - Marseille" on Fri, 4 Dec 2026.
+Cabaret  Aléatoire is a music venue in Marseille with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dakeez - Marseille" on Fri, 4 Dec 2026.
 
 Cabaret  Aléatoire is a music venue in Marseille listed on soundcheck. 3 upcoming gigs, with line-ups including ADB (FR), Britney Speed (FR) and JOKESONYOU. See dates, start times and who's playing. 41 Rue Jobin, 13003, Marseille.
 
@@ -16,4 +16,4 @@ Cabaret  Aléatoire is a music venue in Marseille listed on soundcheck. 3 upcomi
 
 41 Rue Jobin, 13003, Marseille, Marseille
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/cabaret-al-atoire/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/marseille/club/cabaret-al-atoire/)*

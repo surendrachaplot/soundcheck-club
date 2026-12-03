@@ -1,6 +1,6 @@
 # Kuduxxti
 
-Kuduxxti is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goldener Reiter, Munich on Sat, 5 Dec 2026.
+Kuduxxti is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goldener Reiter, Munich on Sat, 5 Dec 2026.
 
 Kuduxxti is a house and techno artist based in Georgia, with 19 gigs on soundcheck across Munich, Stuttgart and Tbilisi. Often billed alongside Alles Andere, Almedina and Dual Pistols. Next up: Goldener Reiter, Munich on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Kuduxxti is a house and techno artist based in Georgia, with 19 gigs on soundche
 
 Alles Andere, Almedina (2), Dual Pistols
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuduxxti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuduxxti/)*

@@ -1,6 +1,6 @@
 # yo haan
 
-yo haan is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Thu, 31 Dec 2026.
+yo haan is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Thu, 31 Dec 2026.
 
 yo haan is a techno and electro artist based in Czech Republic, with 40 gigs on soundcheck across Bratislava and Prague. Often billed alongside SJ yellow, 3ever and Nina Farrina. Next up: Fuchs2, Prague on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ yo haan is a techno and electro artist based in Czech Republic, with 40 gigs on 
 
 SJ yellow, 3ever, Nina Farrina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yohaan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yohaan/)*

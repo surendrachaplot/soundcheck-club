@@ -1,6 +1,6 @@
 # Polli Panda
 
-Polli Panda is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BRET, Amsterdam on Fri, 4 Dec 2026.
+Polli Panda is a House and Electro artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BRET, Amsterdam on Fri, 4 Dec 2026.
 
 Polli Panda is a house and electro artist based in Czech Republic, with 44 gigs on soundcheck across Amsterdam, Canary Islands, Hannover and Prague and 2 more. Often billed alongside Mo Wrights, Abiba Sokoto and Carlos Valdes. Next up: BRET, Amsterdam on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Polli Panda is a house and electro artist based in Czech Republic, with 44 gigs 
 
 Mo Wrights, Abiba Sokoto, Carlos Valdes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pollipanda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pollipanda/)*

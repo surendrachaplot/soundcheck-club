@@ -1,8 +1,8 @@
 # Jesse Hawk
 
-Jesse Hawk is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at crobar, Cleveland on Fri, 4 Dec 2026.
+Jesse Hawk is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at crobar, Cleveland on Fri, 4 Dec 2026.
 
-Jesse Hawk is a techno and electro artist based in United States of America, with 12 gigs on soundcheck across Cleveland. Often billed alongside Joey Sardelle, Andre Leone and DJ HUSH. Next up: crobar, Cleveland on Fri 4 Dec.
+Jesse Hawk is a techno and electro artist based in United States of America, with 12 gigs on soundcheck across Cleveland. Often billed alongside Joey Sardelle, Andre Leone and Delish. Next up: crobar, Cleveland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jesse Hawk is a techno and electro artist based in United States of America, wit
 
 ## Shares bills with
 
-Joey Sardelle, Andre Leone, DJ HUSH
+Joey Sardelle, Andre Leone, Delish
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessehawk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessehawk/)*

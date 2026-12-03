@@ -1,8 +1,8 @@
 # DZBL
 
-DZBL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
+DZBL is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
 
-DZBL is a techno and trance artist based in Germany, with 18 gigs on soundcheck across Leipzig. Often billed alongside Timstagram, EinfachWinter and KETA PERRY. Next up: elipamanoke, Leipzig on Sat 5 Dec.
+DZBL is a techno and trance artist based in Germany, with 18 gigs on soundcheck across Leipzig. Often billed alongside Timstagram, beccslyn and EinfachWinter. Next up: elipamanoke, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DZBL is a techno and trance artist based in Germany, with 18 gigs on soundcheck 
 
 ## Shares bills with
 
-Timstagram, EinfachWinter, KETA PERRY
+Timstagram, beccslyn, EinfachWinter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dzbl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dzbl/)*

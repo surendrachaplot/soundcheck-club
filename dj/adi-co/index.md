@@ -1,6 +1,6 @@
 # Adi (CO)
 
-Adi (CO) is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Peru on Sat, 5 Dec 2026.
+Adi (CO) is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Peru on Sat, 5 Dec 2026.
 
 Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 32 more. Often billed alongside Unai Trotti, Fais Le Beau and Walrus. Next up: TBA, Peru on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Adi (CO) is a house and techno artist based in Colombia, with 128 gigs on soundc
 
 Unai Trotti, Fais Le Beau, Walrus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adi-co/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adi-co/)*

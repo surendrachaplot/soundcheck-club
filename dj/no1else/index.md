@@ -1,8 +1,8 @@
 # NO1ELSE
 
-NO1ELSE is a Industrial and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at John Doe, Amsterdam on Mon, 7 Dec 2026.
+NO1ELSE is a Hardcore and Industrial artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at John Doe, Amsterdam on Mon, 7 Dec 2026.
 
-NO1ELSE is an industrial and hardcore artist based in Netherlands, with 164 gigs on soundcheck across Amsterdam and Lisbon. Often billed alongside RTDV, Messiahwaits and MINDMISTAKE. Next up: John Doe, Amsterdam on Mon 7 Dec.
+NO1ELSE is a hardcore and industrial artist based in Netherlands, with 164 gigs on soundcheck across Amsterdam and Lisbon. Often billed alongside RTDV, Messiahwaits and MINDMISTAKE. Next up: John Doe, Amsterdam on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ NO1ELSE is an industrial and hardcore artist based in Netherlands, with 164 gigs
 
 RTDV, Messiahwaits, MINDMISTAKE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/no1else/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/no1else/)*

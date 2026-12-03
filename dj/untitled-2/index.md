@@ -1,6 +1,6 @@
 # untitled (2)
 
-untitled (2) is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Sat, 19 Dec 2026.
+untitled (2) is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cakeshop, Seoul on Sat, 19 Dec 2026.
 
 untitled is a club and bass artist based in South Korea, with 57 gigs on soundcheck across Hong Kong, London, Medellin and Seoul and 1 more. Often billed alongside Hyejin, Shins and MOONICE. Next up: Cakeshop, Seoul on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ untitled is a club and bass artist based in South Korea, with 57 gigs on soundch
 
 Hyejin, Shins, MOONICE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/untitled-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/untitled-2/)*

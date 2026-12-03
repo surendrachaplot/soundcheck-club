@@ -1,8 +1,8 @@
 # STYLI
 
-STYLI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moon Club, Bristol on Sat, 12 Dec 2026.
+STYLI is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moon Club, Bristol on Sat, 12 Dec 2026.
 
-STYLI is a house and techno artist based in Cyprus, with 27 gigs on soundcheck across Amsterdam, Bristol, Cardiff and Manchester. Often billed alongside Aly Berry, MTOM and DASHY. Next up: Moon Club, Bristol on Sat 12 Dec.
+STYLI is a house and techno artist based in Cyprus, with 27 gigs on soundcheck across Amsterdam, Bristol, Cardiff and Manchester. Often billed alongside Aly Berry, MTOM and Dani Whylie. Next up: Moon Club, Bristol on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ STYLI is a house and techno artist based in Cyprus, with 27 gigs on soundcheck a
 
 ## Shares bills with
 
-Aly Berry, MTOM, DASHY
+Aly Berry, MTOM, Dani Whylie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/styli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/styli/)*

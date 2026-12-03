@@ -1,8 +1,8 @@
 # Madelaine Jemine
 
-Madelaine Jemine is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
+Madelaine Jemine is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
 
-Madelaine Jemine is a jungle and garage artist based in United Kingdom, with 9 gigs on soundcheck across Leeds, Liverpool, London and Manchester. Often billed alongside ZESTY (UK), ASHTYLR and Amber Rose. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
+Madelaine Jemine is a jungle and garage artist based in United Kingdom, with 9 gigs on soundcheck across Leeds, Liverpool, London and Manchester. Often billed alongside ZESTY (UK), Amber Rose and Amelia Leigh. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Madelaine Jemine is a jungle and garage artist based in United Kingdom, with 9 g
 
 ## Shares bills with
 
-ZESTY (UK), ASHTYLR, Amber Rose
+ZESTY (UK), Amber Rose, Amelia Leigh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madelainejemine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madelainejemine/)*

@@ -1,6 +1,6 @@
 # CARE (2)
 
-CARE (2) is a Disco and Funk / Soul artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Fader, Osaka on Fri, 11 Dec 2026.
+CARE (2) is a Disco and Funk / Soul artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Fader, Osaka on Fri, 11 Dec 2026.
 
 CARE is a disco and funk / soul artist based in United States of America, with 7 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside KEIMIN and UNACHAN. Next up: Bar Fader, Osaka on Fri 11 Dec.
 
@@ -20,4 +20,4 @@ CARE is a disco and funk / soul artist based in United States of America, with 7
 
 KEIMIN, UNACHAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/care-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/care-2/)*

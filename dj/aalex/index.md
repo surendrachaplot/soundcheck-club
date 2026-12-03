@@ -1,6 +1,6 @@
 # AALEX
 
-AALEX is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bunker @ The Rolling Stock, London on Sat, 27 Feb 2027.
+AALEX is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bunker @ The Rolling Stock, London on Sat, 27 Feb 2027.
 
 AALEX is a progressive house and deep house artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Alythia Kwan, MARIUS SEBASTIAN and MEAKIN. Next up: The Bunker @ The Rolling Stock, London on Sat 27 Feb.
 
@@ -24,4 +24,4 @@ AALEX is a progressive house and deep house artist based in United Kingdom, with
 
 Alythia Kwan, MARIUS SEBASTIAN, MEAKIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aalex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aalex/)*

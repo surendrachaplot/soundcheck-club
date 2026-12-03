@@ -1,8 +1,8 @@
 # Σalamandra
 
-Σalamandra is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+Σalamandra is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
-Σalamandra is a techno and tech house artist based in Cyprus, with 5 gigs on soundcheck across Brussels and Cyprus. Often billed alongside DECONOFF, INDY.B and NAD!NE. Next up: Castle Club, Cyprus on Fri 4 Dec.
+Σalamandra is a tech house and techno artist based in Cyprus, with 5 gigs on soundcheck across Brussels and Cyprus. Often billed alongside DECONOFF, INDY.B and NAD!NE. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@
 
 DECONOFF, INDY.B, NAD!NE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salamandra-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salamandra-2/)*

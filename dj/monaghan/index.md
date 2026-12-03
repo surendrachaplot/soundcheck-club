@@ -1,8 +1,8 @@
 # Monaghan
 
-Monaghan is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
+Monaghan is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oslo Hackney, London on Sat, 12 Dec 2026.
 
-Monaghan is a jungle and drum & bass artist based in United Kingdom, with 12 gigs on soundcheck across Bristol, Leeds, Liverpool and London. Often billed alongside Mas Que Nada Brothers, Fez the Kid and Janaway. Next up: Oslo Hackney, London on Sat 12 Dec.
+Monaghan is a drum & bass and jungle artist based in United Kingdom, with 12 gigs on soundcheck across Bristol, Leeds, Liverpool and London. Often billed alongside Mas Que Nada Brothers, Fez the Kid and Janaway. Next up: Oslo Hackney, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Monaghan is a jungle and drum & bass artist based in United Kingdom, with 12 gig
 
 Mas Que Nada Brothers, Fez the Kid, Janaway
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monaghan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monaghan/)*

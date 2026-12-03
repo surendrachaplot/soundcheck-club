@@ -1,8 +1,8 @@
 # KOMLEV
 
-KOMLEV is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
+KOMLEV is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Fri, 15 Jan 2027.
 
-KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundcheck across Los Angeles. Often billed alongside Stepushin, nanaceba and Aaron Paar. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
+KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundcheck across Los Angeles. Often billed alongside nanaceba, Stepushin and Aaron Paar. Next up: TBA - DTLA, Los Angeles on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ KOMLEV is a house and deep house artist based in Ukraine, with 8 gigs on soundch
 
 ## Shares bills with
 
-Stepushin, nanaceba, Aaron Paar
+nanaceba, Stepushin, Aaron Paar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komlev/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/komlev/)*

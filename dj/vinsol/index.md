@@ -1,8 +1,8 @@
 # Vin Sol
 
-Vin Sol is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dark Entries Records, San Francisco/Oakland on Fri, 4 Dec 2026.
+Vin Sol is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Dark Entries Records, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-Vin Sol is a house and disco artist based in United States of America, with 15 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside Brown Amy, Five and Bored Lord. Next up: Dark Entries Records, San Francisco/Oakland on Fri 4 Dec.
+Vin Sol is a house and acid artist based in United States of America, with 15 gigs on soundcheck across New York City and San Francisco/Oakland. Often billed alongside Brown Amy, Five and Bored Lord. Next up: Dark Entries Records, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Vin Sol is a house and disco artist based in United States of America, with 15 g
 
 Brown Amy, Five, Bored Lord
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinsol/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinsol/)*

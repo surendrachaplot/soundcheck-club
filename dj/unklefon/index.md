@@ -1,6 +1,6 @@
 # Unkle Fon
 
-Unkle Fon is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cadavra, Madrid on Thu, 3 Dec 2026.
+Unkle Fon is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cadavra, Madrid on Thu, 3 Dec 2026.
 
 Unkle Fon is a techno and electronica artist based in Spain, with 53 gigs on soundcheck across Barcelona, Ibiza, Madrid and Valencia. Often billed alongside Pyramidal Decode, Ricardo Morales and Gabriel D'or & Bordoy. Next up: Cadavra, Madrid on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Unkle Fon is a techno and electronica artist based in Spain, with 53 gigs on sou
 
 Pyramidal Decode, Ricardo Morales, Gabriel D'or & Bordoy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unklefon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unklefon/)*

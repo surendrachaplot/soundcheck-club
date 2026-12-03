@@ -1,8 +1,8 @@
 # Hrtl
 
-Hrtl is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Krenovka, Czech-republic on Fri, 22 Jan 2027.
+Hrtl is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Krenovka, Czech-republic on Fri, 22 Jan 2027.
 
-Hrtl is a techno and house artist based in Czech Republic, with 20 gigs on soundcheck across Berlin, Czech Republic and Prague. Often billed alongside Fatty M, Nina Farrina and SJ yellow. Next up: Krenovka, Czech Republic on Fri 22 Jan.
+Hrtl is a techno and acid artist based in Czech Republic, with 20 gigs on soundcheck across Berlin, Czech Republic and Prague. Often billed alongside Fatty M, Nina Farrina and SJ yellow. Next up: Krenovka, Czech Republic on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Hrtl is a techno and house artist based in Czech Republic, with 20 gigs on sound
 
 Fatty M, Nina Farrina, SJ yellow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hrtl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hrtl/)*

@@ -1,6 +1,6 @@
 # Esbirra Ibiza
 
-Esbirra Ibiza is a music venue in Ibiza with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "TIMEmACHINE presents MALAMBO — Birthday Party" on Sat, 5 Dec 2026.
+Esbirra Ibiza is a music venue in Ibiza with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "TIMEmACHINE presents MALAMBO — Birthday Party" on Sat, 5 Dec 2026.
 
 Esbirra Ibiza is a music venue in Ibiza listed on soundcheck. 3 upcoming gigs, with line-ups including 4Pleasure, Brunno, Chelu Garcia and Los Suruba and 2 more. See dates, start times and who's playing. Avinguda Punta Arabí, 228, 07849 es Canar, Illes Balears.
 
@@ -16,4 +16,4 @@ Esbirra Ibiza is a music venue in Ibiza listed on soundcheck. 3 upcoming gigs, w
 
 Avinguda Punta Arabí, 228, 07849 es Canar, Illes Balears, Ibiza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/esbirra-ibiza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/ibiza/club/esbirra-ibiza/)*

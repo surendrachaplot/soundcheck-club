@@ -1,8 +1,8 @@
 # Laser
 
-Laser is a Techno and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at R Lounge, Tokyo on Sat, 12 Dec 2026.
+Laser is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at R Lounge, Tokyo on Sat, 12 Dec 2026.
 
-Laser is a techno and hip-hop artist based in Italy, with 13 gigs on soundcheck across Kyoto, Milan, New York City and Osaka and 1 more. Often billed alongside GS Projekt, LØST and Yoshitaka Shirakura. Next up: R Lounge, Tokyo on Sat 12 Dec.
+Laser is a techno and electro artist based in Italy, with 13 gigs on soundcheck across Kyoto, Milan, New York City and Osaka and 1 more. Often billed alongside GS Projekt, LØST and Yoshitaka Shirakura. Next up: R Lounge, Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Laser is a techno and hip-hop artist based in Italy, with 13 gigs on soundcheck 
 
 GS Projekt, LØST, Yoshitaka Shirakura
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laser/)*

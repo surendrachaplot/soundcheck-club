@@ -1,6 +1,6 @@
 # The DBA
 
-The DBA is a music venue in Manchester with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "VALIS 2.0 - The Modern Prometheus" on Thu, 3 Dec 2026.
+The DBA is a music venue in Manchester with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "VALIS 2.0 - The Modern Prometheus" on Thu, 3 Dec 2026.
 
 The DBA is a music venue in Manchester listed on soundcheck. 15 upcoming gigs, with line-ups including 4D, 4STR0, Fastlove and aalice and 2 more. See dates, start times and who's playing. 95 Cheetham Hill Rd, Cheetham Hill, Manchester M8 8PY.
 
@@ -23,4 +23,4 @@ The DBA is a music venue in Manchester listed on soundcheck. 15 upcoming gigs, w
 
 95 Cheetham Hill Rd, Cheetham Hill, Manchester M8 8PY, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-dba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/the-dba/)*

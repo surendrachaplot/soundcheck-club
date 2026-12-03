@@ -1,14 +1,15 @@
 # DJ Suze
 
-DJ Suze is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+DJ Suze is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-DJ Suze is a techno and house artist based in France, with 12 gigs on soundcheck across Paris and Tokyo. Often billed alongside Ploum, Spicy Sofi and Chtak.. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+DJ Suze is a techno and bass artist based in France, with 13 gigs on soundcheck across Madrid, Paris and Tokyo. Often billed alongside Ploum, Spicy Sofi and Chtak.. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Circus Tokyo | Tokyo |
+| Sat, 16 Jan 2027 | EL SÓTANO | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ Suze is a techno and house artist based in France, with 12 gigs on soundcheck
 
 Ploum, Spicy Sofi, Chtak.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsuze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsuze/)*

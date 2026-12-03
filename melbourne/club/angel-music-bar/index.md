@@ -1,6 +1,6 @@
 # Angel Music Bar
 
-Angel Music Bar is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Ultraviolet: Ayebatonye, DJ Possum and Vitamin DJ" on Fri, 4 Dec 2026.
+Angel Music Bar is a music venue in Melbourne with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Ultraviolet: Ayebatonye, DJ Possum and Vitamin DJ" on Fri, 4 Dec 2026.
 
 Angel Music Bar is a music venue in Melbourne listed on soundcheck. 4 upcoming gigs, with line-ups including Anatole Serret, Ayebatonye, Blinky and cash and 2 more. See dates, start times and who's playing. 12 Bourke Street Melbourne, Victoria, Australia.
 
@@ -17,4 +17,4 @@ Angel Music Bar is a music venue in Melbourne listed on soundcheck. 4 upcoming g
 
 12 Bourke Street Melbourne, Victoria, Australia, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/angel-music-bar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/angel-music-bar/)*

@@ -1,8 +1,8 @@
 # Alex Silva
 
-Alex Silva is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Noxe Barcelona, Barcelona on Thu, 3 Dec 2026.
+Alex Silva is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Noxe Barcelona, Barcelona on Thu, 3 Dec 2026.
 
-Alex Silva is a house and tech house artist based in Spain, with 82 gigs on soundcheck across Barcelona and Sydney. Often billed alongside Nesi, GIVIO and Vikki. Next up: Noxe Barcelona, Barcelona on Thu 3 Dec.
+Alex Silva is a house and deep house artist based in Spain, with 82 gigs on soundcheck across Barcelona and Sydney. Often billed alongside Nesi, GIVIO and Vikki. Next up: Noxe Barcelona, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Alex Silva is a house and tech house artist based in Spain, with 82 gigs on soun
 
 Nesi, GIVIO, Vikki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexsilva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexsilva/)*

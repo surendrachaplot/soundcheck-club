@@ -1,8 +1,8 @@
 # Petrachore
 
-Petrachore is a Tech House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
+Petrachore is a Hip-Hop and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Margarita Island Tiki Bar, New York City on Sat, 19 Dec 2026.
 
-Petrachore is a tech house and hip-hop artist, with 6 gigs on soundcheck across Bristol, London and New York City. Often billed alongside AANO, Alejandro and Anahita Shamsaei. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
+Petrachore is a hip-hop and tech house artist, with 6 gigs on soundcheck across Bristol, London and New York City. Often billed alongside AANO, Alejandro and Anahita Shamsaei. Next up: Margarita Island Tiki Bar, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Petrachore is a tech house and hip-hop artist, with 6 gigs on soundcheck across 
 
 AANO, Alejandro (2), Anahita Shamsaei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petrachore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petrachore/)*

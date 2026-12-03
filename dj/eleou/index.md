@@ -1,6 +1,6 @@
 # Eleou
 
-Eleou is a IDM and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Eleou is a IDM and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Eleou is an idm and house artist based in United States of America, with 38 gigs on soundcheck across Athens, Barcelona, Brussels and Greece and 5 more. Often billed alongside Taimur, True Vine and Bort. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Eleou is an idm and house artist based in United States of America, with 38 gigs
 
 Taimur, True Vine, Bort
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eleou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eleou/)*

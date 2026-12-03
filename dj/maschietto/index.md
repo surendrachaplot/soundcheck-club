@@ -1,8 +1,8 @@
 # Maschietto
 
-Maschietto is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Wed, 16 Dec 2026.
+Maschietto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kult, Belgrade on Wed, 16 Dec 2026.
 
-Maschietto is a techno and house artist, with 5 gigs on soundcheck across Belgrade. Often billed alongside LAFRO, Maldito Dimitri and RaxxAmora. Next up: Kult, Belgrade on Wed 16 Dec.
+Maschietto is a house and techno artist, with 5 gigs on soundcheck across Belgrade. Often billed alongside LAFRO, Maldito Dimitri and RaxxAmora. Next up: Kult, Belgrade on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Maschietto is a techno and house artist, with 5 gigs on soundcheck across Belgra
 
 LAFRO, Maldito Dimitri, RaxxAmora
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maschietto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maschietto/)*

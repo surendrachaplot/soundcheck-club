@@ -1,8 +1,8 @@
 # Hagel
 
-Hagel is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
+Hagel is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Fri, 11 Dec 2026.
 
-Hagel is a house and techno artist based in Germany, with 47 gigs on soundcheck across Berlin and Vienna. Often billed alongside Johnny D, Christopher Lawrenz and RAFAELO. Next up: Golden Gate, Berlin on Fri 11 Dec.
+Hagel is a house and electro artist based in Germany, with 47 gigs on soundcheck across Berlin and Vienna. Often billed alongside Johnny D, Christopher Lawrenz and Rafa. Next up: Golden Gate, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hagel is a house and techno artist based in Germany, with 47 gigs on soundcheck 
 
 ## Shares bills with
 
-Johnny D, Christopher Lawrenz, RAFAELO
+Johnny D, Christopher Lawrenz, Rafa (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hagel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hagel/)*

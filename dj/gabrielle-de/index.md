@@ -1,6 +1,6 @@
 # Gabrielle (DE)
 
-Gabrielle (DE) is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
+Gabrielle (DE) is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
 
 Gabrielle (DE) is a techno and drum & bass artist based in Germany, with 61 gigs on soundcheck across Bangkok, Berlin, London and Prague. Often billed alongside ATR DJ-TEAM, JOTAno and GLASSBASS. Next up: ÆDEN, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Gabrielle (DE) is a techno and drum & bass artist based in Germany, with 61 gigs
 
 ATR DJ-TEAM, JOTAno, GLASSBASS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrielle-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrielle-de/)*

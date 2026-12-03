@@ -1,8 +1,8 @@
 # Tomas Station
 
-Tomas Station is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Tomas Station is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Tomas Station is a house and techno artist based in Colombia, with 232 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 40 more. Often billed alongside O.BEE, Ricardo Villalobos and Sonja Moonear. Next up: The Pickle, Miami on Thu 3 Dec.
+Tomas Station is a house and techno artist based in Colombia, with 233 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 40 more. Often billed alongside O.BEE, Ricardo Villalobos and Konstantin. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -14,6 +14,7 @@ Tomas Station is a house and techno artist based in Colombia, with 232 gigs on s
 | Sat, 26 Dec 2026 | Tikal Praia Bar | Brazil |
 | Thu, 31 Dec 2026 | TBA - Aguaverde Wine Lodge  | Uruguay |
 | Tue, 5 Jan 2027 | TBA - Aguaverde Wine Lodge  | Uruguay |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 | Sat, 13 Mar 2027 | fabric | London |
 
 ## Recently played
@@ -29,6 +30,6 @@ Tomas Station is a house and techno artist based in Colombia, with 232 gigs on s
 
 ## Shares bills with
 
-O.BEE, Ricardo Villalobos, Sonja Moonear
+O.BEE, Ricardo Villalobos, Konstantin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasstation/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasstation/)*

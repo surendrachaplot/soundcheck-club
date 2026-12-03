@@ -1,6 +1,6 @@
 # Daora
 
-Daora is a Techno and Psytrance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 11 Dec 2026.
+Daora is a Techno and Psytrance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 11 Dec 2026.
 
 Daora is a techno and psytrance artist, with 104 gigs on soundcheck across Berlin. Often billed alongside Gerrit X, Momentune and monervo. Next up: Der Weiße Hase, Berlin on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Daora is a techno and psytrance artist, with 104 gigs on soundcheck across Berli
 
 Gerrit X, Momentune, monervo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daora/)*

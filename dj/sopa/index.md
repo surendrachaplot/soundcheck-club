@@ -1,8 +1,8 @@
 # SOPA
 
-SOPA is a Techno and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Fri, 18 Dec 2026.
+SOPA is a Reggaeton and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawnshop, Taipei on Fri, 18 Dec 2026.
 
-SOPA is a techno and reggaeton artist based in Taiwan, with 9 gigs on soundcheck across Mexico City, Taipei and Tirana. Often billed alongside Gemnital, Mike Kenta and Elinnn. Next up: Pawnshop, Taipei on Fri 18 Dec.
+SOPA is a reggaeton and techno artist based in Taiwan, with 9 gigs on soundcheck across Mexico City, Taipei and Tirana. Often billed alongside Gemnital, Mike Kenta and Elinnn. Next up: Pawnshop, Taipei on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SOPA is a techno and reggaeton artist based in Taiwan, with 9 gigs on soundcheck
 
 Gemnital, Mike Kenta, Elinnn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopa/)*

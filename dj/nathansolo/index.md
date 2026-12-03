@@ -1,6 +1,6 @@
 # Nathan Solo
 
-Nathan Solo is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Gravière, Geneva on Fri, 11 Dec 2026.
+Nathan Solo is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Gravière, Geneva on Fri, 11 Dec 2026.
 
 Nathan Solo is a techno and breakbeat artist based in Czech Republic, with 14 gigs on soundcheck across Geneva and Prague. Often billed alongside e-garbage, Citty and Dona. Next up: La Gravière, Geneva on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Nathan Solo is a techno and breakbeat artist based in Czech Republic, with 14 gi
 
 e-garbage, Citty, Dona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathansolo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nathansolo/)*

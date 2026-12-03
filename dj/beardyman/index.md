@@ -1,8 +1,8 @@
 # Beardyman
 
-Beardyman is a Bass and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gretchen, Berlin on Fri, 29 Jan 2027.
+Beardyman is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gretchen, Berlin on Fri, 29 Jan 2027.
 
-Beardyman is a bass and hip-hop artist based in United Kingdom, with 7 gigs on soundcheck across Berlin, Budapest, Glasgow and London and 1 more. Often billed alongside Craig Charles, Folamour and Aroop Roy. Next up: Gretchen, Berlin on Fri 29 Jan.
+Beardyman is a bass and breakbeat artist based in United Kingdom, with 7 gigs on soundcheck across Berlin, Budapest, Glasgow and London and 1 more. Often billed alongside Craig Charles, Folamour and Aroop Roy. Next up: Gretchen, Berlin on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Beardyman is a bass and hip-hop artist based in United Kingdom, with 7 gigs on s
 
 Craig Charles, Folamour, Aroop Roy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beardyman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beardyman/)*

@@ -1,6 +1,6 @@
 # Charlatan
 
-Charlatan is a music venue in Ghent with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "We The People - Museumnacht Special" on Thu, 3 Dec 2026.
+Charlatan is a music venue in Ghent with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "We The People - Museumnacht Special" on Thu, 3 Dec 2026.
 
 Charlatan is a music venue in Ghent listed on soundcheck. 5 upcoming gigs, with line-ups including Cherokee (AU), DJ Beast, Dj Licious and Donna and 2 more. See dates, start times and who's playing. Vlasmarkt 6, 9000 Gent, Belgium.
 
@@ -18,4 +18,4 @@ Charlatan is a music venue in Ghent listed on soundcheck. 5 upcoming gigs, with 
 
 Vlasmarkt 6, 9000 Gent, Belgium, Ghent
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/charlatan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/ghent/club/charlatan/)*

@@ -1,6 +1,6 @@
 # ESVEAE
 
-ESVEAE is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Thu, 10 Dec 2026.
+ESVEAE is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Thu, 10 Dec 2026.
 
 ESVEAE is a house and techno artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Berlin, Dresden and Munich and 2 more. Often billed alongside Barmus, Erta Ale and Human Trax. Next up: Fitzroy, Berlin on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ ESVEAE is a house and techno artist based in Germany, with 35 gigs on soundcheck
 
 Barmus, Erta Ale, Human Trax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esveae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esveae/)*

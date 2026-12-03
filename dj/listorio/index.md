@@ -1,8 +1,8 @@
 # LISTORIO
 
-LISTORIO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Helgas Stadtpalast, Mecklenburg-vorpommern on Sat, 19 Dec 2026.
+LISTORIO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Helgas Stadtpalast, Mecklenburg-vorpommern on Sat, 19 Dec 2026.
 
-LISTORIO is a techno and trance artist based in Germany, with 25 gigs on soundcheck across Berlin, Chengdu, Cologne and Hamburg and 3 more. Often billed alongside Katy Rough, Blame the Booker and IGDA. Next up: Helgas Stadtpalast, Mecklenburg Vorpommern on Sat 19 Dec.
+LISTORIO is a techno and trance artist based in Germany, with 25 gigs on soundcheck across Berlin, Chengdu, Cologne and Hamburg and 3 more. Often billed alongside Katy Rough, Blame the Booker and bbymeister. Next up: Helgas Stadtpalast, Mecklenburg Vorpommern on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ LISTORIO is a techno and trance artist based in Germany, with 25 gigs on soundch
 
 ## Shares bills with
 
-Katy Rough, Blame the Booker, IGDA
+Katy Rough, Blame the Booker, bbymeister
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/listorio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/listorio/)*

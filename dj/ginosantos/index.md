@@ -1,13 +1,14 @@
 # Gino Santos
 
-Gino Santos is a Tech House and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Rose, New York City on Tue, 22 Dec 2026.
+Gino Santos is a Tech House and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Rose, New York City on Sun, 6 Dec 2026.
 
-Gino Santos is a tech house and house artist based in United States of America, with 13 gigs on soundcheck across New York City. Often billed alongside Jindo and savion. Next up: The Rose, New York City on Tue 22 Dec.
+Gino Santos is a tech house and house artist based in United States of America, with 14 gigs on soundcheck across New York City. Often billed alongside Jindo and savion. Next up: The Rose, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | The Rose | New York City |
 | Tue, 22 Dec 2026 | The Rose | New York City |
 | Fri, 25 Dec 2026 | The Rose | New York City |
 | Tue, 12 Jan 2027 | The Rose | New York City |
@@ -28,4 +29,4 @@ Gino Santos is a tech house and house artist based in United States of America, 
 
 Jindo, savion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ginosantos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ginosantos/)*

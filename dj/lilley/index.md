@@ -1,6 +1,6 @@
 # Lilley
 
-Lilley is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
+Lilley is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
 
 Lilley is a house and tech house artist based in Netherlands, with 26 gigs on soundcheck across Amsterdam, Bordeaux and Madrid. Often billed alongside Malom, Jesse Shedura and Sam van der Toure. Next up: Club Malasaña, Madrid on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Lilley is a house and tech house artist based in Netherlands, with 26 gigs on so
 
 Malom, Jesse Shedura, Sam van der Toure
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilley/)*

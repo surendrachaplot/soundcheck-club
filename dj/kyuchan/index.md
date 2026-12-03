@@ -1,6 +1,6 @@
 # Kyuchan
 
-Kyuchan is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
+Kyuchan is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sat, 5 Dec 2026.
 
 Kyuchan is a techno and electro artist based in South Korea, with 71 gigs on soundcheck across Bangkok, Beijing, Berlin and Hanoi and 4 more. Often billed alongside chani, Yoel and Hakim.. Next up: TBA, Sydney on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Kyuchan is a techno and electro artist based in South Korea, with 71 gigs on sou
 
 chani, Yoel, Hakim.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyuchan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyuchan/)*

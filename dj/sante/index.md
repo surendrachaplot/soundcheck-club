@@ -1,6 +1,6 @@
 # Santé
 
-Santé is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Main Club, Milan on Sat, 26 Dec 2026.
+Santé is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Main Club, Milan on Sat, 26 Dec 2026.
 
 Santé is a tech house and house artist based in Germany, with 12 gigs on soundcheck across Amsterdam, Barcelona, Frankfurt and London and 5 more. Often billed alongside Ben Rau, Nick Curly and Secondcity. Next up: Main Club, Milan on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Santé is a tech house and house artist based in Germany, with 12 gigs on soundc
 
 Ben Rau, Nick Curly, Secondcity
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sante/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sante/)*

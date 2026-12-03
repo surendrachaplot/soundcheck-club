@@ -1,8 +1,8 @@
 # Mansist
 
-Mansist is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kulturfabrik Löseke, Hannover on Sat, 5 Dec 2026.
+Mansist is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kulturfabrik Löseke, Hannover on Sat, 5 Dec 2026.
 
-Mansist is a techno and industrial artist based in Germany, with 48 gigs on soundcheck across Berlin, Dortmund / Essen, Hannover and Münster and 1 more. Often billed alongside Davitte, KOWOLSKI and IXOS. Next up: Kulturfabrik Löseke, Hannover on Sat 5 Dec.
+Mansist is a techno and hardcore artist based in Germany, with 48 gigs on soundcheck across Berlin, Dortmund / Essen, Hannover and Münster and 1 more. Often billed alongside Davitte, KOWOLSKI and IXOS. Next up: Kulturfabrik Löseke, Hannover on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mansist is a techno and industrial artist based in Germany, with 48 gigs on soun
 
 Davitte, KOWOLSKI, IXOS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mansist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mansist/)*

@@ -1,6 +1,6 @@
 # Giammarco Orsini
 
-Giammarco Orsini is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
+Giammarco Orsini is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DURO, Milan on Fri, 4 Dec 2026.
 
 Giammarco Orsini is a house and techno artist based in Italy, with 194 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bangkok and 47 more. Often billed alongside PARAMIDA, Anthea and Marcolino. Next up: DURO, Milan on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Giammarco Orsini is a house and techno artist based in Italy, with 194 gigs on s
 
 PARAMIDA, Anthea, Marcolino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giammarcoorsini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giammarcoorsini/)*

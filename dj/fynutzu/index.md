@@ -1,6 +1,6 @@
 # Fynutzu
 
-Fynutzu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Fri, 5 Feb 2027.
+Fynutzu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Box, Copenhagen on Fri, 5 Feb 2027.
 
 Fynutzu is a house and techno artist based in Denmark, with 30 gigs on soundcheck across Copenhagen, London and Malmo. Often billed alongside Geroge, Daniel Naad and 7 Levels. Next up: Culture Box, Copenhagen on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Fynutzu is a house and techno artist based in Denmark, with 30 gigs on soundchec
 
 Geroge, Daniel Naad, 7 Levels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fynutzu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fynutzu/)*

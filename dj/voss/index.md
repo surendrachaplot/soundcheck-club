@@ -1,13 +1,14 @@
 # Voss
 
-Voss is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toekomstmuziek, Amsterdam on Fri, 11 Dec 2026.
+Voss is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Fri, 11 Dec 2026.
 
-Voss is a house and tech house artist based in Netherlands, with 23 gigs on soundcheck across Amsterdam. Often billed alongside Daniël, no:attitude and Frank Haag. Next up: Toekomstmuziek, Amsterdam on Fri 11 Dec.
+Voss is a house and minimal artist based in Netherlands, with 24 gigs on soundcheck across Amsterdam. Often billed alongside Daniël, no:attitude and Noach. Next up: Shelter Amsterdam, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Shelter Amsterdam | Amsterdam |
 | Fri, 11 Dec 2026 | Toekomstmuziek | Amsterdam |
 
 ## Recently played
@@ -23,6 +24,6 @@ Voss is a house and tech house artist based in Netherlands, with 23 gigs on soun
 
 ## Shares bills with
 
-Daniël, no:attitude, Frank Haag
+Daniël, no:attitude, Noach
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voss/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/voss/)*

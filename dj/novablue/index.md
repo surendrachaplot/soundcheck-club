@@ -1,6 +1,6 @@
 # Nova Blue
 
-Nova Blue is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Amsterdam, Amsterdam on Sat, 12 Dec 2026.
+Nova Blue is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Basement Amsterdam, Amsterdam on Sat, 12 Dec 2026.
 
 Nova Blue is a house and techno artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Eindhoven, Melbourne and Utrecht. Often billed alongside Ben Techy, BØĘRY and Jeno. Next up: Basement Amsterdam, Amsterdam on Sat 12 Dec.
 
@@ -18,4 +18,4 @@ Nova Blue is a house and techno artist based in Netherlands, with 5 gigs on soun
 
 Ben Techy, BØĘRY, Jeno
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novablue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novablue/)*

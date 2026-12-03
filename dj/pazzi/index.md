@@ -1,8 +1,8 @@
 # Pazzi
 
-Pazzi is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mason Bar, Cyprus on Sat, 26 Dec 2026.
+Pazzi is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mason Bar, Cyprus on Sat, 26 Dec 2026.
 
-Pazzi is a house artist based in Cyprus, with 6 gigs on soundcheck across Cyprus and Warsaw. Often billed alongside Echonomist, AWEN and Adam Beyer. Next up: Mason Bar, Cyprus on Sat 26 Dec.
+Pazzi is a house artist based in Cyprus, with 6 gigs on soundcheck across Cyprus and Warsaw. Often billed alongside Echonomist, Adam Beyer and Adiel. Next up: Mason Bar, Cyprus on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Pazzi is a house artist based in Cyprus, with 6 gigs on soundcheck across Cyprus
 
 ## Shares bills with
 
-Echonomist, AWEN, Adam Beyer
+Echonomist, Adam Beyer, Adiel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pazzi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pazzi/)*

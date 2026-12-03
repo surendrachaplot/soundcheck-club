@@ -1,8 +1,8 @@
 # D'Julz
 
-D'Julz is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at smartbar, Chicago on Sun, 6 Dec 2026.
+D'Julz is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at smartbar, Chicago on Sun, 6 Dec 2026.
 
-D'Julz is a house and tech house artist based in France, with 106 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Beijing and 36 more. Often billed alongside Alexander Skancke, DJ Senc and Shonky. Next up: smartbar, Chicago on Sun 6 Dec.
+D'Julz is a house and minimal artist based in France, with 106 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Beijing and 36 more. Often billed alongside Alexander Skancke, DJ Senc and Shonky. Next up: smartbar, Chicago on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ D'Julz is a house and tech house artist based in France, with 106 gigs on soundc
 
 Alexander Skancke, DJ Senc, Shonky
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djulz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djulz/)*

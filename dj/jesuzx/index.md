@@ -1,8 +1,8 @@
 # JESUZ X
 
-JESUZ X is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
+JESUZ X is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Brooklyn, New York City on Fri, 4 Dec 2026.
 
-JESUZ X is a techno and house artist based in Colombia, with 29 gigs on soundcheck across Barcelona, Berlin, Bogotá and Chicago and 11 more. Often billed alongside Ne/Re/A, Rachel Noon and lost echoes (CO). Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
+JESUZ X is a techno and house artist based in Colombia, with 29 gigs on soundcheck across Barcelona, Berlin, Bogotá and Chicago and 11 more. Often billed alongside Ne/Re/A, lost echoes (CO) and Rachel Noon. Next up: TBA - Brooklyn, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ JESUZ X is a techno and house artist based in Colombia, with 29 gigs on soundche
 
 ## Shares bills with
 
-Ne/Re/A, Rachel Noon, lost echoes (CO)
+Ne/Re/A, lost echoes (CO), Rachel Noon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jesuzx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jesuzx/)*

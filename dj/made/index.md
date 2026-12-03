@@ -1,8 +1,8 @@
 # MADE
 
-MADE is a Balearic and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Mon, 28 Dec 2026.
+MADE is a Balearic and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Mon, 28 Dec 2026.
 
-MADE is a balearic and minimal techno artist based in Germany, with 5 gigs on soundcheck across Amsterdam, Bali, Glasgow and Manchester. Often billed alongside AISHA, ASLO and Afrodeutsche. Next up: The White Hotel, Manchester on Mon 28 Dec.
+MADE is a balearic and minimal techno artist based in Germany, with 5 gigs on soundcheck across Amsterdam, Bali, Glasgow and Manchester. Often billed alongside Afrodeutsche, AISHA and Alexander Koning. Next up: The White Hotel, Manchester on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ MADE is a balearic and minimal techno artist based in Germany, with 5 gigs on so
 
 ## Shares bills with
 
-AISHA, ASLO, Afrodeutsche
+Afrodeutsche, AISHA, Alexander Koning
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/made/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/made/)*

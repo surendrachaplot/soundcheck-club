@@ -1,6 +1,6 @@
 # Freeze HiFi
 
-Freeze HiFi is a music venue in Liverpool with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BEECHY & FRIENDS with TBA" on Thu, 3 Dec 2026.
+Freeze HiFi is a music venue in Liverpool with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BEECHY & FRIENDS with TBA" on Thu, 3 Dec 2026.
 
 Freeze HiFi is a music venue in Liverpool listed on soundcheck. 5 upcoming gigs, with line-ups including Beechy. See dates, start times and who's playing. 82 Wood Street, Liverpool, United Kingdom, L1 4DQ.
 
@@ -18,4 +18,4 @@ Freeze HiFi is a music venue in Liverpool listed on soundcheck. 5 upcoming gigs,
 
 82 Wood Street, Liverpool, United Kingdom, L1 4DQ, Liverpool
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/freeze-hifi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/liverpool/club/freeze-hifi/)*

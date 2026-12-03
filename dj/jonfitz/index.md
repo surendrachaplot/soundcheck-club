@@ -1,8 +1,8 @@
 # Jon Fitz
 
-Jon Fitz is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Sat, 12 Dec 2026.
+Jon Fitz is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Joshua Brooks, Manchester on Sat, 12 Dec 2026.
 
-Jon Fitz is a house and disco artist based in United Kingdom, with 5 gigs on soundcheck across Manchester. Often billed alongside Robbo, Andy Manston and Danny Clockwork. Next up: Joshua Brooks, Manchester on Sat 12 Dec.
+Jon Fitz is a disco and house artist based in United Kingdom, with 5 gigs on soundcheck across Manchester. Often billed alongside Robbo, Andy Manston and Danny Clockwork. Next up: Joshua Brooks, Manchester on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Jon Fitz is a house and disco artist based in United Kingdom, with 5 gigs on sou
 
 Robbo, Andy Manston, Danny Clockwork
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonfitz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonfitz/)*

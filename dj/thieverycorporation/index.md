@@ -1,8 +1,8 @@
 # Thievery Corporation
 
-Thievery Corporation is a Downtempo and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
+Thievery Corporation is a Downtempo and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
 
-Thievery Corporation is a downtempo and electronica artist based in United States of America, with 18 gigs on soundcheck across Amsterdam, Bangalore, Chicago and Houston and 6 more. Often billed alongside DJ Shadow, 4 Hero and ANSWER (IN). Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
+Thievery Corporation is a downtempo and electronica artist based in United States of America, with 18 gigs on soundcheck across Amsterdam, Bangalore, Chicago and Houston and 6 more. Often billed alongside DJ Shadow, 4 Hero and Acid Arab. Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Thievery Corporation is a downtempo and electronica artist based in United State
 
 ## Shares bills with
 
-DJ Shadow, 4 Hero, ANSWER (IN)
+DJ Shadow, 4 Hero, Acid Arab
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thieverycorporation/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thieverycorporation/)*

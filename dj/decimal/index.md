@@ -1,8 +1,8 @@
 # Decimal
 
-Decimal is a Afro House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 5 Dec 2026.
+Decimal is a Afro House and Amapiano artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Sat, 5 Dec 2026.
 
-Decimal is an afro house and tech house artist based in United States of America, with 12 gigs on soundcheck across London. Often billed alongside Supa D, Pioneer and Beezo. Next up: Egg London, London on Sat 5 Dec.
+Decimal is an afro house and amapiano artist based in United States of America, with 12 gigs on soundcheck across London. Often billed alongside Supa D, Pioneer and Beezo. Next up: Egg London, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Decimal is an afro house and tech house artist based in United States of America
 
 Supa D, Pioneer, Beezo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decimal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decimal/)*

@@ -1,6 +1,6 @@
 # Jamie Duggan
 
-Jamie Duggan is a Bass and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FORGE, Sheffield on Sun, 27 Dec 2026.
+Jamie Duggan is a Bass and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FORGE, Sheffield on Sun, 27 Dec 2026.
 
 Jamie Duggan is a bass and drum & bass artist based in United Kingdom, with 33 gigs on soundcheck across Birmingham, Leeds, London and Manchester and 1 more. Often billed alongside Chad Harrison, DJ Q and Big Ang. Next up: FORGE, Sheffield on Sun 27 Dec.
 
@@ -26,4 +26,4 @@ Jamie Duggan is a bass and drum & bass artist based in United Kingdom, with 33 g
 
 Chad Harrison, DJ Q, Big Ang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamieduggan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamieduggan/)*

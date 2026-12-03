@@ -1,6 +1,6 @@
 # LAZLO
 
-LAZLO is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 18 Dec 2026.
+LAZLO is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Fri, 18 Dec 2026.
 
 LAZLO is a techno and electro artist based in United Kingdom, with 88 gigs on soundcheck across Berlin, Dundee, Edinburgh and Galway and 3 more. Often billed alongside Quail, DDSIX and Schism. Next up: EXIT Glasgow, Glasgow on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ LAZLO is a techno and electro artist based in United Kingdom, with 88 gigs on so
 
 Quail, DDSIX, Schism
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazlo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazlo/)*

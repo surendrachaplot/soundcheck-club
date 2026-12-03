@@ -1,8 +1,8 @@
 # Kevin Domanski
 
-Kevin Domanski is a Tech House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
+Kevin Domanski is a Minimal Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
-Kevin Domanski is a tech house and minimal techno artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside Daniel Broesecke, Flo Pirke and Murphy. Next up: Golden Gate, Berlin on Fri 4 Dec.
+Kevin Domanski is a minimal techno and tech house artist based in Germany, with 11 gigs on soundcheck across Berlin. Often billed alongside beccs, Daniel Broesecke and Flo Pirke. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kevin Domanski is a tech house and minimal techno artist based in Germany, with 
 
 ## Shares bills with
 
-Daniel Broesecke, Flo Pirke, Murphy
+beccs, Daniel Broesecke, Flo Pirke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevindomanski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevindomanski/)*

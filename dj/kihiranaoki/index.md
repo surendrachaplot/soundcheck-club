@@ -1,8 +1,8 @@
 # Kihira Naoki
 
-Kihira Naoki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club (o)Utopos, Chubu on Fri, 4 Dec 2026.
+Kihira Naoki is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club (o)Utopos, Chubu on Fri, 4 Dec 2026.
 
-Kihira Naoki is a techno and house artist based in Japan, with 17 gigs on soundcheck across Chubu, Kyoto, Osaka and Tokyo. Often billed alongside DJ SAKI, DJ Compufunk and Deepbass. Next up: Club (o)Utopos, Chubu on Fri 4 Dec.
+Kihira Naoki is a techno and house artist based in Japan, with 17 gigs on soundcheck across Chubu, Kyoto, Osaka and Tokyo. Often billed alongside DJ SAKI, Deepbass and DJ Compufunk. Next up: Club (o)Utopos, Chubu on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kihira Naoki is a techno and house artist based in Japan, with 17 gigs on soundc
 
 ## Shares bills with
 
-DJ SAKI, DJ Compufunk, Deepbass
+DJ SAKI, Deepbass, DJ Compufunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kihiranaoki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kihiranaoki/)*

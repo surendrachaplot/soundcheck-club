@@ -1,6 +1,6 @@
 # TRANSMISSION DC
 
-TRANSMISSION DC is a music venue in Washington DC with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Relay: Bass Wednesdays" on Wed, 2 Dec 2026.
+TRANSMISSION DC is a music venue in Washington DC with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Relay: Bass Wednesdays" on Wed, 2 Dec 2026.
 
 TRANSMISSION DC is a music venue in Washington DC listed on soundcheck. 14 upcoming gigs, with line-ups including Afr0delic, bunnyboygirl, cash.liss and Cobrastrk and 2 more. See dates, start times and who's playing. 1353 H st NE, Washington, DC, 20002.
 
@@ -23,4 +23,4 @@ TRANSMISSION DC is a music venue in Washington DC listed on soundcheck. 14 upcom
 
 1353 H st NE, Washington, DC, 20002, Washington DC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/transmission-dc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/washingtondc/club/transmission-dc/)*

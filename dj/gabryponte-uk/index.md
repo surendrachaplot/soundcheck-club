@@ -1,8 +1,8 @@
 # Gabry Ponte
 
-Gabry Ponte is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stadthalle Graz, Austria on Sat, 9 Jan 2027.
+Gabry Ponte is a Club and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stadthalle Graz, Austria on Sat, 9 Jan 2027.
 
-Gabry Ponte is a techno and club artist based in Italy, with 16 gigs on soundcheck across Amsterdam, Austria, Bologna and Bucharest and 6 more. Often billed alongside 999999999, ADIN and Adam Beyer. Next up: Stadthalle Graz, Austria on Sat 9 Jan.
+Gabry Ponte is a club and electro artist based in Italy, with 16 gigs on soundcheck across Amsterdam, Austria, Bologna and Bucharest and 6 more. Often billed alongside 999999999, Adam Beyer and ADIN. Next up: Stadthalle Graz, Austria on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Gabry Ponte is a techno and club artist based in Italy, with 16 gigs on soundche
 
 ## Shares bills with
 
-999999999, ADIN, Adam Beyer
+999999999, Adam Beyer, ADIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabryponte-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabryponte-uk/)*

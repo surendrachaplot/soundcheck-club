@@ -1,6 +1,6 @@
 # NORO$T
 
-NORO$T is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
+NORO$T is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
 
 NORO$T is a techno and trance artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 7 more. Often billed alongside BZZHOUND, Fenrick and Linapary. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ NORO$T is a techno and trance artist based in Spain, with 16 gigs on soundcheck 
 
 BZZHOUND, Fenrick, Linapary
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/norot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/norot/)*

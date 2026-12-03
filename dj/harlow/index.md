@@ -1,8 +1,8 @@
 # HARLØW
 
-HARLØW is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 15 Jan 2027.
+HARLØW is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 15 Jan 2027.
 
-HARLØW is a techno and trance artist based in United Kingdom, with 23 gigs on soundcheck across Brighton and London. Often billed alongside Døra, Jack Jeffrey and DSD uk. Next up: fabric, London on Fri 15 Jan.
+HARLØW is a techno and house artist based in United Kingdom, with 23 gigs on soundcheck across Brighton and London. Often billed alongside Døra, Jack Jeffrey and DSD uk. Next up: fabric, London on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ HARLØW is a techno and trance artist based in United Kingdom, with 23 gigs on s
 
 Døra, Jack Jeffrey, DSD uk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harlow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/harlow/)*

@@ -1,8 +1,8 @@
 # Esteban De Haro
 
-Esteban De Haro is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
+Esteban De Haro is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Fri, 4 Dec 2026.
 
-Esteban De Haro is a house and minimal artist based in Mexico, with 22 gigs on soundcheck across Berlin, Hamburg, Mexico City and Prague. Often billed alongside Flandez, Pia Kauitl and Audio Werner. Next up: Golden Gate, Berlin on Fri 4 Dec.
+Esteban De Haro is a house and downtempo artist based in Mexico, with 22 gigs on soundcheck across Berlin, Hamburg, Mexico City and Prague. Often billed alongside Flandez, Pia Kauitl and Audio Werner. Next up: Golden Gate, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Esteban De Haro is a house and minimal artist based in Mexico, with 22 gigs on s
 
 Flandez, Pia Kauitl, Audio Werner
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estebandeharo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estebandeharo/)*

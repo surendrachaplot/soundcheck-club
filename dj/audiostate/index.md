@@ -1,8 +1,8 @@
 # Audio State
 
-Audio State is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nether Club, Bucharest on Fri, 18 Dec 2026.
+Audio State is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nether Club, Bucharest on Fri, 18 Dec 2026.
 
-Audio State is a techno and house artist, with 6 gigs on soundcheck across Berlin and Bucharest. Often billed alongside Epicx, FILTRACK and Fab Massimo. Next up: Nether Club, Bucharest on Fri 18 Dec.
+Audio State is a techno and acid artist, with 6 gigs on soundcheck across Berlin and Bucharest. Often billed alongside Epicx, Fab Massimo and FILTRACK. Next up: Nether Club, Bucharest on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Audio State is a techno and house artist, with 6 gigs on soundcheck across Berli
 
 ## Shares bills with
 
-Epicx, FILTRACK, Fab Massimo
+Epicx, Fab Massimo, FILTRACK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audiostate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audiostate/)*

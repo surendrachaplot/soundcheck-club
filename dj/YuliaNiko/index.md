@@ -1,8 +1,8 @@
 # Yulia Niko
 
-Yulia Niko is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Yulia Niko is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Yulia Niko is a house and techno artist based in Germany, with 124 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside ARODES, DJ Tennis and Damian Lazarus. Next up: Factory Town, Miami on Thu 3 Dec.
+Yulia Niko is a house and techno artist based in Germany, with 124 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 44 more. Often billed alongside ARODES, Damian Lazarus and DJ Tennis. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Yulia Niko is a house and techno artist based in Germany, with 124 gigs on sound
 
 ## Shares bills with
 
-ARODES, DJ Tennis, Damian Lazarus
+ARODES, Damian Lazarus, DJ Tennis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/YuliaNiko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/YuliaNiko/)*

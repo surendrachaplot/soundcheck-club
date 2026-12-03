@@ -1,8 +1,8 @@
 # Eurohead
 
-Eurohead is a Trance and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Rechabite, Perth on Sat, 5 Dec 2026.
+Eurohead is a Trance and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Rechabite, Perth on Sat, 5 Dec 2026.
 
-Eurohead is a trance and club artist based in Sweden, with 25 gigs on soundcheck across Austin, Barcelona, Berlin and Copenhagen and 12 more. Often billed alongside ali rq, Brutalismus 3000 and Frost Children. Next up: The Rechabite, Perth on Sat 5 Dec.
+Eurohead is a trance and club artist based in Sweden, with 25 gigs on soundcheck across Austin, Barcelona, Berlin and Copenhagen and 12 more. Often billed alongside ali rq, Brutalismus 3000 and deBasement. Next up: The Rechabite, Perth on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Eurohead is a trance and club artist based in Sweden, with 25 gigs on soundcheck
 
 ## Shares bills with
 
-ali rq, Brutalismus 3000, Frost Children
+ali rq, Brutalismus 3000, deBasement
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurohead/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurohead/)*

@@ -1,8 +1,8 @@
 # SPOT (JPN)
 
-SPOT (JPN) is a Minimal Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Socore Factory, Osaka on Thu, 31 Dec 2026.
+SPOT (JPN) is a Minimal Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Socore Factory, Osaka on Thu, 31 Dec 2026.
 
-SPOT (JPN) is a minimal techno and techno artist based in Japan, with 6 gigs on soundcheck across Osaka and Tokyo. Often billed alongside ALUCA, AOKI takamasa and Akira Saotome. Next up: Socore Factory, Osaka on Thu 31 Dec.
+SPOT (JPN) is a minimal techno and techno artist based in Japan, with 6 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Akira Saotome, ALUCA and AOKI takamasa. Next up: Socore Factory, Osaka on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ SPOT (JPN) is a minimal techno and techno artist based in Japan, with 6 gigs on 
 
 ## Shares bills with
 
-ALUCA, AOKI takamasa, Akira Saotome
+Akira Saotome, ALUCA, AOKI takamasa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spot/)*

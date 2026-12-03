@@ -1,6 +1,6 @@
 # VFY (1)
 
-VFY (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
+VFY (1) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Left Bank, Tbilisi on Fri, 4 Dec 2026.
 
 VFY is a house and techno artist based in Georgia, with 34 gigs on soundcheck across Georgia and Tbilisi. Often billed alongside Sevda, Toko k and Tomma. Next up: Left Bank, Tbilisi on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ VFY is a house and techno artist based in Georgia, with 34 gigs on soundcheck ac
 
 Sevda, Toko k, Tomma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vfy-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vfy-1/)*

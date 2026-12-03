@@ -1,14 +1,15 @@
 # MADAM
 
-MADAM is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 5 Dec 2026.
+MADAM is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Sat, 5 Dec 2026.
 
-MADAM is a house and tech house artist based in France, with 13 gigs on soundcheck across Berlin. Often billed alongside AMDH, Ayman and Enzo Cenci. Next up: OXI, Berlin on Sat 5 Dec.
+MADAM is a house and tech house artist based in France, with 14 gigs on soundcheck across Berlin and Strasbourg. Often billed alongside AMDH, Ayman and Enzo Cenci. Next up: OXI, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | OXI | Berlin |
+| Sat, 19 Dec 2026 | La Kulture | Strasbourg |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ MADAM is a house and tech house artist based in France, with 13 gigs on soundche
 
 AMDH, Ayman, Enzo Cenci
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madam/)*

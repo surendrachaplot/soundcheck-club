@@ -1,6 +1,6 @@
 # MILANCHOLIE
 
-MILANCHOLIE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
+MILANCHOLIE is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at PKH Warehouse, Berlin on Fri, 18 Dec 2026.
 
 MILANCHOLIE is a techno and trance artist, with 32 gigs on soundcheck across Berlin. Often billed alongside Zukunftsfritze, DJ Jetset and senaitstar. Next up: PKH Warehouse, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ MILANCHOLIE is a techno and trance artist, with 32 gigs on soundcheck across Ber
 
 Zukunftsfritze, DJ Jetset, senaitstar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milancholie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milancholie/)*

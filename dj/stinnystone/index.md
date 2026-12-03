@@ -1,13 +1,14 @@
 # Stinny Stone
 
-Stinny Stone is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 19 Dec 2026.
+Stinny Stone is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Thu, 3 Dec 2026.
 
-Stinny Stone is a techno and trance artist based in Germany, with 98 gigs on soundcheck across Barcelona, Berlin, Bogotá and Budapest and 23 more. Often billed alongside SOHOE, Cobb Douglas and futurristic. Next up: Lokschuppen Berlin, Berlin on Sat 19 Dec.
+Stinny Stone is a techno and trance artist based in Germany, with 99 gigs on soundcheck across Barcelona, Berlin, Bogotá and Budapest and 23 more. Often billed alongside SOHOE, Cobb Douglas and futurristic. Next up: Core, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Core | Madrid |
 | Sat, 19 Dec 2026 | Lokschuppen Berlin | Berlin |
 
 ## Recently played
@@ -25,4 +26,4 @@ Stinny Stone is a techno and trance artist based in Germany, with 98 gigs on sou
 
 SOHOE, Cobb Douglas, futurristic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stinnystone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stinnystone/)*

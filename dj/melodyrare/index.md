@@ -1,6 +1,6 @@
 # Melody RA+RE
 
-Melody RA+RE is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at radial, London on Sat, 12 Dec 2026.
+Melody RA+RE is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at radial, London on Sat, 12 Dec 2026.
 
 Melody RA+RE is a house and electro artist based in France, with 134 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Dr Banana, The Ghost and Truly Madly. Next up: radial, London on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ Melody RA+RE is a house and electro artist based in France, with 134 gigs on sou
 
 Dr Banana, The Ghost, Truly Madly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melodyrare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melodyrare/)*

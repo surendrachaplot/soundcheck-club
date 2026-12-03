@@ -1,6 +1,6 @@
 # Nat SuPrise
 
-Nat SuPrise is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sat, 12 Dec 2026.
+Nat SuPrise is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Sat, 12 Dec 2026.
 
 Nat SuPrise is a techno and house artist based in Germany, with 92 gigs on soundcheck across Berlin. Often billed alongside Sika Akis, Kaminka Merel and Mijk van Dijk. Next up: Beate Uwe, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Nat SuPrise is a techno and house artist based in Germany, with 92 gigs on sound
 
 Sika Akis, Kaminka Merel, Mijk van Dijk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsuprise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsuprise/)*

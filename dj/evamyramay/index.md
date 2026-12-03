@@ -1,8 +1,8 @@
 # Eva Myra May
 
-Eva Myra May is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Los Angeles on Fri, 11 Dec 2026.
+Eva Myra May is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Los Angeles on Fri, 11 Dec 2026.
 
-Eva Myra May is a house and techno artist based in United States of America, with 38 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Pretty Gay Friendly, Ava Blank and EthicalDrvgs. Next up: TBA, Los Angeles on Fri 11 Dec.
+Eva Myra May is a house and techno artist based in United States of America, with 38 gigs on soundcheck across Los Angeles and San Diego. Often billed alongside Pretty Gay Friendly, Ava Blank and coldsweat. Next up: TBA, Los Angeles on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Eva Myra May is a house and techno artist based in United States of America, wit
 
 ## Shares bills with
 
-Pretty Gay Friendly, Ava Blank, EthicalDrvgs
+Pretty Gay Friendly, Ava Blank, coldsweat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evamyramay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evamyramay/)*

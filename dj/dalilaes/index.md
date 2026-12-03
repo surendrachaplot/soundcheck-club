@@ -1,8 +1,8 @@
 # Dalila (ES)
 
-Dalila (ES) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 5 Dec 2026.
+Dalila (ES) is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sat, 5 Dec 2026.
 
-Dalila (ES) is a techno and electronica artist based in Spain, with 22 gigs on soundcheck across Barcelona, Bologna, Madrid and Malaga and 3 more. Often billed alongside Gazzi, Eliza Rose and Richie Hawtin. Next up: CGM - Club Giovanile Milano, Milan on Sat 5 Dec.
+Dalila (ES) is an electronica and techno artist based in Spain, with 22 gigs on soundcheck across Barcelona, Bologna, Madrid and Malaga and 3 more. Often billed alongside Gazzi, Eliza Rose and Richie Hawtin. Next up: CGM - Club Giovanile Milano, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dalila (ES) is a techno and electronica artist based in Spain, with 22 gigs on s
 
 Gazzi, Eliza Rose, Richie Hawtin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dalilaes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dalilaes/)*

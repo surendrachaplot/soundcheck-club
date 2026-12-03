@@ -1,6 +1,6 @@
 # bunnyman.dogs
 
-bunnyman.dogs is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
+bunnyman.dogs is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
 
 bunnyman.dogs is a techno and house artist based in Thailand, with 73 gigs on soundcheck across Bangkok. Often billed alongside DJ Sweed, La Yumar and DJ Krit Morton. Next up: TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ bunnyman.dogs is a techno and house artist based in Thailand, with 73 gigs on so
 
 DJ Sweed, La Yumar, DJ Krit Morton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunnyman-dogs./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunnyman-dogs./)*

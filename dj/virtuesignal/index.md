@@ -1,8 +1,8 @@
 # virtue_signal
 
-virtue_signal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Favela Chic, New Orleans on Sat, 5 Dec 2026.
+virtue_signal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Favela Chic, New Orleans on Sat, 5 Dec 2026.
 
-virtue_signal is a techno and house artist based in United States of America, with 25 gigs on soundcheck across Detroit, New Orleans and New York City. Often billed alongside Nile Ashton, D1ME and Tammy Lakkis. Next up: Favela Chic, New Orleans on Sat 5 Dec.
+virtue_signal is a techno and house artist based in United States of America, with 25 gigs on soundcheck across Detroit, New Orleans and New York City. Often billed alongside Nile Ashton, D1ME and lady lavender. Next up: Favela Chic, New Orleans on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ virtue_signal is a techno and house artist based in United States of America, wi
 
 ## Shares bills with
 
-Nile Ashton, D1ME, Tammy Lakkis
+Nile Ashton, D1ME, lady lavender
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/virtuesignal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/virtuesignal/)*

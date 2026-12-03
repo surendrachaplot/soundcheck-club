@@ -1,8 +1,8 @@
 # Leblanc
 
-Leblanc is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 23 Jan 2027.
+Leblanc is a Techno and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 23 Jan 2027.
 
-Leblanc is a techno and trance artist based in France, with 22 gigs on soundcheck across Athens, Barcelona, Basel and Berlin and 8 more. Often billed alongside Joachim Pastor, Bérou and James de Torres. Next up: Ritter Butzke, Berlin on Sat 23 Jan.
+Leblanc is a techno and afro house artist based in France, with 22 gigs on soundcheck across Athens, Barcelona, Basel and Berlin and 8 more. Often billed alongside Joachim Pastor, Bérou and James de Torres. Next up: Ritter Butzke, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Leblanc is a techno and trance artist based in France, with 22 gigs on soundchec
 
 Joachim Pastor, Bérou, James de Torres
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leblanc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leblanc/)*

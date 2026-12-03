@@ -1,8 +1,8 @@
 # Katie
 
-Katie is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Katie is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
-Katie is a tech house and house artist based in Spain, with 12 gigs on soundcheck across Barcelona, Berlin, Copenhagen and Leeds and 5 more. Often billed alongside 1morning, AGNES (IT) and ALKMST. Next up: The Pickle, Miami on Thu 3 Dec.
+Katie is a house and tech house artist based in Spain, with 12 gigs on soundcheck across Barcelona, Berlin, Copenhagen and Leeds and 5 more. Often billed alongside 1morning, AGNES (IT) and Alex Pastor. Next up: The Pickle, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Katie is a tech house and house artist based in Spain, with 12 gigs on soundchec
 
 ## Shares bills with
 
-1morning, AGNES (IT), ALKMST
+1morning, AGNES (IT), Alex Pastor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katie/)*

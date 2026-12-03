@@ -1,6 +1,6 @@
 # Common/UNDRGRND
 
-Common/UNDRGRND is a music venue in Calgary with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "(FUN)ction Thursday V007" on Thu, 3 Dec 2026.
+Common/UNDRGRND is a music venue in Calgary with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "(FUN)ction Thursday V007" on Thu, 3 Dec 2026.
 
 Common/UNDRGRND is a music venue in Calgary listed on soundcheck. 5 upcoming gigs, with line-ups including Charlie Shell, DJ Hannah, Justin Jay and Sara Sukkha. See dates, start times and who's playing. 731 10 Ave SW, Calgary, AB T2R 0B3, Canada.
 
@@ -18,4 +18,4 @@ Common/UNDRGRND is a music venue in Calgary listed on soundcheck. 5 upcoming gig
 
 731 10 Ave SW, Calgary, AB T2R 0B3, Canada, Calgary
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/calgary/club/common-undrgrnd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/calgary/club/common-undrgrnd/)*

@@ -1,8 +1,8 @@
 # Ezekiel
 
-Ezekiel is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Thu, 17 Dec 2026.
+Ezekiel is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Thu, 17 Dec 2026.
 
-Ezekiel is a techno and house artist based in Spain, with 10 gigs on soundcheck across Barcelona, Berlin, London and Madrid. Often billed alongside Cristian Marras, Daddy Squad and ADAM MUNNINGS. Next up: Skin Club, Madrid on Thu 17 Dec.
+Ezekiel is a house and techno artist based in Spain, with 10 gigs on soundcheck across Barcelona, Berlin, London and Madrid. Often billed alongside Cristian Marras, Daddy Squad and ADAM MUNNINGS. Next up: Skin Club, Madrid on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Ezekiel is a techno and house artist based in Spain, with 10 gigs on soundcheck 
 
 Cristian Marras, Daddy Squad, ADAM MUNNINGS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezekiel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezekiel/)*

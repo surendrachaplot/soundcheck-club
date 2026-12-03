@@ -1,8 +1,8 @@
 # Thor Rixon
 
-Thor Rixon is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
+Thor Rixon is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - HARRINGTON STREET, CBD, Cape Town on Thu, 31 Dec 2026.
 
-Thor Rixon is a house and electro artist based in South Africa, with 27 gigs on soundcheck across Berlin, Cape Town and Montreal. Often billed alongside ADAM MUNNINGS, Dornika and Hypoestes. Next up: TBA - HARRINGTON STREET, CBD, Cape Town on Thu 31 Dec.
+Thor Rixon is a house and bass artist based in South Africa, with 27 gigs on soundcheck across Berlin, Cape Town and Montreal. Often billed alongside ADAM MUNNINGS, Dornika and Hypoestes. Next up: TBA - HARRINGTON STREET, CBD, Cape Town on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Thor Rixon is a house and electro artist based in South Africa, with 27 gigs on 
 
 ADAM MUNNINGS, Dornika, Hypoestes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thorrixon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thorrixon/)*

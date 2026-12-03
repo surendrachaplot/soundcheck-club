@@ -1,6 +1,6 @@
 # Minuc
 
-Minuc is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nué Seoul, Seoul on Thu, 3 Dec 2026.
+Minuc is a Minimal and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nué Seoul, Seoul on Thu, 3 Dec 2026.
 
 Minuc is a minimal and techno artist based in South Korea, with 55 gigs on soundcheck across Seoul. Often billed alongside Haemi Park, Hogun and Jongho. Next up: Nué Seoul, Seoul on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Minuc is a minimal and techno artist based in South Korea, with 55 gigs on sound
 
 Haemi Park, Hogun, Jongho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minuc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minuc/)*

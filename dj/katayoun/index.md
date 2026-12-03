@@ -1,8 +1,8 @@
 # Katayoun
 
-Katayoun is a Downtempo and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at dubble, Amsterdam on Sat, 5 Dec 2026.
+Katayoun is a Afrobeat and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at dubble, Amsterdam on Sat, 5 Dec 2026.
 
-Katayoun is a downtempo and minimal artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam, Berlin, Paris and Utrecht. Often billed alongside Noise Diva, 33EMYBW and ARN4L2. Next up: dubble, Amsterdam on Sat 5 Dec.
+Katayoun is an afrobeat and downtempo artist based in Netherlands, with 10 gigs on soundcheck across Amsterdam, Berlin, Paris and Utrecht. Often billed alongside Noise Diva, 33EMYBW and Able Noise. Next up: dubble, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Katayoun is a downtempo and minimal artist based in Netherlands, with 10 gigs on
 
 ## Shares bills with
 
-Noise Diva, 33EMYBW, ARN4L2
+Noise Diva, 33EMYBW, Able Noise
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katayoun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katayoun/)*

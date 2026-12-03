@@ -1,6 +1,6 @@
 # something blue
 
-something blue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Woodbridge Pub, Detroit on Mon, 15 Feb 2027.
+something blue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Woodbridge Pub, Detroit on Mon, 15 Feb 2027.
 
 something blue is a techno and house artist based in United States of America, with 125 gigs on soundcheck across Austin, Chicago, Detroit and Pittsburgh. Often billed alongside Auntie Chanel, Ashton Swinton and dream beach. Next up: Woodbridge Pub, Detroit on Mon 15 Feb.
 
@@ -25,4 +25,4 @@ something blue is a techno and house artist based in United States of America, w
 
 Auntie Chanel, Ashton Swinton, dream beach
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somethingblue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somethingblue/)*

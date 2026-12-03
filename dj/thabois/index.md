@@ -1,8 +1,8 @@
 # Tha Bois
 
-Tha Bois is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
+Tha Bois is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
 
-Tha Bois is a house and techno artist based in United States of America, with 23 gigs on soundcheck across New York City. Often billed alongside Hovy, SHEZUS THRICE and 444. Next up: Paragon, New York City on Fri 18 Dec.
+Tha Bois is a house and techno artist based in United States of America, with 23 gigs on soundcheck across New York City. Often billed alongside Hovy, SHEZUS THRICE and _bbyboi. Next up: Paragon, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tha Bois is a house and techno artist based in United States of America, with 23
 
 ## Shares bills with
 
-Hovy, SHEZUS THRICE, 444 (1)
+Hovy, SHEZUS THRICE, _bbyboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thabois/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thabois/)*

@@ -1,8 +1,8 @@
 # EMAN (FR)
 
-EMAN (FR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
+EMAN (FR) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
 
-EMAN (FR) is a techno and house artist based in France, with 36 gigs on soundcheck across Amsterdam, Berlin, Madrid and Miami and 4 more. Often billed alongside Blasha & Allatt, Chami and Claudio PRC. Next up: FVTVR, Paris on Fri 11 Dec.
+EMAN (FR) is a techno and house artist based in France, with 36 gigs on soundcheck across Amsterdam, Berlin, Madrid and Miami and 4 more. Often billed alongside abs8lute, Blasha & Allatt and Chami. Next up: FVTVR, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ EMAN (FR) is a techno and house artist based in France, with 36 gigs on soundche
 
 ## Shares bills with
 
-Blasha & Allatt, Chami, Claudio PRC
+abs8lute, Blasha & Allatt, Chami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eman-FR/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eman-FR/)*

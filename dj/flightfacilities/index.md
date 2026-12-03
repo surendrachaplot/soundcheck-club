@@ -1,6 +1,6 @@
 # Flight Facilities
 
-Flight Facilities is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
+Flight Facilities is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
 
 Flight Facilities is a house and disco artist based in Australia, with 67 gigs on soundcheck across Austin, Bali, Barcelona and Chicago and 22 more. Often billed alongside Armand Van Helden, Claptone and Hannah Laing. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Flight Facilities is a house and disco artist based in Australia, with 67 gigs o
 
 Armand Van Helden, Claptone, Hannah Laing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flightfacilities/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flightfacilities/)*

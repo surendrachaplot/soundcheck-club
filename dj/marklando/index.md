@@ -1,8 +1,8 @@
 # Mark Lando
 
-Mark Lando is a Trance and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
+Mark Lando is a Acid and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Postkantine, Basel on Thu, 31 Dec 2026.
 
-Mark Lando is a trance and acid artist based in Switzerland, with 10 gigs on soundcheck across Basel, Geneva and Tbilisi. Often billed alongside Tesdorpf, Jelena and Cepheì. Next up: Postkantine, Basel on Thu 31 Dec.
+Mark Lando is an acid and trance artist based in Switzerland, with 10 gigs on soundcheck across Basel, Geneva and Tbilisi. Often billed alongside Tesdorpf, Jelena and Cepheì. Next up: Postkantine, Basel on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mark Lando is a trance and acid artist based in Switzerland, with 10 gigs on sou
 
 Tesdorpf, Jelena, Cepheì
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marklando/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marklando/)*

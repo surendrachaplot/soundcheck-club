@@ -1,6 +1,6 @@
 # Enkō
 
-Enkō is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gare Porto, Porto on Fri, 18 Dec 2026.
+Enkō is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gare Porto, Porto on Fri, 18 Dec 2026.
 
 Enkō is a techno and electronica artist based in Portugal, with 63 gigs on soundcheck across Lisbon, Lyon, Paris and Porto. Often billed alongside CRAVO, Tauer and John-E. Next up: Gare Porto, Porto on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Enkō is a techno and electronica artist based in Portugal, with 63 gigs on soun
 
 CRAVO, Tauer, John-E
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enko/)*

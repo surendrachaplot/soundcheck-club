@@ -1,6 +1,6 @@
 # kayBe (UK)
 
-kayBe (UK) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Klunkerkranich, Berlin on Sat, 12 Dec 2026.
+kayBe (UK) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Klunkerkranich, Berlin on Sat, 12 Dec 2026.
 
 kayBe (UK) is a house and electronica artist based in Australia, with 19 gigs on soundcheck across Amsterdam, Berlin, London and Stockholm. Often billed alongside Flawd, BDC (Aus) and Fabïan. Next up: Klunkerkranich, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ kayBe (UK) is a house and electronica artist based in Australia, with 19 gigs on
 
 Flawd, BDC (Aus), Fabïan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaybeuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaybeuk/)*

@@ -1,8 +1,8 @@
 # Bjørnson
 
-Bjørnson is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fridas Pier, Stuttgart on Fri, 11 Dec 2026.
+Bjørnson is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fridas Pier, Stuttgart on Fri, 11 Dec 2026.
 
-Bjørnson is a techno and trance artist based in Germany, with 40 gigs on soundcheck across Berlin, Frankfurt, Malmo and Mannheim and 1 more. Often billed alongside Anna Reusch, LEO TIGER and Joyhauser. Next up: Fridas Pier, Stuttgart on Fri 11 Dec.
+Bjørnson is a techno and progressive house artist based in Germany, with 40 gigs on soundcheck across Berlin, Frankfurt, Malmo and Mannheim and 1 more. Often billed alongside Anna Reusch, LEO TIGER and Joyhauser. Next up: Fridas Pier, Stuttgart on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Bjørnson is a techno and trance artist based in Germany, with 40 gigs on soundc
 
 Anna Reusch, LEO TIGER, Joyhauser
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bjornson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bjornson/)*

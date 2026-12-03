@@ -1,6 +1,6 @@
 # Sam Hofman
 
-Sam Hofman is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 14 Feb 2027.
+Sam Hofman is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 14 Feb 2027.
 
 Sam Hofman is a house and trance artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam, Barcelona, Netherlands and Rotterdam and 2 more. Often billed alongside Benny Rodrigues, AUTOFLOWER and Cynthia Spiering. Next up: Thuishaven, Amsterdam on Sun 14 Feb.
 
@@ -25,4 +25,4 @@ Sam Hofman is a house and trance artist based in Netherlands, with 12 gigs on so
 
 Benny Rodrigues, AUTOFLOWER, Cynthia Spiering
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samhofman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samhofman/)*

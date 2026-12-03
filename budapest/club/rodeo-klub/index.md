@@ -1,6 +1,6 @@
 # Rodeo Klub
 
-Rodeo Klub is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Canyon House with Mantra, Taptune" on Fri, 4 Dec 2026.
+Rodeo Klub is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Canyon House with Mantra, Taptune" on Fri, 4 Dec 2026.
 
 Rodeo Klub is a music venue in Budapest listed on soundcheck. 3 upcoming gigs, with line-ups including Baron, Franc Fala and Levi Gava. See dates, start times and who's playing.
 
@@ -12,4 +12,4 @@ Rodeo Klub is a music venue in Budapest listed on soundcheck. 3 upcoming gigs, w
 | Fri, 18 Dec 2026 | KASIA (Drumcode) pres by Budapest Calling x IAM Productions |  |
 | Sat, 19 Dec 2026 | Casa Ata × Rodeo Klub x Astro House | Baron, Franc Fala, Levi Gava |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/rodeo-klub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/rodeo-klub/)*

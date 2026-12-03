@@ -1,8 +1,8 @@
 # CITIZEN
 
-CITIZEN is a Jungle and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
+CITIZEN is a Garage and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
 
-CITIZEN is a jungle and garage artist based in United Kingdom, with 60 gigs on soundcheck across Liverpool, London, Melbourne and Montreal. Often billed alongside INSECT CRUSHA, A.N.T and OS:MAN. Next up: Planet Wax, London on Fri 4 Dec.
+CITIZEN is a garage and jungle artist based in United Kingdom, with 60 gigs on soundcheck across Liverpool, London, Melbourne and Montreal. Often billed alongside INSECT CRUSHA, A.N.T and OS:MAN. Next up: Planet Wax, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ CITIZEN is a jungle and garage artist based in United Kingdom, with 60 gigs on s
 
 INSECT CRUSHA, A.N.T, OS:MAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/citizen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/citizen/)*

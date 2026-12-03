@@ -1,8 +1,8 @@
 # Blasterjaxx
 
-Blasterjaxx is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
+Blasterjaxx is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
 
-Blasterjaxx is a techno and house artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Austin, Bavaria and Cologne and 12 more. Often billed alongside LNY TNZ, BENNETT and Bassjackers. Next up: EXPO XXI, Warsaw on Thu 31 Dec.
+Blasterjaxx is a techno and house artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Austin, Bavaria and Cologne and 12 more. Often billed alongside LNY TNZ, Bassjackers and BENNETT. Next up: EXPO XXI, Warsaw on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Blasterjaxx is a techno and house artist based in Netherlands, with 20 gigs on s
 
 ## Shares bills with
 
-LNY TNZ, BENNETT, Bassjackers
+LNY TNZ, Bassjackers, BENNETT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blasterjaxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blasterjaxx/)*

@@ -1,8 +1,8 @@
 # WIERGO
 
-WIERGO is a Trance and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Laboratorio Octogon, Madrid on Sat, 19 Dec 2026.
+WIERGO is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Laboratorio Octogon, Madrid on Sat, 19 Dec 2026.
 
-WIERGO is a trance and latin bass artist based in Spain, with 5 gigs on soundcheck across Barcelona and Madrid. Often billed alongside INEXXSTABLE, CRONEKIA and DAGZZ. Next up: Laboratorio Octogon, Madrid on Sat 19 Dec.
+WIERGO is an electronica and house artist based in Spain, with 5 gigs on soundcheck across Barcelona and Madrid. Often billed alongside INEXXSTABLE, CRONEKIA and DAGZZ. Next up: Laboratorio Octogon, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ WIERGO is a trance and latin bass artist based in Spain, with 5 gigs on soundche
 
 INEXXSTABLE, CRONEKIA, DAGZZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wiergo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wiergo/)*

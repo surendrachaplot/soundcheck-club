@@ -1,13 +1,14 @@
 # jiwon
 
-jiwon is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+jiwon is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nyapi, Seoul on Thu, 3 Dec 2026.
 
-jiwon is a house and techno artist based in South Korea, with 39 gigs on soundcheck across Bangkok, Idaho, New York City and Seoul. Often billed alongside eunuk, Juncheol and GYUWAN. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+jiwon is a house and techno artist based in South Korea, with 40 gigs on soundcheck across Bangkok, Idaho, New York City and Seoul. Often billed alongside eunuk, Juncheol and givogi. Next up: Nyapi, Seoul on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Nyapi | Seoul |
 | Wed, 31 Mar 2027 | Treefort Music Hall | Idaho |
 
 ## Recently played
@@ -23,6 +24,6 @@ jiwon is a house and techno artist based in South Korea, with 39 gigs on soundch
 
 ## Shares bills with
 
-eunuk, Juncheol, GYUWAN
+eunuk, Juncheol, givogi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jiwon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jiwon/)*

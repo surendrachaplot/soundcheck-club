@@ -1,6 +1,6 @@
 # HCOR
 
-HCOR is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Fri, 4 Dec 2026.
+HCOR is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Fri, 4 Dec 2026.
 
 HCOR is an electro and techno artist based in Spain, with 40 gigs on soundcheck across Madrid and Malaga. Often billed alongside Semuta, Neurite and Irazu. Next up: Specka, Madrid on Fri 4 Dec.
 
@@ -9,7 +9,7 @@ HCOR is an electro and techno artist based in Spain, with 40 gigs on soundcheck 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Specka | Madrid |
-| Sat, 5 Dec 2026 | Studio76 Club | Madrid |
+| Sat, 5 Dec 2026 | TBA | Madrid |
 
 ## Recently played
 
@@ -26,4 +26,4 @@ HCOR is an electro and techno artist based in Spain, with 40 gigs on soundcheck 
 
 Semuta, Neurite, Irazu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hcor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hcor/)*

@@ -1,6 +1,6 @@
 # MANTi
 
-MANTi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ORIGIN, Los Angeles on Fri, 18 Dec 2026.
+MANTi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ORIGIN, Los Angeles on Fri, 18 Dec 2026.
 
 MANTi is a techno and house artist based in Iran, with 59 gigs on soundcheck across Amsterdam, Athens, Austin and Beijing and 12 more. Often billed alongside Mira, ELIF and Borella. Next up: ORIGIN, Los Angeles on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ MANTi is a techno and house artist based in Iran, with 59 gigs on soundcheck acr
 
 Mira, ELIF, Borella
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manti/)*

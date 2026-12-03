@@ -1,8 +1,8 @@
 # McMSTR
 
-McMSTR is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Saint Judes, Glasgow on Thu, 31 Dec 2026.
+McMSTR is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Saint Judes, Glasgow on Thu, 31 Dec 2026.
 
-McMSTR is a house and techno artist based in United Kingdom, with 30 gigs on soundcheck across Dundee, Glasgow and Ibiza. Often billed alongside Robbie, EVA. and acrosstheboard. Next up: Saint Judes, Glasgow on Thu 31 Dec.
+McMSTR is a house and techno artist based in United Kingdom, with 30 gigs on soundcheck across Dundee, Glasgow and Ibiza. Often billed alongside Robbie, acrosstheboard and EVA.. Next up: Saint Judes, Glasgow on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ McMSTR is a house and techno artist based in United Kingdom, with 30 gigs on sou
 
 ## Shares bills with
 
-Robbie, EVA., acrosstheboard
+Robbie, acrosstheboard, EVA.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcmstr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcmstr/)*

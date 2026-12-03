@@ -1,6 +1,6 @@
 # TBA - secret location - Berlin Lichtenberg
 
-TBA - secret location - Berlin Lichtenberg is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Honeymoon" on Sat, 12 Dec 2026.
+TBA - secret location - Berlin Lichtenberg is a music venue in Berlin with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Honeymoon" on Sat, 12 Dec 2026.
 
 TBA - secret location - Berlin Lichtenberg is a music venue in Berlin listed on soundcheck. 1 upcoming gig, with line-ups including Atomic Purple. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ TBA - secret location - Berlin Lichtenberg is a music venue in Berlin listed on 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Honeymoon | Atomic Purple |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/tba-secret-location-berlin-lichtenberg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/tba-secret-location-berlin-lichtenberg/)*

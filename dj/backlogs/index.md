@@ -1,8 +1,8 @@
 # Backlogs
 
-Backlogs is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET WAREHOUSE, Berlin on Sat, 19 Dec 2026.
+Backlogs is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET WAREHOUSE, Berlin on Sat, 19 Dec 2026.
 
-Backlogs is a techno and house artist based in Italy, with 12 gigs on soundcheck across Belgrade and Berlin. Often billed alongside Esterne Moog, Gianmarco Silvetti and Joy Huebner. Next up: TBA - SECRET WAREHOUSE, Berlin on Sat 19 Dec.
+Backlogs is a techno and acid artist based in Italy, with 12 gigs on soundcheck across Belgrade and Berlin. Often billed alongside Esterne Moog, Gianmarco Silvetti and Joy Huebner. Next up: TBA - SECRET WAREHOUSE, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Backlogs is a techno and house artist based in Italy, with 12 gigs on soundcheck
 
 Esterne Moog, Gianmarco Silvetti, Joy Huebner
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backlogs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backlogs/)*

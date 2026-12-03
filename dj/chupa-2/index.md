@@ -1,6 +1,6 @@
 # Chupa (2)
 
-Chupa (2) is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Pawn Shop, Dubai on Fri, 4 Dec 2026.
+Chupa (2) is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Pawn Shop, Dubai on Fri, 4 Dec 2026.
 
 Chupa is a minimal and minimal techno artist based in Russia, with 9 gigs on soundcheck across Dubai. Often billed alongside Gaamer and Maks. Next up: Electric Pawn Shop, Dubai on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Chupa is a minimal and minimal techno artist based in Russia, with 9 gigs on sou
 
 Gaamer, Maks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chupa-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chupa-2/)*

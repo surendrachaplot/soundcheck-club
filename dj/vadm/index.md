@@ -1,6 +1,6 @@
 # VADM
 
-VADM is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - JETLAG, Bali on Fri, 4 Dec 2026.
+VADM is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - JETLAG, Bali on Fri, 4 Dec 2026.
 
 VADM is a techno and progressive house artist based in Russia, with 81 gigs on soundcheck across Bali and Jakarta. Often billed alongside James Taylor (AU), Edger and Fran Tinez. Next up: TBA - JETLAG, Bali on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ VADM is a techno and progressive house artist based in Russia, with 81 gigs on s
 
 James Taylor (AU), Edger, Fran Tinez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vadm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vadm/)*

@@ -1,6 +1,6 @@
 # Ana Malo
 
-Ana Malo is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
+Ana Malo is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
 
 Ana Malo is a techno and trance artist based in North Macedonia, with 21 gigs on soundcheck across Berlin and Budapest. Often billed alongside Surt, Vidarr and Sioc. Next up: Blue Velvet, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Ana Malo is a techno and trance artist based in North Macedonia, with 21 gigs on
 
 Surt, Vidarr, Sioc
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamalo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamalo/)*

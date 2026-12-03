@@ -1,8 +1,8 @@
 # Roldan
 
-Roldan is a Minimal and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Sat, 12 Dec 2026.
+Roldan is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Sat, 12 Dec 2026.
 
-Roldan is a minimal and house artist based in Spain, with 23 gigs on soundcheck across Barcelona, Madrid, Medellin and Puerto Rico. Often billed alongside Tief, DËKYR and freedomB. Next up: Specka, Madrid on Sat 12 Dec.
+Roldan is a house and minimal artist based in Spain, with 23 gigs on soundcheck across Barcelona, Madrid, Medellin and Puerto Rico. Often billed alongside Tief, DËKYR and freedomB. Next up: Specka, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Roldan is a minimal and house artist based in Spain, with 23 gigs on soundcheck 
 
 Tief (1), DËKYR, freedomB
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roldan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roldan/)*

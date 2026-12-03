@@ -1,8 +1,8 @@
 # Dejan
 
-Dejan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais Mascotte, Zurich on Fri, 4 Dec 2026.
+Dejan is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Palais Mascotte, Zurich on Fri, 4 Dec 2026.
 
-Dejan is a house and techno artist based in Switzerland, with 52 gigs on soundcheck across New York City and Zurich. Often billed alongside Ronny Grauer, Kalabrese and Animal Trainer. Next up: Palais Mascotte, Zurich on Fri 4 Dec.
+Dejan is a house and electronica artist based in Switzerland, with 52 gigs on soundcheck across New York City and Zurich. Often billed alongside Ronny Grauer, Kalabrese and Animal Trainer. Next up: Palais Mascotte, Zurich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Dejan is a house and techno artist based in Switzerland, with 52 gigs on soundch
 
 Ronny Grauer, Kalabrese, Animal Trainer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dejan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dejan/)*

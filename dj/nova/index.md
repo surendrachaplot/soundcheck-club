@@ -1,8 +1,8 @@
 # Nova
 
-Nova is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 11 Dec 2026.
+Nova is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 11 Dec 2026.
 
-Nova is a techno and hip-hop artist based in United States of America, with 33 gigs on soundcheck across Aberdeen, Budapest, Copenhagen and Istanbul and 7 more. Often billed alongside Adexia, HERBS and HEX ELECTRONIX. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 11 Dec.
+Nova is a techno and hip-hop artist based in United States of America, with 33 gigs on soundcheck across Aberdeen, Budapest, Copenhagen and Istanbul and 7 more. Often billed alongside Adexia, gau7t and HERBS. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nova is a techno and hip-hop artist based in United States of America, with 33 g
 
 ## Shares bills with
 
-Adexia, HERBS, HEX ELECTRONIX
+Adexia, gau7t, HERBS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nova/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nova/)*

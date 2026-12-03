@@ -1,8 +1,8 @@
 # dicqbeats
 
-dicqbeats is a Hardcore and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
+dicqbeats is a Hardcore and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
 
-dicqbeats is a hardcore and experimental artist based in United States of America, with 16 gigs on soundcheck across Baltimore, Dallas/Fort Worth, Detroit and New York City and 3 more. Often billed alongside GOkibstarGO, Hissyfit and MEEP. Next up: 618 DC, Washington DC on Sat 19 Dec.
+dicqbeats is a hardcore and experimental artist based in United States of America, with 16 gigs on soundcheck across Baltimore, Dallas/Fort Worth, Detroit and New York City and 3 more. Often billed alongside blankphosphenes, GOkibstarGO and Hissyfit. Next up: 618 DC, Washington DC on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ dicqbeats is a hardcore and experimental artist based in United States of Americ
 
 ## Shares bills with
 
-GOkibstarGO, Hissyfit, MEEP
+blankphosphenes, GOkibstarGO, Hissyfit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dicqbeats/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dicqbeats/)*

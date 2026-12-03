@@ -1,6 +1,6 @@
 # Mikkel Rev
 
-Mikkel Rev is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
+Mikkel Rev is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ungdomsøen, Copenhagen on Wed, 28 Jul 2027.
 
 Mikkel Rev is a trance and techno artist based in Sweden, with 28 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 7 more. Often billed alongside Marius Bø, Ekkel and Oprofessionell. Next up: Ungdomsøen, Copenhagen on Wed 28 Jul.
 
@@ -25,4 +25,4 @@ Mikkel Rev is a trance and techno artist based in Sweden, with 28 gigs on soundc
 
 Marius Bø, Ekkel, Oprofessionell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikkelrev/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikkelrev/)*

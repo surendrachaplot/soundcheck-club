@@ -1,6 +1,6 @@
 # Cole Knight
 
-Cole Knight is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sable Miami, Miami on Fri, 4 Dec 2026.
+Cole Knight is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sable Miami, Miami on Fri, 4 Dec 2026.
 
 Cole Knight is a house and techno artist based in United States of America, with 109 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 25 more. Often billed alongside Jamie Jones, Ben Sterling and Ms. Mada. Next up: Sable Miami, Miami on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Cole Knight is a house and techno artist based in United States of America, with
 
 Jamie Jones, Ben Sterling, Ms. Mada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coleknight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coleknight/)*

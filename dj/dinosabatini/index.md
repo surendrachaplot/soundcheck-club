@@ -1,6 +1,6 @@
 # Dino Sabatini
 
-Dino Sabatini is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu, 11 Mar 2027.
+Dino Sabatini is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu, 11 Mar 2027.
 
 Dino Sabatini is a techno and house artist based in Germany, with 13 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Madrid and 4 more. Often billed alongside Christian AB, Garçon and Luigi Tozzi. Next up: Casa Montjuïc & Vall d'Hebron Olympic Pavilion, Barcelona on Thu 11 Mar.
 
@@ -25,4 +25,4 @@ Dino Sabatini is a techno and house artist based in Germany, with 13 gigs on sou
 
 Christian AB, Garçon, Luigi Tozzi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinosabatini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dinosabatini/)*

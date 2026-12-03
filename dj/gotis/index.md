@@ -1,6 +1,6 @@
 # GOTIS
 
-GOTIS is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at essaim, Paris on Sat, 2 Jan 2027.
+GOTIS is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at essaim, Paris on Sat, 2 Jan 2027.
 
 GOTIS is a techno and house artist based in France, with 43 gigs on soundcheck across Bogotá, Marseille, Paris and Strasbourg. Often billed alongside In-Tan, KEUT and Camille Doe. Next up: essaim, Paris on Sat 2 Jan.
 
@@ -26,4 +26,4 @@ GOTIS is a techno and house artist based in France, with 43 gigs on soundcheck a
 
 In-Tan, KEUT, Camille Doe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gotis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gotis/)*

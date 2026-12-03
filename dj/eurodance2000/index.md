@@ -1,6 +1,6 @@
 # Eurodance2000
 
-Eurodance2000 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sky Club, Leipzig on Sat, 6 Feb 2027.
+Eurodance2000 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sky Club, Leipzig on Sat, 6 Feb 2027.
 
 Eurodance2000 is a techno and trance artist based in Germany, with 48 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 7 more. Often billed alongside Kacy, OCIN and Scrappy Coco. Next up: Sky Club, Leipzig on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Eurodance2000 is a techno and trance artist based in Germany, with 48 gigs on so
 
 Kacy, OCIN, Scrappy Coco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurodance2000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eurodance2000/)*

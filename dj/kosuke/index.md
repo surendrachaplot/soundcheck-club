@@ -1,6 +1,6 @@
 # Kosuke
 
-Kosuke is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
+Kosuke is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat, 5 Dec 2026.
 
 Kosuke is a techno and industrial artist based in Japan, with 70 gigs on soundcheck across Amsterdam, Beijing, Bogotá and Hamburg and 8 more. Often billed alongside FENGX2, EMILIO and EVE. Next up: Secret Venue in Minatoku-Nishiazabu, Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kosuke is a techno and industrial artist based in Japan, with 70 gigs on soundch
 
 FENGX2, EMILIO (3), EVE (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosuke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosuke/)*

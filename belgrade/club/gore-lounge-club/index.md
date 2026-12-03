@@ -1,6 +1,6 @@
 # Gore Lounge Club
 
-Gore Lounge Club is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "GORE BIRTHDAY WITH DJ IRON AND Danilo Kas " on Sat, 5 Dec 2026.
+Gore Lounge Club is a music venue in Belgrade with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "GORE BIRTHDAY WITH DJ IRON AND Danilo Kas " on Sat, 5 Dec 2026.
 
 Gore Lounge Club is a music venue in Belgrade listed on soundcheck. 1 upcoming gig, with line-ups including Danilo Kas. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Gore Lounge Club is a music venue in Belgrade listed on soundcheck. 1 upcoming g
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | GORE BIRTHDAY WITH DJ IRON AND Danilo Kas  | Danilo Kas |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/gore-lounge-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/gore-lounge-club/)*

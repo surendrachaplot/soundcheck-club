@@ -1,8 +1,8 @@
 # Einfach Taffo
 
-Einfach Taffo is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
+Einfach Taffo is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
 
-Einfach Taffo is a techno and tech house artist based in Costa Rica, with 18 gigs on soundcheck across Berlin. Often billed alongside Marc Eisenberg, V (NYC) and smeik. Next up: TBA - instagram | telegram: @klangsubstanz, Berlin on Sat 12 Dec.
+Einfach Taffo is a techno and deep house artist based in Costa Rica, with 18 gigs on soundcheck across Berlin. Often billed alongside Marc Eisenberg, V (NYC) and smeik. Next up: TBA - instagram | telegram: @klangsubstanz, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Einfach Taffo is a techno and tech house artist based in Costa Rica, with 18 gig
 
 Marc Eisenberg, V (NYC), smeik
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/einfachtaffo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/einfachtaffo/)*

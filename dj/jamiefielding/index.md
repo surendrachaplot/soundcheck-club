@@ -1,6 +1,6 @@
 # Jamie Fielding
 
-Jamie Fielding is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
+Jamie Fielding is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mint Warehouse, Leeds on Fri, 4 Dec 2026.
 
 Jamie Fielding is a house and tech house artist based in United Kingdom, with 77 gigs on soundcheck across Aberdeen, Amsterdam, Barcelona and Belfast and 17 more. Often billed alongside Marsolo, Niteplan and Benji King. Next up: Mint Warehouse, Leeds on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Jamie Fielding is a house and tech house artist based in United Kingdom, with 77
 
 Marsolo, Niteplan, Benji King
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiefielding/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamiefielding/)*

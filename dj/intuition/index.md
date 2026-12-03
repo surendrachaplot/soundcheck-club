@@ -1,6 +1,6 @@
 # Intuition
 
-Intuition is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
+Intuition is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Velvet, Berlin on Fri, 1 Jan 2027.
 
 Intuition is a trance and techno artist based in Spain, with 12 gigs on soundcheck across Barcelona, Berlin, Budapest and Madrid and 2 more. Often billed alongside KENJI K, Kenji Ko and M8NSE. Next up: Blue Velvet, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Intuition is a trance and techno artist based in Spain, with 12 gigs on soundche
 
 KENJI K, Kenji Ko, M8NSE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/intuition/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/intuition/)*

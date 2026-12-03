@@ -1,6 +1,6 @@
 # ābnamā
 
-ābnamā is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+ābnamā is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
 ābnamā is a techno and house artist based in Germany, with 82 gigs on soundcheck across Athens, Berlin, Copenhagen and Leipzig and 11 more. Often billed alongside Camilla Rae, 131bpm and Majdolen. Next up: Renate, Berlin on Sat 26 Dec.
 
@@ -25,4 +25,4 @@
 
 Camilla Rae, 131bpm, Majdolen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abnama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abnama/)*

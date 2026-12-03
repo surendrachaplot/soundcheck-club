@@ -1,8 +1,8 @@
 # TIIA
 
-TIIA is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
+TIIA is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
 
-TIIA is a techno and electronica artist based in Belgium, with 7 gigs on soundcheck across Belgium, Brussels, Cardiff and Helsinki and 1 more. Often billed alongside PØZA, Cri du Coeur and Abul Mogard. Next up: Off-Club, Belgium on Sat 5 Dec.
+TIIA is a techno and electro artist based in Belgium, with 7 gigs on soundcheck across Belgium, Brussels, Cardiff and Helsinki and 1 more. Often billed alongside PØZA, Cri du Coeur and ¥ØU$UK€ ¥UK1MAT$U. Next up: Off-Club, Belgium on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ TIIA is a techno and electronica artist based in Belgium, with 7 gigs on soundch
 
 ## Shares bills with
 
-PØZA, Cri du Coeur, Abul Mogard
+PØZA, Cri du Coeur, ¥ØU$UK€ ¥UK1MAT$U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiia/)*

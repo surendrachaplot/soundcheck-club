@@ -1,8 +1,8 @@
 # Mode_1
 
-Mode_1 is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Centre Point, Dublin on Sat, 12 Dec 2026.
+Mode_1 is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Centre Point, Dublin on Sat, 12 Dec 2026.
 
-Mode_1 is a techno and electro artist based in Ireland, with 28 gigs on soundcheck across Berlin, Cork, Dublin and New York City. Often billed alongside Derv, MEJMI and Offtrack. Next up: Centre Point, Dublin on Sat 12 Dec.
+Mode_1 is a techno and acid artist based in Ireland, with 28 gigs on soundcheck across Berlin, Cork, Dublin and New York City. Often billed alongside Derv, MEJMI and Offtrack. Next up: Centre Point, Dublin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mode_1 is a techno and electro artist based in Ireland, with 28 gigs on soundche
 
 Derv, MEJMI, Offtrack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mode_1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mode_1/)*

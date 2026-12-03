@@ -1,8 +1,8 @@
 # Dj Blue
 
-Dj Blue is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hakkabar 院吧, Chengdu on Fri, 4 Dec 2026.
+Dj Blue is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hakkabar 院吧, Chengdu on Fri, 4 Dec 2026.
 
-Dj Blue is a techno and house artist based in Portugal, with 10 gigs on soundcheck across Chengdu, Chongqing, Hanoi and Shanghai. Often billed alongside 3ASiC, ALPHA (NL) and Archypness. Next up: Hakkabar 院吧, Chengdu on Fri 4 Dec.
+Dj Blue is a techno and bass artist based in Portugal, with 10 gigs on soundcheck across Chengdu, Chongqing, Hanoi and Shanghai. Often billed alongside 3ASiC, ALPHA (NL) and Archypness. Next up: Hakkabar 院吧, Chengdu on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dj Blue is a techno and house artist based in Portugal, with 10 gigs on soundche
 
 3ASiC, ALPHA (NL), Archypness
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djblue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djblue/)*

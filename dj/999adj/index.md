@@ -1,8 +1,8 @@
 # 999ADJ
 
-999ADJ is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mahjong Bar, Toronto on Thu, 3 Dec 2026.
+999ADJ is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mahjong Bar, Toronto on Thu, 3 Dec 2026.
 
-999ADJ is a techno and club artist based in Canada, with 119 gigs on soundcheck across Chicago, Detroit, Montreal and New York City and 3 more. Often billed alongside SEXMP3, JIYNX and TJ Traxx. Next up: Mahjong Bar, Toronto on Thu 3 Dec.
+999ADJ is a techno and club artist based in Canada, with 120 gigs on soundcheck across Chicago, Detroit, Montreal and New York City and 3 more. Often billed alongside SEXMP3, JIYNX and TJ Traxx. Next up: Mahjong Bar, Toronto on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@
 | Thu, 3 Dec 2026 | Mahjong Bar | Toronto |
 | Fri, 4 Dec 2026 | The Jama | Toronto |
 | Sat, 12 Dec 2026 | Bar Datcha | Montreal |
+| Sat, 13 Feb 2027 | The Jama | Toronto |
 
 ## Recently played
 
@@ -27,4 +28,4 @@
 
 SEXMP3, JIYNX, TJ Traxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/999adj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/999adj/)*

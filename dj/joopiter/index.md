@@ -1,6 +1,6 @@
 # Joopiter
 
-Joopiter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hart Bar, New York City on Fri, 11 Dec 2026.
+Joopiter is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hart Bar, New York City on Fri, 11 Dec 2026.
 
 Joopiter is a house and techno artist based in United States of America, with 50 gigs on soundcheck across New York City and Vancouver. Often billed alongside Amber Valentine, Bodegaparty and Matt FX. Next up: Hart Bar, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Joopiter is a house and techno artist based in United States of America, with 50
 
 Amber Valentine, Bodegaparty, Matt FX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joopiter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joopiter/)*

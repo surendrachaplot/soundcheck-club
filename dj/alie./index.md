@@ -1,8 +1,8 @@
 # ali e.
 
-ali e. is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Frappant, Hamburg on Sat, 5 Dec 2026.
+ali e. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Frappant, Hamburg on Sat, 5 Dec 2026.
 
-ali e. is a techno and house artist based in Germany, with 15 gigs on soundcheck across Hamburg and Leipzig. Often billed alongside beccs, Aii PS and Elle C Ductive. Next up: Frappant, Hamburg on Sat 5 Dec.
+ali e. is a house and techno artist based in Germany, with 15 gigs on soundcheck across Hamburg and Leipzig. Often billed alongside beccs, Aii PS and dj fako. Next up: Frappant, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ali e. is a techno and house artist based in Germany, with 15 gigs on soundcheck
 
 ## Shares bills with
 
-beccs, Aii PS, Elle C Ductive
+beccs, Aii PS, dj fako
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alie./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alie./)*

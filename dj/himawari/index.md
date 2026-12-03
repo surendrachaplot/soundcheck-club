@@ -1,6 +1,6 @@
 # HIMAWARI
 
-HIMAWARI is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
+HIMAWARI is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MIDNIGHT EAST, Tokyo on Thu, 10 Dec 2026.
 
 HIMAWARI is a house and techno artist based in Japan, with 149 gigs on soundcheck across Osaka, Taipei and Tokyo. Often billed alongside kengotaki, Romy Mats and CYBERHACKSYSTEM. Next up: MIDNIGHT EAST, Tokyo on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ HIMAWARI is a house and techno artist based in Japan, with 149 gigs on soundchec
 
 kengotaki, Romy Mats, CYBERHACKSYSTEM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/himawari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/himawari/)*

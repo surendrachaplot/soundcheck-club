@@ -1,8 +1,8 @@
 # Bapow
 
-Bapow is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
+Bapow is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
 
-Bapow is a house and techno artist based in Belgium, with 14 gigs on soundcheck across Brussels and Budapest. Often billed alongside JACKUZZI, Poppy (BE) and Ava Eva. Next up: UMI, Brussels on Sat 5 Dec.
+Bapow is a house and electro artist based in Belgium, with 14 gigs on soundcheck across Brussels and Budapest. Often billed alongside JACKUZZI, Poppy (BE) and Ava Eva. Next up: UMI, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bapow is a house and techno artist based in Belgium, with 14 gigs on soundcheck 
 
 JACKUZZI, Poppy (BE), Ava Eva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bapow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bapow/)*

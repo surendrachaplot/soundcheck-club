@@ -1,8 +1,8 @@
 # Don Diablo
 
-Don Diablo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
+Don Diablo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ritter Butzke, Berlin on Sat, 5 Dec 2026.
 
-Don Diablo is a house and techno artist based in Netherlands, with 38 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 24 more. Often billed alongside Clara Cuvé, FISHER and Fatima Hajji. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
+Don Diablo is a house and techno artist based in Netherlands, with 38 gigs on soundcheck across Amsterdam, Austin, Barcelona and Berlin and 24 more. Often billed alongside Clara Cuvé, Fatima Hajji and FISHER. Next up: Ritter Butzke, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Don Diablo is a house and techno artist based in Netherlands, with 38 gigs on so
 
 ## Shares bills with
 
-Clara Cuvé, FISHER, Fatima Hajji
+Clara Cuvé, Fatima Hajji, FISHER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dondiablo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dondiablo/)*

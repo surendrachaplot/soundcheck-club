@@ -1,6 +1,6 @@
 # MILO (UK)
 
-MILO (UK) is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
+MILO (UK) is a Tech House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
 
 MILO (UK) is a tech house and electronica artist based in United Kingdom, with 21 gigs on soundcheck across Basel, Copenhagen, Hamburg and Ibiza and 5 more. Often billed alongside Blaqq & Why'd, Luca Fiasco and Mickael Espinosa. Next up: Elysia, Basel on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ MILO (UK) is a tech house and electronica artist based in United Kingdom, with 2
 
 Blaqq & Why'd, Luca Fiasco, Mickael Espinosa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milo-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milo-uk/)*

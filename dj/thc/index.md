@@ -1,6 +1,6 @@
 # THC
 
-THC is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+THC is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 THC is a house and techno artist based in Colombia, with 224 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 55 more. Often billed alongside DHC, S-candalo and Byron Yeates. Next up: The Cause, London on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ THC is a house and techno artist based in Colombia, with 224 gigs on soundcheck 
 
 DHC, S-candalo, Byron Yeates
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thc/)*

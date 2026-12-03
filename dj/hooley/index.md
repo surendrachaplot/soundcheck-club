@@ -1,8 +1,8 @@
 # Hooley
 
-Hooley is a Ambient and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Holding Patterns, Leeds on Sat, 2 Jan 2027.
+Hooley is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Holding Patterns, Leeds on Sat, 2 Jan 2027.
 
-Hooley is an ambient and dub techno artist based in United Kingdom, with 20 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Simon Scott, Slacky [Space Ritual] and Ana K Miller. Next up: Holding Patterns, Leeds on Sat 2 Jan.
+Hooley is an ambient and downtempo artist based in United Kingdom, with 20 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Simon Scott, Slacky [Space Ritual] and Ana K Miller. Next up: Holding Patterns, Leeds on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Hooley is an ambient and dub techno artist based in United Kingdom, with 20 gigs
 
 Simon Scott, Slacky [Space Ritual], Ana K Miller
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hooley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hooley/)*

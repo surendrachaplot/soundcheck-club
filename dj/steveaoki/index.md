@@ -1,6 +1,6 @@
 # Steve Aoki
 
-Steve Aoki is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
+Steve Aoki is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Arena Joondalup, Perth on Fri, 15 Jan 2027.
 
 Steve Aoki is a house and electro artist based in United States of America, with 79 gigs on soundcheck across Adelaide, Austin, Barcelona and Bogotá and 34 more. Often billed alongside Dimitri Vegas & Like Mike, Holy Priest and Claptone. Next up: Arena Joondalup, Perth on Fri 15 Jan.
 
@@ -30,4 +30,4 @@ Steve Aoki is a house and electro artist based in United States of America, with
 
 Dimitri Vegas & Like Mike, Holy Priest, Claptone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steveaoki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steveaoki/)*

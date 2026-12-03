@@ -1,8 +1,8 @@
 # Sutefu
 
-Sutefu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BASIS, Utrecht on Sat, 13 Feb 2027.
+Sutefu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BASIS, Utrecht on Sat, 13 Feb 2027.
 
-Sutefu is a techno and trance artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and Utrecht. Often billed alongside 1luu, ANNASNEL and Alex Friday. Next up: BASIS, Utrecht on Sat 13 Feb.
+Sutefu is a techno and trance artist based in Netherlands, with 9 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and Utrecht. Often billed alongside _Fabse_, 1luu and Alex Friday. Next up: BASIS, Utrecht on Sat 13 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sutefu is a techno and trance artist based in Netherlands, with 9 gigs on soundc
 
 ## Shares bills with
 
-1luu, ANNASNEL, Alex Friday
+_Fabse_, 1luu, Alex Friday
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sutefu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sutefu/)*

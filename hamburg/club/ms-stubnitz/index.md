@@ -1,6 +1,6 @@
 # MS Stubnitz
 
-MS Stubnitz is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "fluppe, NinaMarie" on Thu, 3 Dec 2026.
+MS Stubnitz is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "fluppe, NinaMarie" on Thu, 3 Dec 2026.
 
 MS Stubnitz is a music venue in Hamburg listed on soundcheck. 5 upcoming gigs, with line-ups including Fejká and Nils Hoffmann. See dates, start times and who's playing. Kirchenpauerkai 29, 20457 Hamburg, Germany.
 
@@ -18,4 +18,4 @@ MS Stubnitz is a music venue in Hamburg listed on soundcheck. 5 upcoming gigs, w
 
 Kirchenpauerkai 29, 20457 Hamburg, Germany, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/ms-stubnitz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/ms-stubnitz/)*

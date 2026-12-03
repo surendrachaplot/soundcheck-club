@@ -1,6 +1,6 @@
 # The Toff in Town
 
-The Toff in Town is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Winston Giles Orchestra - Live at The Toff" on Thu, 3 Dec 2026.
+The Toff in Town is a music venue in Melbourne with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "The Winston Giles Orchestra - Live at The Toff" on Thu, 3 Dec 2026.
 
 The Toff in Town is a music venue in Melbourne listed on soundcheck. 3 upcoming gigs, with line-ups including BONNITA, DYNO, Jack Popper and Joey Coco and 2 more. See dates, start times and who's playing. Level 2, Curtain House, 252 Swanston Street, Melbourne.
 
@@ -16,4 +16,4 @@ The Toff in Town is a music venue in Melbourne listed on soundcheck. 3 upcoming 
 
 Level 2, Curtain House, 252 Swanston Street, Melbourne, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-toff-in-town/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-toff-in-town/)*

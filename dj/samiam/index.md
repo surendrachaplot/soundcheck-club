@@ -1,6 +1,6 @@
 # Sam I Am
 
-Sam I Am is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Penthouse Night Club - Vancouver, Vancouver on Thu, 31 Dec 2026.
+Sam I Am is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Penthouse Night Club - Vancouver, Vancouver on Thu, 31 Dec 2026.
 
 Sam I Am is a techno and tech house artist based in Canada, with 16 gigs on soundcheck across Sydney, Toronto and Vancouver. Often billed alongside Pandemonium, Bleach and <777>. Next up: The Penthouse Night Club - Vancouver, Vancouver on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Sam I Am is a techno and tech house artist based in Canada, with 16 gigs on soun
 
 Pandemonium, Bleach, <777>
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samiam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/samiam/)*

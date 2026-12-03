@@ -1,8 +1,8 @@
 # Carla Roca
 
-Carla Roca is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
+Carla Roca is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EXPO XXI, Warsaw on Thu, 31 Dec 2026.
 
-Carla Roca is a techno and electro artist based in Poland, with 32 gigs on soundcheck across Dortmund / Essen, Frankfurt, Krakow and London and 3 more. Often billed alongside Aetha, The Advent and WRK (PL). Next up: EXPO XXI, Warsaw on Thu 31 Dec.
+Carla Roca is a techno and electro artist based in Poland, with 32 gigs on soundcheck across Dortmund / Essen, Frankfurt, Krakow and London and 3 more. Often billed alongside Aetha, The Advent and Wencel. Next up: EXPO XXI, Warsaw on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Carla Roca is a techno and electro artist based in Poland, with 32 gigs on sound
 
 ## Shares bills with
 
-Aetha, The Advent, WRK (PL)
+Aetha, The Advent, Wencel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlaroca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlaroca/)*

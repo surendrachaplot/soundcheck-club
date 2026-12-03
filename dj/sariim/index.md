@@ -1,8 +1,8 @@
 # Sariim
 
-Sariim is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Drugstore Beograd, Belgrade on Sat, 19 Dec 2026.
+Sariim is a Experimental and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Drugstore Beograd, Belgrade on Sat, 19 Dec 2026.
 
-Sariim is an experimental and techno artist based in Ukraine, with 21 gigs on soundcheck across Belgrade and Berlin. Often billed alongside Costa (FR), Chaosy and Jana Woodstock. Next up: Drugstore Beograd, Belgrade on Sat 19 Dec.
+Sariim is an experimental and acid artist based in Ukraine, with 21 gigs on soundcheck across Belgrade and Berlin. Often billed alongside Costa (FR), Chaosy and Jana Woodstock. Next up: Drugstore Beograd, Belgrade on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sariim is an experimental and techno artist based in Ukraine, with 21 gigs on so
 
 Costa (FR), Chaosy, Jana Woodstock
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sariim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sariim/)*

@@ -1,8 +1,8 @@
 # Nedda Sou
 
-Nedda Sou is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Doka, Amsterdam on Sat, 16 Jan 2027.
+Nedda Sou is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Doka, Amsterdam on Sat, 16 Jan 2027.
 
-Nedda Sou is a house and disco artist based in Netherlands, with 57 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 10 more. Often billed alongside Suze Ijó, Charmaine and DTM Funk. Next up: Doka, Amsterdam on Sat 16 Jan.
+Nedda Sou is a house and disco artist based in Netherlands, with 57 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 10 more. Often billed alongside Suze Ijó, Charmaine and Dam Swindle. Next up: Doka, Amsterdam on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nedda Sou is a house and disco artist based in Netherlands, with 57 gigs on soun
 
 ## Shares bills with
 
-Suze Ijó, Charmaine, DTM Funk
+Suze Ijó, Charmaine, Dam Swindle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neddasou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neddasou/)*

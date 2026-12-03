@@ -1,6 +1,6 @@
 # SLPZ
 
-SLPZ is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Sat, 5 Dec 2026.
+SLPZ is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at M7 Club, Barcelona on Sat, 5 Dec 2026.
 
 SLPZ is a techno and electronica artist based in Spain, with 3 gigs on soundcheck across Barcelona. Often billed alongside Kyanøs, LE KLOWN and Nekrohard. Next up: M7 Club, Barcelona on Sat 5 Dec.
 
@@ -19,4 +19,4 @@ SLPZ is a techno and electronica artist based in Spain, with 3 gigs on soundchec
 
 Kyanøs, LE KLOWN, Nekrohard
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slpz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slpz/)*

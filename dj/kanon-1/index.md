@@ -1,8 +1,8 @@
 # KANON (1)
 
-KANON (1) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WWW, Tokyo on Fri, 11 Dec 2026.
+KANON (1) is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WWW, Tokyo on Fri, 11 Dec 2026.
 
-KANON is a techno and hardcore artist based in Japan, with 47 gigs on soundcheck across Cologne, Frankfurt, Glasgow and London and 5 more. Often billed alongside KAMIKAZE, EVE and Sonia Lagoon. Next up: WWW, Tokyo on Fri 11 Dec.
+KANON is a techno and hardcore artist based in Japan, with 47 gigs on soundcheck across Cologne, Frankfurt, Glasgow and London and 5 more. Often billed alongside KAMIKAZE, EVE and egomania. Next up: WWW, Tokyo on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KANON is a techno and hardcore artist based in Japan, with 47 gigs on soundcheck
 
 ## Shares bills with
 
-KAMIKAZE, EVE (1), Sonia Lagoon (2)
+KAMIKAZE, EVE (1), egomania
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanon-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanon-1/)*

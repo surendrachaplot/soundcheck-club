@@ -1,6 +1,6 @@
 # Hufnagel
 
-Hufnagel is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 3 Dec 2026.
+Hufnagel is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 3 Dec 2026.
 
 Hufnagel is a house and techno artist based in Germany, with 29 gigs on soundcheck across Hamburg. Often billed alongside DJ Dreams, cmp and david bay. Next up: Golden Pudel Club, Hamburg on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Hufnagel is a house and techno artist based in Germany, with 29 gigs on soundche
 
 DJ Dreams, cmp (1), david bay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hufnagel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hufnagel/)*

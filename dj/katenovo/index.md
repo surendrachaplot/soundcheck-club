@@ -1,6 +1,6 @@
 # Katie Novo
 
-Katie Novo is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jam Jar, Bristol on Fri, 4 Dec 2026.
+Katie Novo is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jam Jar, Bristol on Fri, 4 Dec 2026.
 
 Katie Novo is a disco and house artist based in United Kingdom, with 9 gigs on soundcheck across Bristol. Often billed alongside Sentinel 793, Almass Badat and Cowper. Next up: The Jam Jar, Bristol on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Katie Novo is a disco and house artist based in United Kingdom, with 9 gigs on s
 
 Sentinel 793, Almass Badat, Cowper
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katenovo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katenovo/)*

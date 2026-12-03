@@ -1,8 +1,8 @@
 # ANAMORPH_
 
-ANAMORPH_ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Tue, 8 Dec 2026.
+ANAMORPH_ is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at AMT, Berlin on Tue, 8 Dec 2026.
 
-ANAMORPH_ is a techno and house artist based in Germany, with 11 gigs on soundcheck across Athens, Berlin, Crete and Düsseldorf and 1 more. Often billed alongside SCHRANKE, goldie and ADAM MUNNINGS. Next up: AMT, Berlin on Tue 8 Dec.
+ANAMORPH_ is a techno and house artist based in Germany, with 11 gigs on soundcheck across Athens, Berlin, Crete and Düsseldorf and 1 more. Often billed alongside goldie, SCHRANKE and ADAM MUNNINGS. Next up: AMT, Berlin on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ ANAMORPH_ is a techno and house artist based in Germany, with 11 gigs on soundch
 
 ## Shares bills with
 
-SCHRANKE, goldie (2), ADAM MUNNINGS
+goldie (2), SCHRANKE, ADAM MUNNINGS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamorph_/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamorph_/)*

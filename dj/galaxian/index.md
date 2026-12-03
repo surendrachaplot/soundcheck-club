@@ -1,8 +1,8 @@
 # Galaxian
 
-Galaxian is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Boston on Thu, 31 Dec 2026.
+Galaxian is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Boston on Thu, 31 Dec 2026.
 
-Galaxian is a techno and electro artist based in United Kingdom, with 7 gigs on soundcheck across Barcelona, Berlin, Boston and Copenhagen and 2 more. Often billed alongside AJA, Abena and Alliyah Enyo. Next up: TBA, Boston on Thu 31 Dec.
+Galaxian is a techno and electro artist based in United Kingdom, with 7 gigs on soundcheck across Barcelona, Berlin, Boston and Copenhagen and 2 more. Often billed alongside Abena, AJA and Alliyah Enyo. Next up: TBA, Boston on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Galaxian is a techno and electro artist based in United Kingdom, with 7 gigs on 
 
 ## Shares bills with
 
-AJA, Abena, Alliyah Enyo
+Abena, AJA, Alliyah Enyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galaxian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galaxian/)*

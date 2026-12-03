@@ -1,8 +1,8 @@
 # Atari Stacey
 
-Atari Stacey is a Disco and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
+Atari Stacey is a Acid and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
 
-Atari Stacey is a disco and acid artist based in United Kingdom, with 11 gigs on soundcheck across Barcelona. Often billed alongside DAVID LOST, Dagger and Gabs Terry. Next up: Freedonia, Barcelona on Mon 7 Dec.
+Atari Stacey is an acid and disco artist based in United Kingdom, with 11 gigs on soundcheck across Barcelona. Often billed alongside Dagger, DAVID LOST and Gabs Terry. Next up: Freedonia, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Atari Stacey is a disco and acid artist based in United Kingdom, with 11 gigs on
 
 ## Shares bills with
 
-DAVID LOST, Dagger, Gabs Terry
+Dagger, DAVID LOST, Gabs Terry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ataristacey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ataristacey/)*

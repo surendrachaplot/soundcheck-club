@@ -1,6 +1,6 @@
 # Karmakoma
 
-Karmakoma is a music venue in Belgrade with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dvica invites Patrick Gibin" on Fri, 4 Dec 2026.
+Karmakoma is a music venue in Belgrade with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dvica invites Patrick Gibin" on Fri, 4 Dec 2026.
 
 Karmakoma is a music venue in Belgrade listed on soundcheck. 15 upcoming gigs, with line-ups including 7OGI, Ali Guney, Amor Satyr and Aneri and 2 more. See dates, start times and who's playing. Poenkareova 32, 11000 Belgrade.
 
@@ -23,4 +23,4 @@ Karmakoma is a music venue in Belgrade listed on soundcheck. 15 upcoming gigs, w
 
 Poenkareova 32, 11000 Belgrade, Belgrade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/karmakoma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/belgrade/club/karmakoma/)*

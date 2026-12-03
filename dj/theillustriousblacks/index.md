@@ -1,6 +1,6 @@
 # The Illustrious Blacks
 
-The Illustrious Blacks is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Fri, 1 Jan 2027.
+The Illustrious Blacks is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Fri, 1 Jan 2027.
 
 The Illustrious Blacks is a house and disco artist based in United States of America, with 96 gigs on soundcheck across Adelaide, Berlin, Boston and Detroit and 18 more. Often billed alongside DJ Dawson, Boris and DROPO. Next up: public records, New York City on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ The Illustrious Blacks is a house and disco artist based in United States of Ame
 
 DJ Dawson, Boris, DROPO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theillustriousblacks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theillustriousblacks/)*

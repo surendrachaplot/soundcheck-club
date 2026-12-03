@@ -1,6 +1,6 @@
 # Cobalt Studios
 
-Cobalt Studios is a music venue in Newcastle with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Carl H B2B Richard Gregory All Night Long" on Fri, 4 Dec 2026.
+Cobalt Studios is a music venue in Newcastle with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Carl H B2B Richard Gregory All Night Long" on Fri, 4 Dec 2026.
 
 Cobalt Studios is a music venue in Newcastle listed on soundcheck. 6 upcoming gigs, with line-ups including Becky Woodcock, Carl H, Cosmo Sofi and Kian OK and 2 more. See dates, start times and who's playing. 10 - 16  Boyd St. Newcastle Upon Tyne, NE2 1AP, United Kingdom.
 
@@ -19,4 +19,4 @@ Cobalt Studios is a music venue in Newcastle listed on soundcheck. 6 upcoming gi
 
 10 - 16  Boyd St. Newcastle Upon Tyne, NE2 1AP, United Kingdom, Newcastle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/cobalt-studios/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newcastle/club/cobalt-studios/)*

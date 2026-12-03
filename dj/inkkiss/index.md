@@ -1,13 +1,14 @@
 # inKKiss
 
-inKKiss is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BASIS, Utrecht on Fri, 8 Jan 2027.
+inKKiss is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Panama, Amsterdam on Fri, 18 Dec 2026.
 
-inKKiss is a techno and industrial artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Berlin, Dortmund / Essen and Utrecht. Often billed alongside Y4R4, AndrewsFox and Deuvren. Next up: BASIS, Utrecht on Fri 8 Jan.
+inKKiss is a techno and industrial artist based in Netherlands, with 22 gigs on soundcheck across Amsterdam, Berlin, Dortmund / Essen and Utrecht. Often billed alongside Y4R4, AndrewsFox and Deuvren. Next up: Panama, Amsterdam on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | Panama | Amsterdam |
 | Fri, 8 Jan 2027 | BASIS | Utrecht |
 
 ## Recently played
@@ -25,4 +26,4 @@ inKKiss is a techno and industrial artist based in Netherlands, with 21 gigs on 
 
 Y4R4, AndrewsFox, Deuvren
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inkkiss/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inkkiss/)*

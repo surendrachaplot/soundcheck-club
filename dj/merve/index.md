@@ -1,6 +1,6 @@
 # Merve
 
-Merve is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Fri, 4 Dec 2026.
+Merve is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Fri, 4 Dec 2026.
 
 Merve is a house and techno artist based in Australia, with 96 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 35 more. Often billed alongside Fastlove, Sansibar and Angel D'lite. Next up: Golden Pudel Club, Hamburg on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Merve is a house and techno artist based in Australia, with 96 gigs on soundchec
 
 Fastlove, Sansibar, Angel D'lite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merve/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merve/)*

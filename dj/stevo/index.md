@@ -1,8 +1,8 @@
 # Stevo
 
-Stevo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bakery, Liverpool on Fri, 26 Feb 2027.
+Stevo is a Hardcore and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bakery, Liverpool on Fri, 26 Feb 2027.
 
-Stevo is a house and techno artist based in Germany, with 26 gigs on soundcheck across Berlin, Birmingham, Budapest and Hamburg and 3 more. Often billed alongside Nick Beringer, Yoshitaca and lievar. Next up: The Bakery, Liverpool on Fri 26 Feb.
+Stevo is a hardcore and house artist based in Germany, with 26 gigs on soundcheck across Berlin, Birmingham, Budapest and Hamburg and 3 more. Often billed alongside lievar, Nick Beringer and Yoshitaca. Next up: The Bakery, Liverpool on Fri 26 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Stevo is a house and techno artist based in Germany, with 26 gigs on soundcheck 
 
 ## Shares bills with
 
-Nick Beringer, Yoshitaca, lievar
+lievar, Nick Beringer, Yoshitaca
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevo/)*

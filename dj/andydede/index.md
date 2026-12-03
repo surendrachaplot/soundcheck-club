@@ -1,8 +1,8 @@
 # ANDY DEDE
 
-ANDY DEDE is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Thu, 3 Dec 2026.
+ANDY DEDE is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Thu, 3 Dec 2026.
 
-ANDY DEDE is a house and tech house artist based in Japan, with 27 gigs on soundcheck across Tokyo. Often billed alongside ALEXANDER M, EIGHT and Ken Ishii. Next up: WOMB, Tokyo on Thu 3 Dec.
+ANDY DEDE is a house and tech house artist based in Japan, with 28 gigs on soundcheck across Tokyo. Often billed alongside ALEXANDER M, EIGHT and COCOLY. Next up: WOMB, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ ANDY DEDE is a house and tech house artist based in Japan, with 27 gigs on sound
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | WOMB | Tokyo |
 | Sat, 12 Dec 2026 | ZEROTOKYO | Tokyo |
+| Thu, 17 Dec 2026 | WOMB | Tokyo |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ ANDY DEDE is a house and tech house artist based in Japan, with 27 gigs on sound
 
 ## Shares bills with
 
-ALEXANDER M, EIGHT, Ken Ishii
+ALEXANDER M, EIGHT, COCOLY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andydede/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andydede/)*

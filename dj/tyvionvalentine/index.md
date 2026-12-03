@@ -1,8 +1,8 @@
 # Tyvion Valentine
 
-Tyvion Valentine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hen's Teeth, Dublin on Sat, 19 Dec 2026.
+Tyvion Valentine is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hen's Teeth, Dublin on Sat, 19 Dec 2026.
 
-Tyvion Valentine is a house and techno artist based in United Kingdom, with 17 gigs on soundcheck across Dublin and London. Often billed alongside iasc, DIEBYVEG and DJ-CK. Next up: Hen's Teeth, Dublin on Sat 19 Dec.
+Tyvion Valentine is a house and techno artist based in United Kingdom, with 17 gigs on soundcheck across Dublin and London. Often billed alongside iasc, Derv and DIEBYVEG. Next up: Hen's Teeth, Dublin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Tyvion Valentine is a house and techno artist based in United Kingdom, with 17 g
 
 ## Shares bills with
 
-iasc, DIEBYVEG, DJ-CK
+iasc, Derv, DIEBYVEG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tyvionvalentine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tyvionvalentine/)*

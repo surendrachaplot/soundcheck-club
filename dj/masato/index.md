@@ -1,8 +1,8 @@
 # masato
 
-masato is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+masato is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
-masato is a techno and tech house artist based in United States of America, with 21 gigs on soundcheck across Los Angeles, San Diego, San Francisco/Oakland and Tokyo. Often billed alongside BUCK/OFF, Nic Jericho and Shane Thomas. Next up: HVEN, Tokyo on Sat 5 Dec.
+masato is a techno and house artist based in United States of America, with 21 gigs on soundcheck across Los Angeles, San Diego, San Francisco/Oakland and Tokyo. Often billed alongside BUCK/OFF, Nic Jericho and Shane Thomas. Next up: HVEN, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ masato is a techno and tech house artist based in United States of America, with
 
 BUCK/OFF, Nic Jericho, Shane Thomas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masato/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masato/)*

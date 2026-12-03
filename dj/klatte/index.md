@@ -1,8 +1,8 @@
 # KLATTE
 
-KLATTE is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+KLATTE is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
-KLATTE is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside BARTi, Leon Licht and Phauna. Next up: Kater, Berlin on Sat 12 Dec.
+KLATTE is a house and techno artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside BARTi, Leon Licht and Phauna. Next up: Kater, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KLATTE is a techno and house artist based in Germany, with 14 gigs on soundcheck
 
 BARTi, Leon Licht, Phauna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klatte/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klatte/)*

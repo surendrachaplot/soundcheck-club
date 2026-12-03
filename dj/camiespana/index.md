@@ -1,8 +1,8 @@
 # Cami España
 
-Cami España is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
+Cami España is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Ninguno, Medellin on Fri, 11 Dec 2026.
 
-Cami España is a house and minimal artist based in Colombia, with 27 gigs on soundcheck across Medellin. Often billed alongside Federico Torres, Dantral and JD Groovin'. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
+Cami España is a house and minimal artist based in Colombia, with 27 gigs on soundcheck across Medellin. Often billed alongside Federico Torres, Dantral and incipiens. Next up: Casa Ninguno, Medellin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cami España is a house and minimal artist based in Colombia, with 27 gigs on so
 
 ## Shares bills with
 
-Federico Torres, Dantral, JD Groovin'
+Federico Torres, Dantral, incipiens
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camiespana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camiespana/)*

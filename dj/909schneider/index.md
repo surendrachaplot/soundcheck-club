@@ -1,8 +1,8 @@
 # 909 Schneider
 
-909 Schneider is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor.West, Dortmund / Essen on Sat, 19 Dec 2026.
+909 Schneider is a Breakbeat and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor.West, Dortmund / Essen on Sat, 19 Dec 2026.
 
-909 Schneider is an electro and techno artist based in Germany, with 11 gigs on soundcheck across Dortmund / Essen and Münster. Often billed alongside Dychromatic, Medea and Rostøm. Next up: Tresor.West, Dortmund / Essen on Sat 19 Dec.
+909 Schneider is a breakbeat and electro artist based in Germany, with 11 gigs on soundcheck across Dortmund / Essen and Münster. Often billed alongside Dychromatic, matildnz and Medea. Next up: Tresor.West, Dortmund / Essen on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-Dychromatic, Medea, Rostøm
+Dychromatic, matildnz, Medea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/909schneider/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/909schneider/)*

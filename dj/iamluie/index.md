@@ -1,6 +1,6 @@
 # iamluie
 
-iamluie is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Goldener Reiter, Munich on Sat, 5 Dec 2026.
+iamluie is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Goldener Reiter, Munich on Sat, 5 Dec 2026.
 
 iamluie is a house and minimal artist based in Germany, with 35 gigs on soundcheck across Cologne and Munich. Often billed alongside DJ HOT, CHUBBS and Philipp Lüers. Next up: Goldener Reiter, Munich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ iamluie is a house and minimal artist based in Germany, with 35 gigs on soundche
 
 DJ HOT, CHUBBS, Philipp Lüers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iamluie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iamluie/)*

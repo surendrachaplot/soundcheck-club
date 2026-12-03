@@ -1,6 +1,6 @@
 # H15 Scene & Studio
 
-H15 Scene & Studio is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Magic City" on Sat, 5 Dec 2026.
+H15 Scene & Studio is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Magic City" on Sat, 5 Dec 2026.
 
 H15 Scene & Studio is a music venue in Copenhagen listed on soundcheck. 6 upcoming gigs, with line-ups including CALIFANO, Daniel Kaarill, dj bootymagic and DJ Lukey and 2 more. See dates, start times and who's playing. Halmtorvet 15, 1715, Copenhagen.
 
@@ -19,4 +19,4 @@ H15 Scene & Studio is a music venue in Copenhagen listed on soundcheck. 6 upcomi
 
 Halmtorvet 15, 1715, Copenhagen, Copenhagen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/h15-scene-studio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/h15-scene-studio/)*

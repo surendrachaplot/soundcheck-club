@@ -1,8 +1,8 @@
 # ALoSo
 
-ALoSo is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 525 Se Pine st., Portland on Fri, 18 Dec 2026.
+ALoSo is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 525 Se Pine st., Portland on Fri, 18 Dec 2026.
 
-ALoSo is a techno and club artist based in United States of America, with 39 gigs on soundcheck across Portland and Seattle. Often billed alongside sqip, cay horiuchi and kraftwitch. Next up: TBA - 525 Se Pine st., Portland on Fri 18 Dec.
+ALoSo is a club and techno artist based in United States of America, with 39 gigs on soundcheck across Portland and Seattle. Often billed alongside sqip, cay horiuchi and kraftwitch. Next up: TBA - 525 Se Pine st., Portland on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ALoSo is a techno and club artist based in United States of America, with 39 gig
 
 sqip, cay horiuchi, kraftwitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aloso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aloso/)*

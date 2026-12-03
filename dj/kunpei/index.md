@@ -1,6 +1,6 @@
 # KUNPEI
 
-KUNPEI is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
+KUNPEI is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 4 Dec 2026.
 
 KUNPEI is a techno and house artist based in Japan, with 45 gigs on soundcheck across Tokyo. Often billed alongside Louis Shannon, Rickey Shannon and LogicBeat. Next up: Enter Shibuya, Tokyo on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ KUNPEI is a techno and house artist based in Japan, with 45 gigs on soundcheck a
 
 Louis Shannon, Rickey Shannon, LogicBeat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kunpei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kunpei/)*

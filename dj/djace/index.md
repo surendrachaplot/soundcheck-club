@@ -1,8 +1,8 @@
 # DJ Ace
 
-DJ Ace is a R&B and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zinkbad Eventhalle, Zurich on Thu, 31 Dec 2026.
+DJ Ace is a Afro House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zinkbad Eventhalle, Zurich on Thu, 31 Dec 2026.
 
-DJ Ace is a r&b and afro house artist based in United States of America, with 19 gigs on soundcheck across Detroit, Ibiza, London and Zurich. Often billed alongside Supa D, DJ Godfather and Pioneer. Next up: Zinkbad Eventhalle, Zurich on Thu 31 Dec.
+DJ Ace is an afro house and hip-hop artist based in United States of America, with 19 gigs on soundcheck across Detroit, Ibiza, London and Zurich. Often billed alongside Supa D, DJ Godfather and Pioneer. Next up: Zinkbad Eventhalle, Zurich on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Ace is a r&b and afro house artist based in United States of America, with 19
 
 Supa D, DJ Godfather, Pioneer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djace/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djace/)*

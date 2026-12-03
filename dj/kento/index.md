@@ -1,6 +1,6 @@
 # Kento
 
-Kento is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Avante Tochigi, Kanto on Sat, 26 Dec 2026.
+Kento is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Avante Tochigi, Kanto on Sat, 26 Dec 2026.
 
 Kento is a techno and industrial artist based in Belgium, with 18 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 4 more. Often billed alongside Robin Hastings, PINELOPI and Djaygo T. Next up: Avante Tochigi, Kanto on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Kento is a techno and industrial artist based in Belgium, with 18 gigs on soundc
 
 Robin Hastings, PINELOPI, Djaygo T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kento/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kento/)*

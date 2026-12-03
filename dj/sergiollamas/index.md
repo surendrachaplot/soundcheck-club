@@ -1,8 +1,8 @@
 # Sergio LLamas
 
-Sergio LLamas is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+Sergio LLamas is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
-Sergio LLamas is a deep house and house artist based in Spain, with 56 gigs on soundcheck across Barcelona, Ibiza and Madrid. Often billed alongside VITALI, Violeta Reynal and Althoff. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
+Sergio LLamas is a deep house and house artist based in Spain, with 56 gigs on soundcheck across Barcelona, Ibiza and Madrid. Often billed alongside Violeta Reynal, VITALI and Althoff. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sergio LLamas is a deep house and house artist based in Spain, with 56 gigs on s
 
 ## Shares bills with
 
-VITALI (1), Violeta Reynal, Althoff
+Violeta Reynal, VITALI (1), Althoff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sergiollamas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sergiollamas/)*

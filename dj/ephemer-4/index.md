@@ -1,6 +1,6 @@
 # ephemer (4)
 
-ephemer (4) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
+ephemer (4) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
 
 ephemer is a techno and bass artist based in Paraguay, with 41 gigs on soundcheck across Berlin, Hong Kong, London and Prague and 3 more. Often billed alongside DJ Once, Lucia Kagramanyan and Antonia XM. Next up: TBA - instagram | telegram: @klangsubstanz, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ ephemer is a techno and bass artist based in Paraguay, with 41 gigs on soundchec
 
 DJ Once, Lucia Kagramanyan, Antonia XM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ephemer-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ephemer-4/)*

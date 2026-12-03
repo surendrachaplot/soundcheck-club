@@ -1,8 +1,8 @@
 # Rob Pearson
 
-Rob Pearson is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 4 Dec 2026.
+Rob Pearson is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 4 Dec 2026.
 
-Rob Pearson is a tech house and house artist based in United Kingdom, with 19 gigs on soundcheck across Barcelona, Brighton, Leeds and London and 3 more. Often billed alongside PAS (UK), Donton and TriForm. Next up: Eastern Bloc Records, Manchester on Fri 4 Dec.
+Rob Pearson is a tech house and house artist based in United Kingdom, with 19 gigs on soundcheck across Barcelona, Brighton, Leeds and London and 3 more. Often billed alongside PAS (UK), dj ripple and Donton. Next up: Eastern Bloc Records, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Rob Pearson is a tech house and house artist based in United Kingdom, with 19 gi
 
 ## Shares bills with
 
-PAS (UK), Donton, TriForm
+PAS (UK), dj ripple, Donton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robpearson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robpearson/)*

@@ -1,6 +1,6 @@
 # Bushbby
 
-Bushbby is a Reggaeton and Latin Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Good Landing, London on Sat, 5 Dec 2026.
+Bushbby is a Reggaeton and Latin Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Good Landing, London on Sat, 5 Dec 2026.
 
 Bushbby is a reggaeton and latin bass artist, with 105 gigs on soundcheck across Barcelona, Bogotá, Bristol and Brussels and 11 more. Often billed alongside Papaoul, Arthi and CXLI. Next up: The Good Landing, London on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Bushbby is a reggaeton and latin bass artist, with 105 gigs on soundcheck across
 
 Papaoul, Arthi, CXLI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushbby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushbby/)*

@@ -1,8 +1,8 @@
 # Tempza
 
-Tempza is a Drum & Bass and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Document, Bristol on Sat, 5 Dec 2026.
+Tempza is a Drum & Bass and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Document, Bristol on Sat, 5 Dec 2026.
 
-Tempza is a drum & bass and bass artist based in United Kingdom, with 33 gigs on soundcheck across Auckland, Birmingham, Brighton and Bristol and 13 more. Often billed alongside Hybrid Minds, Andy C and K Motionz. Next up: Document, Bristol on Sat 5 Dec.
+Tempza is a drum & bass and bass artist based in United Kingdom, with 34 gigs on soundcheck across Auckland, Birmingham, Brighton and Bristol and 14 more. Often billed alongside Hybrid Minds, Andy C and Hedex. Next up: Document, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Tempza is a drum & bass and bass artist based in United Kingdom, with 33 gigs on
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Document | Bristol |
 | Sat, 5 Dec 2026 | Document | Bristol |
+| Sat, 13 Feb 2027 | Blackstone Street Warehouse | Liverpool |
 | Sat, 20 Feb 2027 | Grelle Forelle | Vienna |
 
 ## Recently played
@@ -25,6 +26,6 @@ Tempza is a drum & bass and bass artist based in United Kingdom, with 33 gigs on
 
 ## Shares bills with
 
-Hybrid Minds, Andy C, K Motionz
+Hybrid Minds, Andy C, Hedex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tempza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tempza/)*

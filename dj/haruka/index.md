@@ -1,6 +1,6 @@
 # Haruka
 
-Haruka is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
+Haruka is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Sat, 12 Dec 2026.
 
 Haruka is a techno and house artist based in Japan, with 158 gigs on soundcheck across Adelaide, Amsterdam, Athens and Bali and 43 more. Often billed alongside DJ MARIA., HVL and Patrick Russell. Next up: VENT, Tokyo on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ Haruka is a techno and house artist based in Japan, with 158 gigs on soundcheck 
 
 DJ MARIA., HVL, Patrick Russell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haruka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haruka/)*

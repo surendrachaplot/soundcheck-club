@@ -1,6 +1,6 @@
 # Katiusha
 
-Katiusha is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
+Katiusha is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
 
 Katiusha is a techno and bass artist based in United Kingdom, with 53 gigs on soundcheck across Amsterdam, Berlin, Bristol and Copenhagen and 10 more. Often billed alongside Dubrunner, Chris Farrell and DJ Carlita. Next up: The Love Inn, Bristol on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Katiusha is a techno and bass artist based in United Kingdom, with 53 gigs on so
 
 Dubrunner, Chris Farrell, DJ Carlita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiusha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katiusha/)*

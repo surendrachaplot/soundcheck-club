@@ -1,6 +1,6 @@
 # IndeniaL
 
-IndeniaL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
+IndeniaL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
 
 IndeniaL is a techno and house artist based in Ireland, with 19 gigs on soundcheck across Belfast. Often billed alongside CIAN__, Matcha and Princess Glitoris. Next up: TBA - SECRET LOCATION, Belfast on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ IndeniaL is a techno and house artist based in Ireland, with 19 gigs on soundche
 
 CIAN__, Matcha, Princess Glitoris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indenial/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/indenial/)*

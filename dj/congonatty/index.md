@@ -1,14 +1,15 @@
 # Congo Natty
 
-Congo Natty is a Jungle and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 15 Jan 2027.
+Congo Natty is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 15 Jan 2027.
 
-Congo Natty is a jungle and drum & bass artist based in United Kingdom, with 49 gigs on soundcheck across Berlin, Birmingham, Brighton and Bristol and 11 more. Often billed alongside DJ Snuff, Aries and DJ Hype. Next up: Ministry Of Sound, London on Fri 15 Jan.
+Congo Natty is a jungle and drum & bass artist based in United Kingdom, with 50 gigs on soundcheck across Berlin, Birmingham, Brighton and Bristol and 11 more. Often billed alongside DJ Snuff, Kenny Ken and Aries. Next up: Ministry Of Sound, London on Fri 15 Jan.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 15 Jan 2027 | Ministry Of Sound | London |
+| Sat, 23 Jan 2027 | Club Uno | London |
 | Sat, 23 Jan 2027 | Club Uno | London |
 | Sat, 30 Jan 2027 | Future Yard | Liverpool |
 
@@ -25,6 +26,6 @@ Congo Natty is a jungle and drum & bass artist based in United Kingdom, with 49 
 
 ## Shares bills with
 
-DJ Snuff, Aries, DJ Hype
+DJ Snuff, Kenny Ken, Aries
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/congonatty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/congonatty/)*

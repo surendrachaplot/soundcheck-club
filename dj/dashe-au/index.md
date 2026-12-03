@@ -1,8 +1,8 @@
 # Dashé
 
-Dashé is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - PORT MELBOURNE, Melbourne on Sat, 5 Dec 2026.
+Dashé is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - PORT MELBOURNE, Melbourne on Sat, 5 Dec 2026.
 
-Dashé is a techno and club artist based in Australia, with 13 gigs on soundcheck across Adelaide, Melbourne, New South Wales and Sydney. Often billed alongside Haus of Ralph, Aaliyah Salem and Ayebatonye. Next up: TBA - PORT MELBOURNE, Melbourne on Sat 5 Dec.
+Dashé is a club and techno artist based in Australia, with 13 gigs on soundcheck across Adelaide, Melbourne, New South Wales and Sydney. Often billed alongside Haus of Ralph, Aaliyah Salem and Ayebatonye. Next up: TBA - PORT MELBOURNE, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dashé is a techno and club artist based in Australia, with 13 gigs on soundchec
 
 Haus of Ralph, Aaliyah Salem, Ayebatonye
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dashe-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dashe-au/)*

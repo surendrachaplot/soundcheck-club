@@ -1,8 +1,8 @@
 # ethnicdad
 
-ethnicdad is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Vancouver on Fri, 18 Dec 2026.
+ethnicdad is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Vancouver on Fri, 18 Dec 2026.
 
-ethnicdad is a club and techno artist based in Canada, with 9 gigs on soundcheck across Vancouver. Often billed alongside EtOH, Xiumei and fagofcolour. Next up: TBA, Vancouver on Fri 18 Dec.
+ethnicdad is a club and techno artist based in Canada, with 9 gigs on soundcheck across Vancouver. Often billed alongside EtOH, fagofcolour and Xiumei. Next up: TBA, Vancouver on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ethnicdad is a club and techno artist based in Canada, with 9 gigs on soundcheck
 
 ## Shares bills with
 
-EtOH, Xiumei, fagofcolour
+EtOH, fagofcolour, Xiumei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethnicdad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ethnicdad/)*

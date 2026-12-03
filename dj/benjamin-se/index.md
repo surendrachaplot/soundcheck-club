@@ -1,6 +1,6 @@
 # Benjamin.
 
-Benjamin. is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kult, Belgrade on Sat, 26 Dec 2026.
+Benjamin. is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kult, Belgrade on Sat, 26 Dec 2026.
 
 Benjamin. is a house and electro artist based in Serbia, with 9 gigs on soundcheck across Belgrade and London. Often billed alongside Gerun, 7OGI and TOMÆ. Next up: Kult, Belgrade on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Benjamin. is a house and electro artist based in Serbia, with 9 gigs on soundche
 
 Gerun, 7OGI, TOMÆ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjamin-se/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjamin-se/)*

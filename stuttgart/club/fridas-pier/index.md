@@ -1,6 +1,6 @@
 # Fridas Pier
 
-Fridas Pier is a music venue in Stuttgart with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Entrance" on Fri, 4 Dec 2026.
+Fridas Pier is a music venue in Stuttgart with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Entrance" on Fri, 4 Dec 2026.
 
 Fridas Pier is a music venue in Stuttgart listed on soundcheck. 12 upcoming gigs, with line-ups including Bjørnson, Chris Hirose, Chris Schwarzwälder and crystal crimez and 2 more. See dates, start times and who's playing. Uferstraße 107, 70188 Stuttgart, Germany.
 
@@ -23,4 +23,4 @@ Fridas Pier is a music venue in Stuttgart listed on soundcheck. 12 upcoming gigs
 
 Uferstraße 107, 70188 Stuttgart, Germany, Stuttgart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/fridas-pier/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/stuttgart/club/fridas-pier/)*

@@ -1,8 +1,8 @@
 # Theo Ward
 
-Theo Ward is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Thu, 3 Dec 2026.
+Theo Ward is a Disco and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soup, Manchester on Thu, 3 Dec 2026.
 
-Theo Ward is a disco and house artist based in United Kingdom, with 2 gigs on soundcheck across Manchester and Sheffield. Often billed alongside Joseph Tunde, KRS George and Red Rack'em. Next up: Soup, Manchester on Thu 3 Dec.
+Theo Ward is a disco and deep house artist based in United Kingdom, with 2 gigs on soundcheck across Manchester and Sheffield. Often billed alongside Joseph Tunde, KRS George and Red Rack'em. Next up: Soup, Manchester on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Theo Ward is a disco and house artist based in United Kingdom, with 2 gigs on so
 
 Joseph Tunde, KRS George, Red Rack'em
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoward/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoward/)*

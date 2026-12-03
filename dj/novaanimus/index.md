@@ -1,6 +1,6 @@
 # NOVA ANIMUS
 
-NOVA ANIMUS is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
+NOVA ANIMUS is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Faust, Seoul on Sat, 5 Dec 2026.
 
 NOVA ANIMUS is a techno and minimal artist based in South Korea, with 24 gigs on soundcheck across Seoul. Often billed alongside Stann Lumo, Suman and Nocturnal (KR). Next up: Faust, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ NOVA ANIMUS is a techno and minimal artist based in South Korea, with 24 gigs on
 
 Stann Lumo, Suman, Nocturnal (KR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novaanimus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/novaanimus/)*

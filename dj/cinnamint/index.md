@@ -1,6 +1,6 @@
 # Cinnamint
 
-Cinnamint is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
+Cinnamint is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Backstage Sofia, Sofia on Sat, 12 Dec 2026.
 
 Cinnamint is a techno and dub techno artist based in Bulgaria, with 27 gigs on soundcheck across Sofia. Often billed alongside pnDi, KANZ and Markov. Next up: Backstage Sofia, Sofia on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Cinnamint is a techno and dub techno artist based in Bulgaria, with 27 gigs on s
 
 pnDi, KANZ, Markov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinnamint/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinnamint/)*

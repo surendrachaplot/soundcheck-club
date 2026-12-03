@@ -1,8 +1,8 @@
 # Yewen Jin
 
-Yewen Jin is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spanners, London on Thu, 3 Dec 2026.
+Yewen Jin is a Experimental and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spanners, London on Thu, 3 Dec 2026.
 
-Yewen Jin is an experimental and electronica artist based in United Kingdom, with 20 gigs on soundcheck across London. Often billed alongside House on the Strand, Raindrogyny and Solar Rocks. Next up: Spanners, London on Thu 3 Dec.
+Yewen Jin is an experimental and electronica artist based in United Kingdom, with 20 gigs on soundcheck across London. Often billed alongside auratekh, bejeebe and excel dj. Next up: Spanners, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Yewen Jin is an experimental and electronica artist based in United Kingdom, wit
 
 ## Shares bills with
 
-House on the Strand, Raindrogyny, Solar Rocks
+auratekh, bejeebe, excel dj
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yewenjin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yewenjin/)*

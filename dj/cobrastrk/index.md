@@ -1,6 +1,6 @@
 # Cobrastrk
 
-Cobrastrk is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington-dc on Fri, 11 Dec 2026.
+Cobrastrk is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington-dc on Fri, 11 Dec 2026.
 
 Cobrastrk is a house and club artist based in United States of America, with 18 gigs on soundcheck across Baltimore, New York City, Washington Dc and Washington DC. Often billed alongside DJ AstroNat, j:drive and Erin Page. Next up: TRANSMISSION DC, Washington Dc on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Cobrastrk is a house and club artist based in United States of America, with 18 
 
 DJ AstroNat, j:drive, Erin Page
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cobrastrk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cobrastrk/)*

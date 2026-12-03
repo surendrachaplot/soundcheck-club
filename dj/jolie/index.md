@@ -1,8 +1,8 @@
 # Jolie
 
-Jolie is a Hip-Hop and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Jolie is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-Jolie is a hip-hop and afro house artist based in Tanzania, with 44 gigs on soundcheck across Copenhagen, London, Manchester and New York City and 1 more. Often billed alongside MABINTI, Billy Daniel Bunter and Craze. Next up: The Garden Tisno, London on Thu 22 Jul.
+Jolie is an afro house and afro tech artist based in Tanzania, with 44 gigs on soundcheck across Copenhagen, London, Manchester and New York City and 1 more. Often billed alongside MABINTI, Billy Daniel Bunter and Craze. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jolie is a hip-hop and afro house artist based in Tanzania, with 44 gigs on soun
 
 MABINTI, Billy Daniel Bunter, Craze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jolie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jolie/)*

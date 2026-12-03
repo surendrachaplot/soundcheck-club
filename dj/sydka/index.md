@@ -1,8 +1,8 @@
 # Sydka
 
-Sydka is a Downtempo and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+Sydka is a Downtempo and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
-Sydka is a downtempo and house artist, with 31 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Los Angeles and 6 more. Often billed alongside bawab, Gina Sabatini and HVED. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
+Sydka is a downtempo and deep house artist, with 31 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Los Angeles and 6 more. Often billed alongside bawab, Gina Sabatini and HVED. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sydka is a downtempo and house artist, with 31 gigs on soundcheck across Berlin,
 
 bawab, Gina Sabatini, HVED
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sydka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sydka/)*

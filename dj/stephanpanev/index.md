@@ -1,6 +1,6 @@
 # Stephan Panev
 
-Stephan Panev is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tell Me, Sofia on Fri, 4 Dec 2026.
+Stephan Panev is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tell Me, Sofia on Fri, 4 Dec 2026.
 
 Stephan Panev is a techno and electronica artist based in Bulgaria, with 38 gigs on soundcheck across Berlin and Sofia. Often billed alongside J-Lost, Bosha and Deyan Dimitrov. Next up: Tell Me, Sofia on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Stephan Panev is a techno and electronica artist based in Bulgaria, with 38 gigs
 
 J-Lost, Bosha, Deyan Dimitrov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephanpanev/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stephanpanev/)*

@@ -1,8 +1,8 @@
 # Nizikawa
 
-Nizikawa is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
+Nizikawa is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at club asia, Tokyo on Sun, 27 Dec 2026.
 
-Nizikawa is a garage and bass artist based in Japan, with 25 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside Genick, Jacotanu and Oblongar. Next up: club asia, Tokyo on Sun 27 Dec.
+Nizikawa is a bass and garage artist based in Japan, with 25 gigs on soundcheck across Osaka, Seoul and Tokyo. Often billed alongside Genick, Jacotanu and Oblongar. Next up: club asia, Tokyo on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nizikawa is a garage and bass artist based in Japan, with 25 gigs on soundcheck 
 
 Genick, Jacotanu, Oblongar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nizikawa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nizikawa/)*

@@ -1,6 +1,6 @@
 # Jakes
 
-Jakes is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stealth, Nottingham on Fri, 4 Dec 2026.
+Jakes is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stealth, Nottingham on Fri, 4 Dec 2026.
 
 Jakes is a drum & bass and jungle artist based in United Kingdom, with 71 gigs on soundcheck across Bali, Brighton, Bristol and Bucharest and 8 more. Often billed alongside Carasel, Enei and SP:MC. Next up: Stealth, Nottingham on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Jakes is a drum & bass and jungle artist based in United Kingdom, with 71 gigs o
 
 Carasel, Enei, SP:MC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jakes/)*

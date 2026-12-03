@@ -1,8 +1,8 @@
 # No_4mat
 
-No_4mat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
+No_4mat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
 
-No_4mat is a house and techno artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Calgary and 13 more. Often billed alongside Baltra, DJ Cinéma Quartier Latin and TDJ. Next up: Paragon, New York City on Fri 4 Dec.
+No_4mat is a house and techno artist based in United States of America, with 36 gigs on soundcheck across Amsterdam, Atlanta, Berlin and Calgary and 13 more. Often billed alongside Baltra, DJ Cinéma Quartier Latin and sunflwr. Next up: Paragon, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ No_4mat is a house and techno artist based in United States of America, with 36 
 
 ## Shares bills with
 
-Baltra, DJ Cinéma Quartier Latin, TDJ
+Baltra, DJ Cinéma Quartier Latin, sunflwr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/no_4mat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/no_4mat/)*

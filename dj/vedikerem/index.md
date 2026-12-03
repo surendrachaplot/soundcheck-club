@@ -1,8 +1,8 @@
 # Vedi Kerem
 
-Vedi Kerem is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sudatur, Istanbul on Sun, 27 Jun 2027.
+Vedi Kerem is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sudatur, Istanbul on Sun, 27 Jun 2027.
 
-Vedi Kerem is a techno and minimal techno artist based in Turkey, with 9 gigs on soundcheck across Istanbul. Often billed alongside Giuseppe Ottaviani, KANDAZ and M&M. Next up: Sudatur, Istanbul on Sun 27 Jun.
+Vedi Kerem is a techno and house artist based in Turkey, with 9 gigs on soundcheck across Istanbul. Often billed alongside Giuseppe Ottaviani, KANDAZ and M&M. Next up: Sudatur, Istanbul on Sun 27 Jun.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vedi Kerem is a techno and minimal techno artist based in Turkey, with 9 gigs on
 
 Giuseppe Ottaviani, KANDAZ, M&M
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vedikerem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vedikerem/)*

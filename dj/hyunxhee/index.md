@@ -1,6 +1,6 @@
 # HYUNXHEE
 
-HYUNXHEE is a Electro and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blank Site, Seoul on Sat, 12 Dec 2026.
+HYUNXHEE is a Electro and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blank Site, Seoul on Sat, 12 Dec 2026.
 
 HYUNXHEE is an electro and garage artist, with 5 gigs on soundcheck across Seoul and Tokyo. Often billed alongside MoEPiKA, NO.LINK and A6IIR. Next up: Blank Site, Seoul on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ HYUNXHEE is an electro and garage artist, with 5 gigs on soundcheck across Seoul
 
 MoEPiKA, NO.LINK, A6IIR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyunxhee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyunxhee/)*

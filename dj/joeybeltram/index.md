@@ -1,6 +1,6 @@
 # Joey Beltram
 
-Joey Beltram is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 19 Dec 2026.
+Joey Beltram is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 19 Dec 2026.
 
 Joey Beltram is a techno and acid artist based in United States of America, with 62 gigs on soundcheck across Amsterdam, Berlin, Chicago and Detroit and 11 more. Often billed alongside Devoye, Jayzo and LISAS. Next up: Bossa Nova Civic Club, New York City on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Joey Beltram is a techno and acid artist based in United States of America, with
 
 Devoye, Jayzo, LISAS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeybeltram/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joeybeltram/)*

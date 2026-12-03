@@ -1,8 +1,8 @@
 # diladï
 
-diladï is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
+diladï is a Downtempo and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
 
-diladï is a techno and downtempo artist based in Germany, with 53 gigs on soundcheck across Berlin, Cologne, Hamburg and Mexico City and 3 more. Often billed alongside Naicet, Ele Luz and Mona Pirzad. Next up: Zur Klappe, Berlin on Fri 4 Dec.
+diladï is a downtempo and techno artist based in Germany, with 53 gigs on soundcheck across Berlin, Cologne, Hamburg and Mexico City and 3 more. Often billed alongside Naicet, Ele Luz and Mona Pirzad. Next up: Zur Klappe, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ diladï is a techno and downtempo artist based in Germany, with 53 gigs on sound
 
 Naicet, Ele Luz, Mona Pirzad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diladi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diladi/)*

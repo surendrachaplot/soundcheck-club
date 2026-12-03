@@ -1,8 +1,8 @@
 # FATIA
 
-FATIA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
+FATIA is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
 
-FATIA is a house and techno artist based in Belgium, with 10 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent. Often billed alongside AMARE, René Opsedee and Rodham. Next up: Charlatan, Ghent on Sat 30 Jan.
+FATIA is a house and afro house artist based in Belgium, with 10 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent. Often billed alongside AMARE, René Opsedee and Rodham. Next up: Charlatan, Ghent on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ FATIA is a house and techno artist based in Belgium, with 10 gigs on soundcheck 
 
 AMARE, René Opsedee, Rodham
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatia/)*

@@ -1,8 +1,8 @@
 # Lela Xein
 
-Lela Xein is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alcazar Live, Rome on Sat, 19 Dec 2026.
+Lela Xein is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Alcazar Live, Rome on Sat, 19 Dec 2026.
 
-Lela Xein is a house and disco artist based in Italy, with 30 gigs on soundcheck across Rome. Often billed alongside Jason K (IT), Fusco Stefano and Sofiget. Next up: Alcazar Live, Rome on Sat 19 Dec.
+Lela Xein is a house and disco artist based in Italy, with 30 gigs on soundcheck across Rome. Often billed alongside Jason K (IT), demo1 and Fusco Stefano. Next up: Alcazar Live, Rome on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lela Xein is a house and disco artist based in Italy, with 30 gigs on soundcheck
 
 ## Shares bills with
 
-Jason K (IT), Fusco Stefano, Sofiget
+Jason K (IT), demo1, Fusco Stefano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lelaxein/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lelaxein/)*

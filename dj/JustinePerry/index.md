@@ -1,6 +1,6 @@
 # Justine Perry
 
-Justine Perry is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Fri, 11 Dec 2026.
+Justine Perry is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Fri, 11 Dec 2026.
 
 Justine Perry is a techno and house artist based in France, with 193 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 56 more. Often billed alongside Paula Koski, Blasha & Allatt and Setaoc Mass. Next up: TBA - Powered by: Void Acoustics, Madrid on Fri 11 Dec.
 
@@ -33,4 +33,4 @@ Justine Perry is a techno and house artist based in France, with 193 gigs on sou
 
 Paula Koski, Blasha & Allatt, Setaoc Mass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/JustinePerry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/JustinePerry/)*

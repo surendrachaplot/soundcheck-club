@@ -1,6 +1,6 @@
 # KASSANDRA
 
-KASSANDRA is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 6 Jan 2027.
+KASSANDRA is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 6 Jan 2027.
 
 KASSANDRA is a techno and acid artist based in Poland, with 19 gigs on soundcheck across Berlin, Santiago, Warsaw and Wroclaw. Often billed alongside iLAN, Anela and NO FACE. Next up: Tresor / Globus, Berlin on Wed 6 Jan.
 
@@ -25,4 +25,4 @@ KASSANDRA is a techno and acid artist based in Poland, with 19 gigs on soundchec
 
 iLAN, Anela, NO FACE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kassandra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kassandra/)*

@@ -1,8 +1,8 @@
 # Agathe Mougin
 
-Agathe Mougin is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Silencio, Paris on Sat, 19 Dec 2026.
+Agathe Mougin is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Silencio, Paris on Sat, 19 Dec 2026.
 
-Agathe Mougin is a house and disco artist based in France, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 6 more. Often billed alongside CAPTNNN', Miura and Acid Washed. Next up: Silencio, Paris on Sat 19 Dec.
+Agathe Mougin is a house and deep house artist based in France, with 50 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 6 more. Often billed alongside CAPTNNN', Miura and Acid Washed. Next up: Silencio, Paris on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Agathe Mougin is a house and disco artist based in France, with 50 gigs on sound
 
 CAPTNNN', Miura, Acid Washed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agathemougin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agathemougin/)*

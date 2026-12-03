@@ -1,6 +1,6 @@
 # Axkan
 
-Axkan is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
+Axkan is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rock Country MKE, Milwaukee on Fri, 4 Dec 2026.
 
 Axkan is a techno and industrial artist based in Mexico, with 22 gigs on soundcheck across Berlin, Chicago, Detroit and Edinburgh and 9 more. Often billed alongside Duellist, Adam X and Frankie Bones. Next up: Rock Country MKE, Milwaukee on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Axkan is a techno and industrial artist based in Mexico, with 22 gigs on soundch
 
 Duellist, Adam X, Frankie Bones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axkan-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axkan-us/)*

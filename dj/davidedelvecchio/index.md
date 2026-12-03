@@ -1,6 +1,6 @@
 # Davide Del Vecchio
 
-Davide Del Vecchio is a Disco and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gallery, London on Thu, 10 Dec 2026.
+Davide Del Vecchio is a Disco and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gallery, London on Thu, 10 Dec 2026.
 
 Davide Del Vecchio is a disco and deep house artist based in United Kingdom, with 151 gigs on soundcheck across Berlin, Gothenburg, Ibiza and Lisbon and 4 more. Often billed alongside Duappo, ARLYSS and Dan Cluskey. Next up: Gallery, London on Thu 10 Dec.
 
@@ -27,4 +27,4 @@ Davide Del Vecchio is a disco and deep house artist based in United Kingdom, wit
 
 Duappo, ARLYSS, Dan Cluskey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidedelvecchio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidedelvecchio/)*

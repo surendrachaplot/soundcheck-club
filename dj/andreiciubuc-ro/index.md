@@ -1,6 +1,6 @@
 # Andrei Ciubuc
 
-Andrei Ciubuc is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Guesthouse, Bucharest on Thu, 31 Dec 2026.
+Andrei Ciubuc is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Guesthouse, Bucharest on Thu, 31 Dec 2026.
 
 Andrei Ciubuc is a house and minimal artist based in Romania, with 68 gigs on soundcheck across Barcelona, Berlin, Brussels and Bucharest and 12 more. Often billed alongside Cap, Herodot and Gescu. Next up: Club Guesthouse, Bucharest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Andrei Ciubuc is a house and minimal artist based in Romania, with 68 gigs on so
 
 Cap, Herodot, Gescu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreiciubuc-ro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreiciubuc-ro/)*

@@ -1,8 +1,8 @@
 # Luna Lucci
 
-Luna Lucci is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Q Factory, Amsterdam on Sat, 23 Jan 2027.
+Luna Lucci is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Q Factory, Amsterdam on Sat, 23 Jan 2027.
 
-Luna Lucci is a techno and house artist based in Germany, with 8 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Bermio, Alex Micca and Joyhauser. Next up: Q Factory, Amsterdam on Sat 23 Jan.
+Luna Lucci is a techno and electronica artist based in Germany, with 8 gigs on soundcheck across Amsterdam and Brussels. Often billed alongside Bermio, Alex Micca and Joyhauser. Next up: Q Factory, Amsterdam on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Luna Lucci is a techno and house artist based in Germany, with 8 gigs on soundch
 
 Bermio, Alex Micca, Joyhauser
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lunalucci/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lunalucci/)*

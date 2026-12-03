@@ -1,6 +1,6 @@
 # Big Lil
 
-Big Lil is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bike Jesus, Prague on Sat, 12 Dec 2026.
+Big Lil is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bike Jesus, Prague on Sat, 12 Dec 2026.
 
 Big Lil is a techno and house artist based in United States of America, with 63 gigs on soundcheck across Bratislava and Prague. Often billed alongside Fembot, AVHD and Kaotic. Next up: Bike Jesus, Prague on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Big Lil is a techno and house artist based in United States of America, with 63 
 
 Fembot, AVHD, Kaotic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biglil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biglil/)*

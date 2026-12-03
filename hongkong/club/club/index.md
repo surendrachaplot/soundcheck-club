@@ -1,6 +1,6 @@
 # 宀 Club
 
-宀 Club is a music venue in Hong Kong with 22 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Jane Fitz (宀, London) & Luisa (andco, Lisbon)" on Fri, 4 Dec 2026.
+宀 Club is a music venue in Hong Kong with 22 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Jane Fitz (宀, London) & Luisa (andco, Lisbon)" on Fri, 4 Dec 2026.
 
 宀 Club is a music venue in Hong Kong listed on soundcheck. 22 upcoming gigs, with line-ups including ADRIANNA.C, AiLien, Anyss and Charlieowo and 2 more. See dates, start times and who's playing. 4F, 279 Des Voeux Road Central, Sheung Wan, Hong Kong.
 
@@ -23,4 +23,4 @@
 
 4F, 279 Des Voeux Road Central, Sheung Wan, Hong Kong, Hong Kong
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hongkong/club/club/)*

@@ -1,8 +1,8 @@
 # ALMAS
 
-ALMAS is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 5 Dec 2026.
+ALMAS is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Sat, 5 Dec 2026.
 
-ALMAS is a techno and house artist based in United States of America, with 26 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Emanate, Dirac (US) and Anderson Bourne. Next up: The Great Northern, San Francisco/Oakland on Sat 5 Dec.
+ALMAS is a techno and house artist based in United States of America, with 27 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Emanate, Dirac (US) and Pixxie. Next up: The Great Northern, San Francisco/Oakland on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ ALMAS is a techno and house artist based in United States of America, with 26 gi
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Great Northern | San Francisco/Oakland |
 | Sat, 5 Dec 2026 | The Great Northern | San Francisco/Oakland |
+| Thu, 31 Dec 2026 | 1015 Folsom | San Francisco/Oakland |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ ALMAS is a techno and house artist based in United States of America, with 26 gi
 
 ## Shares bills with
 
-Emanate, Dirac (US), Anderson Bourne
+Emanate, Dirac (US), Pixxie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/almas/)*

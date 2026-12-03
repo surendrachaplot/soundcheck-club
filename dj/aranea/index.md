@@ -1,8 +1,8 @@
 # ARANEA
 
-ARANEA is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Poolen, Copenhagen on Fri, 18 Dec 2026.
+ARANEA is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Poolen, Copenhagen on Fri, 18 Dec 2026.
 
-ARANEA is a techno and industrial artist based in Sweden, with 37 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Gothenburg and 3 more. Often billed alongside DJ Zeb, Billie Jo and GRĒTA. Next up: Poolen, Copenhagen on Fri 18 Dec.
+ARANEA is a techno and industrial artist based in Sweden, with 37 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Gothenburg and 3 more. Often billed alongside DJ Zeb, Billie Jo and Gabbo Bapp. Next up: Poolen, Copenhagen on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ ARANEA is a techno and industrial artist based in Sweden, with 37 gigs on soundc
 
 ## Shares bills with
 
-DJ Zeb, Billie Jo, GRĒTA
+DJ Zeb, Billie Jo, Gabbo Bapp
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aranea/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aranea/)*

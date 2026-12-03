@@ -1,6 +1,6 @@
 # Emika - Fountain Immersive Live / Berlin at Zeiss Grossplanetarium
 
-Emika - Fountain Immersive Live / Berlin at Zeiss Grossplanetarium on Wed 3 Mar, Berlin. 1 artist: Emika. See the line-up on soundcheck.
+Emika - Fountain Immersive Live / Berlin at Zeiss Grossplanetarium on Wed 3 Mar, Berlin. 1 artist: Emika. Classical and Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

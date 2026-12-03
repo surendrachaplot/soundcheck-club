@@ -1,8 +1,8 @@
 # Steve Bug
 
-Steve Bug is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Steve Bug is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
-Steve Bug is a house and techno artist based in Germany, with 66 gigs on soundcheck across Amsterdam, Auckland, Austria and Barcelona and 38 more. Often billed alongside Mathias Kaden, Steve Challier and miAs. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
+Steve Bug is a house and techno artist based in Germany, with 66 gigs on soundcheck across Amsterdam, Auckland, Austria and Barcelona and 38 more. Often billed alongside Mathias Kaden, miAs and Steve Challier. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Steve Bug is a house and techno artist based in Germany, with 66 gigs on soundch
 
 ## Shares bills with
 
-Mathias Kaden, Steve Challier, miAs
+Mathias Kaden, miAs, Steve Challier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevebug/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stevebug/)*

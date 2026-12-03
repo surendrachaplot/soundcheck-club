@@ -1,8 +1,8 @@
 # Erebos
 
-Erebos is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+Erebos is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
-Erebos is a trance and techno artist based in Germany, with 35 gigs on soundcheck across Berlin, Glasgow, Leipzig and Vienna and 1 more. Often billed alongside MARRE, ME & her and Patrik Widmer. Next up: ÆDEN, Berlin on Fri 11 Dec.
+Erebos is a techno and trance artist based in Germany, with 35 gigs on soundcheck across Berlin, Glasgow, Leipzig and Vienna and 1 more. Often billed alongside MARRE, maedchenballern and ME & her. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Erebos is a trance and techno artist based in Germany, with 35 gigs on soundchec
 
 ## Shares bills with
 
-MARRE, ME & her, Patrik Widmer
+MARRE, maedchenballern, ME & her
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erebos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erebos/)*

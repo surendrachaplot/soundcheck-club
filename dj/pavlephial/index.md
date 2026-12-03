@@ -1,6 +1,6 @@
 # Pavle Phial
 
-Pavle Phial is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Depo Klub, Zagreb on Fri, 1 Jan 2027.
+Pavle Phial is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Depo Klub, Zagreb on Fri, 1 Jan 2027.
 
 Pavle Phial is a techno and hardcore artist based in Croatia, with 26 gigs on soundcheck across Zagreb. Often billed alongside Phyter, Teo Harouda and Noizephaser. Next up: Depo Klub, Zagreb on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Pavle Phial is a techno and hardcore artist based in Croatia, with 26 gigs on so
 
 Phyter, Teo Harouda, Noizephaser
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pavlephial/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pavlephial/)*

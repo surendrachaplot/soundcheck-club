@@ -1,8 +1,8 @@
 # DJ CZ
 
-DJ CZ is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Underground SF, San Francisco/Oakland on Fri, 18 Dec 2026.
+DJ CZ is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Underground SF, San Francisco/Oakland on Fri, 18 Dec 2026.
 
-DJ CZ is a techno and experimental artist based in United States of America, with 21 gigs on soundcheck across San Francisco/Oakland. Often billed alongside llloyd (US), David Siska and Joe Rice. Next up: Underground SF, San Francisco/Oakland on Fri 18 Dec.
+DJ CZ is a techno and downtempo artist based in United States of America, with 21 gigs on soundcheck across San Francisco/Oakland. Often billed alongside llloyd (US), David Siska and jmo corleone. Next up: Underground SF, San Francisco/Oakland on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ CZ is a techno and experimental artist based in United States of America, wit
 
 ## Shares bills with
 
-llloyd (US), David Siska, Joe Rice
+llloyd (US), David Siska, jmo corleone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcz/)*

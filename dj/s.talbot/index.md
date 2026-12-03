@@ -1,13 +1,14 @@
 # s.talbot
 
-s.talbot is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Fri, 18 Dec 2026.
+s.talbot is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Fri, 11 Dec 2026.
 
-s.talbot is a techno and electro artist based in Belgium, with 31 gigs on soundcheck across Montreal. Often billed alongside esme (US), Lilaiza and Miette. Next up: Système, Montreal on Fri 18 Dec.
+s.talbot is a techno and ambient artist based in Belgium, with 32 gigs on soundcheck across Montreal. Often billed alongside esme (US), Lilaiza and Miette. Next up: NWHR, Montreal on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | NWHR | Montreal |
 | Fri, 18 Dec 2026 | Système | Montreal |
 
 ## Recently played
@@ -25,4 +26,4 @@ s.talbot is a techno and electro artist based in Belgium, with 31 gigs on soundc
 
 esme (US), Lilaiza, Miette
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.talbot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.talbot/)*

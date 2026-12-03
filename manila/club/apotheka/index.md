@@ -1,6 +1,6 @@
 # Apotheka
 
-Apotheka is a music venue in Manila with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RE:WILDING Rituals for the Emerging Apocalypse with Unearth x Terminal Dogma x Heresy" on Thu, 3 Dec 2026.
+Apotheka is a music venue in Manila with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "RE:WILDING Rituals for the Emerging Apocalypse with Unearth x Terminal Dogma x Heresy" on Thu, 3 Dec 2026.
 
 Apotheka is a music venue in Manila listed on soundcheck. 6 upcoming gigs, with line-ups including rEmPiT g0dDe$$, shasti and T33G33. See dates, start times and who's playing. G/F, White Rabbit Blg, 5672 Dona Carmen St, Cor General Luna, Makati, 1210 Metro Manila, Philippines.
 
@@ -19,4 +19,4 @@ Apotheka is a music venue in Manila listed on soundcheck. 6 upcoming gigs, with 
 
 G/F, White Rabbit Blg, 5672 Dona Carmen St, Cor General Luna, Makati, 1210 Metro Manila, Philippines, Manila
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manila/club/apotheka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manila/club/apotheka/)*

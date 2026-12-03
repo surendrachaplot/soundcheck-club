@@ -1,6 +1,6 @@
 # Seth Magoon
 
-Seth Magoon is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, New York City on Sat, 19 Dec 2026.
+Seth Magoon is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, New York City on Sat, 19 Dec 2026.
 
 Seth Magoon is a house and techno artist based in United States of America, with 25 gigs on soundcheck across Berlin, Helsinki, Munich and New York City. Often billed alongside Mike Guimond, Amelia Holt and Justin Strauss. Next up: TBA, New York City on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Seth Magoon is a house and techno artist based in United States of America, with
 
 Mike Guimond, Amelia Holt, Justin Strauss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sethmagoon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sethmagoon/)*

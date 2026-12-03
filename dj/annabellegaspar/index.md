@@ -1,6 +1,6 @@
 # Annabelle Gaspar
 
-Annabelle Gaspar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
+Annabelle Gaspar is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
 
 Annabelle Gaspar is a house and techno artist based in Australia, with 28 gigs on soundcheck across Berlin, Melbourne and Sydney. Often billed alongside Simon Caldwell, Deepa and Lorna Clarkson. Next up: Oxford Art Factory, Sydney on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Annabelle Gaspar is a house and techno artist based in Australia, with 28 gigs o
 
 Simon Caldwell, Deepa, Lorna Clarkson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annabellegaspar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/annabellegaspar/)*

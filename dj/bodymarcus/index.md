@@ -1,8 +1,8 @@
 # Body Marcus
 
-Body Marcus is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sun, 20 Dec 2026.
+Body Marcus is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sun, 20 Dec 2026.
 
-Body Marcus is an electronica and house artist based in Belarus, with 13 gigs on soundcheck across Warsaw. Often billed alongside Metallicblue, Pridi and Eliza. Next up: Mastak, Warsaw on Sun 20 Dec.
+Body Marcus is an electronica and house artist based in Belarus, with 13 gigs on soundcheck across Warsaw. Often billed alongside Metallicblue, Pridi and aist (LT). Next up: Mastak, Warsaw on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Body Marcus is an electronica and house artist based in Belarus, with 13 gigs on
 
 ## Shares bills with
 
-Metallicblue, Pridi, Eliza (2)
+Metallicblue, Pridi, aist (LT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bodymarcus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bodymarcus/)*

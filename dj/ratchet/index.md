@@ -1,8 +1,8 @@
 # Ratchet
 
-Ratchet is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
+Ratchet is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
 
-Ratchet is a techno and trance artist based in France, with 12 gigs on soundcheck across Montreal. Often billed alongside Char.l.n, Xaviera and 2HOT2PLAY. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
+Ratchet is a techno and house artist based in France, with 12 gigs on soundcheck across Montreal. Often billed alongside Char.l.n, Xaviera and 2HOT2PLAY. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ratchet is a techno and trance artist based in France, with 12 gigs on soundchec
 
 Char.l.n, Xaviera, 2HOT2PLAY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ratchet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ratchet/)*

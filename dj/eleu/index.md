@@ -1,8 +1,8 @@
 # eleu
 
-eleu is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
+eleu is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gut Level, Sheffield on Fri, 11 Dec 2026.
 
-eleu is a techno and club artist based in United Kingdom, with 11 gigs on soundcheck across Leeds and Sheffield. Often billed alongside AYDJ, Akamwave and Cosmikuro. Next up: Gut Level, Sheffield on Fri 11 Dec.
+eleu is a bass and club artist based in United Kingdom, with 11 gigs on soundcheck across Leeds and Sheffield. Often billed alongside Akamwave, AYDJ and colell. Next up: Gut Level, Sheffield on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ eleu is a techno and club artist based in United Kingdom, with 11 gigs on soundc
 
 ## Shares bills with
 
-AYDJ, Akamwave, Cosmikuro
+Akamwave, AYDJ, colell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eleu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eleu/)*

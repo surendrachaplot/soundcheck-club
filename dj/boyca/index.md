@@ -1,6 +1,6 @@
 # BOYCA
 
-BOYCA is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Sat, 19 Dec 2026.
+BOYCA is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KREUZWERK, Berlin on Sat, 19 Dec 2026.
 
 BOYCA is a techno and acid artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Bogotá and 16 more. Often billed alongside Mar/us, Buday and Cristian Marras. Next up: KREUZWERK, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ BOYCA is a techno and acid artist based in Switzerland, with 42 gigs on soundche
 
 Mar/us, Buday, Cristian Marras
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boyca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boyca/)*

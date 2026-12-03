@@ -1,8 +1,8 @@
 # Qualia Trax
 
-Qualia Trax is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 27 Jan 2027.
+Qualia Trax is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 27 Jan 2027.
 
-Qualia Trax is a house and techno artist based in Germany, with 51 gigs on soundcheck across Amsterdam, Berlin, London and New York City and 1 more. Often billed alongside Manta, Kosmovision and NoSpice. Next up: Tresor / Globus, Berlin on Wed 27 Jan.
+Qualia Trax is a house and techno artist based in Germany, with 51 gigs on soundcheck across Amsterdam, Berlin, London and New York City and 1 more. Often billed alongside Manta, Kosmovision and materia hache. Next up: Tresor / Globus, Berlin on Wed 27 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Qualia Trax is a house and techno artist based in Germany, with 51 gigs on sound
 
 ## Shares bills with
 
-Manta, Kosmovision, NoSpice
+Manta, Kosmovision, materia hache
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qualiatrax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qualiatrax/)*

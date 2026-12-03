@@ -1,8 +1,8 @@
 # Deb Foam
 
-Deb Foam is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
+Deb Foam is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Culture Box, Copenhagen on Fri, 18 Dec 2026.
 
-Deb Foam is a techno and bass artist based in Denmark, with 34 gigs on soundcheck across Copenhagen and Malmo. Often billed alongside Debbie Sings, Gavnlig and N.E.GIRL. Next up: Culture Box, Copenhagen on Fri 18 Dec.
+Deb Foam is a bass and techno artist based in Denmark, with 34 gigs on soundcheck across Copenhagen and Malmo. Often billed alongside Debbie Sings, Gavnlig and dragongirl. Next up: Culture Box, Copenhagen on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Deb Foam is a techno and bass artist based in Denmark, with 34 gigs on soundchec
 
 ## Shares bills with
 
-Debbie Sings, Gavnlig, N.E.GIRL
+Debbie Sings, Gavnlig, dragongirl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/debfoam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/debfoam/)*

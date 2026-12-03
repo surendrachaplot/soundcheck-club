@@ -1,6 +1,6 @@
 # Maruwa
 
-Maruwa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
+Maruwa is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
 
 Maruwa is a house and techno artist based in Germany, with 161 gigs on soundcheck across Amsterdam, Barcelona, Basel and Belgrade and 44 more. Often billed alongside Younger Than Me, DJ Heartstring and Surf 2 Glory. Next up: Kater, Berlin on Sat 19 Dec.
 
@@ -11,7 +11,7 @@ Maruwa is a house and techno artist based in Germany, with 161 gigs on soundchec
 | Sat, 19 Dec 2026 | Kater | Berlin |
 | Sat, 19 Dec 2026 | C12 | Brussels |
 | Thu, 31 Dec 2026 | Mojo | Hamburg |
-| Fri, 8 Jan 2027 | Rex Club | Paris |
+| Sat, 9 Jan 2027 | Rex Club | Paris |
 
 ## Recently played
 
@@ -28,4 +28,4 @@ Maruwa is a house and techno artist based in Germany, with 161 gigs on soundchec
 
 Younger Than Me, DJ Heartstring, Surf 2 Glory
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maruwa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maruwa/)*

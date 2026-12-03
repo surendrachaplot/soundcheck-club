@@ -1,8 +1,8 @@
 # KALTBLUME
 
-KALTBLUME is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dojo de Paris, Paris on Thu, 31 Dec 2026.
+KALTBLUME is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Dojo de Paris, Paris on Thu, 31 Dec 2026.
 
-KALTBLUME is a techno and industrial artist based in France, with 32 gigs on soundcheck across Amsterdam, Berlin, Milan and Nantes and 2 more. Often billed alongside RUIZ OSC1, Iman Janes and KUSS. Next up: Dojo de Paris, Paris on Thu 31 Dec.
+KALTBLUME is a techno and hardcore artist based in France, with 32 gigs on soundcheck across Amsterdam, Berlin, Milan and Nantes and 2 more. Often billed alongside RUIZ OSC1, Iman Janes and KUSS. Next up: Dojo de Paris, Paris on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ KALTBLUME is a techno and industrial artist based in France, with 32 gigs on sou
 
 RUIZ OSC1, Iman Janes, KUSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaltblume/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaltblume/)*

@@ -1,6 +1,6 @@
 # Atrice
 
-Atrice is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pixl Club, Eindhoven on Sat, 12 Dec 2026.
+Atrice is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pixl Club, Eindhoven on Sat, 12 Dec 2026.
 
 Atrice is a techno and bass artist based in Switzerland, with 55 gigs on soundcheck across Amsterdam, Barcelona, Basel and Beijing and 19 more. Often billed alongside Stenny, Zenker Brothers and EMA. Next up: Pixl Club, Eindhoven on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Atrice is a techno and bass artist based in Switzerland, with 55 gigs on soundch
 
 Stenny, Zenker Brothers, EMA (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atrice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atrice/)*

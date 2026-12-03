@@ -1,6 +1,6 @@
 # Gorgon Sound
 
-Gorgon Sound is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Amber's, Manchester on Fri, 29 Jan 2027.
+Gorgon Sound is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Amber's, Manchester on Fri, 29 Jan 2027.
 
 Gorgon Sound is a dub and bass artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 10 more. Often billed alongside Neek, Pearson Sound and Sweely. Next up: Amber's, Manchester on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Gorgon Sound is a dub and bass artist based in United Kingdom, with 21 gigs on s
 
 Neek, Pearson Sound, Sweely
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gorgonsound/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gorgonsound/)*

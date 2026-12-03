@@ -1,6 +1,6 @@
 # Ali Gria
 
-Ali Gria is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spin, San Diego on Sat, 5 Dec 2026.
+Ali Gria is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spin, San Diego on Sat, 5 Dec 2026.
 
 Ali Gria is a house and tech house artist based in United States of America, with 15 gigs on soundcheck across San Diego. Often billed alongside Terry Jasinto, Jimbo James and Mario Lui. Next up: Spin, San Diego on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ali Gria is a house and tech house artist based in United States of America, wit
 
 Terry Jasinto, Jimbo James, Mario Lui
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aligria/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aligria/)*

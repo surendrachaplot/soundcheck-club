@@ -1,8 +1,8 @@
 # Nedelcut
 
-Nedelcut is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
+Nedelcut is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 5 Dec 2026.
 
-Nedelcut is a techno and minimal techno artist based in Romania, with 6 gigs on soundcheck across Berlin, Bucharest and Shanghai. Often billed alongside Michael Ius, ALISTARM and Ada Kaleh. Next up: Crack Bellmer, Berlin on Sat 5 Dec.
+Nedelcut is a techno and experimental artist based in Romania, with 6 gigs on soundcheck across Berlin, Bucharest and Shanghai. Often billed alongside Michael Ius, Ada Kaleh and AgainstMe. Next up: Crack Bellmer, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Nedelcut is a techno and minimal techno artist based in Romania, with 6 gigs on 
 
 ## Shares bills with
 
-Michael Ius, ALISTARM, Ada Kaleh
+Michael Ius, Ada Kaleh, AgainstMe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nedelcut/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nedelcut/)*

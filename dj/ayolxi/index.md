@@ -1,6 +1,6 @@
 # Ayolxi
 
-Ayolxi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Centre Point, Dublin on Sat, 19 Dec 2026.
+Ayolxi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Centre Point, Dublin on Sat, 19 Dec 2026.
 
 Ayolxi is a techno and house artist based in Ireland, with 55 gigs on soundcheck across Berlin, Cork, Dublin and Krakow and 1 more. Often billed alongside Rustal, Aero and Aeron. Next up: Centre Point, Dublin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Ayolxi is a techno and house artist based in Ireland, with 55 gigs on soundcheck
 
 Rustal, Aero (1), Aeron
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayolxi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayolxi/)*

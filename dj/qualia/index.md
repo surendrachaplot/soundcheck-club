@@ -1,6 +1,6 @@
 # Qualia
 
-Qualia is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Desterro, Lisbon on Sat, 12 Dec 2026.
+Qualia is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Desterro, Lisbon on Sat, 12 Dec 2026.
 
 Qualia is an electronica and techno artist based in Germany, with 27 gigs on soundcheck across Berlin, Lisbon and Prague. Often billed alongside Zona Interdunar, Random Gods and AMBIENTES KOLLEKTIV. Next up: Desterro, Lisbon on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Qualia is an electronica and techno artist based in Germany, with 27 gigs on sou
 
 Zona Interdunar, Random Gods, AMBIENTES KOLLEKTIV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qualia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qualia/)*

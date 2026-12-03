@@ -1,6 +1,6 @@
 # Keenote
 
-Keenote is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
+Keenote is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
 
 Keenote is a club and hip-hop artist based in South Korea, with 28 gigs on soundcheck across Seoul. Often billed alongside SKiiDA, ANDOW and DOBERMAN. Next up: Bolero, Seoul on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Keenote is a club and hip-hop artist based in South Korea, with 28 gigs on sound
 
 SKiiDA, ANDOW, DOBERMAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keenote/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keenote/)*

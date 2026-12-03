@@ -1,8 +1,8 @@
 # SK4NK
 
-SK4NK is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
+SK4NK is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Collingwood Warehouse, Melbourne on Sat, 19 Dec 2026.
 
-SK4NK is a drum & bass and techno artist based in Australia, with 32 gigs on soundcheck across Melbourne and Sydney. Often billed alongside MELTA, Hot Dollar B and NIIX. Next up: TBA - Collingwood Warehouse, Melbourne on Sat 19 Dec.
+SK4NK is a drum & bass and techno artist based in Australia, with 32 gigs on soundcheck across Melbourne and Sydney. Often billed alongside MELTA, Hot Dollar B and Napes. Next up: TBA - Collingwood Warehouse, Melbourne on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SK4NK is a drum & bass and techno artist based in Australia, with 32 gigs on sou
 
 ## Shares bills with
 
-MELTA, Hot Dollar B, NIIX
+MELTA, Hot Dollar B, Napes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sk4nk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sk4nk/)*

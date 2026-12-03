@@ -1,6 +1,6 @@
 # BILL.E
 
-BILL.E is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
+BILL.E is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sat, 5 Dec 2026.
 
 BILL.E is a club and hip-hop artist based in South Korea, with 47 gigs on soundcheck across Bangkok, London and Seoul. Often billed alongside Daul, RHODE and KINGMCK. Next up: Bolero, Seoul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ BILL.E is a club and hip-hop artist based in South Korea, with 47 gigs on soundc
 
 Daul, RHODE (1), KINGMCK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bill.e/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bill.e/)*

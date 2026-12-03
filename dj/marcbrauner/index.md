@@ -1,8 +1,8 @@
 # Marc Brauner
 
-Marc Brauner is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 18 Dec 2026.
+Marc Brauner is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Antwerp, Antwerp on Fri, 18 Dec 2026.
 
-Marc Brauner is a house and disco artist based in Germany, with 68 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Luca Olivotto, DJ Houseum and David Silver. Next up: Shelter Antwerp, Antwerp on Fri 18 Dec.
+Marc Brauner is a house and disco artist based in Germany, with 68 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Luca Olivotto, David Silver and DJ Houseum. Next up: Shelter Antwerp, Antwerp on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Marc Brauner is a house and disco artist based in Germany, with 68 gigs on sound
 
 ## Shares bills with
 
-Luca Olivotto, DJ Houseum, David Silver
+Luca Olivotto, David Silver, DJ Houseum
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcbrauner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcbrauner/)*

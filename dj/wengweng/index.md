@@ -1,6 +1,6 @@
 # Weng Weng
 
-Weng Weng is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sun, 6 Dec 2026.
+Weng Weng is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Sun, 6 Dec 2026.
 
 Weng Weng is a techno and house artist based in China, with 70 gigs on soundcheck across Beijing, Chengdu, Osaka and Shanghai and 1 more. Often billed alongside Nigls, Mickey Zhang and Skögul. Next up: OIL Club, Shenzhen on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Weng Weng is a techno and house artist based in China, with 70 gigs on soundchec
 
 Nigls, Mickey Zhang, Skögul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wengweng/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wengweng/)*

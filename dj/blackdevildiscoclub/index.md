@@ -1,8 +1,8 @@
 # Black Devil Disco Club
 
-Black Devil Disco Club is a Disco and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hole44, Berlin on Fri, 5 Feb 2027.
+Black Devil Disco Club is a Disco and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hole44, Berlin on Fri, 5 Feb 2027.
 
-Black Devil Disco Club is a disco and italo disco artist based in France, with 9 gigs on soundcheck across Barcelona, Berlin, London and Lyon. Often billed alongside Lil Vän, Alden Tyrell and Alexander Robotnick. Next up: Hole44, Berlin on Fri 5 Feb.
+Black Devil Disco Club is a disco and ebm artist based in France, with 9 gigs on soundcheck across Barcelona, Berlin, London and Lyon. Often billed alongside Lil Vän, abs8lute and Alden Tyrell. Next up: Hole44, Berlin on Fri 5 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Black Devil Disco Club is a disco and italo disco artist based in France, with 9
 
 ## Shares bills with
 
-Lil Vän, Alden Tyrell, Alexander Robotnick
+Lil Vän, abs8lute, Alden Tyrell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackdevildiscoclub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackdevildiscoclub/)*

@@ -1,8 +1,8 @@
 # KITrust
 
-KITrust is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri, 25 Dec 2026.
+KITrust is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri, 25 Dec 2026.
 
-KITrust is a techno and drum & bass artist based in Taiwan, with 14 gigs on soundcheck across Osaka and Taipei. Often billed alongside Scott Noise, Tookie Tookie and B E N N. Next up: TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri 25 Dec.
+KITrust is a drum & bass and techno artist based in Taiwan, with 14 gigs on soundcheck across Osaka and Taipei. Often billed alongside Scott Noise, Tookie Tookie and B E N N. Next up: TBA - 24.162□□□□, 120.678□□□□. ( 正確位置は当日公開 ), Taipei on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KITrust is a techno and drum & bass artist based in Taiwan, with 14 gigs on soun
 
 Scott Noise, Tookie Tookie, B E N N
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitrust/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kitrust/)*

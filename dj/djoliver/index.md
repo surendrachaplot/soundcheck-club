@@ -1,8 +1,8 @@
 # DJ Oliver
 
-DJ Oliver is a House and Reggaeton artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
+DJ Oliver is a House and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
 
-DJ Oliver is a house and reggaeton artist based in Spain, with 70 gigs on soundcheck across Barcelona, Ibiza, Madrid and New York City and 1 more. Often billed alongside Alvaro Smart, Paco Osuna and Andres Campo. Next up: Fabrik, Madrid on Fri 1 Jan.
+DJ Oliver is a house and latin bass artist based in Spain, with 70 gigs on soundcheck across Barcelona, Ibiza, Madrid and New York City and 1 more. Often billed alongside Alvaro Smart, Paco Osuna and Andres Campo. Next up: Fabrik, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Oliver is a house and reggaeton artist based in Spain, with 70 gigs on soundc
 
 Alvaro Smart, Paco Osuna, Andres Campo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoliver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djoliver/)*

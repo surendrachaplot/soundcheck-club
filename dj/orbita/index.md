@@ -1,8 +1,8 @@
 # ORBITA
 
-ORBITA is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
+ORBITA is a Bass and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
-ORBITA is a deep house and house artist based in Georgia, with 30 gigs on soundcheck across Bucharest, Mexico City and Tbilisi. Often billed alongside Anketa, borisluvv and Vazhmarr. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
+ORBITA is a bass and dancehall artist based in Georgia, with 30 gigs on soundcheck across Bucharest, Mexico City and Tbilisi. Often billed alongside Anketa, borisluvv and Vazhmarr. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ORBITA is a deep house and house artist based in Georgia, with 30 gigs on soundc
 
 Anketa, borisluvv, Vazhmarr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbita/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbita/)*

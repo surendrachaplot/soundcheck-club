@@ -1,8 +1,8 @@
 # RedEarth
 
-RedEarth is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monk's Brew Club, Singapore on Thu, 4 Mar 2027.
+RedEarth is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monk's Brew Club, Singapore on Thu, 4 Mar 2027.
 
-RedEarth is an electronic artist based in United Kingdom, with 6 gigs on soundcheck across London and Singapore. Often billed alongside katamine, ALVAZ and Altayef. Next up: Monk's Brew Club, Singapore on Thu 4 Mar.
+RedEarth is an electronic artist based in United Kingdom, with 6 gigs on soundcheck across London and Singapore. Often billed alongside katamine, Altayef and ALVAZ. Next up: Monk's Brew Club, Singapore on Thu 4 Mar.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ RedEarth is an electronic artist based in United Kingdom, with 6 gigs on soundch
 
 ## Shares bills with
 
-katamine, ALVAZ, Altayef
+katamine, Altayef, ALVAZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redearth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redearth/)*

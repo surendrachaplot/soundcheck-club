@@ -1,8 +1,8 @@
 # Helen Island
 
-Helen Island is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 18 Dec 2026.
+Helen Island is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Poisson Volant, Paris on Fri, 18 Dec 2026.
 
-Helen Island is an experimental and electro artist based in France, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 8 more. Often billed alongside 1morning, Actress and Akua. Next up: Le Poisson Volant, Paris on Fri 18 Dec.
+Helen Island is an experimental and electro artist based in France, with 19 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 8 more. Often billed alongside 1morning, Actress and adobeprincess. Next up: Le Poisson Volant, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Helen Island is an experimental and electro artist based in France, with 19 gigs
 
 ## Shares bills with
 
-1morning, Actress, Akua
+1morning, Actress, adobeprincess
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenisland/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenisland/)*

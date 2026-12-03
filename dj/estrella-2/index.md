@@ -1,8 +1,8 @@
 # ESTRELLA
 
-ESTRELLA is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 19 Dec 2026.
+ESTRELLA is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Amsterdam, Amsterdam on Sat, 19 Dec 2026.
 
-ESTRELLA is a house and techno artist based in Netherlands, with 49 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and San Francisco/Oakland and 1 more. Often billed alongside Tsepo, nik-ey and Crinkhoff. Next up: Shelter Amsterdam, Amsterdam on Sat 19 Dec.
+ESTRELLA is a house and techno artist based in Netherlands, with 49 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and San Francisco/Oakland and 1 more. Often billed alongside nik-ey, Tsepo and Crinkhoff. Next up: Shelter Amsterdam, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ ESTRELLA is a house and techno artist based in Netherlands, with 49 gigs on soun
 
 ## Shares bills with
 
-Tsepo, nik-ey, Crinkhoff
+nik-ey, Tsepo, Crinkhoff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estrella-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estrella-2/)*

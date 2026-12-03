@@ -1,8 +1,8 @@
 # James Massiah
 
-James Massiah is a Experimental and Dancehall artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EartH, London on Sat, 5 Dec 2026.
+James Massiah is a Dancehall and Dub artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EartH, London on Sat, 5 Dec 2026.
 
-James Massiah is an experimental and dancehall artist based in United Kingdom, with 103 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Brisbane and 17 more. Often billed alongside Lord Tusk, Kemarr and Richard Akingbehin. Next up: EartH, London on Sat 5 Dec.
+James Massiah is a dancehall and dub artist based in United Kingdom, with 103 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Brisbane and 17 more. Often billed alongside Lord Tusk, Kemarr and Richard Akingbehin. Next up: EartH, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ James Massiah is an experimental and dancehall artist based in United Kingdom, w
 
 Lord Tusk, Kemarr, Richard Akingbehin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesmassiah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamesmassiah/)*

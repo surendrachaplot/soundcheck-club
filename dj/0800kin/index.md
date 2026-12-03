@@ -1,6 +1,6 @@
 # 0800KIN
 
-0800KIN is a Club and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nevermind, Adelaide on Sat, 12 Dec 2026.
+0800KIN is a Club and Hard Drum artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nevermind, Adelaide on Sat, 12 Dec 2026.
 
 0800KIN is a club and hard drum artist based in Australia, with 27 gigs on soundcheck across Adelaide, Melbourne and Sydney. Often billed alongside know.clu, xXdjsexycoolgirlXx and clutsee. Next up: Nevermind, Adelaide on Sat 12 Dec.
 
@@ -25,4 +25,4 @@
 
 know.clu, xXdjsexycoolgirlXx, clutsee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/0800kin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/0800kin/)*

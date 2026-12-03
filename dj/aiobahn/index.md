@@ -1,6 +1,6 @@
 # Aiobahn
 
-Aiobahn is a Club and Pop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Wed, 30 Dec 2026.
+Aiobahn is a Club and Pop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Wed, 30 Dec 2026.
 
 Aiobahn is a club and pop artist, with 20 gigs on soundcheck across Osaka and Tokyo. Often billed alongside lilbesh ramko, HEAVEN'S GATE CREW and Genick. Next up: ZEROTOKYO, Tokyo on Wed 30 Dec.
 
@@ -26,4 +26,4 @@ Aiobahn is a club and pop artist, with 20 gigs on soundcheck across Osaka and To
 
 lilbesh ramko, HEAVEN'S GATE CREW, Genick
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aiobahn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aiobahn/)*

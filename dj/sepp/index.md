@@ -1,6 +1,6 @@
 # Sepp
 
-Sepp is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Puerto-rico on Thu, 7 Jan 2027.
+Sepp is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Puerto-rico on Thu, 7 Jan 2027.
 
 Sepp is a minimal and house artist based in Romania, with 123 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 40 more. Often billed alongside Nu Zau, Arapu and Traumer. Next up: TBA, Puerto Rico on Thu 7 Jan.
 
@@ -25,4 +25,4 @@ Sepp is a minimal and house artist based in Romania, with 123 gigs on soundcheck
 
 Nu Zau, Arapu, Traumer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sepp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sepp/)*

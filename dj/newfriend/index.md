@@ -1,8 +1,8 @@
 # newfriend
 
-newfriend is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Sat, 26 Dec 2026.
+newfriend is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Sat, 26 Dec 2026.
 
-newfriend is a bass and techno artist based in Canada, with 14 gigs on soundcheck across Montreal. Often billed alongside Wencat, Kiviv and Pleurire. Next up: Bar Datcha, Montreal on Sat 26 Dec.
+newfriend is a bass and house artist based in Canada, with 14 gigs on soundcheck across Montreal. Often billed alongside Wencat, coldchainlogistics and Kiviv. Next up: Bar Datcha, Montreal on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ newfriend is a bass and techno artist based in Canada, with 14 gigs on soundchec
 
 ## Shares bills with
 
-Wencat, Kiviv, Pleurire
+Wencat, coldchainlogistics, Kiviv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newfriend/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newfriend/)*

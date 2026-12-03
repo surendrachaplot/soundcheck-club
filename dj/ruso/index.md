@@ -1,8 +1,8 @@
 # RUSO
 
-RUSO is a Grime and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
+RUSO is a Dubstep and Grime artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
 
-RUSO is a grime and dubstep artist, with 9 gigs on soundcheck across London and Tokyo. Often billed alongside A.N.T, CITIZEN and Marky V. Next up: Planet Wax, London on Fri 4 Dec.
+RUSO is a dubstep and grime artist based in United Kingdom, with 9 gigs on soundcheck across London and Tokyo. Often billed alongside A.N.T, CITIZEN and Marky V. Next up: Planet Wax, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ RUSO is a grime and dubstep artist, with 9 gigs on soundcheck across London and 
 
 A.N.T, CITIZEN, Marky V
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruso/)*

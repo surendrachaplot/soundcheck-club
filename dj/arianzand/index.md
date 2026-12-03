@@ -1,6 +1,6 @@
 # Arian Zand
 
-Arian Zand is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Douze, Geneva on Sat, 5 Dec 2026.
+Arian Zand is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Douze, Geneva on Sat, 5 Dec 2026.
 
 Arian Zand is a house and disco artist based in Belgium, with 15 gigs on soundcheck across Antwerp, Cologne, Geneva and Ghent. Often billed alongside Kenny Montana, Moody Mehran and Ramin (CH). Next up: Le Douze, Geneva on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Arian Zand is a house and disco artist based in Belgium, with 15 gigs on soundch
 
 Kenny Montana, Moody Mehran, Ramin (CH)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arianzand/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arianzand/)*

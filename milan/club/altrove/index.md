@@ -1,6 +1,6 @@
 # Altrove
 
-Altrove is a music venue in Milan with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Ghetto Altrove: DJ Assault and Bravissimi ragazzi" on Fri, 4 Dec 2026.
+Altrove is a music venue in Milan with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Ghetto Altrove: DJ Assault and Bravissimi ragazzi" on Fri, 4 Dec 2026.
 
 Altrove is a music venue in Milan listed on soundcheck. 3 upcoming gigs, with line-ups including Alessio Barletta, Andrea Ratti, Carloalberto and DJ Assault and 2 more. See dates, start times and who's playing. Via Arcangelo Corelli, 27, 20134 Milano MI, Italy.
 
@@ -16,4 +16,4 @@ Altrove is a music venue in Milan listed on soundcheck. 3 upcoming gigs, with li
 
 Via Arcangelo Corelli, 27, 20134 Milano MI, Italy, Milan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/altrove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/altrove/)*

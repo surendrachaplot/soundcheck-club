@@ -1,8 +1,8 @@
 # Andrew Cairns
 
-Andrew Cairns is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Vaag, Antwerp on Sat, 5 Dec 2026.
+Andrew Cairns is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Vaag, Antwerp on Sat, 5 Dec 2026.
 
-Andrew Cairns is a techno and hardcore artist based in Ireland, with 38 gigs on soundcheck across Antwerp, Belfast, Budapest and Cardiff and 8 more. Often billed alongside Jason Cluff, Jezza & Jod and blk.. Next up: Club Vaag, Antwerp on Sat 5 Dec.
+Andrew Cairns is a techno and hardcore artist based in Ireland, with 38 gigs on soundcheck across Antwerp, Belfast, Budapest and Cardiff and 8 more. Often billed alongside Jason Cluff, blk. and Jezza & Jod. Next up: Club Vaag, Antwerp on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Andrew Cairns is a techno and hardcore artist based in Ireland, with 38 gigs on 
 
 ## Shares bills with
 
-Jason Cluff, Jezza & Jod, blk.
+Jason Cluff, blk., Jezza & Jod
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewcairns/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewcairns/)*

@@ -1,6 +1,6 @@
 # Olanskii
 
-Olanskii is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
+Olanskii is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jaeger, Oslo on Fri, 4 Dec 2026.
 
 Olanskii is a house and techno artist based in Norway, with 234 gigs on soundcheck across Bergen, Bogotá, Medellin and Oslo. Often billed alongside G-HA, Øyvind Morken and Vinny Villbass. Next up: Jaeger, Oslo on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Olanskii is a house and techno artist based in Norway, with 234 gigs on soundche
 
 G-HA, Øyvind Morken, Vinny Villbass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olanskii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olanskii/)*

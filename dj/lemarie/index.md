@@ -1,8 +1,8 @@
 # Lemarie
 
-Lemarie is a Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
+Lemarie is a Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Berlin on Sat, 12 Dec 2026.
 
-Lemarie is a techno artist based in Spain, with 17 gigs on soundcheck across Barcelona, Berlin, Milan and Valencia. Often billed alongside Red Rooms, Justine Perry and Paula Koski. Next up: TBA, Berlin on Sat 12 Dec.
+Lemarie is a techno artist based in Spain, with 17 gigs on soundcheck across Barcelona, Berlin, Milan and Valencia. Often billed alongside Red Rooms, Justine Perry and no.name (IT). Next up: TBA, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Lemarie is a techno artist based in Spain, with 17 gigs on soundcheck across Bar
 
 ## Shares bills with
 
-Red Rooms, Justine Perry, Paula Koski
+Red Rooms, Justine Perry, no.name (IT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemarie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lemarie/)*

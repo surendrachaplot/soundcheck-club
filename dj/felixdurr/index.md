@@ -1,6 +1,6 @@
 # Felix Dürr
 
-Felix Dürr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
+Felix Dürr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
 
 Felix Dürr is a house and techno artist, with 10 gigs on soundcheck across Stuttgart. Often billed alongside Fabian Kaa, 909on808 and DJ Unholy. Next up: Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Felix Dürr is a house and techno artist, with 10 gigs on soundcheck across Stut
 
 Fabian Kaa, 909on808, DJ Unholy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixdurr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixdurr/)*

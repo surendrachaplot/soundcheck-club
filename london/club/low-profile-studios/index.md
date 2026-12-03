@@ -1,6 +1,6 @@
 # Low Profile Studios
 
-Low Profile Studios is a music venue in London with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "2026 National Finals Rodeo Tickets" on Sat, 5 Dec 2026.
+Low Profile Studios is a music venue in London with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "2026 National Finals Rodeo Tickets" on Sat, 5 Dec 2026.
 
 Low Profile Studios is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including DJ-CK, Jake Reed, Kamar and Pallister and 1 more. See dates, start times and who's playing. 94 Vale Rd, Harringay Warehouse District, London N4 1PT.
 
@@ -18,4 +18,4 @@ Low Profile Studios is a music venue in London listed on soundcheck. 5 upcoming 
 
 94 Vale Rd, Harringay Warehouse District, London N4 1PT, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/low-profile-studios/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/low-profile-studios/)*

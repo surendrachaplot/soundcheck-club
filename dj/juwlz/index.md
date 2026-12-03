@@ -1,8 +1,8 @@
 # JUWLZ
 
-JUWLZ is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
+JUWLZ is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
 
-JUWLZ is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 2 more. Often billed alongside ClubSubbe, Lisatrix and Thielking. Next up: TBA - secret Location via Telegram , Berlin on Sat 12 Dec.
+JUWLZ is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels and 2 more. Often billed alongside cell1, ClubSubbe and Lisatrix. Next up: TBA - secret Location via Telegram , Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ JUWLZ is a techno and trance artist based in Germany, with 37 gigs on soundcheck
 
 ## Shares bills with
 
-ClubSubbe, Lisatrix, Thielking
+cell1, ClubSubbe, Lisatrix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juwlz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juwlz/)*

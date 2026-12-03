@@ -1,6 +1,6 @@
 # Mike Simonetti
 
-Mike Simonetti is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gabriela, New York City on Fri, 4 Dec 2026.
+Mike Simonetti is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gabriela, New York City on Fri, 4 Dec 2026.
 
 Mike Simonetti is an acid and house artist based in United States of America, with 40 gigs on soundcheck across Dallas/Fort Worth, Dublin, London and Los Angeles and 4 more. Often billed alongside Simonetti, Elvin T and Alexis Taylor. Next up: Gabriela, New York City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Mike Simonetti is an acid and house artist based in United States of America, wi
 
 Simonetti, Elvin T, Alexis Taylor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikesimonetti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikesimonetti/)*

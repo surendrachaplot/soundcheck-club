@@ -1,6 +1,6 @@
 # Charles D (US)
 
-Charles D (US) is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
+Charles D (US) is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
 
 Charles D (US) is a techno and tech house artist based in Italy, with 44 gigs on soundcheck across Boston, Chicago, Denver and Detroit and 15 more. Often billed alongside Adam Beyer, Eli Brown and Victor Ruiz. Next up: 131 Mccormack St, Toronto on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Charles D (US) is a techno and tech house artist based in Italy, with 44 gigs on
 
 Adam Beyer, Eli Brown, Victor Ruiz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlesd-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlesd-us/)*

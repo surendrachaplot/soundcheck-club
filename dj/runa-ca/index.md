@@ -1,6 +1,6 @@
 # Runa
 
-Runa is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Fri, 11 Dec 2026.
+Runa is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Fri, 11 Dec 2026.
 
 Runa is a techno and bass artist based in Canada, with 54 gigs on soundcheck across Montreal, Tokyo and Toronto. Often billed alongside Asha, MIASALAV and Corinita. Next up: Bar Datcha, Montreal on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Runa is a techno and bass artist based in Canada, with 54 gigs on soundcheck acr
 
 Asha (4), MIASALAV, Corinita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runa-ca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runa-ca/)*

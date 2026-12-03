@@ -1,8 +1,8 @@
 # R Levántate
 
-R Levántate is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Airliner, Los Angeles on Sat, 12 Dec 2026.
+R Levántate is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Airliner, Los Angeles on Sat, 12 Dec 2026.
 
-R Levántate is a techno and ambient artist based in United States of America, with 5 gigs on soundcheck across Los Angeles. Often billed alongside Psidearm, Anastasia Giovani and Clarisa Kimskii. Next up: The Airliner, Los Angeles on Sat 12 Dec.
+R Levántate is a techno and ambient artist based in United States of America, with 5 gigs on soundcheck across Los Angeles. Often billed alongside Psidearm, agraybé and Anastasia Giovani. Next up: The Airliner, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ R Levántate is a techno and ambient artist based in United States of America, w
 
 ## Shares bills with
 
-Psidearm, Anastasia Giovani, Clarisa Kimskii
+Psidearm, agraybé, Anastasia Giovani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rlevantate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rlevantate/)*

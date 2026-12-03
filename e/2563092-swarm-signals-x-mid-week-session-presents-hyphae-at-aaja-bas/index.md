@@ -1,6 +1,6 @@
 # sWARM signals x MID WEEK SESSION presents HYPHAE at Aaja Basement
 
-sWARM signals x MID WEEK SESSION presents HYPHAE at Aaja Basement on Fri 11 Dec, London. 10 artists: AMAR (UK), DELARA, GOIA AMO and Jordan K Joseph and 6 more. Techno and Electro. See the line-up on soundcheck.
+sWARM signals x MID WEEK SESSION presents HYPHAE at Aaja Basement on Fri 11 Dec, London. 11 artists: AMAR (UK), DELARA, GOIA AMO and Jordan K Joseph and 7 more. Techno and Electro. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -16,6 +16,7 @@ sWARM signals x MID WEEK SESSION presents HYPHAE at Aaja Basement on Fri 11 Dec,
 - Jordan K Joseph
 - Juan San Lucas
 - Love Sensation
+- Maybe Laura
 - metrologic
 - Modlar
 - PAVEL__

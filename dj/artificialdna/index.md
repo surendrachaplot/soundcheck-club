@@ -1,6 +1,6 @@
 # Artificial DNA
 
-Artificial DNA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 12 Dec 2026.
+Artificial DNA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Sat, 12 Dec 2026.
 
 Artificial DNA is a techno and trance artist based in Germany, with 13 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Stuttgart. Often billed alongside Øscil, Jozh and Ced Healing. Next up: Lehmann Club, Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Artificial DNA is a techno and trance artist based in Germany, with 13 gigs on s
 
 Øscil, Jozh, Ced Healing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artificialdna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/artificialdna/)*

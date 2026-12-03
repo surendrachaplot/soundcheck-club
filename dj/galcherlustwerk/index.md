@@ -1,8 +1,8 @@
 # Galcher Lustwerk
 
-Galcher Lustwerk is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
+Galcher Lustwerk is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Montreal on Sat, 5 Dec 2026.
 
-Galcher Lustwerk is a house and techno artist based in United States of America, with 65 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 19 more. Often billed alongside Devoye, Priori and Bill Patrick. Next up: Stereo, Montreal on Sat 5 Dec.
+Galcher Lustwerk is a house and techno artist based in United States of America, with 65 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 19 more. Often billed alongside Devoye, Priori and adobeprincess. Next up: Stereo, Montreal on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Galcher Lustwerk is a house and techno artist based in United States of America,
 
 ## Shares bills with
 
-Devoye, Priori, Bill Patrick
+Devoye, Priori, adobeprincess
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galcherlustwerk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galcherlustwerk/)*

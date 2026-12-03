@@ -1,6 +1,6 @@
 # Juan Neira
 
-Juan Neira is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
+Juan Neira is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Berlin on Fri, 4 Dec 2026.
 
 Juan Neira is a house and techno artist based in Uruguay, with 24 gigs on soundcheck across Berlin. Often billed alongside Jogo, Freigeist and Flor Coto. Next up: TBA - Secret Location, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Juan Neira is a house and techno artist based in Uruguay, with 24 gigs on soundc
 
 Jogo, Freigeist, Flor Coto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juanneira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juanneira/)*

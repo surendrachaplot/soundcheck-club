@@ -1,6 +1,6 @@
 # ddwy
 
-ddwy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
+ddwy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Medane Beach, Croatia on Thu, 17 Jun 2027.
 
 ddwy is a house and techno artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Berlin, Bristol and Copenhagen and 23 more. Often billed alongside Inner Totality, Denzel and Bell Towers. Next up: Medane Beach, Croatia on Thu 17 Jun.
 
@@ -25,4 +25,4 @@ ddwy is a house and techno artist based in United Kingdom, with 69 gigs on sound
 
 Inner Totality, Denzel, Bell Towers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ddwy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ddwy/)*

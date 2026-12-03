@@ -1,8 +1,8 @@
 # DAMO
 
-DAMO is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 22 Jan 2027.
+DAMO is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 22 Jan 2027.
 
-DAMO is a house and garage artist based in United Kingdom, with 11 gigs on soundcheck across Amsterdam, Bristol, London and Toronto. Often billed alongside By Dusk, Grace Sands and ASIA (DE). Next up: Ministry Of Sound, London on Fri 22 Jan.
+DAMO is a garage and house artist based in United Kingdom, with 11 gigs on soundcheck across Amsterdam, Bristol, London and Toronto. Often billed alongside By Dusk, Grace Sands and ASIA (DE). Next up: Ministry Of Sound, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DAMO is a house and garage artist based in United Kingdom, with 11 gigs on sound
 
 By Dusk, Grace Sands, ASIA (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damo/)*

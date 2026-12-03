@@ -1,8 +1,8 @@
 # milène
 
-milène is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
+milène is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Solace, Melbourne on Thu, 3 Dec 2026.
 
-milène is a house and trance artist based in Germany, with 6 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Kassel and 1 more. Often billed alongside Filou (DE), ADMINISTRATOR and Anna Ullrich. Next up: Solace, Melbourne on Thu 3 Dec.
+milène is a house and techno artist based in Germany, with 6 gigs on soundcheck across Berlin, Frankfurt, Hamburg and Kassel and 1 more. Often billed alongside Filou (DE), ADMINISTRATOR and alemiko. Next up: Solace, Melbourne on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ milène is a house and trance artist based in Germany, with 6 gigs on soundcheck
 
 ## Shares bills with
 
-Filou (DE), ADMINISTRATOR, Anna Ullrich
+Filou (DE), ADMINISTRATOR, alemiko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milene/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milene/)*

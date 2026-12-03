@@ -1,8 +1,8 @@
 # Simone Zino
 
-Simone Zino is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TANKclub, Bologna on Sat, 12 Dec 2026.
+Simone Zino is a Techno and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TANKclub, Bologna on Sat, 12 Dec 2026.
 
-Simone Zino is a techno and tech house artist based in Italy, with 27 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 6 more. Often billed alongside R.Korner, Joseph Capriati and Mik&Ale. Next up: TANKclub, Bologna on Sat 12 Dec.
+Simone Zino is a techno and afro house artist based in Italy, with 27 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 6 more. Often billed alongside R.Korner, Joseph Capriati and Mik&Ale. Next up: TANKclub, Bologna on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Simone Zino is a techno and tech house artist based in Italy, with 27 gigs on so
 
 R.Korner, Joseph Capriati, Mik&Ale
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonezino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonezino/)*

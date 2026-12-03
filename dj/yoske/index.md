@@ -1,8 +1,8 @@
 # Yoske
 
-Yoske is a Minimal and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mago, Chubu on Tue, 29 Dec 2026.
+Yoske is a Minimal and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mago, Chubu on Tue, 29 Dec 2026.
 
-Yoske is a minimal and minimal techno artist, with 12 gigs on soundcheck across Chubu, Kyoto, Osaka and Seoul and 1 more. Often billed alongside DJ SPOT, AOKI takamasa and Akira Saotome. Next up: Mago, Chubu on Tue 29 Dec.
+Yoske is a minimal and minimal techno artist, with 12 gigs on soundcheck across Chubu, Kyoto, Osaka and Seoul and 1 more. Often billed alongside DJ SPOT, Akira Saotome and AOKI takamasa. Next up: Mago, Chubu on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Yoske is a minimal and minimal techno artist, with 12 gigs on soundcheck across 
 
 ## Shares bills with
 
-DJ SPOT, AOKI takamasa, Akira Saotome
+DJ SPOT, Akira Saotome, AOKI takamasa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoske/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoske/)*

@@ -1,6 +1,6 @@
 # Mac Briggs
 
-Mac Briggs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
+Mac Briggs is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sequoia National Forest, Los-angeles on Fri, 7 May 2027.
 
 Mac Briggs is a house and tech house artist based in United States of America, with 11 gigs on soundcheck across Los Angeles and New York City. Often billed alongside Armii1n, Bella Mutino and EREZ.JPG. Next up: Sequoia National Forest, Los Angeles on Fri 7 May.
 
@@ -25,4 +25,4 @@ Mac Briggs is a house and tech house artist based in United States of America, w
 
 Armii1n, Bella Mutino, EREZ.JPG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/macbriggs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/macbriggs/)*

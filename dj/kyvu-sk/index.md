@@ -1,6 +1,6 @@
 # KYVU
 
-KYVU is a Techno and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nué Seoul, Seoul on Fri, 4 Dec 2026.
+KYVU is a Techno and Minimal artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nué Seoul, Seoul on Fri, 4 Dec 2026.
 
 KYVU is a techno and minimal artist based in South Korea, with 47 gigs on soundcheck across Seoul. Often billed alongside Yeji, Hwiah and Seo Youngcha. Next up: Nué Seoul, Seoul on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ KYVU is a techno and minimal artist based in South Korea, with 47 gigs on soundc
 
 Yeji, Hwiah, Seo Youngcha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyvu-sk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyvu-sk/)*

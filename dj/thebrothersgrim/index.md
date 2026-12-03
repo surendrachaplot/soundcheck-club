@@ -1,8 +1,8 @@
 # The Brothers Grim
 
-The Brothers Grim is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
+The Brothers Grim is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Royal Caribbean Cruise Ship, Miami on Thu, 21 Jan 2027.
 
-The Brothers Grim is a house and techno artist based in Spain, with 13 gigs on soundcheck across Ibiza, London and Miami. Often billed alongside Jeremy Weeks, AMPRS&ND and Adam Beyer. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
+The Brothers Grim is a house and tech house artist based in Spain, with 13 gigs on soundcheck across Ibiza, London and Miami. Often billed alongside Jeremy Weeks, Adam Beyer and Alley Kay. Next up: Royal Caribbean Cruise Ship, Miami on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ The Brothers Grim is a house and techno artist based in Spain, with 13 gigs on s
 
 ## Shares bills with
 
-Jeremy Weeks, AMPRS&ND, Adam Beyer
+Jeremy Weeks, Adam Beyer, Alley Kay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebrothersgrim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebrothersgrim/)*

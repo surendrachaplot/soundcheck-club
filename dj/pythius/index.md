@@ -1,6 +1,6 @@
 # Pythius
 
-Pythius is a Drum & Bass and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klokgebouw, Eindhoven on Sun, 27 Dec 2026.
+Pythius is a Drum & Bass and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Klokgebouw, Eindhoven on Sun, 27 Dec 2026.
 
 Pythius is a drum & bass and hardcore artist based in Netherlands, with 42 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bratislava and 20 more. Often billed alongside Black Sun Empire, Audio and Pola & Bryson. Next up: Klokgebouw, Eindhoven on Sun 27 Dec.
 
@@ -27,4 +27,4 @@ Pythius is a drum & bass and hardcore artist based in Netherlands, with 42 gigs 
 
 Black Sun Empire, Audio, Pola & Bryson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pythius/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pythius/)*

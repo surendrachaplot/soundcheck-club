@@ -1,8 +1,8 @@
 # EUGEN1O
 
-EUGEN1O is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 11 Dec 2026.
+EUGEN1O is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vybe Department Ibiza, Ibiza on Fri, 11 Dec 2026.
 
-EUGEN1O is a house and minimal artist based in Argentina, with 13 gigs on soundcheck across Ibiza and Vienna. Often billed alongside Angel Linde, MIKE SARACINO and Pornbugs. Next up: Vybe Department Ibiza, Ibiza on Fri 11 Dec.
+EUGEN1O is a house and minimal artist based in Argentina, with 13 gigs on soundcheck across Ibiza and Vienna. Often billed alongside Angel Linde, de larrechea and MIKE SARACINO. Next up: Vybe Department Ibiza, Ibiza on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ EUGEN1O is a house and minimal artist based in Argentina, with 13 gigs on soundc
 
 ## Shares bills with
 
-Angel Linde, MIKE SARACINO, Pornbugs
+Angel Linde, de larrechea, MIKE SARACINO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eugen1o/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eugen1o/)*

@@ -1,6 +1,6 @@
 # Seb Zito
 
-Seb Zito is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sankeys, Manchester on Sat, 5 Dec 2026.
+Seb Zito is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sankeys, Manchester on Sat, 5 Dec 2026.
 
 Seb Zito is a house and tech house artist based in United Kingdom, with 131 gigs on soundcheck across Amsterdam, Bali, Barcelona and Belgrade and 30 more. Often billed alongside Rossko, ACA (YU) and East End Dubs. Next up: Sankeys, Manchester on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Seb Zito is a house and tech house artist based in United Kingdom, with 131 gigs
 
 Rossko, ACA (YU), East End Dubs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebzito/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sebzito/)*

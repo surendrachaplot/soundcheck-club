@@ -1,6 +1,6 @@
 # ZEROTOKYO
 
-ZEROTOKYO is a music venue in Tokyo with 20 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PAXPROJECT - TECHNO / HOUSE / HIPHOP -" on Thu, 3 Dec 2026.
+ZEROTOKYO is a music venue in Tokyo with 20 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PAXPROJECT - TECHNO / HOUSE / HIPHOP -" on Thu, 3 Dec 2026.
 
 ZEROTOKYO is a music venue in Tokyo listed on soundcheck. 20 upcoming gigs, with line-ups including ACHIRI, AEMI, Aiobahn and Airu and 2 more. See dates, start times and who's playing. B1-B4 Tokyu Kabukicho Tower, 1-29-1 Kabukicho, Shinjuku-ku, Tokyo.
 
@@ -17,10 +17,10 @@ ZEROTOKYO is a music venue in Tokyo listed on soundcheck. 20 upcoming gigs, with
 | Sun, 13 Dec 2026 | NJP - HIP HOP / HOUSE / TECHNO / AFRO HOUSE - |  |
 | Thu, 17 Dec 2026 | COINCIDENCE - ALL MIX / HOUSE / TECHNO / PSYCHEDELIC / TRANCE / DnB / DUBSTEP / LATIN / HIPHOP- | DADO |
 | Fri, 18 Dec 2026 | THE ONE presents Steve Angello - PROGRESSIVE HOUSE / HOUSE - | AXÖN, AY (10), DJ ITZ, Dan Miyagishi, ERIx2, HATSUYUKI, PUNK N MATRIX, Steve Angello, TAKUTO (2), YOSHIMASA, Yamariki |
-| Sat, 19 Dec 2026 | ESSENCE - Anfisa Letyago - TECHNO - | Anfisa Letyago |
+| Sat, 19 Dec 2026 | ESSENCE - Anfisa Letyago - TECHNO - | ARCK, Amélie, Anfisa Letyago, ERR (3), HATSUYUKI, POSTMAN, SHIGEKI NISHIKAWA, ch1y0 |
 
 ## Address
 
 B1-B4 Tokyu Kabukicho Tower, 1-29-1 Kabukicho, Shinjuku-ku, Tokyo, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/zerotokyo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/zerotokyo/)*

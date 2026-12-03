@@ -1,6 +1,6 @@
 # Dedenia
 
-Dedenia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
+Dedenia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 4 Dec 2026.
 
 Dedenia is a techno and house artist based in Poland, with 35 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Viennaus, PayoYayo and Mohji. Next up: K-Bar Powiśle, Warsaw on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Dedenia is a techno and house artist based in Poland, with 35 gigs on soundcheck
 
 Viennaus, PayoYayo, Mohji
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dedenia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dedenia/)*

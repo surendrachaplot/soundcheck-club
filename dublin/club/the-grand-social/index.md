@@ -1,6 +1,6 @@
 # The Grand Social
 
-The Grand Social is a music venue in Dublin with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "THE NEW WAVE - BY Disconnect" on Fri, 4 Dec 2026.
+The Grand Social is a music venue in Dublin with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "THE NEW WAVE - BY Disconnect" on Fri, 4 Dec 2026.
 
 The Grand Social is a music venue in Dublin listed on soundcheck. 4 upcoming gigs, with line-ups including Connect, Nicole Spagnol, Toru Ikemoto and Warrington-Runcorn New Town Development Plan. See dates, start times and who's playing. 35 Lower Liffey Street, Dublin, Ireland.
 
@@ -17,4 +17,4 @@ The Grand Social is a music venue in Dublin listed on soundcheck. 4 upcoming gig
 
 35 Lower Liffey Street, Dublin, Ireland, Dublin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/the-grand-social/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/the-grand-social/)*

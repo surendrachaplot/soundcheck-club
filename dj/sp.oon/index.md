@@ -1,8 +1,8 @@
 # Sp.oon
 
-Sp.oon is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WaterBear Venue, Brighton on Fri, 11 Dec 2026.
+Sp.oon is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WaterBear Venue, Brighton on Fri, 11 Dec 2026.
 
-Sp.oon is a progressive house and techno artist based in United Kingdom, with 7 gigs on soundcheck across Brighton. Often billed alongside Matt Bird aka Birdman, Xpanda and Nadia. Next up: WaterBear Venue, Brighton on Fri 11 Dec.
+Sp.oon is a progressive house and techno artist based in United Kingdom, with 7 gigs on soundcheck across Brighton. Often billed alongside Matt Bird aka Birdman, Xpanda and ÉRIU. Next up: WaterBear Venue, Brighton on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Sp.oon is a progressive house and techno artist based in United Kingdom, with 7 
 
 ## Shares bills with
 
-Matt Bird aka Birdman, Xpanda, Nadia
+Matt Bird aka Birdman, Xpanda, ÉRIU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp.oon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp.oon/)*

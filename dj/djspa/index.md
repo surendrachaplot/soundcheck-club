@@ -1,8 +1,8 @@
 # dj spa
 
-dj spa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
+dj spa is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
 
-dj spa is a techno and trance artist based in Germany, with 12 gigs on soundcheck across Berlin and Leipzig. Often billed alongside 0megavybe, ANKA and Adrian Ernst. Next up: elipamanoke, Leipzig on Sat 12 Dec.
+dj spa is a techno and trance artist based in Germany, with 12 gigs on soundcheck across Berlin and Leipzig. Often billed alongside 0megavybe, Adrian Ernst and Al Aslan. Next up: elipamanoke, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ dj spa is a techno and trance artist based in Germany, with 12 gigs on soundchec
 
 ## Shares bills with
 
-0megavybe, ANKA (2), Adrian Ernst
+0megavybe, Adrian Ernst, Al Aslan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djspa/)*

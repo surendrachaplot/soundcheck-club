@@ -1,17 +1,18 @@
 # Aynaet
 
-Aynaet is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Fri, 13 Nov 2026. Next at Void Club, Berlin on Fri, 13 Nov 2026.
+Aynaet is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Thu, 31 Dec 2026.
 
-Aynaet is a drum & bass and techno artist, with 63 gigs on soundcheck across Berlin and Mannheim. Often billed alongside Upzet, Anton Quasi and IHOPEIEXIST. Next up: Void Club, Berlin on Fri 13 Nov.
+Aynaet is a drum & bass and techno artist, with 64 gigs on soundcheck across Berlin and Mannheim. Often billed alongside Upzet, Anton Quasi and Soniq. Next up: Void Club, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 13 Nov 2026 | Void Club | Berlin |
+| Thu, 31 Dec 2026 | Void Club | Berlin |
 
 ## Recently played
 
+- Void Club, Berlin · Fri, 13 Nov 2026
 - Void Club, Berlin · Fri, 18 Sept 2026
 - Void Club, Berlin · Sat, 22 Aug 2026
 - Void Club, Berlin · Fri, 24 Jul 2026
@@ -19,10 +20,9 @@ Aynaet is a drum & bass and techno artist, with 63 gigs on soundcheck across Ber
 - DSTRKT Club Berlin, Berlin · Fri, 15 May 2026
 - Void Club, Berlin · Sat, 2 May 2026
 - Void Club, Berlin · Fri, 3 Apr 2026
-- Void Hall, Berlin · Sat, 21 Feb 2026
 
 ## Shares bills with
 
-Upzet, Anton Quasi, IHOPEIEXIST
+Upzet, Anton Quasi, Soniq
 
-*Updated Fri, 13 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aynaet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aynaet/)*

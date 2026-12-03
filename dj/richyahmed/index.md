@@ -1,6 +1,6 @@
 # Richy Ahmed
 
-Richy Ahmed is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
+Richy Ahmed is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
 
 Richy Ahmed is a tech house and house artist based in United Kingdom, with 150 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 37 more. Often billed alongside Jamie Jones, ALISHA and wAFF. Next up: Florida Park, Madrid on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Richy Ahmed is a tech house and house artist based in United Kingdom, with 150 g
 
 Jamie Jones, ALISHA, wAFF
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richyahmed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richyahmed/)*

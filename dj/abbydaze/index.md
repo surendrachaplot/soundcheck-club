@@ -1,6 +1,6 @@
 # Abby Daze
 
-Abby Daze is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Thu, 10 Dec 2026.
+Abby Daze is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Thu, 10 Dec 2026.
 
 Abby Daze is a jungle and drum & bass artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Bristol and London. Often billed alongside Uncle G, A.N.T and Yasmine (UK). Next up: Planet Wax, London on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Abby Daze is a jungle and drum & bass artist based in United Kingdom, with 67 gi
 
 Uncle G, A.N.T, Yasmine (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abbydaze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abbydaze/)*

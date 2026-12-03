@@ -1,6 +1,6 @@
 # DJ Krush
 
-DJ Krush is a Hip-Hop and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Fri, 18 Dec 2026.
+DJ Krush is a Hip-Hop and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Modeci, Seoul on Fri, 18 Dec 2026.
 
 DJ Krush is a hip-hop and bass artist based in Japan, with 69 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 19 more. Often billed alongside DJ Quietstorm, Herbalistek and Jomo. Next up: Modeci, Seoul on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ DJ Krush is a hip-hop and bass artist based in Japan, with 69 gigs on soundcheck
 
 DJ Quietstorm, Herbalistek, Jomo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkrush/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkrush/)*

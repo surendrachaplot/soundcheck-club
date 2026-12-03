@@ -1,6 +1,6 @@
 # Hank Clap
 
-Hank Clap is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Sat, 2 Jan 2027.
+Hank Clap is a Italo Disco and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Sat, 2 Jan 2027.
 
 Hank Clap is an italo disco and disco artist based in Germany, with 22 gigs on soundcheck across Berlin. Often billed alongside Rena Volvo, Cmd Tulch and Andrea Zucca. Next up: Sameheads, Berlin on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ Hank Clap is an italo disco and disco artist based in Germany, with 22 gigs on s
 
 Rena Volvo, Cmd Tulch, Andrea Zucca
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hankclap/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hankclap/)*

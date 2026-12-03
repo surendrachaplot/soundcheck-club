@@ -1,6 +1,6 @@
 # Atlants
 
-Atlants is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+Atlants is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
 
 Atlants is a drum & bass and techno artist, with 5 gigs on soundcheck across London. Often billed alongside Braden, BABY MONET and Henry Greenleaf. Next up: Not For Sale Gallery, London on Fri 1 Jan.
 
@@ -21,4 +21,4 @@ Atlants is a drum & bass and techno artist, with 5 gigs on soundcheck across Lon
 
 Braden, BABY MONET, Henry Greenleaf
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atlants/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atlants/)*

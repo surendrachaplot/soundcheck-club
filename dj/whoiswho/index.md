@@ -1,8 +1,8 @@
 # WhoIsWho
 
-WhoIsWho is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at glimmer, Hamburg on Fri, 1 Jan 2027.
+WhoIsWho is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at glimmer, Hamburg on Fri, 1 Jan 2027.
 
-WhoIsWho is a techno and trance artist based in Germany, with 28 gigs on soundcheck across Hamburg, Ljubljana, Prague and Rio de Janeiro. Often billed alongside Dirty Disco Divas, BNZN and Linh. Next up: glimmer, Hamburg on Fri 1 Jan.
+WhoIsWho is a techno and trance artist based in Germany, with 28 gigs on soundcheck across Hamburg, Ljubljana, Prague and Rio de Janeiro. Often billed alongside Dirty Disco Divas, BNZN and co:co. Next up: glimmer, Hamburg on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ WhoIsWho is a techno and trance artist based in Germany, with 28 gigs on soundch
 
 ## Shares bills with
 
-Dirty Disco Divas, BNZN, Linh (2)
+Dirty Disco Divas, BNZN, co:co
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whoiswho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whoiswho/)*

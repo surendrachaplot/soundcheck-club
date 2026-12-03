@@ -1,8 +1,8 @@
 # Petra (4)
 
-Petra (4) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Sat, 19 Dec 2026.
+Petra (4) is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soap House - Ex Saponerie Mira Lanza, Rome on Sat, 19 Dec 2026.
 
-Petra is a house and electronica artist, with 8 gigs on soundcheck across London, Naples and Rome. Often billed alongside Matteo Canori, Mordak and Nadir. Next up: Soap House - Ex Saponerie Mira Lanza, Rome on Sat 19 Dec.
+Petra is a house and electronica artist, with 8 gigs on soundcheck across London, Naples and Rome. Often billed alongside Mordak, Matteo Canori and Nadir. Next up: Soap House - Ex Saponerie Mira Lanza, Rome on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Petra is a house and electronica artist, with 8 gigs on soundcheck across London
 
 ## Shares bills with
 
-Matteo Canori, Mordak, Nadir
+Mordak, Matteo Canori, Nadir
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petra-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/petra-4/)*

@@ -1,8 +1,8 @@
 # Mighty Funk Houser
 
-Mighty Funk Houser is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The BBE Store, London on Fri, 11 Dec 2026.
+Mighty Funk Houser is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The BBE Store, London on Fri, 11 Dec 2026.
 
-Mighty Funk Houser is a house and deep house artist based in United Kingdom, with 6 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Sam Pratt, Seth Chohan and Bugz in the Attic. Next up: The BBE Store, London on Fri 11 Dec.
+Mighty Funk Houser is a deep house and house artist based in United Kingdom, with 6 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside Sam Pratt, Seth Chohan and Bugz in the Attic. Next up: The BBE Store, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Mighty Funk Houser is a house and deep house artist based in United Kingdom, wit
 
 Sam Pratt, Seth Chohan, Bugz in the Attic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mightyfunkhouser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mightyfunkhouser/)*

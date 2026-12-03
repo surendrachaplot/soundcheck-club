@@ -1,6 +1,6 @@
 # Dysnomia Tinkers
 
-Dysnomia Tinkers is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Otaqlab Bangkok, Bangkok on Fri, 4 Dec 2026.
+Dysnomia Tinkers is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Otaqlab Bangkok, Bangkok on Fri, 4 Dec 2026.
 
 Dysnomia Tinkers is a techno and acid artist based in United Kingdom, with 7 gigs on soundcheck across Bangkok, Hanoi and Ho Chi Minh City. Often billed alongside DukeDumb, AMT and Bipolar Bear. Next up: Otaqlab Bangkok, Bangkok on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Dysnomia Tinkers is a techno and acid artist based in United Kingdom, with 7 gig
 
 DukeDumb, AMT (1), Bipolar Bear
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dysnomiatinkers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dysnomiatinkers/)*

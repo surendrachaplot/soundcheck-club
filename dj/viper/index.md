@@ -1,8 +1,8 @@
 # Viper
 
-Viper is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
+Viper is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
 
-Viper is a techno and house artist based in Mexico, with 9 gigs on soundcheck across Berlin, Cologne, London and Mexico City and 1 more. Often billed alongside Eszter, AGNY and ANNA. Next up: Odonien, Cologne on Sat 2 Oct.
+Viper is a techno and house artist based in Mexico, with 9 gigs on soundcheck across Berlin, Cologne, London and Mexico City and 1 more. Often billed alongside Eszter, AGNY and andré wiese. Next up: Odonien, Cologne on Sat 2 Oct.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Viper is a techno and house artist based in Mexico, with 9 gigs on soundcheck ac
 
 ## Shares bills with
 
-Eszter, AGNY, ANNA
+Eszter, AGNY, andré wiese
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viper/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viper/)*

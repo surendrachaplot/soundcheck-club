@@ -1,8 +1,8 @@
 # PBR Streetgang
 
-PBR Streetgang is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eiger Studios, Leeds on Mon, 28 Dec 2026.
+PBR Streetgang is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Eiger Studios, Leeds on Mon, 28 Dec 2026.
 
-PBR Streetgang is a house and disco artist based in United Kingdom, with 47 gigs on soundcheck across Berlin, Brighton, Bristol and Glasgow and 5 more. Often billed alongside Crazy P, James Holroyd and Alexis Raphael. Next up: Eiger Studios, Leeds on Mon 28 Dec.
+PBR Streetgang is a disco and house artist based in United Kingdom, with 47 gigs on soundcheck across Berlin, Brighton, Bristol and Glasgow and 5 more. Often billed alongside Crazy P, James Holroyd and Alexis Raphael. Next up: Eiger Studios, Leeds on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ PBR Streetgang is a house and disco artist based in United Kingdom, with 47 gigs
 
 Crazy P, James Holroyd, Alexis Raphael
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pbrstreetgang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pbrstreetgang/)*

@@ -1,8 +1,8 @@
 # Slipstream
 
-Slipstream is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Sat, 12 Dec 2026.
+Slipstream is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Sat, 12 Dec 2026.
 
-Slipstream is a tech house and house artist based in United Kingdom, with 12 gigs on soundcheck across London. Often billed alongside BENXTAN, HangryRacoon and choose1. Next up: Egg London, London on Sat 12 Dec.
+Slipstream is a house and tech house artist based in United Kingdom, with 12 gigs on soundcheck across London. Often billed alongside BENXTAN, choose1 and HangryRacoon. Next up: Egg London, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Slipstream is a tech house and house artist based in United Kingdom, with 12 gig
 
 ## Shares bills with
 
-BENXTAN, HangryRacoon, choose1
+BENXTAN, choose1, HangryRacoon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slipstream/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slipstream/)*

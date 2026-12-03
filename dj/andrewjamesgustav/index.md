@@ -1,14 +1,15 @@
 # Andrew James Gustav
 
-Andrew James Gustav is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OHM, Berlin on Thu, 3 Dec 2026.
+Andrew James Gustav is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OHM, Berlin on Thu, 3 Dec 2026.
 
-Andrew James Gustav is a techno and house artist based in United Kingdom, with 76 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 16 more. Often billed alongside Bruno Schmidt, Alien Communications and Jos. Next up: OHM, Berlin on Thu 3 Dec.
+Andrew James Gustav is a house and techno artist based in United Kingdom, with 77 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 17 more. Often billed alongside Bruno Schmidt, Alien Communications and Jos. Next up: OHM, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | OHM | Berlin |
+| Sat, 12 Dec 2026 | Tokonoma Club | Frankfurt |
 | Sat, 23 Jan 2027 | Cadavra | Madrid |
 
 ## Recently played
@@ -26,4 +27,4 @@ Andrew James Gustav is a techno and house artist based in United Kingdom, with 7
 
 Bruno Schmidt, Alien Communications, Jos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewjamesgustav/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewjamesgustav/)*

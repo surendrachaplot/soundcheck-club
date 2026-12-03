@@ -1,6 +1,6 @@
 # Joker
 
-Joker is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Sat, 16 Jan 2027.
+Joker is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Sat, 16 Jan 2027.
 
 Joker is a dubstep and bass artist based in United Kingdom, with 60 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 20 more. Often billed alongside Sir Spyro, Coki and JAZ IMSKY. Next up: Phonox, London on Sat 16 Jan.
 
@@ -27,4 +27,4 @@ Joker is a dubstep and bass artist based in United Kingdom, with 60 gigs on soun
 
 Sir Spyro, Coki, JAZ IMSKY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joker/)*

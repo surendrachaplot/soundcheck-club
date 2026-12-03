@@ -1,6 +1,6 @@
 # Gremlinz
 
-Gremlinz is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Standard Time, Toronto on Sat, 19 Dec 2026.
+Gremlinz is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Standard Time, Toronto on Sat, 19 Dec 2026.
 
 Gremlinz is a drum & bass and jungle artist based in Canada, with 47 gigs on soundcheck across Amsterdam, Birmingham, Bristol and Denver and 11 more. Often billed alongside Jesta, Rumbleton and Rhythmo. Next up: Standard Time, Toronto on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Gremlinz is a drum & bass and jungle artist based in Canada, with 47 gigs on sou
 
 Jesta, Rumbleton, Rhythmo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gremlinz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gremlinz/)*

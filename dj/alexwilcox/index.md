@@ -1,6 +1,6 @@
 # Alex Wilcox
 
-Alex Wilcox is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lumen Firenze, Florence on Fri, 21 May 2027.
+Alex Wilcox is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lumen Firenze, Florence on Fri, 21 May 2027.
 
 Alex Wilcox is a techno and electronica artist based in United States of America, with 86 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bangkok and 43 more. Often billed alongside Ben UFO, DJ Nobu and DVS1. Next up: Lumen Firenze, Florence on Fri 21 May.
 
@@ -25,4 +25,4 @@ Alex Wilcox is a techno and electronica artist based in United States of America
 
 Ben UFO, DJ Nobu, DVS1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwilcox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwilcox/)*

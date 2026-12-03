@@ -1,6 +1,6 @@
 # Weekend
 
-Weekend is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PROPAGANDA" on Sat, 5 Dec 2026.
+Weekend is a music venue in Berlin with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PROPAGANDA" on Sat, 5 Dec 2026.
 
 Weekend is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with line-ups including Alex Gallus, Andrea Castells, Dennis Beutler and Denno Matini and 2 more. See dates, start times and who's playing. Alexanderstrasse 7; Mitte; 10178 Berlin; Germany.
 
@@ -20,4 +20,4 @@ Weekend is a music venue in Berlin listed on soundcheck. 7 upcoming gigs, with l
 
 Alexanderstrasse 7; Mitte; 10178 Berlin; Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/weekend/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/weekend/)*

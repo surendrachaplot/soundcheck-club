@@ -1,6 +1,6 @@
 # MA1
 
-MA1 is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at XOYO, London on Sun, 27 Dec 2026.
+MA1 is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at XOYO, London on Sun, 27 Dec 2026.
 
 MA1 is an afro house and house artist based in United Kingdom, with 16 gigs on soundcheck across London. Often billed alongside Tippa, Angela Rose and Pioneer. Next up: XOYO, London on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ MA1 is an afro house and house artist based in United Kingdom, with 16 gigs on s
 
 Tippa, Angela Rose, Pioneer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ma1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ma1/)*

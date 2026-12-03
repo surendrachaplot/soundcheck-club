@@ -1,6 +1,6 @@
 # Nulab Chengdu
 
-Nulab Chengdu is a music venue in Chengdu with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SIMULATE NATURE Pres. SIJIN - 類比自然" on Thu, 3 Dec 2026.
+Nulab Chengdu is a music venue in Chengdu with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SIMULATE NATURE Pres. SIJIN - 類比自然" on Thu, 3 Dec 2026.
 
 Nulab Chengdu is a music venue in Chengdu listed on soundcheck. 4 upcoming gigs, with line-ups including Boreas, Meg10, seko (HK) and SIJIN. See dates, start times and who's playing. No.666. Yong'an Rd. Jinjiang Dist. Chengdu China.
 
@@ -17,4 +17,4 @@ Nulab Chengdu is a music venue in Chengdu listed on soundcheck. 4 upcoming gigs,
 
 No.666. Yong'an Rd. Jinjiang Dist. Chengdu China, Chengdu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/nulab-chengdu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/nulab-chengdu/)*

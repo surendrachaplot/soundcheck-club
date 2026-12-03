@@ -1,8 +1,8 @@
 # Tropigal
 
-Tropigal is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 5 Dec 2026.
+Tropigal is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 5 Dec 2026.
 
-Tropigal is a techno and club artist based in United States of America, with 7 gigs on soundcheck across Washington DC. Often billed alongside DJ KORIS, Diyanna Monet and Kristy la rAt. Next up: TRANSMISSION DC, Washington DC on Sat 5 Dec.
+Tropigal is a club and techno artist based in United States of America, with 7 gigs on soundcheck across Washington DC. Often billed alongside Diyanna Monet, DJ KORIS and Kristy la rAt. Next up: TRANSMISSION DC, Washington DC on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Tropigal is a techno and club artist based in United States of America, with 7 g
 
 ## Shares bills with
 
-DJ KORIS, Diyanna Monet, Kristy la rAt
+Diyanna Monet, DJ KORIS, Kristy la rAt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tropigal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tropigal/)*

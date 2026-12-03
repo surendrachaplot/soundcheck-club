@@ -1,6 +1,6 @@
 # Miro ( Stereokitchen )
 
-Miro ( Stereokitchen ) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
+Miro ( Stereokitchen ) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
 
 Miro ( Stereokitchen ) is a house and deep house artist, with 28 gigs on soundcheck across Los Angeles, Miami, San Diego and San Francisco/Oakland. Often billed alongside Krane, Adam Rose and Franky A. Next up: Apotheke, Los Angeles on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Miro ( Stereokitchen ) is a house and deep house artist, with 28 gigs on soundch
 
 Krane, Adam Rose, Franky A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirostereokitchen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mirostereokitchen/)*

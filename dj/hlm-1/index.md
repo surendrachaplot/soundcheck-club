@@ -1,8 +1,8 @@
 # HLM (UK)
 
-HLM (UK) is a Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wibar, Netherlands on Sat, 12 Dec 2026.
+HLM (UK) is a Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wibar, Netherlands on Sat, 12 Dec 2026.
 
-HLM (UK) is a club artist based in China, with 5 gigs on soundcheck across London, Netherlands and Vienna. Often billed alongside Thao, AIS and Abobo. Next up: Wibar, Netherlands on Sat 12 Dec.
+HLM (UK) is a club artist based in China, with 5 gigs on soundcheck across London, Netherlands and Vienna. Often billed alongside Thao, Abobo and AIS. Next up: Wibar, Netherlands on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ HLM (UK) is a club artist based in China, with 5 gigs on soundcheck across Londo
 
 ## Shares bills with
 
-Thao, AIS (2), Abobo
+Thao, Abobo, AIS (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlm-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hlm-1/)*

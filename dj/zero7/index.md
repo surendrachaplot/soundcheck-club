@@ -1,8 +1,8 @@
 # Zero 7
 
-Zero 7 is a Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
+Zero 7 is a Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hellissandur, Iceland, Iceland on Thu, 12 Aug 2027.
 
-Zero 7 is a disco artist based in United Kingdom, with 8 gigs on soundcheck across Bristol, Dublin, Ibiza and Iceland and 3 more. Often billed alongside Dave Clarke, Nick Warren and berlioz. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
+Zero 7 is a disco artist based in United Kingdom, with 8 gigs on soundcheck across Bristol, Dublin, Ibiza and Iceland and 3 more. Often billed alongside berlioz, Dave Clarke and Nick Warren. Next up: Hellissandur, Iceland, Iceland on Thu 12 Aug.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Zero 7 is a disco artist based in United Kingdom, with 8 gigs on soundcheck acro
 
 ## Shares bills with
 
-Dave Clarke, Nick Warren, berlioz
+berlioz, Dave Clarke, Nick Warren
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zero7/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zero7/)*

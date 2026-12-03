@@ -1,6 +1,6 @@
 # Onur Özer
 
-Onur Özer is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Fri, 4 Dec 2026.
+Onur Özer is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gewölbe, Cologne on Fri, 4 Dec 2026.
 
 Onur Özer is a techno and house artist based in Germany, with 137 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 47 more. Often billed alongside Francesco Del Garda, Christian AB and Lumiere. Next up: Gewölbe, Cologne on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Onur Özer is a techno and house artist based in Germany, with 137 gigs on sound
 
 Francesco Del Garda, Christian AB, Lumiere
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onurozer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onurozer/)*

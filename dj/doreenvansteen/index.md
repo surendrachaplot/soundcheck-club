@@ -1,6 +1,6 @@
 # Doreen Van Steen
 
-Doreen Van Steen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
+Doreen Van Steen is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlatan, Ghent on Sat, 30 Jan 2027.
 
 Doreen Van Steen is a house and techno artist based in Belgium, with 14 gigs on soundcheck across Amsterdam, Antwerp and Ghent. Often billed alongside AMARE, Mona Lee and Cierk du Nuit. Next up: Charlatan, Ghent on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ Doreen Van Steen is a house and techno artist based in Belgium, with 14 gigs on 
 
 AMARE, Mona Lee, Cierk du Nuit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doreenvansteen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doreenvansteen/)*

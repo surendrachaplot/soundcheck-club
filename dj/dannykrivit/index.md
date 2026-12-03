@@ -1,6 +1,6 @@
 # Danny Krivit
 
-Danny Krivit is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
+Danny Krivit is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
 
 Danny Krivit is a house and disco artist based in United States of America, with 125 gigs on soundcheck across Amsterdam, Barcelona, Chicago and Detroit and 20 more. Often billed alongside Joe Claussell, Francois K and Rich Medina. Next up: Good Room, New York City on Sun 6 Dec.
 
@@ -30,4 +30,4 @@ Danny Krivit is a house and disco artist based in United States of America, with
 
 Joe Claussell, Francois K, Rich Medina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannykrivit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannykrivit/)*

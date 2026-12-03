@@ -1,6 +1,6 @@
 # Arzenal
 
-Arzenal is a music venue in Budapest with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Arzenal X Shangri-La with Hot Since 82" on Fri, 4 Dec 2026.
+Arzenal is a music venue in Budapest with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Arzenal X Shangri-La with Hot Since 82" on Fri, 4 Dec 2026.
 
 Arzenal is a music venue in Budapest listed on soundcheck. 10 upcoming gigs, with line-ups including Adam Beyer, Afterlife, Aiden (DE) and Alive and 2 more. See dates, start times and who's playing. Soroksári út 158/C Budapest, Hungary 1095.
 
@@ -23,4 +23,4 @@ Arzenal is a music venue in Budapest listed on soundcheck. 10 upcoming gigs, wit
 
 Soroksári út 158/C Budapest, Hungary 1095, Budapest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/arzenal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/arzenal/)*

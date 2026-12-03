@@ -1,8 +1,8 @@
 # Feydh Rotan
 
-Feydh Rotan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at halle02, Heidelberg on Sat, 5 Dec 2026.
+Feydh Rotan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at halle02, Heidelberg on Sat, 5 Dec 2026.
 
-Feydh Rotan is a techno and house artist based in Germany, with 15 gigs on soundcheck across Heidelberg. Often billed alongside Labohr, MP-Nuts and DJ Dag. Next up: halle02, Heidelberg on Sat 5 Dec.
+Feydh Rotan is a techno and house artist based in Germany, with 15 gigs on soundcheck across Heidelberg. Often billed alongside Labohr, MP-Nuts and Danjo. Next up: halle02, Heidelberg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Feydh Rotan is a techno and house artist based in Germany, with 15 gigs on sound
 
 ## Shares bills with
 
-Labohr, MP-Nuts, DJ Dag
+Labohr, MP-Nuts, Danjo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/feydhrotan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/feydhrotan/)*

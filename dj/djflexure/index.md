@@ -1,8 +1,8 @@
 # DJ Flexure
 
-DJ Flexure is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FS., Tokyo on Sat, 12 Dec 2026.
+DJ Flexure is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FS., Tokyo on Sat, 12 Dec 2026.
 
-DJ Flexure is a house and techno artist based in Japan, with 18 gigs on soundcheck across Tokyo. Often billed alongside Tommy House, Kamui Wada and cirra. Next up: FS., Tokyo on Sat 12 Dec.
+DJ Flexure is a house and techno artist based in Japan, with 18 gigs on soundcheck across Tokyo. Often billed alongside Tommy House, cirra and Kamui Wada. Next up: FS., Tokyo on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Flexure is a house and techno artist based in Japan, with 18 gigs on soundche
 
 ## Shares bills with
 
-Tommy House, Kamui Wada, cirra
+Tommy House, cirra, Kamui Wada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djflexure/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djflexure/)*

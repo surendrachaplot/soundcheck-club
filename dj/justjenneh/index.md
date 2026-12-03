@@ -1,6 +1,6 @@
 # Just Jenneh
 
-Just Jenneh is a R&B artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lobby at Ace Hotel Toronto, Toronto on Thu, 10 Dec 2026.
+Just Jenneh is a R&B artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lobby at Ace Hotel Toronto, Toronto on Thu, 10 Dec 2026.
 
 Just Jenneh is a r&b artist based in Canada, with 24 gigs on soundcheck across Toronto. Often billed alongside SAVVV. Next up: The Lobby at Ace Hotel Toronto, Toronto on Thu 10 Dec.
 
@@ -26,4 +26,4 @@ Just Jenneh is a r&b artist based in Canada, with 24 gigs on soundcheck across T
 
 SAVVV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justjenneh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justjenneh/)*

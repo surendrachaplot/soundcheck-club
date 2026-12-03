@@ -1,6 +1,6 @@
 # Louise Plus One
 
-Louise Plus One is a Jungle and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Three Compasses, London on Fri, 4 Dec 2026.
+Louise Plus One is a Jungle and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Three Compasses, London on Fri, 4 Dec 2026.
 
 Louise Plus One is a jungle and hardcore artist based in United Kingdom, with 127 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 7 more. Often billed alongside Hughesee, Equinox (UK) and DJ Azure. Next up: The Three Compasses, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Louise Plus One is a jungle and hardcore artist based in United Kingdom, with 12
 
 Hughesee, Equinox (UK), DJ Azure
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louiseplusone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/louiseplusone/)*

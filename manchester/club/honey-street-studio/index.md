@@ -1,6 +1,6 @@
 # Honey Street Studio
 
-Honey Street Studio is a music venue in Manchester with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Jaded Audio presents: ENTA at HoneyStreet Studio (DnB & Jungle) " on Fri, 4 Dec 2026.
+Honey Street Studio is a music venue in Manchester with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Jaded Audio presents: ENTA at HoneyStreet Studio (DnB & Jungle) " on Fri, 4 Dec 2026.
 
 Honey Street Studio is a music venue in Manchester listed on soundcheck. 5 upcoming gigs, with line-ups including Alex Moore, Arkane, Baby Rollén and Enta and 2 more. See dates, start times and who's playing. Honey St, Cheetham Hill, Manchester M8 8RG.
 
@@ -18,4 +18,4 @@ Honey Street Studio is a music venue in Manchester listed on soundcheck. 5 upcom
 
 Honey St, Cheetham Hill, Manchester M8 8RG, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/honey-street-studio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/honey-street-studio/)*

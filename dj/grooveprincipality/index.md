@@ -1,8 +1,8 @@
 # Groove Principality
 
-Groove Principality is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paramour, Brussels on Thu, 3 Dec 2026.
+Groove Principality is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paramour, Brussels on Thu, 3 Dec 2026.
 
-Groove Principality is a house and techno artist based in France, with 6 gigs on soundcheck across Brussels. Often billed alongside Mombo, AMARE and Souldust. Next up: Paramour, Brussels on Thu 3 Dec.
+Groove Principality is a house and techno artist based in France, with 6 gigs on soundcheck across Brussels. Often billed alongside Mombo, AMARE and bemira. Next up: Paramour, Brussels on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Groove Principality is a house and techno artist based in France, with 6 gigs on
 
 ## Shares bills with
 
-Mombo, AMARE, Souldust
+Mombo, AMARE, bemira
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveprincipality/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveprincipality/)*

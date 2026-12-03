@@ -1,8 +1,8 @@
 # Yurushite Nyan
 
-Yurushite Nyan is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Thu, 3 Dec 2026.
+Yurushite Nyan is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Thu, 3 Dec 2026.
 
-Yurushite Nyan is a techno and club artist based in Japan, with 57 gigs on soundcheck across Tokyo. Often billed alongside MUNÉO, NordOst and illequal. Next up: Circus Tokyo, Tokyo on Thu 3 Dec.
+Yurushite Nyan is a techno and club artist based in Japan, with 57 gigs on soundcheck across Tokyo. Often billed alongside MUNÉO, illequal and NordOst. Next up: Circus Tokyo, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Yurushite Nyan is a techno and club artist based in Japan, with 57 gigs on sound
 
 ## Shares bills with
 
-MUNÉO, NordOst, illequal
+MUNÉO, illequal, NordOst
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yurushitenyan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yurushitenyan/)*

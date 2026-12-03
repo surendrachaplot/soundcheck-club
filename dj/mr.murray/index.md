@@ -1,14 +1,14 @@
 # Mr. Murray
 
-Mr. Murray is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 19 Dec 2026.
+Mr. Murray is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Fri, 18 Dec 2026.
 
-Mr. Murray is a techno and house artist based in United States of America, with 89 gigs on soundcheck across Atlanta, Berlin, Boston and Detroit and 7 more. Often billed alongside CAMILLA, 98dots and Daura. Next up: public records, New York City on Sat 19 Dec.
+Mr. Murray is a techno and house artist based in United States of America, with 89 gigs on soundcheck across Atlanta, Berlin, Boston and Detroit and 7 more. Often billed alongside CAMILLA, 98dots and Daura. Next up: public records, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sat, 19 Dec 2026 | public records | New York City |
+| Fri, 18 Dec 2026 | public records | New York City |
 | Sat, 6 Feb 2027 | TBA - SECRET PLACE | Lyon |
 
 ## Recently played
@@ -26,4 +26,4 @@ Mr. Murray is a techno and house artist based in United States of America, with 
 
 CAMILLA, 98dots, Daura
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.murray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.murray/)*

@@ -1,8 +1,8 @@
 # Ruhta
 
-Ruhta is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
+Ruhta is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
 
-Ruhta is a techno and bass artist based in Italy, with 2 gigs on soundcheck across London and Milan. Often billed alongside 6amsunset, Aprigoat and F L V X X X. Next up: Metamorphika Studio, London on Sat 5 Dec.
+Ruhta is a bass and techno artist based in Italy, with 2 gigs on soundcheck across London and Milan. Often billed alongside 6amsunset, Aprigoat and biased. Next up: Metamorphika Studio, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Ruhta is a techno and bass artist based in Italy, with 2 gigs on soundcheck acro
 
 ## Shares bills with
 
-6amsunset, Aprigoat, F L V X X X
+6amsunset, Aprigoat, biased
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruhta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruhta/)*

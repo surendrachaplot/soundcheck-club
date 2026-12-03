@@ -1,8 +1,8 @@
 # Mad Max
 
-Mad Max is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sky Club, Leipzig on Sat, 20 Feb 2027.
+Mad Max is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sky Club, Leipzig on Sat, 20 Feb 2027.
 
-Mad Max is a techno and idm artist based in Germany, with 13 gigs on soundcheck across Barcelona, Berlin, Leipzig and London and 2 more. Often billed alongside Jambo, Joe Cabana and Tomislav. Next up: Sky Club, Leipzig on Sat 20 Feb.
+Mad Max is a techno and bass artist based in Germany, with 13 gigs on soundcheck across Barcelona, Berlin, Leipzig and London and 2 more. Often billed alongside Jambo, Joe Cabana and Tomislav. Next up: Sky Club, Leipzig on Sat 20 Feb.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mad Max is a techno and idm artist based in Germany, with 13 gigs on soundcheck 
 
 Jambo, Joe Cabana, Tomislav
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madmax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madmax/)*

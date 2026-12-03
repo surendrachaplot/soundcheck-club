@@ -1,8 +1,8 @@
 # Mr. Haze
 
-Mr. Haze is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wiggle Room, Toronto on Sun, 13 Dec 2026.
+Mr. Haze is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wiggle Room, Toronto on Sun, 13 Dec 2026.
 
-Mr. Haze is a house and tech house artist based in Canada, with 24 gigs on soundcheck across Los Angeles and Toronto. Often billed alongside Jason Hodges, Jay NuFunk and Yogi. Next up: Wiggle Room, Toronto on Sun 13 Dec.
+Mr. Haze is a house and deep house artist based in Canada, with 24 gigs on soundcheck across Los Angeles and Toronto. Often billed alongside Jason Hodges, Jay NuFunk and Yogi. Next up: Wiggle Room, Toronto on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mr. Haze is a house and tech house artist based in Canada, with 24 gigs on sound
 
 Jason Hodges, Jay NuFunk, Yogi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.haze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.haze/)*

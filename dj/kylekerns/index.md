@@ -1,8 +1,8 @@
 # Kyle Kerns
 
-Kyle Kerns is a Techno and IDM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Location With Ticket, Denver on Fri, 11 Dec 2026.
+Kyle Kerns is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Location With Ticket, Denver on Fri, 11 Dec 2026.
 
-Kyle Kerns is a techno and idm artist based in United States of America, with 6 gigs on soundcheck across Denver and New York City. Often billed alongside AGXXISTENCE_DJ, Campdukes and DJ PurRpLeXeD. Next up: TBA - Location With Ticket, Denver on Fri 11 Dec.
+Kyle Kerns is a techno and electronica artist based in United States of America, with 6 gigs on soundcheck across Denver and New York City. Often billed alongside AGXXISTENCE_DJ, Campdukes and DJ PurRpLeXeD. Next up: TBA - Location With Ticket, Denver on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Kyle Kerns is a techno and idm artist based in United States of America, with 6 
 
 AGXXISTENCE_DJ, Campdukes, DJ PurRpLeXeD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylekerns/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kylekerns/)*

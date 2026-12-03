@@ -1,6 +1,6 @@
 # Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate at Renate
 
-Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate on Sat 12 Dec, Berlin. 9 artists: Alison Swing, Amy Dabbs, ARMANDO and Fabio Santos and 5 more. Techno and House. See the line-up on soundcheck.
+Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate on Sat 12 Dec, Berlin. 11 artists: Alison Swing, Amy Dabbs, ARMANDO and Coke Pereira and 7 more. Techno and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -13,10 +13,12 @@ Renate Klubnacht & Daytime with Manolita, Dabbs Traxx, Alison Swing & Slate on S
 - Alison Swing
 - Amy Dabbs
 - ARMANDO
+- Coke Pereira
 - Fabio Santos
 - IKIIR
 - KLEA
 - Luis Ripa
+- Ocho
 - Raymond V
 - Soundstream
 

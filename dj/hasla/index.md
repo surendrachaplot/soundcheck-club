@@ -1,6 +1,6 @@
 # HASLA
 
-HASLA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
+HASLA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
 
 HASLA is a techno and house artist based in South Korea, with 26 gigs on soundcheck across Berlin, Seoul, Tokyo and Vilnius. Often billed alongside VOID (KR), Berlin Bunny and Eyesdice. Next up: Modeci, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ HASLA is a techno and house artist based in South Korea, with 26 gigs on soundch
 
 VOID (KR), Berlin Bunny, Eyesdice
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hasla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hasla/)*

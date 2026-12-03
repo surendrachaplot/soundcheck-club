@@ -1,8 +1,8 @@
 # Georgio Oniani
 
-Georgio Oniani is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+Georgio Oniani is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
 
-Georgio Oniani is a techno and trance artist based in United Kingdom, with 13 gigs on soundcheck across London and Tbilisi. Often billed alongside Matteo Manzini, Atlants and Braden. Next up: Not For Sale Gallery, London on Fri 1 Jan.
+Georgio Oniani is a techno and breakbeat artist based in United Kingdom, with 13 gigs on soundcheck across London and Tbilisi. Often billed alongside Matteo Manzini, Atlants and Braden. Next up: Not For Sale Gallery, London on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Georgio Oniani is a techno and trance artist based in United Kingdom, with 13 gi
 
 Matteo Manzini, Atlants, Braden
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georgiooniani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georgiooniani/)*

@@ -1,8 +1,8 @@
 # BOYPRINCESS
 
-BOYPRINCESS is a Latin Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at There/There, San Francisco/Oakland on Fri, 11 Dec 2026.
+BOYPRINCESS is a Latin Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at There/There, San Francisco/Oakland on Fri, 11 Dec 2026.
 
-BOYPRINCESS is a latin bass and baile funk artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside 2AT, @djlobottomy and BRIIZV. Next up: There/There, San Francisco/Oakland on Fri 11 Dec.
+BOYPRINCESS is a latin bass and baile funk artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside @djlobottomy, 2AT and BRIIZV. Next up: There/There, San Francisco/Oakland on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ BOYPRINCESS is a latin bass and baile funk artist based in United States of Amer
 
 ## Shares bills with
 
-2AT, @djlobottomy, BRIIZV
+@djlobottomy, 2AT, BRIIZV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boyprincess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boyprincess/)*

@@ -1,8 +1,8 @@
 # Cruel Mistress
 
-Cruel Mistress is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio 615, Nashville on Sat, 12 Dec 2026.
+Cruel Mistress is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio 615, Nashville on Sat, 12 Dec 2026.
 
-Cruel Mistress is a house and garage artist based in United States of America, with 10 gigs on soundcheck across Nashville. Often billed alongside Arht, CHKLTE and Casa Nova. Next up: Studio 615, Nashville on Sat 12 Dec.
+Cruel Mistress is a house and garage artist based in United States of America, with 10 gigs on soundcheck across Nashville. Often billed alongside Arht, Casa Nova and CHKLTE. Next up: Studio 615, Nashville on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cruel Mistress is a house and garage artist based in United States of America, w
 
 ## Shares bills with
 
-Arht, CHKLTE, Casa Nova
+Arht, Casa Nova, CHKLTE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruelmistress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cruelmistress/)*

@@ -1,8 +1,8 @@
 # Dharma Doom
 
-Dharma Doom is a Minimal and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
+Dharma Doom is a Minimal and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
 
-Dharma Doom is a minimal and electronica artist based in Estonia, with 20 gigs on soundcheck across Berlin, Helsinki, Riga and Tallinn and 2 more. Often billed alongside Shah Rud, Nikolajev and digidaria. Next up: Uus Laine, Tallinn on Fri 4 Dec.
+Dharma Doom is a minimal and club artist based in Estonia, with 20 gigs on soundcheck across Berlin, Helsinki, Riga and Tallinn and 2 more. Often billed alongside Shah Rud, Nikolajev and digidaria. Next up: Uus Laine, Tallinn on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Dharma Doom is a minimal and electronica artist based in Estonia, with 20 gigs o
 
 Shah Rud, Nikolajev, digidaria
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dharmadoom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dharmadoom/)*

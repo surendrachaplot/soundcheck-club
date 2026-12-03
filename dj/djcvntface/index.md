@@ -1,8 +1,8 @@
 # Dj Cvntface
 
-Dj Cvntface is a Gabber and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
+Dj Cvntface is a Gabber and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Sat, 12 Dec 2026.
 
-Dj Cvntface is a gabber and techno artist based in Germany, with 8 gigs on soundcheck across Berlin, Bielefeld, Budapest and London. Often billed alongside FLUCC, Viscerale and LØUS. Next up: OXI, Berlin on Sat 12 Dec.
+Dj Cvntface is a gabber and hardcore artist based in Germany, with 8 gigs on soundcheck across Berlin, Bielefeld, Budapest and London. Often billed alongside FLUCC, Viscerale and LØUS. Next up: OXI, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Dj Cvntface is a gabber and techno artist based in Germany, with 8 gigs on sound
 
 FLUCC, Viscerale, LØUS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcvntface/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djcvntface/)*

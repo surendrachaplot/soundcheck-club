@@ -1,6 +1,6 @@
 # arow
 
-arow is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
+arow is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Fri, 4 Dec 2026.
 
 arow is a techno and house artist based in Japan, with 157 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside NordOst, Aki Dolanikov and TEI TEI. Next up: Oath, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ arow is a techno and house artist based in Japan, with 157 gigs on soundcheck ac
 
 NordOst, Aki Dolanikov, TEI TEI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arow/)*

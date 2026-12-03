@@ -1,8 +1,8 @@
 # Joe Cotch
 
-Joe Cotch is a Dancehall and Baile Funk artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Crypt at St. Matthews Church, London on Sat, 5 Dec 2026.
+Joe Cotch is a Baile Funk and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Crypt at St. Matthews Church, London on Sat, 5 Dec 2026.
 
-Joe Cotch is a dancehall and baile funk artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Barcelona, Bogotá and Geneva and 3 more. Often billed alongside Bclip, Authentically Plastic and DJ Lycox. Next up: The Crypt at St. Matthews Church, London on Sat 5 Dec.
+Joe Cotch is a baile funk and bass artist based in United Kingdom, with 25 gigs on soundcheck across Amsterdam, Barcelona, Bogotá and Geneva and 3 more. Often billed alongside Bclip, Authentically Plastic and DJ Lycox. Next up: The Crypt at St. Matthews Church, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Joe Cotch is a dancehall and baile funk artist based in United Kingdom, with 25 
 
 Bclip, Authentically Plastic, DJ Lycox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joecotch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joecotch/)*

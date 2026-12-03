@@ -1,8 +1,8 @@
 # Tim Schlockermann
 
-Tim Schlockermann is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Neue Welle, Leipzig on Fri, 11 Dec 2026.
+Tim Schlockermann is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Neue Welle, Leipzig on Fri, 11 Dec 2026.
 
-Tim Schlockermann is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Reece Walker, mp.ulle and Anna Malysz. Next up: Neue Welle, Leipzig on Fri 11 Dec.
+Tim Schlockermann is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Berlin and Leipzig. Often billed alongside mp.ulle, Reece Walker and Anna Malysz. Next up: Neue Welle, Leipzig on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Tim Schlockermann is a house and tech house artist based in Germany, with 8 gigs
 
 ## Shares bills with
 
-Reece Walker, mp.ulle, Anna Malysz
+mp.ulle, Reece Walker, Anna Malysz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timschlockermann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timschlockermann/)*

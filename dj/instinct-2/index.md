@@ -1,8 +1,8 @@
 # INSTINCT (2)
 
-INSTINCT (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collingwood Basement, Melbourne on Sun, 13 Dec 2026.
+INSTINCT (2) is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Collingwood Basement, Melbourne on Sun, 13 Dec 2026.
 
-INSTINCT is a techno and house artist, with 11 gigs on soundcheck across Karlsruhe, Melbourne, Miami and Munich and 1 more. Often billed alongside SHDW, Aaron Leviz and Altinbas. Next up: Collingwood Basement, Melbourne on Sun 13 Dec.
+INSTINCT is a techno and dub techno artist, with 11 gigs on soundcheck across Karlsruhe, Melbourne, Miami and Munich and 1 more. Often billed alongside SHDW, Aaron Leviz and Altinbas. Next up: Collingwood Basement, Melbourne on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ INSTINCT is a techno and house artist, with 11 gigs on soundcheck across Karlsru
 
 SHDW, Aaron Leviz, Altinbas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/instinct-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/instinct-2/)*

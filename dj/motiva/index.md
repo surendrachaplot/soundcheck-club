@@ -1,8 +1,8 @@
 # Motiva
 
-Motiva is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
+Motiva is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
 
-Motiva is a techno artist based in Greece, with 5 gigs on soundcheck across Athens. Often billed alongside RAVAR, Adam Des and Cirkle. Next up: Universe Athens, Athens on Thu 31 Dec.
+Motiva is a techno artist based in Greece, with 5 gigs on soundcheck across Athens. Often billed alongside RAVAR, a.metz and Adam Des. Next up: Universe Athens, Athens on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Motiva is a techno artist based in Greece, with 5 gigs on soundcheck across Athe
 
 ## Shares bills with
 
-RAVAR, Adam Des, Cirkle
+RAVAR, a.metz, Adam Des
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motiva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motiva/)*

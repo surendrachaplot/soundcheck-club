@@ -1,8 +1,8 @@
 # IDEMI
 
-IDEMI is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Index, Dublin on Thu, 31 Dec 2026.
+IDEMI is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Index, Dublin on Thu, 31 Dec 2026.
 
-IDEMI is a house and tech house artist based in United Kingdom, with 29 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Brisbane and 16 more. Often billed alongside Marsolo, CHRIS STASSY and DJ Gigola. Next up: Index, Dublin on Thu 31 Dec.
+IDEMI is a house and tech house artist based in United Kingdom, with 29 gigs on soundcheck across Aberdeen, Amsterdam, Austin and Brisbane and 16 more. Often billed alongside Marsolo, bullet tooth and CHRIS STASSY. Next up: Index, Dublin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ IDEMI is a house and tech house artist based in United Kingdom, with 29 gigs on 
 
 ## Shares bills with
 
-Marsolo, CHRIS STASSY, DJ Gigola
+Marsolo, bullet tooth, CHRIS STASSY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idemi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idemi/)*

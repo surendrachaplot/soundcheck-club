@@ -1,13 +1,14 @@
 # KT
 
-KT is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frankielanuit!, Toulouse on Sat, 5 Dec 2026.
+KT is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Grădina Monteoru, Bucharest on Fri, 4 Dec 2026.
 
-KT is a house and techno artist based in United Kingdom, with 138 gigs on soundcheck across Barcelona, Berlin, Bogotá and Brighton and 29 more. Often billed alongside Darush, Free Zing and Papa Nugs. Next up: Frankielanuit!, Toulouse on Sat 5 Dec.
+KT is a house and techno artist based in United Kingdom, with 139 gigs on soundcheck across Barcelona, Berlin, Bogotá and Brighton and 30 more. Often billed alongside Darush, Free Zing and Papa Nugs. Next up: Grădina Monteoru, Bucharest on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Grădina Monteoru | Bucharest |
 | Sat, 5 Dec 2026 | Frankielanuit! | Toulouse |
 | Thu, 31 Dec 2026 | The Cause | London |
 | Fri, 1 Jan 2027 | All My Friends | London |
@@ -29,4 +30,4 @@ KT is a house and techno artist based in United Kingdom, with 138 gigs on soundc
 
 Darush, Free Zing, Papa Nugs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/KT/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/KT/)*

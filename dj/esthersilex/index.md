@@ -1,8 +1,8 @@
 # Esther Silex
 
-Esther Silex is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
+Esther Silex is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 19 Dec 2026.
 
-Esther Silex is a house and techno artist based in Germany, with 52 gigs on soundcheck across Berlin, Cologne, Dresden and Guadalajara and 6 more. Often billed alongside Britta Arnold, Sascha Cawa and Peter Schumann. Next up: Kater, Berlin on Sat 19 Dec.
+Esther Silex is a house and techno artist based in Germany, with 52 gigs on soundcheck across Berlin, Cologne, Dresden and Guadalajara and 6 more. Often billed alongside Britta Arnold, Sascha Cawa and miAs. Next up: Kater, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Esther Silex is a house and techno artist based in Germany, with 52 gigs on soun
 
 ## Shares bills with
 
-Britta Arnold, Sascha Cawa, Peter Schumann
+Britta Arnold, Sascha Cawa, miAs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esthersilex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esthersilex/)*

@@ -1,8 +1,8 @@
 # SCUM PRIEST
 
-SCUM PRIEST is a Techno and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Area_osaka, Osaka on Thu, 10 Dec 2026.
+SCUM PRIEST is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Area_osaka, Osaka on Thu, 10 Dec 2026.
 
-SCUM PRIEST is a techno and hip-hop artist based in Japan, with 64 gigs on soundcheck across Osaka and Tokyo. Often billed alongside HSC, CHISE and TERU. Next up: Area_osaka, Osaka on Thu 10 Dec.
+SCUM PRIEST is a techno and bass artist based in Japan, with 64 gigs on soundcheck across Osaka and Tokyo. Often billed alongside HSC, CHISE and TERU. Next up: Area_osaka, Osaka on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SCUM PRIEST is a techno and hip-hop artist based in Japan, with 64 gigs on sound
 
 HSC (1), CHISE, TERU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scumpriest/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scumpriest/)*

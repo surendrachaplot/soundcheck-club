@@ -1,8 +1,8 @@
 # TECHNORA
 
-TECHNORA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fridas Pier, Stuttgart on Fri, 18 Dec 2026.
+TECHNORA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fridas Pier, Stuttgart on Fri, 18 Dec 2026.
 
-TECHNORA is a techno and trance artist based in Germany, with 22 gigs on soundcheck across Beijing, Berlin, Chengdu and Mannheim and 2 more. Often billed alongside Pablo Minuit, DJ Hysteria and wellnessheim69. Next up: Fridas Pier, Stuttgart on Fri 18 Dec.
+TECHNORA is a techno and house artist based in Germany, with 22 gigs on soundcheck across Beijing, Berlin, Chengdu and Mannheim and 2 more. Often billed alongside Pablo Minuit, DJ Hysteria and wellnessheim69. Next up: Fridas Pier, Stuttgart on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TECHNORA is a techno and trance artist based in Germany, with 22 gigs on soundch
 
 Pablo Minuit, DJ Hysteria, wellnessheim69
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technora/)*

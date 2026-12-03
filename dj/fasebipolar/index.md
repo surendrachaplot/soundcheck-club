@@ -1,8 +1,8 @@
 # Fase Bipolar
 
-Fase Bipolar is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Sat, 12 Dec 2026.
+Fase Bipolar is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Sat, 12 Dec 2026.
 
-Fase Bipolar is a techno and tech house artist based in Spain, with 3 gigs on soundcheck across North and Valencia. Often billed alongside Adiel, Connor Wall and D-Leria. Next up: Spook Club, Valencia on Sat 12 Dec.
+Fase Bipolar is a techno and tech house artist based in Spain, with 3 gigs on soundcheck across North and Valencia. Often billed alongside Adiel, Ángel Molina and Connor Wall. Next up: Spook Club, Valencia on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Fase Bipolar is a techno and tech house artist based in Spain, with 3 gigs on so
 
 ## Shares bills with
 
-Adiel, Connor Wall, D-Leria
+Adiel, Ángel Molina, Connor Wall
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fasebipolar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fasebipolar/)*

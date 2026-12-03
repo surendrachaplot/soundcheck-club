@@ -1,8 +1,8 @@
 # Sasha Rome
 
-Sasha Rome is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Sun, 6 Dec 2026.
+Sasha Rome is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Sun, 6 Dec 2026.
 
-Sasha Rome is a garage and house artist based in United States of America, with 29 gigs on soundcheck across Chicago, New York City and Pittsburgh. Often billed alongside Lovelydaze, Lord of Ciphers and Gigi Rio. Next up: Mood Ring, New York City on Sun 6 Dec.
+Sasha Rome is a garage and house artist based in United States of America, with 29 gigs on soundcheck across Chicago, New York City and Pittsburgh. Often billed alongside Lovelydaze, Lord of Ciphers and charmy. Next up: Mood Ring, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sasha Rome is a garage and house artist based in United States of America, with 
 
 ## Shares bills with
 
-Lovelydaze, Lord of Ciphers, Gigi Rio
+Lovelydaze, Lord of Ciphers, charmy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sasharome/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sasharome/)*

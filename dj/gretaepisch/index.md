@@ -1,8 +1,8 @@
 # gretaepisch
 
-gretaepisch is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
+gretaepisch is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Neue Welle, Leipzig on Sat, 12 Dec 2026.
 
-gretaepisch is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside DJ G1NA R., MIDNXGHT and Multifun. Next up: Neue Welle, Leipzig on Sat 12 Dec.
+gretaepisch is a house and techno artist based in Germany, with 15 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside DJ G1NA R., MIDNXGHT and mp.ulle. Next up: Neue Welle, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ gretaepisch is a house and techno artist based in Germany, with 15 gigs on sound
 
 ## Shares bills with
 
-DJ G1NA R., MIDNXGHT, Multifun
+DJ G1NA R., MIDNXGHT, mp.ulle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretaepisch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretaepisch/)*

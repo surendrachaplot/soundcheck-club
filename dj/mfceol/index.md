@@ -1,8 +1,8 @@
 # MF Ceól
 
-MF Ceól is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 3 Dec 2026.
+MF Ceól is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 3 Dec 2026.
 
-MF Ceól is a bass and jungle artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside vish, Make Money Mafia and karishma. Next up: The Greyhound, London on Thu 3 Dec.
+MF Ceól is a bass and jungle artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside vish, karishma and Make Money Mafia. Next up: The Greyhound, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MF Ceól is a bass and jungle artist based in United Kingdom, with 14 gigs on so
 
 ## Shares bills with
 
-vish, Make Money Mafia, karishma
+vish, karishma, Make Money Mafia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mfceol/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mfceol/)*

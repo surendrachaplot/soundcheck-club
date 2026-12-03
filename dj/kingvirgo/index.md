@@ -1,6 +1,6 @@
 # King Virgo
 
-King Virgo is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Tue, 8 Dec 2026.
+King Virgo is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Tue, 8 Dec 2026.
 
 King Virgo is a club and ghetto tech artist based in United States of America, with 5 gigs on soundcheck across Houston, New Orleans and New York City. Often billed alongside HYPERFEMME, Nyah Cami and 1morning. Next up: Bossa Nova Civic Club, New York City on Tue 8 Dec.
 
@@ -21,4 +21,4 @@ King Virgo is a club and ghetto tech artist based in United States of America, w
 
 HYPERFEMME, Nyah Cami, 1morning
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kingvirgo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kingvirgo/)*

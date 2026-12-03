@@ -1,8 +1,8 @@
 # Joe Arabica
 
-Joe Arabica is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Joe Arabica is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
-Joe Arabica is a techno and house artist based in Germany, with 2 gigs on soundcheck across Austria and Frankfurt. Often billed alongside Gregor Tresher, Merissa Mahilaa and AKA AKA. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
+Joe Arabica is a house and techno artist based in Germany, with 2 gigs on soundcheck across Austria and Frankfurt. Often billed alongside Gregor Tresher, Merissa Mahilaa and AKA AKA. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Joe Arabica is a techno and house artist based in Germany, with 2 gigs on soundc
 
 Gregor Tresher, Merissa Mahilaa, AKA AKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joearabica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joearabica/)*

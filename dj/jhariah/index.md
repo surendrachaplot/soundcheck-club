@@ -1,8 +1,8 @@
 # Jhariah
 
-Jhariah is a Disco and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hart Bar, New York City on Fri, 4 Dec 2026.
+Jhariah is a Club and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hart Bar, New York City on Fri, 4 Dec 2026.
 
-Jhariah is a disco and ghetto tech artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside Caratastrophe, Jake Korolev and ILUVDOMRICH. Next up: Hart Bar, New York City on Fri 4 Dec.
+Jhariah is a club and disco artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside Caratastrophe, Jake Korolev and ILUVDOMRICH. Next up: Hart Bar, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Jhariah is a disco and ghetto tech artist based in United States of America, wit
 
 Caratastrophe, Jake Korolev, ILUVDOMRICH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jhariah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jhariah/)*

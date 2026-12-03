@@ -1,6 +1,6 @@
 # Luce Clandestina
 
-Luce Clandestina is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
+Luce Clandestina is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
 Luce Clandestina is a techno and electro artist based in Italy, with 53 gigs on soundcheck across Barcelona, Basel, Berlin and Bologna and 6 more. Often billed alongside Emiliano Comollo, Seven sins and Voodoos and Taboos. Next up: Bunker, Turin on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Luce Clandestina is a techno and electro artist based in Italy, with 53 gigs on 
 
 Emiliano Comollo, Seven sins, Voodoos and Taboos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luceclandestina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luceclandestina/)*

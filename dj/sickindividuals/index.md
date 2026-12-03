@@ -1,8 +1,8 @@
 # Sick Individuals
 
-Sick Individuals is a Progressive House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Future Nightlife, Toronto on Fri, 18 Dec 2026.
+Sick Individuals is a Club and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Future Nightlife, Toronto on Fri, 18 Dec 2026.
 
-Sick Individuals is a progressive house and club artist, with 8 gigs on soundcheck across Barcelona, Cologne, London and Prague and 3 more. Often billed alongside ATAMI, AY and Altemica. Next up: Future Nightlife, Toronto on Fri 18 Dec.
+Sick Individuals is a club and progressive house artist, with 8 gigs on soundcheck across Barcelona, Cologne, London and Prague and 3 more. Often billed alongside Altemica, ATAMI and Audien. Next up: Future Nightlife, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Sick Individuals is a progressive house and club artist, with 8 gigs on soundche
 
 ## Shares bills with
 
-ATAMI, AY (10), Altemica
+Altemica, ATAMI, Audien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sickindividuals/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sickindividuals/)*

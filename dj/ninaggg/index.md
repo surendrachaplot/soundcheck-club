@@ -1,13 +1,14 @@
 # Nina GGG
 
-Nina GGG is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Magno, Madrid on Fri, 1 Jan 2027.
+Nina GGG is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Core, Madrid on Fri, 11 Dec 2026.
 
-Nina GGG is a techno and electronica artist based in Colombia, with 18 gigs on soundcheck across Barcelona, Bogotá, Madrid and Milan and 1 more. Often billed alongside TOM CHIESA, Rubén Secaduras and FUKCNORMAL. Next up: Club Magno, Madrid on Fri 1 Jan.
+Nina GGG is a techno and electronica artist based in Colombia, with 19 gigs on soundcheck across Barcelona, Bogotá, Madrid and Milan and 1 more. Often billed alongside TOM CHIESA, Rubén Secaduras and FUKCNORMAL. Next up: Core, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | Core | Madrid |
 | Fri, 1 Jan 2027 | Club Magno | Madrid |
 
 ## Recently played
@@ -25,4 +26,4 @@ Nina GGG is a techno and electronica artist based in Colombia, with 18 gigs on s
 
 TOM CHIESA, Rubén Secaduras, FUKCNORMAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninaggg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ninaggg/)*

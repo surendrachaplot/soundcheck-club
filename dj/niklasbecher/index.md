@@ -1,8 +1,8 @@
 # Niklas Becher
 
-Niklas Becher is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Yellow House, Amsterdam on Fri, 4 Dec 2026.
+Niklas Becher is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Yellow House, Amsterdam on Fri, 4 Dec 2026.
 
-Niklas Becher is a house and techno artist based in Netherlands, with 15 gigs on soundcheck across Amsterdam and Berlin. Often billed alongside UriBlanch, ANNASNEL and Black Box. Next up: Yellow House, Amsterdam on Fri 4 Dec.
+Niklas Becher is a house and electro artist based in Netherlands, with 15 gigs on soundcheck across Amsterdam and Berlin. Often billed alongside UriBlanch, ANNASNEL and Black Box. Next up: Yellow House, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Niklas Becher is a house and techno artist based in Netherlands, with 15 gigs on
 
 UriBlanch, ANNASNEL, Black Box
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niklasbecher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niklasbecher/)*

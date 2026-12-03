@@ -1,6 +1,6 @@
 # Dan Lo
 
-Dan Lo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City, Ho-chi-minh-city on Thu, 31 Dec 2026.
+Dan Lo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City, Ho-chi-minh-city on Thu, 31 Dec 2026.
 
 Dan Lo is a techno and house artist based in Cyprus, with 76 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Hong Kong and 2 more. Often billed alongside Hibiya Line, BongBongQuayQuay and YOKOSUN. Next up: 4th Floor, 161 Điện Biên Phủ, Gia Định, Hồ Chí Minh City, Ho Chi Minh City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Dan Lo is a techno and house artist based in Cyprus, with 76 gigs on soundcheck 
 
 Hibiya Line, BongBongQuayQuay, YOKOSUN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danlo-cy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danlo-cy/)*

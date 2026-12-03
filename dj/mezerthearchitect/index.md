@@ -1,8 +1,8 @@
 # Mezer The Architect
 
-Mezer The Architect is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Sat, 12 Dec 2026.
+Mezer The Architect is a Techno and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smolna, Warsaw on Sat, 12 Dec 2026.
 
-Mezer The Architect is a techno and trance artist based in Poland, with 22 gigs on soundcheck across Berlin, Dublin, Glasgow and Hamburg and 6 more. Often billed alongside BOM83L, PayoYayo and Pitti Schmitti. Next up: Smolna, Warsaw on Sat 12 Dec.
+Mezer The Architect is a techno and ghetto tech artist based in Poland, with 22 gigs on soundcheck across Berlin, Dublin, Glasgow and Hamburg and 6 more. Often billed alongside BOM83L, hannya and PayoYayo. Next up: Smolna, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mezer The Architect is a techno and trance artist based in Poland, with 22 gigs 
 
 ## Shares bills with
 
-BOM83L, PayoYayo, Pitti Schmitti
+BOM83L, hannya, PayoYayo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mezerthearchitect/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mezerthearchitect/)*

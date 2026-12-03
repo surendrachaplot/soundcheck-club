@@ -1,6 +1,6 @@
 # THE OTHER SIDE
 
-THE OTHER SIDE is a music venue in Amsterdam with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Gardens of Babylon: The Night Sky Friday" on Fri, 11 Dec 2026.
+THE OTHER SIDE is a music venue in Amsterdam with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "The Gardens of Babylon: The Night Sky Friday" on Fri, 11 Dec 2026.
 
 THE OTHER SIDE is a music venue in Amsterdam listed on soundcheck. 6 upcoming gigs, with line-ups including Budakid, Cote de Boeuf and the Elegant 1, Deus Ex Machina (DEM) and Guz Thinks and 2 more. See dates, start times and who's playing. Rigakade 10, 1013BC, Amsterdam, The Netherlands.
 
@@ -19,4 +19,4 @@ THE OTHER SIDE is a music venue in Amsterdam listed on soundcheck. 6 upcoming gi
 
 Rigakade 10, 1013BC, Amsterdam, The Netherlands, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/the-other-side/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/the-other-side/)*

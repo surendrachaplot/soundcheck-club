@@ -1,13 +1,14 @@
 # Luas
 
-Luas is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at Last Arch, London on Sat, 30 Jan 2027.
+Luas is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mezzanine - Tooting, London on Sat, 5 Dec 2026.
 
-Luas is a jungle and drum & bass artist based in United Kingdom, with 5 gigs on soundcheck across London and Rotterdam. Often billed alongside Episode Three, Apollo Navigation and Bluck. Next up: Last Arch, London on Sat 30 Jan.
+Luas is a drum & bass and jungle artist based in United Kingdom, with 6 gigs on soundcheck across London and Rotterdam. Often billed alongside Episode Three, OB and Apollo Navigation. Next up: Mezzanine - Tooting, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Mezzanine - Tooting | London |
 | Sat, 30 Jan 2027 | Last Arch | London |
 
 ## Recently played
@@ -19,6 +20,6 @@ Luas is a jungle and drum & bass artist based in United Kingdom, with 5 gigs on 
 
 ## Shares bills with
 
-Episode Three, Apollo Navigation, Bluck
+Episode Three, OB, Apollo Navigation
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luas/)*

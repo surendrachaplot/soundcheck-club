@@ -1,8 +1,8 @@
 # Perdiem
 
-Perdiem is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Two More Years, London on Sat, 12 Dec 2026.
+Perdiem is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Two More Years, London on Sat, 12 Dec 2026.
 
-Perdiem is a disco and house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Late Night Disco, Another George and Haruka. Next up: Two More Years, London on Sat 12 Dec.
+Perdiem is a disco and house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Late Night Disco, Another George and fTronic. Next up: Two More Years, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Perdiem is a disco and house artist based in United Kingdom, with 14 gigs on sou
 
 ## Shares bills with
 
-Late Night Disco, Another George, Haruka
+Late Night Disco, Another George, fTronic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perdiem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/perdiem/)*

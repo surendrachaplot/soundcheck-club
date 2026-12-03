@@ -1,6 +1,6 @@
 # Terrence Pearce
 
-Terrence Pearce is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
+Terrence Pearce is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Evol, Cape Town on Sat, 26 Dec 2026.
 
 Terrence Pearce is a house and disco artist based in South Africa, with 11 gigs on soundcheck across Cape Town. Often billed alongside Friends of Friends Soundsystem, Pierre-Estienne and White Nite. Next up: Evol, Cape Town on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Terrence Pearce is a house and disco artist based in South Africa, with 11 gigs 
 
 Friends of Friends Soundsystem, Pierre-Estienne, White Nite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrencepearce/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrencepearce/)*

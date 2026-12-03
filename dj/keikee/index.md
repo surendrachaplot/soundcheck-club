@@ -1,6 +1,6 @@
 # keikee
 
-keikee is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
+keikee is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modeci, Seoul on Sat, 12 Dec 2026.
 
 keikee is a house and techno artist based in South Korea, with 52 gigs on soundcheck across Berlin, Cologne, Düsseldorf and Mexico City and 1 more. Often billed alongside Philipp Fein, RTRP and HASLA. Next up: Modeci, Seoul on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ keikee is a house and techno artist based in South Korea, with 52 gigs on soundc
 
 Philipp Fein, RTRP, HASLA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keikee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keikee/)*

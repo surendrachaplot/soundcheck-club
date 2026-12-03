@@ -1,6 +1,6 @@
 # Philippa Pacho
 
-Philippa Pacho is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Fri, 11 Dec 2026.
+Philippa Pacho is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio Club Malaga, Malaga on Fri, 11 Dec 2026.
 
 Philippa Pacho is a techno and house artist based in Sweden, with 278 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bangkok and 84 more. Often billed alongside Blue Hour, Fadi Mohem and Rene Wise. Next up: Studio Club Malaga, Malaga on Fri 11 Dec.
 
@@ -32,4 +32,4 @@ Philippa Pacho is a techno and house artist based in Sweden, with 278 gigs on so
 
 Blue Hour, Fadi Mohem, Rene Wise
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philippapacho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philippapacho/)*

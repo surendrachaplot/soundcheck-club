@@ -1,6 +1,6 @@
 # Miss Gypsy
 
-Miss Gypsy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Starr Bar, New York City on Sat, 12 Dec 2026.
+Miss Gypsy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Starr Bar, New York City on Sat, 12 Dec 2026.
 
 Miss Gypsy is a house and techno artist based in United States of America, with 47 gigs on soundcheck across Detroit and New York City. Often billed alongside JKriv, Mario Polanco and Aaron Dae. Next up: Starr Bar, New York City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Miss Gypsy is a house and techno artist based in United States of America, with 
 
 JKriv, Mario Polanco, Aaron Dae
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missgypsy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missgypsy/)*

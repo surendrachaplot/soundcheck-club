@@ -1,8 +1,8 @@
 # Vlada
 
-Vlada is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
+Vlada is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mitsuki, Tokyo on Fri, 4 Dec 2026.
 
-Vlada is a techno and house artist based in Russia, with 228 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 66 more. Often billed alongside Vaahzer, Kia (AU) and Aurora Halal. Next up: Mitsuki, Tokyo on Fri 4 Dec.
+Vlada is a techno and house artist based in Russia, with 227 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 66 more. Often billed alongside Vaahzer, Kia (AU) and Aurora Halal. Next up: Mitsuki, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -12,7 +12,6 @@ Vlada is a techno and house artist based in Russia, with 228 gigs on soundcheck 
 | Sun, 6 Dec 2026 | TBA | Berlin |
 | Fri, 11 Dec 2026 | The White Hotel | Manchester |
 | Sat, 12 Dec 2026 | FOLD | London |
-| Sat, 19 Dec 2026 | Elysia | Basel |
 | Thu, 10 Jun 2027 | Carreglwyd Estate | West-wales |
 | Thu, 26 Aug 2027 | The Garden Tisno | Croatia |
 
@@ -31,4 +30,4 @@ Vlada is a techno and house artist based in Russia, with 228 gigs on soundcheck 
 
 Vaahzer, Kia (AU), Aurora Halal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vlada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vlada/)*

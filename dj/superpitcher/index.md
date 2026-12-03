@@ -1,6 +1,6 @@
 # Superpitcher
 
-Superpitcher is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - New Location, DTLA, Los Angeles on Sat, 12 Dec 2026.
+Superpitcher is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - New Location, DTLA, Los Angeles on Sat, 12 Dec 2026.
 
 Superpitcher is a house and electronica artist based in Germany, with 25 gigs on soundcheck across Berlin, Cologne, Florence and Ibiza and 12 more. Often billed alongside Axel Boman, Daniel Weil and Pachanga Boys. Next up: TBA - New Location, DTLA, Los Angeles on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Superpitcher is a house and electronica artist based in Germany, with 25 gigs on
 
 Axel Boman, Daniel Weil, Pachanga Boys
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/superpitcher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/superpitcher/)*

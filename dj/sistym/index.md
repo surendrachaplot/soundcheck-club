@@ -1,8 +1,8 @@
 # Sistym
 
-Sistym is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Howler, Melbourne on Sun, 27 Dec 2026.
+Sistym is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Howler, Melbourne on Sun, 27 Dec 2026.
 
-Sistym is a drum & bass and dubstep artist based in Australia, with 30 gigs on soundcheck across Adelaide, Melbourne and Sydney. Often billed alongside safire, Stormn Norm and rita bass. Next up: Howler, Melbourne on Sun 27 Dec.
+Sistym is a drum & bass and dubstep artist based in Australia, with 30 gigs on soundcheck across Adelaide, Melbourne and Sydney. Often billed alongside safire, rita bass and Stormn Norm. Next up: Howler, Melbourne on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sistym is a drum & bass and dubstep artist based in Australia, with 30 gigs on s
 
 ## Shares bills with
 
-safire, Stormn Norm, rita bass
+safire, rita bass, Stormn Norm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sistym/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sistym/)*

@@ -1,6 +1,6 @@
 # Galopp
 
-Galopp is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Alte Kaserne, Zurich on Sat, 5 Dec 2026.
+Galopp is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Alte Kaserne, Zurich on Sat, 5 Dec 2026.
 
 Galopp is a techno and trance artist based in Switzerland, with 89 gigs on soundcheck across Basel, Bern, Freiburg and Geneva and 1 more. Often billed alongside Dekerim, Megix and FALCO. Next up: Alte Kaserne, Zurich on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Galopp is a techno and trance artist based in Switzerland, with 89 gigs on sound
 
 Dekerim, Megix, FALCO (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galopp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/galopp/)*

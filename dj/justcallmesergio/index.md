@@ -1,8 +1,8 @@
 # justcallmesergio
 
-justcallmesergio is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ciao ciao Bar, Berlin on Sat, 19 Dec 2026.
+justcallmesergio is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ciao ciao Bar, Berlin on Sat, 19 Dec 2026.
 
-justcallmesergio is a house and electro artist based in Ukraine, with 45 gigs on soundcheck across Berlin, Krakow and Oslo. Often billed alongside Rina Katen, Loves_kills and Slow PSTL. Next up: ciao ciao Bar, Berlin on Sat 19 Dec.
+justcallmesergio is a house and acid artist based in Ukraine, with 45 gigs on soundcheck across Berlin, Krakow and Oslo. Often billed alongside Rina Katen, Loves_kills and elliephunk. Next up: ciao ciao Bar, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ justcallmesergio is a house and electro artist based in Ukraine, with 45 gigs on
 
 ## Shares bills with
 
-Rina Katen, Loves_kills, Slow PSTL
+Rina Katen, Loves_kills, elliephunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justcallmesergio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justcallmesergio/)*

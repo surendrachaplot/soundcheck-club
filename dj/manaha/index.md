@@ -1,8 +1,8 @@
 # Manaha
 
-Manaha is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Fri, 18 Dec 2026.
+Manaha is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Fri, 18 Dec 2026.
 
-Manaha is a house and tech house artist based in Japan, with 13 gigs on soundcheck across Tokyo. Often billed alongside Nari, Dukwa and Rickey Shannon. Next up: VENT, Tokyo on Fri 18 Dec.
+Manaha is a house and tech house artist based in Japan, with 13 gigs on soundcheck across Tokyo. Often billed alongside Nari, Dukwa and kengotaki. Next up: VENT, Tokyo on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Manaha is a house and tech house artist based in Japan, with 13 gigs on soundche
 
 ## Shares bills with
 
-Nari (2), Dukwa, Rickey Shannon
+Nari (2), Dukwa, kengotaki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manaha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manaha/)*

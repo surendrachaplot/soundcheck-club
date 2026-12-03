@@ -1,8 +1,8 @@
 # Zvrra
 
-Zvrra is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Junction area, Toronto on Fri, 4 Dec 2026.
+Zvrra is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Junction area, Toronto on Fri, 4 Dec 2026.
 
-Zvrra is a techno and electronica artist based in United States of America, with 9 gigs on soundcheck across Amsterdam, Berlin, Chicago and New York City and 3 more. Often billed alongside Akanbi, Nkisi and Spekki Webu. Next up: TBA - Junction area, Toronto on Fri 4 Dec.
+Zvrra is a techno and electro artist based in United States of America, with 9 gigs on soundcheck across Amsterdam, Berlin, Chicago and New York City and 3 more. Often billed alongside Akanbi, Nkisi and Spekki Webu. Next up: TBA - Junction area, Toronto on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Zvrra is a techno and electronica artist based in United States of America, with
 
 Akanbi, Nkisi, Spekki Webu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zvrra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zvrra/)*

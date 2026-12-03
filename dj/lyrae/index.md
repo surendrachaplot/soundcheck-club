@@ -1,6 +1,6 @@
 # Lyrae
 
-Lyrae is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WAS., Utrecht on Fri, 29 Jan 2027.
+Lyrae is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WAS., Utrecht on Fri, 29 Jan 2027.
 
 Lyrae is a house and electronica artist based in Netherlands, with 18 gigs on soundcheck across Amsterdam, Berlin, Rotterdam and Utrecht. Often billed alongside 36framez, Lennart (NL) and Lucky Done Gone. Next up: WAS., Utrecht on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ Lyrae is a house and electronica artist based in Netherlands, with 18 gigs on so
 
 36framez, Lennart (NL), Lucky Done Gone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyrae/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyrae/)*

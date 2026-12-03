@@ -1,8 +1,8 @@
 # Ojos de miel
 
-Ojos de miel is a Techno and Reggaeton artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
+Ojos de miel is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KREUZWERK, Berlin on Sat, 5 Dec 2026.
 
-Ojos de miel is a techno and reggaeton artist based in Germany, with 23 gigs on soundcheck across Berlin. Often billed alongside Sub Sahara, DJ Putilla and Aunty Nora. Next up: KREUZWERK, Berlin on Sat 5 Dec.
+Ojos de miel is a techno and house artist based in Germany, with 23 gigs on soundcheck across Berlin. Often billed alongside Sub Sahara, DJ Putilla and Aunty Nora. Next up: KREUZWERK, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Ojos de miel is a techno and reggaeton artist based in Germany, with 23 gigs on 
 
 Sub Sahara, DJ Putilla, Aunty Nora
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ojosdemiel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ojosdemiel/)*

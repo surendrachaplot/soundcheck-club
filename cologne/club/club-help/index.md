@@ -1,6 +1,6 @@
 # Club Help
 
-Club Help is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "KabelTechno live@work" on Sat, 30 Jan 2027.
+Club Help is a music venue in Cologne with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "KabelTechno live@work" on Sat, 30 Jan 2027.
 
 Club Help is a music venue in Cologne listed on soundcheck. 1 upcoming gig, with line-ups including Patrick Arbez. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Club Help is a music venue in Cologne listed on soundcheck. 1 upcoming gig, with
 | --- | --- | --- |
 | Sat, 30 Jan 2027 | KabelTechno live@work | Patrick Arbez |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/club-help/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/club-help/)*

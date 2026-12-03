@@ -1,6 +1,6 @@
 # Junki Inoue
 
-Junki Inoue is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 4 Dec 2026.
+Junki Inoue is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 4 Dec 2026.
 
 Junki Inoue is a house and techno artist based in Japan, with 141 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 32 more. Often billed alongside Unai Trotti, Z@p and Vass. Next up: Mesmeric Sofia, Sofia on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Junki Inoue is a house and techno artist based in Japan, with 141 gigs on soundc
 
 Unai Trotti, Z@p, Vass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junkiinoue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junkiinoue/)*

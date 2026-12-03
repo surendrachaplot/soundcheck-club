@@ -1,8 +1,8 @@
 # VINESSETT
 
-VINESSETT is a Hip-Hop and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beursschouwburg, Brussels on Fri, 4 Dec 2026.
+VINESSETT is a Experimental and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Beursschouwburg, Brussels on Fri, 4 Dec 2026.
 
-VINESSETT is a hip-hop and experimental artist, with 22 gigs on soundcheck across Berlin, Brussels, Paris and The Hague. Often billed alongside iced lattina, Brodinski and Fredoleboss. Next up: Beursschouwburg, Brussels on Fri 4 Dec.
+VINESSETT is an experimental and hip-hop artist, with 22 gigs on soundcheck across Berlin, Brussels, Paris and The Hague. Often billed alongside iced lattina, Brodinski and Fredoleboss. Next up: Beursschouwburg, Brussels on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ VINESSETT is a hip-hop and experimental artist, with 22 gigs on soundcheck acros
 
 iced lattina, Brodinski, Fredoleboss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinessett/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vinessett/)*

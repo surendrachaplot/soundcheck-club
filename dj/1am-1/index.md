@@ -1,6 +1,6 @@
 # 1 AM (1)
 
-1 AM (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Krakow on Fri, 11 Dec 2026.
+1 AM (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Krakow on Fri, 11 Dec 2026.
 
 1 AM is a techno and house artist based in Poland, with 46 gigs on soundcheck across Detroit, Krakow, London and Sheffield and 2 more. Often billed alongside Nadezh No, outta_8 and Aetha. Next up: TBA, Krakow on Fri 11 Dec.
 
@@ -25,4 +25,4 @@
 
 Nadezh No, outta_8, Aetha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1am-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1am-1/)*

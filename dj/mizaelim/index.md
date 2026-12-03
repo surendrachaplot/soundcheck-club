@@ -1,6 +1,6 @@
 # mizae lim
 
-mizae lim is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Volnost, Seoul on Fri, 4 Dec 2026.
+mizae lim is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Volnost, Seoul on Fri, 4 Dec 2026.
 
 mizae lim is a techno and dub techno artist based in South Korea, with 109 gigs on soundcheck across Seoul and Tokyo. Often billed alongside DJ SIN, Purusha and Siot. Next up: Volnost, Seoul on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ mizae lim is a techno and dub techno artist based in South Korea, with 109 gigs 
 
 DJ SIN, Purusha, Siot
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mizaelim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mizaelim/)*

@@ -1,8 +1,8 @@
 # grunge mum
 
-grunge mum is a Guaracha and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Sat, 5 Dec 2026.
+grunge mum is a Guaracha and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Sat, 5 Dec 2026.
 
-grunge mum is a guaracha and techno artist based in United States of America, with 18 gigs on soundcheck across New York City. Often billed alongside zorenLo, DJ ATTENTION and SINKITTY. Next up: Paragon, New York City on Sat 5 Dec.
+grunge mum is a guaracha and techno artist based in United States of America, with 18 gigs on soundcheck across New York City. Often billed alongside zorenLo, DJ ATTENTION and elle xxo. Next up: Paragon, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ grunge mum is a guaracha and techno artist based in United States of America, wi
 
 ## Shares bills with
 
-zorenLo, DJ ATTENTION, SINKITTY
+zorenLo, DJ ATTENTION, elle xxo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grungemum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grungemum/)*

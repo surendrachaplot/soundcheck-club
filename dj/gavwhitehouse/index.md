@@ -1,6 +1,6 @@
 # GavWhitehouse
 
-GavWhitehouse is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
+GavWhitehouse is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
 
 GavWhitehouse is a techno and tech house artist based in Australia, with 59 gigs on soundcheck across Amsterdam and Melbourne. Often billed alongside Andrea Guadalupi, Etwas and Ophelie Mercury. Next up: TBA - Il Mercato Centrale, Melbourne on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ GavWhitehouse is a techno and tech house artist based in Australia, with 59 gigs
 
 Andrea Guadalupi, Etwas, Ophelie Mercury
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavwhitehouse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gavwhitehouse/)*

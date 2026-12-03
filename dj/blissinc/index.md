@@ -1,14 +1,14 @@
 # Bliss Inc.
 
-Bliss Inc. is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Sun, 29 Nov 2026. Next at Tokonoma Club, Frankfurt on Fri, 27 Nov 2026.
+Bliss Inc. is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 18 Dec 2026.
 
-Bliss Inc. is a house and trance artist, with 55 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brussels and 18 more. Often billed alongside DJ TEETH, Maruwa and TPR (DE). Next up: Tokonoma Club, Frankfurt on Fri 27 Nov.
+Bliss Inc. is a house and trance artist, with 56 gigs on soundcheck across Adelaide, Amsterdam, Berlin and Brussels and 18 more. Often billed alongside DJ TEETH, Maruwa and TPR (DE). Next up: Tokonoma Club, Frankfurt on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 27 Nov 2026 | Tokonoma Club | Frankfurt |
+| Fri, 18 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
 
@@ -25,4 +25,4 @@ Bliss Inc. is a house and trance artist, with 55 gigs on soundcheck across Adela
 
 DJ TEETH, Maruwa, TPR (DE)
 
-*Updated Sun, 29 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/blissinc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blissinc/)*

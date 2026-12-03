@@ -1,6 +1,6 @@
 # Floyd Lavine
 
-Floyd Lavine is a House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Aire Miami, Miami on Thu, 3 Dec 2026.
+Floyd Lavine is a House and Afro House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Aire Miami, Miami on Thu, 3 Dec 2026.
 
 Floyd Lavine is a house and afro house artist based in South Africa, with 81 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 26 more. Often billed alongside Black Coffee, Damian Lazarus and Paul Reynolds. Next up: Aire Miami, Miami on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Floyd Lavine is a house and afro house artist based in South Africa, with 81 gig
 
 Black Coffee, Damian Lazarus, Paul Reynolds
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/floydlavine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/floydlavine/)*

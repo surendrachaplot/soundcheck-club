@@ -1,6 +1,6 @@
 # 93 Feet East
 
-93 Feet East is a music venue in London with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mondo" on Sat, 5 Dec 2026.
+93 Feet East is a music venue in London with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Mondo" on Sat, 5 Dec 2026.
 
 93 Feet East is a music venue in London listed on soundcheck. 13 upcoming gigs, with line-ups including Adaje, ADMNTi, Andy Moor and Banksie and 2 more. See dates, start times and who's playing. The Old Truman Brewery, 150 Brick Lane; Shoreditch; London E1 6RU; United Kingdom.
 
@@ -23,4 +23,4 @@
 
 The Old Truman Brewery, 150 Brick Lane; Shoreditch; London E1 6RU; United Kingdom, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/93-feet-east/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/93-feet-east/)*

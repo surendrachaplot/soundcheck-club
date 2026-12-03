@@ -1,6 +1,6 @@
 # WAHL
 
-WAHL is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Black Bear Lodge, Brisbane on Sat, 19 Dec 2026.
+WAHL is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Black Bear Lodge, Brisbane on Sat, 19 Dec 2026.
 
 WAHL is a house and disco artist based in Australia, with 8 gigs on soundcheck across Brisbane, Melbourne and Queensland. Often billed alongside Limestone Cowboy, DJ SWELLA and DJ JNETT. Next up: Black Bear Lodge, Brisbane on Sat 19 Dec.
 
@@ -24,4 +24,4 @@ WAHL is a house and disco artist based in Australia, with 8 gigs on soundcheck a
 
 Limestone Cowboy, DJ SWELLA, DJ JNETT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wahl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wahl/)*

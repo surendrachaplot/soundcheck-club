@@ -1,6 +1,6 @@
 # Dr. Resin Social Club
 
-Dr. Resin Social Club is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Dr. Resin presenta Gabriella Ponce" on Thu, 3 Dec 2026.
+Dr. Resin Social Club is a music venue in Barcelona with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dr. Resin presenta Gabriella Ponce" on Thu, 3 Dec 2026.
 
 Dr. Resin Social Club is a music venue in Barcelona listed on soundcheck. 2 upcoming gigs, with line-ups including Gabriella Ponce. See dates, start times and who's playing. Carrer de Guitard, 57, 08014 Barcelona, Spain.
 
@@ -15,4 +15,4 @@ Dr. Resin Social Club is a music venue in Barcelona listed on soundcheck. 2 upco
 
 Carrer de Guitard, 57, 08014 Barcelona, Spain, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/dr-resin-social-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/dr-resin-social-club/)*

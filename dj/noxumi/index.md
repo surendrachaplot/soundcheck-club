@@ -1,8 +1,8 @@
 # Noxumi
 
-Noxumi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+Noxumi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-Noxumi is a techno and tech house artist based in Turkey, with 13 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Vantavision, EVYA and Nadia Bel Air. Next up: ://about blank, Berlin on Fri 4 Dec.
+Noxumi is a techno and tech house artist based in Turkey, with 13 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Vantavision, EVYA and jaynetics. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Noxumi is a techno and tech house artist based in Turkey, with 13 gigs on soundc
 
 ## Shares bills with
 
-Vantavision, EVYA, Nadia Bel Air
+Vantavision, EVYA, jaynetics
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxumi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxumi/)*

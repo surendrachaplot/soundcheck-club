@@ -1,14 +1,15 @@
 # WAN.1
 
-WAN.1 is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OST, Berlin on Thu, 3 Dec 2026.
+WAN.1 is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OST, Berlin on Thu, 3 Dec 2026.
 
-WAN.1 is a techno and trance artist based in Egypt, with 90 gigs on soundcheck across Berlin and Marseille. Often billed alongside FREEGO, Zutri and Backyard Mix. Next up: OST, Berlin on Thu 3 Dec.
+WAN.1 is a techno and trance artist based in Egypt, with 91 gigs on soundcheck across Berlin and Marseille. Often billed alongside FREEGO, Zutri and Backyard Mix. Next up: OST, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | OST | Berlin |
+| Fri, 11 Dec 2026 | Lokschuppen Berlin | Berlin |
 | Fri, 11 Dec 2026 | ÆDEN | Berlin |
 | Thu, 17 Dec 2026 | OST | Berlin |
 
@@ -27,4 +28,4 @@ WAN.1 is a techno and trance artist based in Egypt, with 90 gigs on soundcheck a
 
 FREEGO, Zutri, Backyard Mix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wan.1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wan.1/)*

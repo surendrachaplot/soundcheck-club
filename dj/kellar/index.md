@@ -1,6 +1,6 @@
 # KELLAR
 
-KELLAR is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Centraal Station Antwerp, Antwerp on Thu, 31 Dec 2026.
+KELLAR is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Centraal Station Antwerp, Antwerp on Thu, 31 Dec 2026.
 
 KELLAR is a house and techno artist based in Netherlands, with 22 gigs on soundcheck across Amsterdam, Antwerp, Bogotá and Copenhagen and 6 more. Often billed alongside Benny Rodrigues, Lisa Korver and NewTone. Next up: Centraal Station Antwerp, Antwerp on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ KELLAR is a house and techno artist based in Netherlands, with 22 gigs on soundc
 
 Benny Rodrigues, Lisa Korver, NewTone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kellar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kellar/)*

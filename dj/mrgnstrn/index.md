@@ -1,8 +1,8 @@
 # MRGNSTRN
 
-MRGNSTRN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
+MRGNSTRN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
 
-MRGNSTRN is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg and 2 more. Often billed alongside ELOISA, Paraçek and CHRL. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
+MRGNSTRN is a techno and trance artist based in Germany, with 45 gigs on soundcheck across Berlin, Cologne, Dresden and Hamburg and 2 more. Often billed alongside ELOISA, Paraçek and Carotin. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ MRGNSTRN is a techno and trance artist based in Germany, with 45 gigs on soundch
 
 ## Shares bills with
 
-ELOISA, Paraçek, CHRL
+ELOISA, Paraçek, Carotin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrgnstrn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrgnstrn/)*

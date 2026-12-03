@@ -1,6 +1,6 @@
 # Andy Grant
 
-Andy Grant is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flash, Washington DC on Sat, 23 Jan 2027.
+Andy Grant is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Flash, Washington DC on Sat, 23 Jan 2027.
 
 Andy Grant is a house and deep house artist based in United States of America, with 35 gigs on soundcheck across Baltimore, Detroit, Glasgow and Washington DC. Often billed alongside Katrina Mir, DJ Soul (US) and Feroun. Next up: Flash, Washington DC on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Andy Grant is a house and deep house artist based in United States of America, w
 
 Katrina Mir, DJ Soul (US), Feroun
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andygrant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andygrant/)*

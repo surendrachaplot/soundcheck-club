@@ -1,8 +1,8 @@
 # Lilen
 
-Lilen is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Fri, 4 Dec 2026.
+Lilen is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Fri, 4 Dec 2026.
 
-Lilen is a club and techno artist based in Chile, with 14 gigs on soundcheck across Bogotá, Guadalajara, Mexico City and Santiago. Often billed alongside DJ Daddy Yonqui, Segunda Mordida and fka phaedra. Next up: Video Club, Bogotá on Fri 4 Dec.
+Lilen is a club and techno artist based in Chile, with 14 gigs on soundcheck across Bogotá, Guadalajara, Mexico City and Santiago. Often billed alongside DJ Daddy Yonqui, fka phaedra and Segunda Mordida. Next up: Video Club, Bogotá on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lilen is a club and techno artist based in Chile, with 14 gigs on soundcheck acr
 
 ## Shares bills with
 
-DJ Daddy Yonqui, Segunda Mordida, fka phaedra
+DJ Daddy Yonqui, fka phaedra, Segunda Mordida
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilen/)*

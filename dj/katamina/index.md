@@ -1,6 +1,6 @@
 # Katamina
 
-Katamina is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
+Katamina is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
 
 Katamina is a techno and hardcore artist based in Canada, with 59 gigs on soundcheck across Montreal, Quebec City and Toronto. Often billed alongside Casa Kobrae, nastygloss and Meen Moreen. Next up: Bar Datcha, Montreal on Thu 17 Dec.
 
@@ -27,4 +27,4 @@ Katamina is a techno and hardcore artist based in Canada, with 59 gigs on soundc
 
 Casa Kobrae, nastygloss, Meen Moreen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katamina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katamina/)*

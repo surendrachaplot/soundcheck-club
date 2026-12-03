@@ -1,8 +1,8 @@
 # Tension
 
-Tension is a Trance and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Those Who Dance, Lisbon on Sat, 5 Dec 2026.
+Tension is a Psytrance and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Those Who Dance, Lisbon on Sat, 5 Dec 2026.
 
-Tension is a trance and psytrance artist based in Germany, with 6 gigs on soundcheck across Bangkok, Lisbon, London and Vancouver. Often billed alongside Forest (PL), Jack the Jackal and Marist. Next up: Those Who Dance, Lisbon on Sat 5 Dec.
+Tension is a psytrance and trance artist based in Germany, with 6 gigs on soundcheck across Bangkok, Lisbon, London and Vancouver. Often billed alongside Forest (PL), Jack the Jackal and Marist. Next up: Those Who Dance, Lisbon on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Tension is a trance and psytrance artist based in Germany, with 6 gigs on soundc
 
 Forest (PL), Jack the Jackal, Marist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tension/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tension/)*

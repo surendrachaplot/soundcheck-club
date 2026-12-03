@@ -1,6 +1,6 @@
 # KASIENKA
 
-KASIENKA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kompass Klub, Ghent on Sat, 12 Dec 2026.
+KASIENKA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kompass Klub, Ghent on Sat, 12 Dec 2026.
 
 KASIENKA is a techno and trance artist based in Belgium, with 15 gigs on soundcheck across Berlin, Düsseldorf and Ghent. Often billed alongside droomwolkje, SEE YOU LATER and Stinny Stone. Next up: Kompass Klub, Ghent on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ KASIENKA is a techno and trance artist based in Belgium, with 15 gigs on soundch
 
 droomwolkje, SEE YOU LATER, Stinny Stone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kasienka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kasienka/)*

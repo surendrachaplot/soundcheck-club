@@ -1,8 +1,8 @@
 # Alex Tirelli
 
-Alex Tirelli is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kulturkirken Jakob, Oslo on Thu, 31 Dec 2026.
+Alex Tirelli is a Dub Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kulturkirken Jakob, Oslo on Thu, 31 Dec 2026.
 
-Alex Tirelli is a techno and dub techno artist based in Spain, with 5 gigs on soundcheck across Barcelona, Malta and Oslo. Often billed alongside ABSIS, Aa Sudd and Carlo & Selma. Next up: Kulturkirken Jakob, Oslo on Thu 31 Dec.
+Alex Tirelli is a dub techno and techno artist based in Spain, with 5 gigs on soundcheck across Barcelona, Malta and Oslo. Often billed alongside Aa Sudd, ABSIS and Carlo & Selma. Next up: Kulturkirken Jakob, Oslo on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Alex Tirelli is a techno and dub techno artist based in Spain, with 5 gigs on so
 
 ## Shares bills with
 
-ABSIS, Aa Sudd, Carlo & Selma
+Aa Sudd, ABSIS, Carlo & Selma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alextirelli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alextirelli/)*

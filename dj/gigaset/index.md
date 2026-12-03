@@ -1,8 +1,8 @@
 # GIGASET
 
-GIGASET is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gólya Presszó, Budapest on Sat, 5 Dec 2026.
+GIGASET is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gólya Presszó, Budapest on Sat, 5 Dec 2026.
 
-GIGASET is a techno and club artist based in Hungary, with 21 gigs on soundcheck across Bangkok and Budapest. Often billed alongside Kiqo, Auerbach and Meduzah. Next up: Gólya Presszó, Budapest on Sat 5 Dec.
+GIGASET is a techno and club artist based in Hungary, with 21 gigs on soundcheck across Bangkok and Budapest. Often billed alongside Kiqo, Auerbach and baeker. Next up: Gólya Presszó, Budapest on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ GIGASET is a techno and club artist based in Hungary, with 21 gigs on soundcheck
 
 ## Shares bills with
 
-Kiqo, Auerbach, Meduzah
+Kiqo, Auerbach, baeker
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigaset/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gigaset/)*

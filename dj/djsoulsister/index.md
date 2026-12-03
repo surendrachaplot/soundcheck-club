@@ -1,6 +1,6 @@
 # DJ Soul Sister
 
-DJ Soul Sister is a Funk / Soul and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tipitina's Uptown, New Orleans on Sat, 5 Dec 2026.
+DJ Soul Sister is a Funk / Soul and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tipitina's Uptown, New Orleans on Sat, 5 Dec 2026.
 
 DJ Soul Sister is a funk / soul and disco artist based in United States of America, with 13 gigs on soundcheck across New Orleans. Often billed alongside L3Ni, Natasha Diggs and SANA (US). Next up: Tipitina's Uptown, New Orleans on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ Soul Sister is a funk / soul and disco artist based in United States of Ameri
 
 L3Ni, Natasha Diggs, SANA (US)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsoulsister/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsoulsister/)*

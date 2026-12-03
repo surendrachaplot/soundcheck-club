@@ -1,8 +1,8 @@
 # Cleo Grooves
 
-Cleo Grooves is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
+Cleo Grooves is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
 
-Cleo Grooves is a house and disco artist based in Netherlands, with 11 gigs on soundcheck across Amsterdam, Berlin, Eindhoven and Paris and 2 more. Often billed alongside AUTOFLOWER, Aphøtic and B. Clarke. Next up: Klokgebouw, Eindhoven on Thu 31 Dec.
+Cleo Grooves is a house and disco artist based in Netherlands, with 11 gigs on soundcheck across Amsterdam, Berlin, Eindhoven and Paris and 2 more. Often billed alongside amara, Aphøtic and AUTOFLOWER. Next up: Klokgebouw, Eindhoven on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cleo Grooves is a house and disco artist based in Netherlands, with 11 gigs on s
 
 ## Shares bills with
 
-AUTOFLOWER, Aphøtic, B. Clarke
+amara, Aphøtic, AUTOFLOWER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleogrooves/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cleogrooves/)*

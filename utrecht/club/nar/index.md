@@ -1,6 +1,6 @@
 # NAR
 
-NAR is a music venue in Utrecht with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DE DANSVLOER / Lola Edo" on Thu, 3 Dec 2026.
+NAR is a music venue in Utrecht with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "DE DANSVLOER / Lola Edo" on Thu, 3 Dec 2026.
 
 NAR is a music venue in Utrecht listed on soundcheck. 11 upcoming gigs, with line-ups including Cormac, Doppelgang, Fais Le Beau and Kennedy and 2 more. See dates, start times and who's playing. Nijverheidsweg 6, 3534 AM Utrecht, Netherlands.
 
@@ -23,4 +23,4 @@ NAR is a music venue in Utrecht listed on soundcheck. 11 upcoming gigs, with lin
 
 Nijverheidsweg 6, 3534 AM Utrecht, Netherlands, Utrecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/nar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/utrecht/club/nar/)*

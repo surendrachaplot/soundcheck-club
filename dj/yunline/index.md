@@ -1,6 +1,6 @@
 # Yun Line
 
-Yun Line is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ring, Seoul on Sat, 26 Dec 2026.
+Yun Line is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ring, Seoul on Sat, 26 Dec 2026.
 
 Yun Line is a techno and house artist based in South Korea, with 37 gigs on soundcheck across Seoul. Often billed alongside S.Telecom, Zoonpark and PAIK. Next up: Ring, Seoul on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Yun Line is a techno and house artist based in South Korea, with 37 gigs on soun
 
 S.Telecom, Zoonpark, PAIK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yunline/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yunline/)*

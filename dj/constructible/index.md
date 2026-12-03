@@ -1,8 +1,8 @@
 # Constructible
 
-Constructible is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
+Constructible is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Thu, 17 Dec 2026.
 
-Constructible is a techno and ambient artist based in United States of America, with 13 gigs on soundcheck across New York City and Washington DC. Often billed alongside HNDRNC, Jorge Sanders and Scotia. Next up: Good Room, New York City on Thu 17 Dec.
+Constructible is a techno and ambient artist based in United States of America, with 13 gigs on soundcheck across New York City and Washington DC. Often billed alongside boy_c0ded, crnk.dgtl and HNDRNC. Next up: Good Room, New York City on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Constructible is a techno and ambient artist based in United States of America, 
 
 ## Shares bills with
 
-HNDRNC, Jorge Sanders, Scotia
+boy_c0ded, crnk.dgtl, HNDRNC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/constructible/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/constructible/)*

@@ -1,8 +1,8 @@
 # Tiko
 
-Tiko is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fusion Club, Münster on Sat, 5 Dec 2026.
+Tiko is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fusion Club, Münster on Sat, 5 Dec 2026.
 
-Tiko is a techno and house artist based in Germany, with 18 gigs on soundcheck across Barcelona, Berlin, Münster and Sydney. Often billed alongside Jens Mueller, Alexia K. and Dennis Siemion. Next up: Fusion Club, Münster on Sat 5 Dec.
+Tiko is a techno and acid artist based in Germany, with 19 gigs on soundcheck across Barcelona, Berlin, M Nster and Münster and 1 more. Often billed alongside Jens Mueller, Klanglos and Alexia K.. Next up: Fusion Club, Münster on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Tiko is a techno and house artist based in Germany, with 18 gigs on soundcheck a
 | Sat, 5 Dec 2026 | Fusion Club | Münster |
 | Sat, 26 Dec 2026 | Fusion Club | Münster |
 | Sat, 6 Feb 2027 | Fusion Club | Münster |
+| Sat, 5 Feb 2028 | Fusion Club | M-nster |
 
 ## Recently played
 
@@ -25,6 +26,6 @@ Tiko is a techno and house artist based in Germany, with 18 gigs on soundcheck a
 
 ## Shares bills with
 
-Jens Mueller, Alexia K., Dennis Siemion
+Jens Mueller, Klanglos, Alexia K.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiko/)*

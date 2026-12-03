@@ -1,14 +1,15 @@
 # Pino Henrique Pedra
 
-Pino Henrique Pedra is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
+Pino Henrique Pedra is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat, 19 Dec 2026.
 
-Pino Henrique Pedra is a house and balearic artist based in Brazil, with 48 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Gui Scott, Discos Baratos and Martha Pinel. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
+Pino Henrique Pedra is a house and balearic artist based in Brazil, with 49 gigs on soundcheck across Rio de Janeiro and Sao Paulo. Often billed alongside Gui Scott, Discos Baratos and Martha Pinel. Next up: TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250, Rio de Janeiro on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | TBA - Praça Nilo Peçanha - R. Passo da Pátria, S/N - Gragoatá, Niterói - RJ, 24210-250 | Rio de Janeiro |
+| Sat, 19 Dec 2026 | TBA - Praça Nilo Peçanha, Ingá, Niteroi | Rio de Janeiro |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Pino Henrique Pedra is a house and balearic artist based in Brazil, with 48 gigs
 
 Gui Scott, Discos Baratos, Martha Pinel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinohenriquepedra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinohenriquepedra/)*

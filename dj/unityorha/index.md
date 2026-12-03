@@ -1,8 +1,8 @@
 # Unit YoRHa
 
-Unit YoRHa is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
+Unit YoRHa is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
 
-Unit YoRHa is an experimental and electro artist, with 12 gigs on soundcheck across London and Manchester. Often billed alongside imyzuli, Hunnygloss and finlince!. Next up: The White Hotel, Manchester on Wed 16 Dec.
+Unit YoRHa is an experimental and electro artist, with 12 gigs on soundcheck across London and Manchester. Often billed alongside imyzuli, finlince! and Hunnygloss. Next up: The White Hotel, Manchester on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Unit YoRHa is an experimental and electro artist, with 12 gigs on soundcheck acr
 
 ## Shares bills with
 
-imyzuli, Hunnygloss, finlince!
+imyzuli, finlince!, Hunnygloss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unityorha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unityorha/)*

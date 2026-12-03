@@ -1,6 +1,6 @@
 # Tresor: New Year's Eve 2026/27 at Tresor / Globus
 
-Tresor: New Year's Eve 2026/27 at Tresor / Globus on Thu 31 Dec, Berlin. 18 artists: Camion Bazar, Developer, DJ Troy and Doctora Amor and 14 more. See the line-up on soundcheck.
+Tresor: New Year's Eve 2026/27 at Tresor / Globus on Thu 31 Dec, Berlin. 24 artists: Camion Bazar, Developer, DJ Troy and Doctora Amor and 20 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -17,15 +17,21 @@ Tresor: New Year's Eve 2026/27 at Tresor / Globus on Thu 31 Dec, Berlin. 18 arti
 - Fireground
 - Hadone
 - Handmade
+- Jay Duncan
 - Karina Schneider
+- Kassem Mosse
 - KUSS
+- Lowtec
 - Marc Schneider
+- nadia (npc)
 - Nicole.
+- Nikita T
 - Reka Zalan
 - SALIMATA
 - Sarah Sommers
 - Stephanie Sykes
 - Tal Fussman
+- Tina (DE)
 - Vera Grace
 - Z.I.P.P.O
 

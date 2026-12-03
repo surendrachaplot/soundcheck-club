@@ -1,8 +1,8 @@
 # DJ Durbin
 
-DJ Durbin is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at C115, Berlin on Sat, 5 Dec 2026.
+DJ Durbin is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at C115, Berlin on Sat, 5 Dec 2026.
 
-DJ Durbin is a bass and techno artist based in Germany, with 13 gigs on soundcheck across Berlin and Prague. Often billed alongside Tempestfeather, 3Phaz and AAMIROO. Next up: C115, Berlin on Sat 5 Dec.
+DJ Durbin is a bass and club artist based in Germany, with 13 gigs on soundcheck across Berlin and Prague. Often billed alongside Tempestfeather, 3Phaz and AAMIROO. Next up: C115, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Durbin is a bass and techno artist based in Germany, with 13 gigs on soundche
 
 Tempestfeather, 3Phaz, AAMIROO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdurbin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdurbin/)*

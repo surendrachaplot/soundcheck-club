@@ -1,8 +1,8 @@
 # Benjamin Roeder
 
-Benjamin Roeder is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlie, Munich on Sat, 12 Dec 2026.
+Benjamin Roeder is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlie, Munich on Sat, 12 Dec 2026.
 
-Benjamin Roeder is a house and disco artist based in Germany, with 72 gigs on soundcheck across Athens, Austin, Berlin and Bucharest and 9 more. Often billed alongside Manuel Kim, sianza and Bogus Trumper. Next up: Charlie, Munich on Sat 12 Dec.
+Benjamin Roeder is a house and disco artist based in Germany, with 72 gigs on soundcheck across Athens, Austin, Berlin and Bucharest and 9 more. Often billed alongside Manuel Kim, sianza and beewack. Next up: Charlie, Munich on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Benjamin Roeder is a house and disco artist based in Germany, with 72 gigs on so
 
 ## Shares bills with
 
-Manuel Kim, sianza, Bogus Trumper
+Manuel Kim, sianza, beewack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjaminroeder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjaminroeder/)*

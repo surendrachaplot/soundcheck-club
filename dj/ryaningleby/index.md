@@ -1,6 +1,6 @@
 # Ryan Ingleby
 
-Ryan Ingleby is a Electro and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Shrimp, Manchester on Sun, 20 Dec 2026.
+Ryan Ingleby is a Electro and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Shrimp, Manchester on Sun, 20 Dec 2026.
 
 Ryan Ingleby is an electro and techno artist based in United Kingdom, with 54 gigs on soundcheck across Leeds, Liverpool, London and Manchester and 1 more. Often billed alongside Louie G, Ethan McNamara and FROND. Next up: Bar Shrimp, Manchester on Sun 20 Dec.
 
@@ -27,4 +27,4 @@ Ryan Ingleby is an electro and techno artist based in United Kingdom, with 54 gi
 
 Louie G, Ethan McNamara, FROND
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryaningleby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryaningleby/)*

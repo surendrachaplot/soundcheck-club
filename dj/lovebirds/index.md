@@ -1,8 +1,8 @@
 # Lovebirds
 
-Lovebirds is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolis, London on Thu, 31 Dec 2026.
+Lovebirds is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Metropolis, London on Thu, 31 Dec 2026.
 
-Lovebirds is a house and disco artist based in Germany, with 38 gigs on soundcheck across Adelaide, Bali, Berlin and Ibiza and 9 more. Often billed alongside Alexis Raphael, Carl Craig and DJ Holographic. Next up: Metropolis, London on Thu 31 Dec.
+Lovebirds is a house and disco artist based in Germany, with 38 gigs on soundcheck across Adelaide, Bali, Berlin and Ibiza and 9 more. Often billed alongside Alexis Raphael, Carl Craig and Daisha. Next up: Metropolis, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Lovebirds is a house and disco artist based in Germany, with 38 gigs on soundche
 
 ## Shares bills with
 
-Alexis Raphael, Carl Craig, DJ Holographic
+Alexis Raphael, Carl Craig, Daisha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovebirds/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovebirds/)*

@@ -1,8 +1,8 @@
 # REYUS
 
-REYUS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Fri, 4 Dec 2026.
+REYUS is a Techno and Classical artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at UNLOCKED, London on Fri, 4 Dec 2026.
 
-REYUS is a techno and house artist, with 12 gigs on soundcheck across London. Often billed alongside Sasha GiGi, Carly Wilford and Kirk Paten. Next up: UNLOCKED, London on Fri 4 Dec.
+REYUS is a techno and classical artist, with 12 gigs on soundcheck across London. Often billed alongside Sasha GiGi, Carly Wilford and Kirk Paten. Next up: UNLOCKED, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ REYUS is a techno and house artist, with 12 gigs on soundcheck across London. Of
 
 Sasha GiGi, Carly Wilford, Kirk Paten
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reyus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reyus/)*

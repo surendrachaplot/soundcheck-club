@@ -1,6 +1,6 @@
 # Sika Akis
 
-Sika Akis is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sat, 12 Dec 2026.
+Sika Akis is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Sat, 12 Dec 2026.
 
 Sika Akis is a techno and tech house artist based in Germany, with 108 gigs on soundcheck across Berlin, Karlsruhe and Prague. Often billed alongside Nat SuPrise, Kaminka Merel and Felidae. Next up: Beate Uwe, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Sika Akis is a techno and tech house artist based in Germany, with 108 gigs on s
 
 Nat SuPrise, Kaminka Merel, Felidae
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikaakis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikaakis/)*

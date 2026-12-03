@@ -1,6 +1,6 @@
 # Bassjackers
 
-Bassjackers is a Techno and Electronica artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
+Bassjackers is a Techno and Electronica artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
 
 Bassjackers is a techno and electronica artist based in Netherlands, with 38 gigs on soundcheck across Amsterdam, Barcelona, Brussels and Cologne and 17 more. Often billed alongside Charlie Sparks, Dimitri Vegas & Like Mike and The Rocketman. Next up: Brussels Expo, Brussels on Wed 30 Dec.
 
@@ -28,4 +28,4 @@ Bassjackers is a techno and electronica artist based in Netherlands, with 38 gig
 
 Charlie Sparks, Dimitri Vegas & Like Mike, The Rocketman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bassjackers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bassjackers/)*

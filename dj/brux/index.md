@@ -1,8 +1,8 @@
 # Brux
 
-Brux is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Knockdown Center, New York City on Sat, 5 Dec 2026.
+Brux is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Knockdown Center, New York City on Sat, 5 Dec 2026.
 
-Brux is a house and garage artist, with 18 gigs on soundcheck across Denver, Ibiza, London and Los Angeles and 2 more. Often billed alongside lau.ra, Swami Sound and Villager. Next up: Knockdown Center, New York City on Sat 5 Dec.
+Brux is a house and club artist, with 18 gigs on soundcheck across Denver, Ibiza, London and Los Angeles and 2 more. Often billed alongside lau.ra, Swami Sound and Villager. Next up: Knockdown Center, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Brux is a house and garage artist, with 18 gigs on soundcheck across Denver, Ibi
 
 lau.ra, Swami Sound, Villager
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brux/)*

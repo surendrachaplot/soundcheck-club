@@ -1,8 +1,8 @@
 # Ivan Pugliares
 
-Ivan Pugliares is a Progressive House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Thu, 3 Dec 2026.
+Ivan Pugliares is a Afro House and Afro Tech artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Thu, 3 Dec 2026.
 
-Ivan Pugliares is a progressive house and afro house artist based in Italy, with 74 gigs on soundcheck across Barcelona. Often billed alongside Reezar, Cipy and K:ROL. Next up: Macarena Club, Barcelona on Thu 3 Dec.
+Ivan Pugliares is an afro house and afro tech artist based in Italy, with 74 gigs on soundcheck across Barcelona. Often billed alongside Reezar, Cipy and K:ROL. Next up: Macarena Club, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Ivan Pugliares is a progressive house and afro house artist based in Italy, with
 
 Reezar, Cipy, K:ROL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivanpugliares/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivanpugliares/)*

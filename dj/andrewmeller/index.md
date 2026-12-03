@@ -1,6 +1,6 @@
 # Andrew Meller
 
-Andrew Meller is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New Tekstil, Belgrade on Thu, 31 Dec 2026.
+Andrew Meller is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at New Tekstil, Belgrade on Thu, 31 Dec 2026.
 
 Andrew Meller is a tech house and techno artist, with 24 gigs on soundcheck across Amsterdam, Belgrade, Ibiza and Tirana. Often billed alongside Bani D, Chriss V and Equinoxx. Next up: New Tekstil, Belgrade on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Andrew Meller is a tech house and techno artist, with 24 gigs on soundcheck acro
 
 Bani D, Chriss V, Equinoxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewmeller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrewmeller/)*

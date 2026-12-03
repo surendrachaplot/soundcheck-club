@@ -1,6 +1,6 @@
 # Lekkerfaces
 
-Lekkerfaces is a Hardcore and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Lekkerfaces is a Hardcore and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 Lekkerfaces is a hardcore and techno artist based in Italy, with 25 gigs on soundcheck across Antwerp, Cologne, Dresden and Frankfurt and 10 more. Often billed alongside Pinotello, The Dark Horror and Noxiouz. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -29,4 +29,4 @@ Lekkerfaces is a hardcore and techno artist based in Italy, with 25 gigs on soun
 
 Pinotello, The Dark Horror, Noxiouz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lekkerfaces/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lekkerfaces/)*

@@ -1,6 +1,6 @@
 # marcelitumelis
 
-marcelitumelis is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Crackhouse, Gdansk on Sat, 12 Dec 2026.
+marcelitumelis is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Crackhouse, Gdansk on Sat, 12 Dec 2026.
 
 marcelitumelis is a techno and trance artist based in Poland, with 47 gigs on soundcheck across Bucharest, Gdansk, Hamburg and Krakow and 4 more. Often billed alongside xcessive, Józef Keuner and SCHELLT. Next up: Crackhouse, Gdansk on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ marcelitumelis is a techno and trance artist based in Poland, with 47 gigs on so
 
 xcessive, Józef Keuner, SCHELLT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcelitumelis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcelitumelis/)*

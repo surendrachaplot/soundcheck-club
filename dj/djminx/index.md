@@ -1,6 +1,6 @@
 # DJ Minx
 
-DJ Minx is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+DJ Minx is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 DJ Minx is a house and techno artist based in United States of America, with 207 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 38 more. Often billed alongside DJ Holographic, Carl Craig and Soul Clap. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -17,6 +17,7 @@ DJ Minx is a house and techno artist based in United States of America, with 207
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Warehouse on Watts, Philadelphia · Sat, 28 Nov 2026
 - smartbar, Chicago · Sun, 1 Nov 2026
 - Spirit, Pittsburgh · Sat, 31 Oct 2026
@@ -24,10 +25,9 @@ DJ Minx is a house and techno artist based in United States of America, with 207
 - House of Yes, New York City · Sat, 3 Oct 2026
 - House of Yes, New York City · Sat, 3 Oct 2026
 - TBA - The Jack, 74 S Jackson St, Seattle, WA 98104, Seattle · Sat, 26 Sept 2026
-- Los Globos, Los Angeles · Fri, 25 Sept 2026
 
 ## Shares bills with
 
 DJ Holographic, Carl Craig, Soul Clap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djminx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djminx/)*

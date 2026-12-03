@@ -1,6 +1,6 @@
 # Munir Nadir
 
-Munir Nadir is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
+Munir Nadir is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
 Munir Nadir is a house and techno artist based in Morocco, with 77 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 20 more. Often billed alongside Cristian Sarde, Alex Dima and Lorenzo Aribone. Next up: Bunker, Turin on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Munir Nadir is a house and techno artist based in Morocco, with 77 gigs on sound
 
 Cristian Sarde, Alex Dima, Lorenzo Aribone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/munirnadir/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/munirnadir/)*

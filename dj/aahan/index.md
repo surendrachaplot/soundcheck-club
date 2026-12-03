@@ -1,8 +1,8 @@
 # Aahan
 
-Aahan is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Fri, 11 Dec 2026.
+Aahan is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Toronto on Fri, 11 Dec 2026.
 
-Aahan is a techno and industrial artist based in Canada, with 10 gigs on soundcheck across Toronto. Often billed alongside Outerkult, jiimi and kaamzs. Next up: TBA, Toronto on Fri 11 Dec.
+Aahan is a techno and industrial artist based in Canada, with 10 gigs on soundcheck across Toronto. Often billed alongside jiimi, kaamzs and Outerkult. Next up: TBA, Toronto on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Aahan is a techno and industrial artist based in Canada, with 10 gigs on soundch
 
 ## Shares bills with
 
-Outerkult, jiimi, kaamzs
+jiimi, kaamzs, Outerkult
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aahan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aahan/)*

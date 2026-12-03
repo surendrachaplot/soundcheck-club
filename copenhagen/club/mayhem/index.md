@@ -1,6 +1,6 @@
 # Mayhem
 
-Mayhem is a music venue in Copenhagen with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Janushoved presents:  Schacke, Tettix Hexer, Heva Vaupel, Ballista & Lille Spir" on Sat, 12 Dec 2026.
+Mayhem is a music venue in Copenhagen with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Janushoved presents:  Schacke, Tettix Hexer, Heva Vaupel, Ballista & Lille Spir" on Sat, 12 Dec 2026.
 
 Mayhem is a music venue in Copenhagen listed on soundcheck. 1 upcoming gig, with line-ups including Heva Vaupel, Schacke and Tettix Hexer. See dates, start times and who's playing. Ragnhildgade 1; 2100 Copenhagen.
 
@@ -14,4 +14,4 @@ Mayhem is a music venue in Copenhagen listed on soundcheck. 1 upcoming gig, with
 
 Ragnhildgade 1; 2100 Copenhagen, Copenhagen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/mayhem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/mayhem/)*

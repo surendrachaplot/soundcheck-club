@@ -1,8 +1,8 @@
 # 40 Thieves
 
-40 Thieves is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiku Room, San Diego on Thu, 10 Dec 2026.
+40 Thieves is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kiku Room, San Diego on Thu, 10 Dec 2026.
 
-40 Thieves is a house and disco artist based in United States of America, with 6 gigs on soundcheck across California, Paris, San Diego and San Francisco/Oakland. Often billed alongside Shiny Objects, DJ Colette and DJ Heather. Next up: Kiku Room, San Diego on Thu 10 Dec.
+40 Thieves is a disco and house artist based in United States of America, with 6 gigs on soundcheck across California, Paris, San Diego and San Francisco/Oakland. Often billed alongside Shiny Objects, Derrick Carter and DJ Colette. Next up: Kiku Room, San Diego on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@
 
 ## Shares bills with
 
-Shiny Objects, DJ Colette, DJ Heather
+Shiny Objects, Derrick Carter, DJ Colette
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/40thieves/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/40thieves/)*

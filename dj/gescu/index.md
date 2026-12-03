@@ -1,6 +1,6 @@
 # Gescu
 
-Gescu is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Guesthouse, Bucharest on Thu, 31 Dec 2026.
+Gescu is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Guesthouse, Bucharest on Thu, 31 Dec 2026.
 
 Gescu is a minimal and house artist based in Romania, with 81 gigs on soundcheck across Amsterdam, Athens, Atlanta and Barcelona and 24 more. Often billed alongside CEZAR, BILA and Arapu. Next up: Club Guesthouse, Bucharest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Gescu is a minimal and house artist based in Romania, with 81 gigs on soundcheck
 
 CEZAR, BILA, Arapu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gescu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gescu/)*

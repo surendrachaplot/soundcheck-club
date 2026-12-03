@@ -1,8 +1,8 @@
 # Andrea Ratti
 
-Andrea Ratti is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Altrove, Milan on Sat, 12 Dec 2026.
+Andrea Ratti is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Altrove, Milan on Sat, 12 Dec 2026.
 
-Andrea Ratti is a house and electronica artist based in Italy, with 36 gigs on soundcheck across Milan and Paris. Often billed alongside Sergio Tavelli, Bitter Saint and Protopapa. Next up: Altrove, Milan on Sat 12 Dec.
+Andrea Ratti is a house and electro artist based in Italy, with 36 gigs on soundcheck across Milan and Paris. Often billed alongside Sergio Tavelli, Bitter Saint and Protopapa. Next up: Altrove, Milan on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Andrea Ratti is a house and electronica artist based in Italy, with 36 gigs on s
 
 Sergio Tavelli, Bitter Saint, Protopapa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrearatti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrearatti/)*

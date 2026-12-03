@@ -1,6 +1,6 @@
 # Genji
 
-Genji is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Horn, Bangkok on Thu, 3 Dec 2026.
+Genji is a Club and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Horn, Bangkok on Thu, 3 Dec 2026.
 
 Genji is a club and bass artist based in Thailand, with 24 gigs on soundcheck across Bangkok. Often billed alongside OXYBOY, JWP. and .g (TH). Next up: Horn, Bangkok on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Genji is a club and bass artist based in Thailand, with 24 gigs on soundcheck ac
 
 OXYBOY, JWP., .g (TH)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genji/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/genji/)*

@@ -1,6 +1,6 @@
 # KSTX
 
-KSTX is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M7 Club, Barcelona on Fri, 11 Dec 2026.
+KSTX is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M7 Club, Barcelona on Fri, 11 Dec 2026.
 
 KSTX is a techno and electronica artist based in Spain, with 17 gigs on soundcheck across Barcelona. Often billed alongside Adviro, BreakStyle and ERØXX. Next up: M7 Club, Barcelona on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ KSTX is a techno and electronica artist based in Spain, with 17 gigs on soundche
 
 Adviro, BreakStyle, ERØXX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kstx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kstx/)*

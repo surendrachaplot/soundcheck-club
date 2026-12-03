@@ -1,8 +1,8 @@
 # Claireyy
 
-Claireyy is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Fri, 18 Dec 2026.
+Claireyy is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Fri, 18 Dec 2026.
 
-Claireyy is a techno and trance artist based in Canada, with 46 gigs on soundcheck across Montreal and Quebec City. Often billed alongside Outback, Wasie and nastygloss. Next up: Bar Datcha, Montreal on Fri 18 Dec.
+Claireyy is a techno and trance artist based in Canada, with 46 gigs on soundcheck across Montreal and Quebec City. Often billed alongside Outback, nastygloss and Wasie. Next up: Bar Datcha, Montreal on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Claireyy is a techno and trance artist based in Canada, with 46 gigs on soundche
 
 ## Shares bills with
 
-Outback, Wasie, nastygloss
+Outback, nastygloss, Wasie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claireyy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claireyy/)*

@@ -1,8 +1,8 @@
 # Trias Kinetica
 
-Trias Kinetica is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Toffler, Rotterdam on Fri, 11 Dec 2026.
+Trias Kinetica is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Toffler, Rotterdam on Fri, 11 Dec 2026.
 
-Trias Kinetica is a techno and house artist based in Netherlands, with 6 gigs on soundcheck across Amsterdam, Rotterdam and Utrecht. Often billed alongside AIS, Aiden Francis and Amelia Leigh. Next up: Toffler, Rotterdam on Fri 11 Dec.
+Trias Kinetica is a house and techno artist based in Netherlands, with 6 gigs on soundcheck across Amsterdam, Rotterdam and Utrecht. Often billed alongside Aiden Francis, AIS and Amelia Leigh. Next up: Toffler, Rotterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Trias Kinetica is a techno and house artist based in Netherlands, with 6 gigs on
 
 ## Shares bills with
 
-AIS (2), Aiden Francis, Amelia Leigh
+Aiden Francis, AIS (2), Amelia Leigh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/triaskinetica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/triaskinetica/)*

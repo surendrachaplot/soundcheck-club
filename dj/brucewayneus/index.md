@@ -1,6 +1,6 @@
 # Bruce Wayne (US)
 
-Bruce Wayne (US) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Althea's Rooftop, New York City on Fri, 11 Dec 2026.
+Bruce Wayne (US) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Althea's Rooftop, New York City on Fri, 11 Dec 2026.
 
 Bruce Wayne (US) is a house and techno artist based in United States of America, with 31 gigs on soundcheck across New York State and New York City. Often billed alongside IgP, KRAVE and MP LOVE. Next up: Althea's Rooftop, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Bruce Wayne (US) is a house and techno artist based in United States of America,
 
 IgP (1), KRAVE, MP LOVE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brucewayneus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brucewayneus/)*

@@ -1,13 +1,14 @@
 # Milch (1)
 
-Milch (1) is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Thu, 10 Dec 2026.
+Milch (1) is a House and Balearic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sunday Sunday, Mexico City on Sun, 6 Dec 2026.
 
-Milch is a house and balearic artist, with 144 gigs on soundcheck across Belgrade, Berlin, London and Montreal and 2 more. Often billed alongside Invisible City, Tony Price and Ciel. Next up: Bambi's, Toronto on Thu 10 Dec.
+Milch is a house and balearic artist, with 145 gigs on soundcheck across Belgrade, Berlin, London and Mexico City and 3 more. Often billed alongside Invisible City, Tony Price and Ciel. Next up: Sunday Sunday, Mexico City on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Sunday Sunday | Mexico City |
 | Thu, 10 Dec 2026 | Bambi's | Toronto |
 
 ## Recently played
@@ -25,4 +26,4 @@ Milch is a house and balearic artist, with 144 gigs on soundcheck across Belgrad
 
 Invisible City, Tony Price, Ciel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milch-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milch-1/)*

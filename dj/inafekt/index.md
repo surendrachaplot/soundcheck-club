@@ -1,6 +1,6 @@
 # Inafekt
 
-Inafekt is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 11 Dec 2026.
+Inafekt is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 11 Dec 2026.
 
 Inafekt is a house and techno artist based in United Kingdom, with 59 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Bali and 16 more. Often billed alongside Entasia, Kyle Starkey and DART. Next up: Chinese Laundry, Sydney on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Inafekt is a house and techno artist based in United Kingdom, with 59 gigs on so
 
 Entasia, Kyle Starkey, DART
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inafekt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inafekt/)*

@@ -1,6 +1,6 @@
 # Julian Jeweil
 
-Julian Jeweil is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
+Julian Jeweil is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 131 Mccormack St, Toronto on Sat, 12 Dec 2026.
 
 Julian Jeweil is a techno and tech house artist based in France, with 36 gigs on soundcheck across Amsterdam, Athens, Austin and Barcelona and 22 more. Often billed alongside Pan-Pot, Anfisa Letyago and Enrico Sangiuliano. Next up: 131 Mccormack St, Toronto on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Julian Jeweil is a techno and tech house artist based in France, with 36 gigs on
 
 Pan-Pot, Anfisa Letyago, Enrico Sangiuliano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianjeweil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julianjeweil/)*

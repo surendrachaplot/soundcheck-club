@@ -1,6 +1,6 @@
 # Hanten
 
-Hanten is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Killing Time, Valencia on Fri, 11 Dec 2026.
+Hanten is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Killing Time, Valencia on Fri, 11 Dec 2026.
 
 Hanten is a techno and electro artist based in Argentina, with 24 gigs on soundcheck across Barcelona, Buenos Aires, Madrid and Valencia. Often billed alongside Hexxe, Xé and Carlos Flores. Next up: Killing Time, Valencia on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Hanten is a techno and electro artist based in Argentina, with 24 gigs on soundc
 
 Hexxe, Xé (1), Carlos Flores
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanten/)*

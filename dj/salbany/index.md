@@ -1,13 +1,14 @@
 # Salbany
 
-Salbany is a Techno and Dub Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Mon, 28 Dec 2026.
+Salbany is a Techno and Dub Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch, Porto on Sat, 19 Dec 2026.
 
-Salbany is a techno and dub techno artist based in Portugal, with 59 gigs on soundcheck across Berlin, Helsinki, Lisbon and London and 4 more. Often billed alongside Jesterr, Richie Hawtin and Chima Isaaro. Next up: Tresor / Globus, Berlin on Mon 28 Dec.
+Salbany is a techno and dub techno artist based in Portugal, with 60 gigs on soundcheck across Berlin, Helsinki, Lisbon and London and 4 more. Often billed alongside Jesterr, Richie Hawtin and Chima Isaaro. Next up: Switch, Porto on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Switch | Porto |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Tue, 29 Dec 2026 | Tresor / Globus | Berlin |
 
@@ -26,4 +27,4 @@ Salbany is a techno and dub techno artist based in Portugal, with 59 gigs on sou
 
 Jesterr, Richie Hawtin, Chima Isaaro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salbany/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salbany/)*

@@ -1,17 +1,18 @@
 # Soos
 
-Soos is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Sun, 22 Nov 2026. Next at Sunday Sunday, Mexico City on Sun, 22 Nov 2026.
+Soos is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Mexico City on Sat, 12 Dec 2026.
 
-Soos is a house and italo disco artist based in Mexico, with 105 gigs on soundcheck across Barcelona, Berlin, Bogotá and Denver and 17 more. Often billed alongside Rafatel, papa jazz and Palmi. Next up: Sunday Sunday, Mexico City on Sun 22 Nov.
+Soos is a house and italo disco artist based in Mexico, with 106 gigs on soundcheck across Barcelona, Berlin, Bogotá and Denver and 17 more. Often billed alongside Rafatel, papa jazz and Palmi. Next up: TBA, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Sun, 22 Nov 2026 | Sunday Sunday | Mexico City |
+| Sat, 12 Dec 2026 | TBA | Mexico City |
 
 ## Recently played
 
+- Sunday Sunday, Mexico City · Sun, 22 Nov 2026
 - Drama Radio Bar, Mexico City · Wed, 28 Oct 2026
 - Departamento, Mexico City · Wed, 21 Oct 2026
 - Massive, Seattle · Fri, 2 Oct 2026
@@ -19,10 +20,9 @@ Soos is a house and italo disco artist based in Mexico, with 105 gigs on soundch
 - YuYu Cine Club, Mexico City · Fri, 11 Sept 2026
 - Sunday Sunday, Mexico City · Sun, 16 Aug 2026
 - Lux Fragil, Lisbon · Sat, 18 Jul 2026
-- Sameheads, Berlin · Fri, 17 Jul 2026
 
 ## Shares bills with
 
 Rafatel, papa jazz, Palmi
 
-*Updated Sun, 22 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/soos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soos/)*

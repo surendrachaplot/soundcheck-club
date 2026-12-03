@@ -1,8 +1,8 @@
 # DJ SRA
 
-DJ SRA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Herning Geometriske Haver, Denmark on Sat, 26 Jun 2027.
+DJ SRA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Herning Geometriske Haver, Denmark on Sat, 26 Jun 2027.
 
-DJ SRA is a techno and trance artist based in Denmark, with 6 gigs on soundcheck across Amsterdam, Copenhagen, Denmark and Leipzig and 1 more. Often billed alongside Alpo, AZIL and Akua. Next up: TBA - Herning Geometriske Haver, Denmark on Sat 26 Jun.
+DJ SRA is a techno and house artist based in Denmark, with 6 gigs on soundcheck across Amsterdam, Copenhagen, Denmark and Leipzig and 1 more. Often billed alongside Alpo, Akua and Arthur (DE). Next up: TBA - Herning Geometriske Haver, Denmark on Sat 26 Jun.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ DJ SRA is a techno and trance artist based in Denmark, with 6 gigs on soundcheck
 
 ## Shares bills with
 
-Alpo, AZIL, Akua
+Alpo, Akua, Arthur (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsra/)*

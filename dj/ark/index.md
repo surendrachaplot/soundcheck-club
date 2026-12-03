@@ -1,8 +1,8 @@
 # Ark
 
-Ark is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
+Ark is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
 
-Ark is a house and deep house artist based in France, with 12 gigs on soundcheck across Austria, Berlin, Leeds and Lyon and 2 more. Often billed alongside Pit Spector, Abdullah Miniawy and Adron_. Next up: Dom im Berg, Austria on Thu 4 Mar.
+Ark is a house and deep house artist based in France, with 12 gigs on soundcheck across Austria, Berlin, Leeds and Lyon and 2 more. Often billed alongside Pit Spector, ¥ØU$UK€ ¥UK1MAT$U and Abdullah Miniawy. Next up: Dom im Berg, Austria on Thu 4 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ark is a house and deep house artist based in France, with 12 gigs on soundcheck
 
 ## Shares bills with
 
-Pit Spector, Abdullah Miniawy, Adron_
+Pit Spector, ¥ØU$UK€ ¥UK1MAT$U, Abdullah Miniawy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ark/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ark/)*

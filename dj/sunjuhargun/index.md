@@ -1,6 +1,6 @@
 # Sunju Hargun
 
-Sunju Hargun is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 宀 Club, Hong-kong on Fri, 5 Feb 2027.
+Sunju Hargun is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 宀 Club, Hong-kong on Fri, 5 Feb 2027.
 
 Sunju Hargun is a techno and house artist based in Thailand, with 119 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 34 more. Often billed alongside Kia (AU), DJ MARIA. and Woody92. Next up: 宀 Club, Hong Kong on Fri 5 Feb.
 
@@ -26,4 +26,4 @@ Sunju Hargun is a techno and house artist based in Thailand, with 119 gigs on so
 
 Kia (AU), DJ MARIA., Woody92
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunjuhargun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunjuhargun/)*

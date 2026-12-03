@@ -1,8 +1,8 @@
 # Cornelius Doctor
 
-Cornelius Doctor is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Fri, 25 Dec 2026.
+Cornelius Doctor is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Sucre, Lyon on Fri, 25 Dec 2026.
 
-Cornelius Doctor is a techno and acid artist based in France, with 28 gigs on soundcheck across Barcelona, Berlin, Ghent and Lyon and 4 more. Often billed alongside Tushen Raï, Warum and Ceyda Yagiz. Next up: Le Sucre, Lyon on Fri 25 Dec.
+Cornelius Doctor is a techno and acid artist based in France, with 28 gigs on soundcheck across Barcelona, Berlin, Ghent and Lyon and 4 more. Often billed alongside Tushen Raï, Warum and Âme. Next up: Le Sucre, Lyon on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Cornelius Doctor is a techno and acid artist based in France, with 28 gigs on so
 
 ## Shares bills with
 
-Tushen Raï, Warum, Ceyda Yagiz
+Tushen Raï, Warum, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/corneliusdoctor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/corneliusdoctor/)*

@@ -1,6 +1,6 @@
 # Omar Fayyad
 
-Omar Fayyad is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
+Omar Fayyad is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
 
 Omar Fayyad is a house and minimal artist based in Egypt, with 17 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Dubai and 3 more. Often billed alongside Zeina, Daylomar and Hameed. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
 
@@ -25,4 +25,4 @@ Omar Fayyad is a house and minimal artist based in Egypt, with 17 gigs on soundc
 
 Zeina, Daylomar, Hameed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omarfayyad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omarfayyad/)*

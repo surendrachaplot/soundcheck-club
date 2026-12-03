@@ -1,6 +1,6 @@
 # Sonorama
 
-Sonorama is a music venue in Medellin with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sonorama Pres / Matheo Velez BIRTHDAY" on Sat, 5 Dec 2026.
+Sonorama is a music venue in Medellin with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sonorama Pres / Matheo Velez BIRTHDAY" on Sat, 5 Dec 2026.
 
 Sonorama is a music venue in Medellin listed on soundcheck. 3 upcoming gigs, with line-ups including Ciclo, Insolent, Matheo Velez and Paul Ritch and 2 more. See dates, start times and who's playing. Carrera 37 #10 - 37.
 
@@ -16,4 +16,4 @@ Sonorama is a music venue in Medellin listed on soundcheck. 3 upcoming gigs, wit
 
 Carrera 37 #10 - 37, Medellin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/sonorama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/medellin/club/sonorama/)*

@@ -1,6 +1,6 @@
 # DJ Hype
 
-DJ Hype is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+DJ Hype is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 DJ Hype is a drum & bass and jungle artist based in United Kingdom, with 93 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Bangkok and 29 more. Often billed alongside IC3, Nicky Blackmarket and Dillinja. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ DJ Hype is a drum & bass and jungle artist based in United Kingdom, with 93 gigs
 
 IC3, Nicky Blackmarket, Dillinja
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhype/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhype/)*

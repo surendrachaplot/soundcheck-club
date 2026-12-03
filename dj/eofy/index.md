@@ -1,6 +1,6 @@
 # eofy
 
-eofy is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri, 26 Mar 2027.
+eofy is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri, 26 Mar 2027.
 
 eofy is a techno and idm artist based in Australia, with 12 gigs on soundcheck across Malmo, Melbourne, New South Wales and Sydney. Often billed alongside LOIF, Harold and D-Grade. Next up: TBA - Djargurd Wurrong Country (Bookaar, Victoria, Australia), Melbourne on Fri 26 Mar.
 
@@ -25,4 +25,4 @@ eofy is a techno and idm artist based in Australia, with 12 gigs on soundcheck a
 
 LOIF, Harold, D-Grade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eofy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eofy/)*

@@ -1,8 +1,8 @@
 # Ebru Al
 
-Ebru Al is a Psytrance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Sat, 5 Dec 2026.
+Ebru Al is a Psytrance and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Sat, 5 Dec 2026.
 
-Ebru Al is a psytrance and techno artist based in United Kingdom, with 12 gigs on soundcheck across Antwerp and London. Often billed alongside EARPRINT, DoubKore and Mensih. Next up: Not For Sale Gallery, London on Sat 5 Dec.
+Ebru Al is a psytrance and house artist based in United Kingdom, with 12 gigs on soundcheck across Antwerp and London. Often billed alongside EARPRINT, DoubKore and kot.ryna. Next up: Not For Sale Gallery, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Ebru Al is a psytrance and techno artist based in United Kingdom, with 12 gigs o
 
 ## Shares bills with
 
-EARPRINT, DoubKore, Mensih
+EARPRINT, DoubKore, kot.ryna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ebrual/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ebrual/)*

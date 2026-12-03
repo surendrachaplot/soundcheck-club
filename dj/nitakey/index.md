@@ -1,14 +1,15 @@
 # Nita Key
 
-Nita Key is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
+Nita Key is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 13 Dec 2026.
 
-Nita Key is a techno and trance artist based in Spain, with 28 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside CRONEKIA, Nahum Korm and Brenda Serna. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
+Nita Key is a techno and trance artist based in Spain, with 29 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside CRONEKIA, Nahum Korm and Brenda Serna. Next up: Lokschuppen Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 13 Dec 2026 | Lokschuppen Berlin | Berlin |
+| Fri, 8 Jan 2027 | INPUT High Fidelity Dance Club | Barcelona |
 | Sat, 30 Jan 2027 | Fabrik | Madrid |
 
 ## Recently played
@@ -26,4 +27,4 @@ Nita Key is a techno and trance artist based in Spain, with 28 gigs on soundchec
 
 CRONEKIA, Nahum Korm, Brenda Serna (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitakey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nitakey/)*

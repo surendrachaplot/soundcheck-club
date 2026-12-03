@@ -1,6 +1,6 @@
 # Belu Rodriguez
 
-Belu Rodriguez is a Progressive House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bikini Club, Barcelona on Fri, 4 Dec 2026.
+Belu Rodriguez is a Progressive House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bikini Club, Barcelona on Fri, 4 Dec 2026.
 
 Belu Rodriguez is a progressive house and tech house artist based in Argentina, with 70 gigs on soundcheck across Barcelona and Ibiza. Often billed alongside Noire, Tomi Deleau and Diego Montiel. Next up: Bikini Club, Barcelona on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Belu Rodriguez is a progressive house and tech house artist based in Argentina, 
 
 Noire, Tomi Deleau, Diego Montiel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belurodriguez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belurodriguez/)*

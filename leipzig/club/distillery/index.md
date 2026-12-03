@@ -1,6 +1,6 @@
 # Distillery
 
-Distillery is a music venue in Leipzig with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DUALISM with DJ DRECKISCH, Butschi, Arman John" on Fri, 4 Dec 2026.
+Distillery is a music venue in Leipzig with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "DUALISM with DJ DRECKISCH, Butschi, Arman John" on Fri, 4 Dec 2026.
 
 Distillery is a music venue in Leipzig listed on soundcheck. 15 upcoming gigs, with line-ups including Aender, Aio, Alba Franch and alemiko and 2 more. See dates, start times and who's playing. Eggebrechtstraße 2, 04103 Leipzig, Germany.
 
@@ -10,7 +10,7 @@ Distillery is a music venue in Leipzig listed on soundcheck. 15 upcoming gigs, w
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | DUALISM with DJ DRECKISCH, Butschi, Arman John | Alba Franch, Arman John, Butschi, DJ DRECKISCH, DJ Flink, Krash Cora, alemiko, dj twerking class |
 | Sat, 5 Dec 2026 | Creme Club x Metro.mp3 | Almedina (2), Davy, Olli Rubber, clemi, marengo (2), mp.ulle |
-| Sat, 5 Dec 2026 | Fragmented Landscapes | Almedina (2), Carlotta Jacobi, Olli Rubber, Red Rooms, Vincent Neumann, marengo (2), mp.ulle, pokka |
+| Sat, 5 Dec 2026 | Fragmented Landscapes | Almedina (2), Carlotta Jacobi, Davy (Crème Club), Lulu & Nell, Lulu (4), Olli Rubber, Red Rooms, Vincent Neumann, boris (creme club), clemi, marengo (2), mp.ulle, pokka |
 | Fri, 11 Dec 2026 | Proper Rave with FLAX | ch4r20tte |
 | Sat, 12 Dec 2026 | FJAAK × NEWKIDS | BAUTZ, CC:NIELOS, FJAAK, Hypnosta, Lea Jessen, MASCHINO, Medha, vinyldependents |
 | Fri, 18 Dec 2026 | LAST BASS MESS | Cuepric, Neonlight, YouDid, nea.cuajo |
@@ -23,4 +23,4 @@ Distillery is a music venue in Leipzig listed on soundcheck. 15 upcoming gigs, w
 
 Eggebrechtstraße 2, 04103 Leipzig, Germany, Leipzig
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/distillery/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/leipzig/club/distillery/)*

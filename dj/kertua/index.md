@@ -1,8 +1,8 @@
 # kertua
 
-kertua is a Latin Bass and Guaracha artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 5 Dec 2026.
+kertua is a Latin Bass and Gqom artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 5 Dec 2026.
 
-kertua is a latin bass and guaracha artist based in Poland, with 7 gigs on soundcheck across Warsaw. Often billed alongside Fourth World Music, KarateKnur and eylau. Next up: K-Bar Powiśle, Warsaw on Sat 5 Dec.
+kertua is a latin bass and gqom artist based in Poland, with 7 gigs on soundcheck across Warsaw. Often billed alongside eylau, Fourth World Music and KarateKnur. Next up: K-Bar Powiśle, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ kertua is a latin bass and guaracha artist based in Poland, with 7 gigs on sound
 
 ## Shares bills with
 
-Fourth World Music, KarateKnur, eylau
+eylau, Fourth World Music, KarateKnur
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kertua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kertua/)*

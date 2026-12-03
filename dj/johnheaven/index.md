@@ -1,6 +1,6 @@
 # John Heaven
 
-John Heaven is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Say No More Madrid, Madrid on Mon, 7 Dec 2026.
+John Heaven is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Say No More Madrid, Madrid on Mon, 7 Dec 2026.
 
 John Heaven is an electronica and house artist based in Spain, with 58 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside Nile Fee, Daniel 2000 and Marcelo Pantani. Next up: Say No More Madrid, Madrid on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ John Heaven is an electronica and house artist based in Spain, with 58 gigs on s
 
 Nile Fee, Daniel 2000, Marcelo Pantani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnheaven/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/johnheaven/)*

@@ -1,6 +1,6 @@
 # Arthur (DE)
 
-Arthur (DE) is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Arthur (DE) is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Arthur (DE) is a dub and dub techno artist based in Germany, with 42 gigs on soundcheck across Amsterdam, Berlin, Denver and Glasgow and 15 more. Often billed alongside Carl Luis, Giouann and Tikiman. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Arthur (DE) is a dub and dub techno artist based in Germany, with 42 gigs on sou
 
 Carl Luis, Giouann, Tikiman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthur-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arthur-de/)*

@@ -1,6 +1,6 @@
 # EVE (1)
 
-EVE (1) is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cube, Tokyo on Fri, 4 Dec 2026.
+EVE (1) is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cube, Tokyo on Fri, 4 Dec 2026.
 
 EVE is a techno and industrial artist based in South Korea, with 225 gigs on soundcheck across Amsterdam, Bangkok, Basel and Berlin and 25 more. Often billed alongside TYPE-O RISK SYSTEM, KAMIKAZE and FENGX2. Next up: Cube, Tokyo on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ EVE is a techno and industrial artist based in South Korea, with 225 gigs on sou
 
 TYPE-O RISK SYSTEM, KAMIKAZE, FENGX2
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eve-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eve-1/)*

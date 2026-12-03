@@ -1,8 +1,8 @@
 # Everlyn
 
-Everlyn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Fri, 18 Dec 2026.
+Everlyn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Astron Club, Athens on Fri, 18 Dec 2026.
 
-Everlyn is a techno and house artist based in Greece, with 9 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside 8KAYS, AM Dj and Alex Krell. Next up: Astron Club, Athens on Fri 18 Dec.
+Everlyn is a techno and house artist based in Greece, with 9 gigs on soundcheck across Athens and Thessaloniki. Often billed alongside 8KAYS, Alex Krell and Alexander Skancke. Next up: Astron Club, Athens on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Everlyn is a techno and house artist based in Greece, with 9 gigs on soundcheck 
 
 ## Shares bills with
 
-8KAYS, AM Dj (1), Alex Krell
+8KAYS, Alex Krell, Alexander Skancke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/everlyn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/everlyn/)*

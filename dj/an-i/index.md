@@ -1,8 +1,8 @@
 # An-i
 
-An-i is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Thu, 3 Dec 2026.
+An-i is a Techno and EBM artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Thu, 3 Dec 2026.
 
-An-i is a techno and electro artist based in Germany, with 55 gigs on soundcheck across Beijing, Belgrade, Berlin and Bucharest and 16 more. Often billed alongside Veronica Vasicka, FFAN and Layne. Next up: Sameheads, Berlin on Thu 3 Dec.
+An-i is a techno and ebm artist based in Germany, with 55 gigs on soundcheck across Beijing, Belgrade, Berlin and Bucharest and 16 more. Often billed alongside Veronica Vasicka, FFAN and Layne. Next up: Sameheads, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ An-i is a techno and electro artist based in Germany, with 55 gigs on soundcheck
 
 Veronica Vasicka, FFAN, Layne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/an-i/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/an-i/)*

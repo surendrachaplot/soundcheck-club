@@ -1,8 +1,8 @@
 # Nancy Dru
 
-Nancy Dru is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Vancouver on Fri, 1 Jan 2027.
+Nancy Dru is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Vancouver on Fri, 1 Jan 2027.
 
-Nancy Dru is a techno and house artist based in Canada, with 30 gigs on soundcheck across Vancouver. Often billed alongside DJ Hockey, Abasi and DK PAU. Next up: TBA, Vancouver on Fri 1 Jan.
+Nancy Dru is a techno and house artist based in Canada, with 30 gigs on soundcheck across Vancouver. Often billed alongside DJ Hockey, Abasi and cy.matic. Next up: TBA, Vancouver on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nancy Dru is a techno and house artist based in Canada, with 30 gigs on soundche
 
 ## Shares bills with
 
-DJ Hockey, Abasi, DK PAU
+DJ Hockey, Abasi, cy.matic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nancydru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nancydru/)*

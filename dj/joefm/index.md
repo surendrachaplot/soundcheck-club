@@ -1,8 +1,8 @@
 # Joe FM
 
-Joe FM is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eiger Studios, Leeds on Fri, 4 Dec 2026.
+Joe FM is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Eiger Studios, Leeds on Fri, 4 Dec 2026.
 
-Joe FM is a disco and house artist based in United Kingdom, with 7 gigs on soundcheck across Leeds. Often billed alongside Joe Shaw, Anastasia McGarel and Bruce. Next up: Eiger Studios, Leeds on Fri 4 Dec.
+Joe FM is a disco and house artist based in United Kingdom, with 7 gigs on soundcheck across Leeds. Often billed alongside Joe Shaw, Anastasia McGarel and basic chanel. Next up: Eiger Studios, Leeds on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Joe FM is a disco and house artist based in United Kingdom, with 7 gigs on sound
 
 ## Shares bills with
 
-Joe Shaw, Anastasia McGarel, Bruce
+Joe Shaw, Anastasia McGarel, basic chanel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joefm/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joefm/)*

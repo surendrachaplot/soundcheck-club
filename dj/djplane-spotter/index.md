@@ -1,6 +1,6 @@
 # DJ PLANE-SPOTTER
 
-DJ PLANE-SPOTTER is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
+DJ PLANE-SPOTTER is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
 
 DJ PLANE-SPOTTER is a house and trance artist based in United Kingdom, with 12 gigs on soundcheck across Edinburgh. Often billed alongside CLEAR UK, JDJ and PASO. Next up: The Bongo Club, Edinburgh on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ DJ PLANE-SPOTTER is a house and trance artist based in United Kingdom, with 12 g
 
 CLEAR UK, JDJ (1), PASO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djplane-spotter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djplane-spotter/)*

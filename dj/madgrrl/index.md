@@ -1,6 +1,6 @@
 # MADGRRL
 
-MADGRRL is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mansions Potts Point, Sydney on Fri, 11 Dec 2026.
+MADGRRL is a Techno and Hardcore artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mansions Potts Point, Sydney on Fri, 11 Dec 2026.
 
 MADGRRL is a techno and hardcore artist based in United States of America, with 23 gigs on soundcheck across Barcelona, Bogotá, Dallas Fort Worth and Dallas/Fort Worth and 10 more. Often billed alongside I Hate Models, Azyr and Chris Lake. Next up: Mansions Potts Point, Sydney on Fri 11 Dec.
 
@@ -29,4 +29,4 @@ MADGRRL is a techno and hardcore artist based in United States of America, with 
 
 I Hate Models, Azyr, Chris Lake
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madgrrl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madgrrl/)*

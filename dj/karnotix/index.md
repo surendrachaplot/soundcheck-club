@@ -1,6 +1,6 @@
 # Karnotix
 
-Karnotix is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Burdekin Hotel, Sydney on Fri, 18 Dec 2026.
+Karnotix is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Burdekin Hotel, Sydney on Fri, 18 Dec 2026.
 
 Karnotix is a drum & bass and dubstep artist based in Australia, with 15 gigs on soundcheck across Canberra and Sydney. Often billed alongside UBERMOON, Degs and Exemplr. Next up: Burdekin Hotel, Sydney on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Karnotix is a drum & bass and dubstep artist based in Australia, with 15 gigs on
 
 UBERMOON, Degs, Exemplr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karnotix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karnotix/)*

@@ -1,0 +1,28 @@
+# Mary Olivetti
+
+Mary Olivetti is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fatchia, Rio de Janeiro on Sat, 26 Dec 2026.
+
+Mary Olivetti is a house and disco artist based in Brazil, with 22 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Lisbon and 4 more. Often billed alongside Arpy Brown, Cody Currie and Kapote. Next up: Fatchia, Rio de Janeiro on Sat 26 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Sat, 26 Dec 2026 | Fatchia | Rio de Janeiro |
+
+## Recently played
+
+- Pacific Amsterdam, Amsterdam · Sat, 24 Oct 2026
+- Doka, Amsterdam · Sat, 25 Jul 2026
+- Waterhouse Studios, Amsterdam · Fri, 29 May 2026
+- Bar Dancing Multipla, Amsterdam · Fri, 22 May 2026
+- La Paloma, Barcelona · Fri, 24 Apr 2026
+- Shelter Amsterdam, Amsterdam · Fri, 3 Apr 2026
+- Bordello Aperitivo, Amsterdam · Thu, 26 Feb 2026
+- Bar Dancing Multipla, Amsterdam · Sat, 7 Feb 2026
+
+## Shares bills with
+
+Arpy Brown, Cody Currie, Kapote
+
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryolivetti/)*

@@ -1,8 +1,8 @@
 # RODS (ES)
 
-RODS (ES) is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Independance Club, Madrid on Thu, 3 Dec 2026.
+RODS (ES) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Independance Club, Madrid on Thu, 3 Dec 2026.
 
-RODS (ES) is a techno and trance artist based in Spain, with 22 gigs on soundcheck across Madrid. Often billed alongside Miguel Rivas, Venus de Milo and CESAR ALMENA. Next up: Sala Independance Club, Madrid on Thu 3 Dec.
+RODS (ES) is a techno and trance artist based in Spain, with 23 gigs on soundcheck across Madrid. Often billed alongside Miguel Rivas, Venus de Milo and CESAR ALMENA. Next up: Sala Independance Club, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ RODS (ES) is a techno and trance artist based in Spain, with 22 gigs on soundche
 | Thu, 3 Dec 2026 | Sala Independance Club | Madrid |
 | Thu, 10 Dec 2026 | The Bassement | Madrid |
 | Fri, 1 Jan 2027 | Fabrik | Madrid |
+| Sat, 23 Jan 2027 | EL SÓTANO | Madrid |
 
 ## Recently played
 
@@ -27,4 +28,4 @@ RODS (ES) is a techno and trance artist based in Spain, with 22 gigs on soundche
 
 Miguel Rivas, Venus de Milo, CESAR ALMENA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rodses/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rodses/)*

@@ -1,6 +1,6 @@
 # Ivicore
 
-Ivicore is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Good Landing, London on Sat, 5 Dec 2026.
+Ivicore is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Good Landing, London on Sat, 5 Dec 2026.
 
 Ivicore is a techno and house artist based in Venezuela, with 58 gigs on soundcheck across Barcelona, Berlin, Bristol and Leeds and 3 more. Often billed alongside TEDESCO, JONE OF ARX and CHEZA LUCINA. Next up: The Good Landing, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ivicore is a techno and house artist based in Venezuela, with 58 gigs on soundch
 
 TEDESCO, JONE OF ARX, CHEZA LUCINA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivicore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivicore/)*

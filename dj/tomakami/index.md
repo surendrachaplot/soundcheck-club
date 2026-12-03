@@ -1,6 +1,6 @@
 # Toma Kami
 
-Toma Kami is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
+Toma Kami is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Thu, 31 Dec 2026.
 
 Toma Kami is a techno and bass artist based in France, with 105 gigs on soundcheck across Amsterdam, Austin, Barcelona and Beijing and 37 more. Often billed alongside Emma DJ, ojoo and Ehua. Next up: The White Hotel, Manchester on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Toma Kami is a techno and bass artist based in France, with 105 gigs on soundche
 
 Emma DJ, ojoo, Ehua
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomakami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomakami/)*

@@ -1,8 +1,8 @@
 # Clemente (ES)
 
-Clemente (ES) is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Fri, 25 Dec 2026.
+Clemente (ES) is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Fri, 25 Dec 2026.
 
-Clemente (ES) is a house and afro house artist based in Spain, with 8 gigs on soundcheck across Barcelona, Berlin, Madrid and Malaga and 1 more. Often billed alongside Fes Bondat, Gurrex and alvar.. Next up: Spook Club, Valencia on Fri 25 Dec.
+Clemente (ES) is a house and afro house artist based in Spain, with 8 gigs on soundcheck across Barcelona, Berlin, Madrid and Malaga and 1 more. Often billed alongside alvar., Fes Bondat and Gurrex. Next up: Spook Club, Valencia on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Clemente (ES) is a house and afro house artist based in Spain, with 8 gigs on so
 
 ## Shares bills with
 
-Fes Bondat, Gurrex, alvar.
+alvar., Fes Bondat, Gurrex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clementees/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clementees/)*

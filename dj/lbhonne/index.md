@@ -1,8 +1,8 @@
 # Lb Honne
 
-Lb Honne is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cômerie, Marseille on Sat, 12 Dec 2026.
+Lb Honne is a House and Ambient artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cômerie, Marseille on Sat, 12 Dec 2026.
 
-Lb Honne is a house and techno artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 8 more. Often billed alongside matsssiii, Ben Kaczor and boaksi. Next up: La Cômerie, Marseille on Sat 12 Dec.
+Lb Honne is a house and ambient artist based in Switzerland, with 42 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 8 more. Often billed alongside matsssiii, Ben Kaczor and boaksi. Next up: La Cômerie, Marseille on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Lb Honne is a house and techno artist based in Switzerland, with 42 gigs on soun
 
 matsssiii, Ben Kaczor, boaksi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lbhonne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lbhonne/)*

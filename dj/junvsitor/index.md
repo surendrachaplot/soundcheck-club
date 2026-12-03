@@ -1,6 +1,6 @@
 # JUN/V:SiTOR
 
-JUN/V:SiTOR is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Psyon, Okinawa on Sat, 19 Dec 2026.
+JUN/V:SiTOR is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Psyon, Okinawa on Sat, 19 Dec 2026.
 
 JUN/V:SiTOR is a techno and trance artist based in Japan, with 12 gigs on soundcheck across Okinawa and Tokyo. Often billed alongside Meiden. Next up: Psyon, Okinawa on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ JUN/V:SiTOR is a techno and trance artist based in Japan, with 12 gigs on soundc
 
 Meiden
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junvsitor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junvsitor/)*

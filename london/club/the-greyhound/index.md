@@ -1,6 +1,6 @@
 # The Greyhound
 
-The Greyhound is a music venue in London with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Start Here x Mode London (Free Entry)" on Thu, 3 Dec 2026.
+The Greyhound is a music venue in London with 18 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Start Here x Mode London (Free Entry)" on Thu, 3 Dec 2026.
 
 The Greyhound is a music venue in London listed on soundcheck. 18 upcoming gigs, with line-ups including Adam Romo, Bear Winder, bejeebe and Ben Suff Donk and 2 more. See dates, start times and who's playing. 109 Peckham High St, London SE15 5SE.
 
@@ -23,4 +23,4 @@ The Greyhound is a music venue in London listed on soundcheck. 18 upcoming gigs,
 
 109 Peckham High St, London SE15 5SE, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-greyhound/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/the-greyhound/)*

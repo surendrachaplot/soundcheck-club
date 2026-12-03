@@ -1,8 +1,8 @@
 # Rawbert
 
-Rawbert is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Delgallet - Vallila, Helsinki on Fri, 4 Dec 2026.
+Rawbert is a Acid and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Delgallet - Vallila, Helsinki on Fri, 4 Dec 2026.
 
-Rawbert is a house and acid artist based in Finland, with 2 gigs on soundcheck across Helsinki. Often billed alongside P o B, Annigato and Nikolucky. Next up: Delgallet - Vallila, Helsinki on Fri 4 Dec.
+Rawbert is an acid and house artist based in Finland, with 2 gigs on soundcheck across Helsinki. Often billed alongside P o B, Annigato and Nikolucky. Next up: Delgallet - Vallila, Helsinki on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Rawbert is a house and acid artist based in Finland, with 2 gigs on soundcheck a
 
 P o B, Annigato, Nikolucky
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rawbert/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rawbert/)*

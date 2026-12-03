@@ -1,8 +1,8 @@
 # ACHIRĀ
 
-ACHIRĀ is a Experimental and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Strange Field, Glasgow on Fri, 11 Dec 2026.
+ACHIRĀ is a Experimental and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Strange Field, Glasgow on Fri, 11 Dec 2026.
 
-ACHIRĀ is an experimental and club artist based in Italy, with 13 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside CU-SITH, slyn and Rahul.mp3. Next up: Strange Field, Glasgow on Fri 11 Dec.
+ACHIRĀ is an experimental and club artist based in Italy, with 13 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside CU-SITH, slyn and leahgte. Next up: Strange Field, Glasgow on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ ACHIRĀ is an experimental and club artist based in Italy, with 13 gigs on sound
 
 ## Shares bills with
 
-CU-SITH, slyn, Rahul.mp3
+CU-SITH, slyn, leahgte
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/achira/)*

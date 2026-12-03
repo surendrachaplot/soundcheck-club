@@ -1,8 +1,8 @@
 # Antonio De Angelis
 
-Antonio De Angelis is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
+Antonio De Angelis is a Techno and Dub Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery N17, London on Thu, 31 Dec 2026.
 
-Antonio De Angelis is a techno and industrial artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Berlin, Ibiza and London and 4 more. Often billed alongside Pre Silent, Laure Croft and Polanski. Next up: Distillery N17, London on Thu 31 Dec.
+Antonio De Angelis is a techno and dub techno artist based in United Kingdom, with 69 gigs on soundcheck across Amsterdam, Berlin, Ibiza and London and 4 more. Often billed alongside Pre Silent, Laure Croft and Polanski. Next up: Distillery N17, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Antonio De Angelis is a techno and industrial artist based in United Kingdom, wi
 
 Pre Silent, Laure Croft, Polanski
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniodeangelis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antoniodeangelis/)*

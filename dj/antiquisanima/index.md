@@ -1,8 +1,8 @@
 # Antiquis Anima
 
-Antiquis Anima is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Fri, 18 Dec 2026.
+Antiquis Anima is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Fri, 18 Dec 2026.
 
-Antiquis Anima is a techno and drum & bass artist based in Germany, with 14 gigs on soundcheck across Berlin and Nürnberg. Often billed alongside Upzet, Bæmbus and Der Eggert. Next up: Void Club, Berlin on Fri 18 Dec.
+Antiquis Anima is a drum & bass and techno artist based in Germany, with 14 gigs on soundcheck across Berlin and Nürnberg. Often billed alongside Upzet, Bæmbus and Der Eggert. Next up: Void Club, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Antiquis Anima is a techno and drum & bass artist based in Germany, with 14 gigs
 
 Upzet, Bæmbus, Der Eggert
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antiquisanima/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antiquisanima/)*

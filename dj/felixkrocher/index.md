@@ -1,6 +1,6 @@
 # Felix Kröcher
 
-Felix Kröcher is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
+Felix Kröcher is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Saalbach-Hinterglemm, Austria on Thu, 10 Dec 2026.
 
 Felix Kröcher is a techno and electro artist based in Germany, with 81 gigs on soundcheck across Austria, Bangkok, Barcelona and Basel and 21 more. Often billed alongside Karla Blum, LOVRA and Anna Tur. Next up: Saalbach-Hinterglemm, Austria on Thu 10 Dec.
 
@@ -30,4 +30,4 @@ Felix Kröcher is a techno and electro artist based in Germany, with 81 gigs on 
 
 Karla Blum, LOVRA, Anna Tur
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixkrocher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixkrocher/)*

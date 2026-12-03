@@ -1,6 +1,6 @@
 # CARGO
 
-CARGO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Sat, 19 Dec 2026.
+CARGO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Sat, 19 Dec 2026.
 
 CARGO is a techno and trance artist based in Germany, with 16 gigs on soundcheck across Berlin, Hamburg, Munich and Münster and 2 more. Often billed alongside CARGO (DE), Dominique Lamee and HNAS. Next up: Rote Sonne, Munich on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ CARGO is a techno and trance artist based in Germany, with 16 gigs on soundcheck
 
 CARGO (DE), Dominique Lamee, HNAS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cargo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cargo/)*

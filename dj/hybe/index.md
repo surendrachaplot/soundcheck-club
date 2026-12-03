@@ -1,6 +1,6 @@
 # HYBE
 
-HYBE is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
+HYBE is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
 
 HYBE is a techno and tech house artist based in India, with 39 gigs on soundcheck across Hobart and Melbourne. Often billed alongside Etwas, Matteo Freyrie and TEMPER TANTRA. Next up: TBA - Il Mercato Centrale, Melbourne on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ HYBE is a techno and tech house artist based in India, with 39 gigs on soundchec
 
 Etwas, Matteo Freyrie, TEMPER TANTRA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hybe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hybe/)*

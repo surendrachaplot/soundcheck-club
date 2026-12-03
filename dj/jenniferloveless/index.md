@@ -1,6 +1,6 @@
 # Jennifer Loveless
 
-Jennifer Loveless is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at boomroom, Perth on Sat, 5 Dec 2026.
+Jennifer Loveless is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at boomroom, Perth on Sat, 5 Dec 2026.
 
 Jennifer Loveless is a house and techno artist based in Australia, with 268 gigs on soundcheck across Adelaide, Amsterdam, Atlanta and Austin and 64 more. Often billed alongside Fafi Abdel Nour, BASHKKA and ISAbella. Next up: boomroom, Perth on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ Jennifer Loveless is a house and techno artist based in Australia, with 268 gigs
 
 Fafi Abdel Nour, BASHKKA, ISAbella
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenniferloveless/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenniferloveless/)*

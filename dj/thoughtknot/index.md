@@ -1,8 +1,8 @@
 # ThoughtKnot
 
-ThoughtKnot is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sat, 12 Dec 2026.
+ThoughtKnot is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sat, 12 Dec 2026.
 
-ThoughtKnot is a house and techno artist based in United Kingdom, with 13 gigs on soundcheck across Athens and New York City. Often billed alongside James Axon, Budino and Maddy Maia. Next up: Good Room, New York City on Sat 12 Dec.
+ThoughtKnot is a house and deep house artist based in United Kingdom, with 13 gigs on soundcheck across Athens and New York City. Often billed alongside James Axon, beewack and Budino. Next up: Good Room, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ThoughtKnot is a house and techno artist based in United Kingdom, with 13 gigs o
 
 ## Shares bills with
 
-James Axon, Budino, Maddy Maia
+James Axon, beewack, Budino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thoughtknot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thoughtknot/)*

@@ -1,6 +1,6 @@
 # IDKRYAN
 
-IDKRYAN is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
+IDKRYAN is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sinners and Saints, Washington DC on Sat, 12 Dec 2026.
 
 IDKRYAN is a club and techno artist based in United States of America, with 25 gigs on soundcheck across Atlanta, Austin, Houston and New York City and 2 more. Often billed alongside HYPERFEMME, Amarji King and yunginternet. Next up: Sinners and Saints, Washington DC on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ IDKRYAN is a club and techno artist based in United States of America, with 25 g
 
 HYPERFEMME, Amarji King, yunginternet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idkryan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idkryan/)*

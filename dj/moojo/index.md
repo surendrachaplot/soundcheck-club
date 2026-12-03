@@ -1,6 +1,6 @@
 # Moojo
 
-Moojo is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - CASA NEOS, Miami on Wed, 30 Dec 2026.
+Moojo is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - CASA NEOS, Miami on Wed, 30 Dec 2026.
 
 Moojo is an afro house and house artist based in France, with 55 gigs on soundcheck across Amsterdam, Athens, Bali and Basel and 19 more. Often billed alongside Demayä, Emir Sagiroglu and Hugel. Next up: TBA - CASA NEOS, Miami on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ Moojo is an afro house and house artist based in France, with 55 gigs on soundch
 
 Demayä, Emir Sagiroglu, Hugel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moojo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moojo/)*

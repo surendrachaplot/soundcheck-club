@@ -1,8 +1,8 @@
 # Dj Armi
 
-Dj Armi is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Leysin Ski Resort, Switzerland on Mon, 15 Mar 2027.
+Dj Armi is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Leysin Ski Resort, Switzerland on Mon, 15 Mar 2027.
 
-Dj Armi is a deep house and house artist based in Italy, with 9 gigs on soundcheck across London, Naples and Switzerland. Often billed alongside Davide Del Vecchio, AOB and Alex Attias. Next up: Leysin Ski Resort, Switzerland on Mon 15 Mar.
+Dj Armi is a deep house and house artist based in Italy, with 9 gigs on soundcheck across London, Naples and Switzerland. Often billed alongside Davide Del Vecchio, Alex Attias and Andrea Fiorito. Next up: Leysin Ski Resort, Switzerland on Mon 15 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dj Armi is a deep house and house artist based in Italy, with 9 gigs on soundche
 
 ## Shares bills with
 
-Davide Del Vecchio, AOB, Alex Attias
+Davide Del Vecchio, Alex Attias, Andrea Fiorito
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djarmi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djarmi/)*

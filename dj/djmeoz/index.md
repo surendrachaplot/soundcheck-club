@@ -1,8 +1,8 @@
 # DJ MEOZ
 
-DJ MEOZ is a Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 16 Jan 2027.
+DJ MEOZ is a Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Sat, 16 Jan 2027.
 
-DJ MEOZ is a progressive house artist based in United Kingdom, with 6 gigs on soundcheck across Amsterdam, Edinburgh, London and Manchester. Often billed alongside ALIAS-V, AVANTIME and Analog Jungs. Next up: People's Leisure Club, Edinburgh on Sat 16 Jan.
+DJ MEOZ is a progressive house artist based in United Kingdom, with 6 gigs on soundcheck across Amsterdam, Edinburgh, London and Manchester. Often billed alongside ALIAS-V, Analog Jungs and Armooniaman. Next up: People's Leisure Club, Edinburgh on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ DJ MEOZ is a progressive house artist based in United Kingdom, with 6 gigs on so
 
 ## Shares bills with
 
-ALIAS-V, AVANTIME, Analog Jungs
+ALIAS-V, Analog Jungs, Armooniaman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeoz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmeoz/)*

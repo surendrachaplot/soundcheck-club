@@ -1,8 +1,8 @@
 # Sippin' T
 
-Sippin' T is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
+Sippin' T is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electrowerkz, London on Fri, 15 Jan 2027.
 
-Sippin' T is a techno and house artist based in United Kingdom, with 35 gigs on soundcheck across Berlin, London, New York City and Sydney. Often billed alongside Michelle Manetti, Saoirse and TEDESCO. Next up: Electrowerkz, London on Fri 15 Jan.
+Sippin' T is a techno and bass artist based in United Kingdom, with 35 gigs on soundcheck across Berlin, London, New York City and Sydney. Often billed alongside Michelle Manetti, Saoirse and TEDESCO. Next up: Electrowerkz, London on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sippin' T is a techno and house artist based in United Kingdom, with 35 gigs on 
 
 Michelle Manetti, Saoirse, TEDESCO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sippint/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sippint/)*

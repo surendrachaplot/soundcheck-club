@@ -1,6 +1,6 @@
 # Dx
 
-Dx is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at R Lounge, Tokyo on Fri, 11 Dec 2026.
+Dx is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at R Lounge, Tokyo on Fri, 11 Dec 2026.
 
 Dx is a drum & bass and jungle artist based in Japan, with 23 gigs on soundcheck across Tokyo. Often billed alongside MileZ, Acrocanthosaurus and Velocity. Next up: R Lounge, Tokyo on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Dx is a drum & bass and jungle artist based in Japan, with 23 gigs on soundcheck
 
 MileZ, Acrocanthosaurus, Velocity
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dx/)*

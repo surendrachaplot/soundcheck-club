@@ -1,8 +1,8 @@
 # Soohan
 
-Soohan is a Bass and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metro Baltimore, Baltimore on Sat, 26 Dec 2026.
+Soohan is a Bass and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metro Baltimore, Baltimore on Sat, 26 Dec 2026.
 
-Soohan is a bass and ambient artist based in United States of America, with 7 gigs on soundcheck across Baltimore, Los Angeles, San Diego and San Francisco/Oakland and 1 more. Often billed alongside Anton Tumas, DA NA and DJ Dan. Next up: Metro Baltimore, Baltimore on Sat 26 Dec.
+Soohan is a bass and afrobeats artist based in United States of America, with 7 gigs on soundcheck across Baltimore, Los Angeles, San Diego and San Francisco/Oakland and 1 more. Often billed alongside Anton Tumas, DA NA and dela Moon. Next up: Metro Baltimore, Baltimore on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Soohan is a bass and ambient artist based in United States of America, with 7 gi
 
 ## Shares bills with
 
-Anton Tumas, DA NA, DJ Dan
+Anton Tumas, DA NA, dela Moon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soohan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soohan/)*

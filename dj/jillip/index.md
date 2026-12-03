@@ -1,6 +1,6 @@
 # Jilli P
 
-Jilli P is a Afrobeat and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hotel Downtown Mexico, Mexico City on Thu, 31 Dec 2026.
+Jilli P is a Afrobeat and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hotel Downtown Mexico, Mexico City on Thu, 31 Dec 2026.
 
 Jilli P is an afrobeat and hip-hop artist based in Mexico, with 4 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, The Bradley Way and B.Smile. Next up: Hotel Downtown Mexico, Mexico City on Thu 31 Dec.
 
@@ -20,4 +20,4 @@ Jilli P is an afrobeat and hip-hop artist based in Mexico, with 4 gigs on soundc
 
 Dj Dizam, The Bradley Way, B.Smile
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jillip/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jillip/)*

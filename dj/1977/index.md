@@ -1,6 +1,6 @@
 # 1977
 
-1977 is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Temp., Bangkok on Wed, 23 Dec 2026.
+1977 is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Temp., Bangkok on Wed, 23 Dec 2026.
 
 1977 is a house and deep house artist based in France, with 8 gigs on soundcheck across Bangkok. Often billed alongside Takamichi, GAOLAO and DJ Zombie. Next up: Bar Temp., Bangkok on Wed 23 Dec.
 
@@ -24,4 +24,4 @@
 
 Takamichi, GAOLAO, DJ Zombie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1977/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1977/)*

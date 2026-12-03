@@ -1,14 +1,15 @@
 # Fabrizio Mammarella
 
-Fabrizio Mammarella is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Upload Barcelona, Barcelona on Sat, 19 Dec 2026.
+Fabrizio Mammarella is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Upload Barcelona, Barcelona on Sat, 19 Dec 2026.
 
-Fabrizio Mammarella is a house and techno artist based in Italy, with 110 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 30 more. Often billed alongside Giulia Gutterer, Franz Scala and Charlie. Next up: Sala Upload Barcelona, Barcelona on Sat 19 Dec.
+Fabrizio Mammarella is a house and techno artist based in Italy, with 111 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 30 more. Often billed alongside Giulia Gutterer, Franz Scala and Charlie. Next up: Sala Upload Barcelona, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Sala Upload Barcelona | Barcelona |
+| Fri, 15 Jan 2027 | RSO.BERLIN | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Fabrizio Mammarella is a house and techno artist based in Italy, with 110 gigs o
 
 Giulia Gutterer, Franz Scala, Charlie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabriziomammarella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabriziomammarella/)*

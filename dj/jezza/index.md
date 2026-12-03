@@ -1,6 +1,6 @@
 # Jezza
 
-Jezza is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DO Not Disturb, London on Sat, 5 Dec 2026.
+Jezza is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DO Not Disturb, London on Sat, 5 Dec 2026.
 
 Jezza is an afro house and house artist based in Belgium, with 17 gigs on soundcheck across Amsterdam, Dublin and London. Often billed alongside AliTR, Yoel Telyaz and Black Traffic. Next up: DO Not Disturb, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jezza is an afro house and house artist based in Belgium, with 17 gigs on soundc
 
 AliTR, Yoel Telyaz, Black Traffic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jezza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jezza/)*

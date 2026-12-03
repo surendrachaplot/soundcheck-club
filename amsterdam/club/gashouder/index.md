@@ -1,6 +1,6 @@
 # GASHOUDER
 
-GASHOUDER is a music venue in Amsterdam with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Gashouder presents: New Year" on Thu, 31 Dec 2026.
+GASHOUDER is a music venue in Amsterdam with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Gashouder presents: New Year" on Thu, 31 Dec 2026.
 
 GASHOUDER is a music venue in Amsterdam listed on soundcheck. 3 upcoming gigs, with line-ups including 999999999, Benny Rodrigues, CARISTA and Charlie Sparks and 2 more. See dates, start times and who's playing. Klönneplein 1, 1014 DD Amsterdam, Netherlands.
 
@@ -16,4 +16,4 @@ GASHOUDER is a music venue in Amsterdam listed on soundcheck. 3 upcoming gigs, w
 
 Klönneplein 1, 1014 DD Amsterdam, Netherlands, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/gashouder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/gashouder/)*

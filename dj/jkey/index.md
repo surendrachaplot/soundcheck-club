@@ -1,6 +1,6 @@
 # J Key
 
-J Key is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Wed, 16 Dec 2026.
+J Key is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Wed, 16 Dec 2026.
 
 J Key is a house and disco artist based in United States of America, with 17 gigs on soundcheck across Barcelona, Miami, San Francisco Oakland and San Francisco/Oakland. Often billed alongside LEDET, Soulfunky and DJ M3. Next up: F8 1192 Folsom, San Francisco/Oakland on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ J Key is a house and disco artist based in United States of America, with 17 gig
 
 LEDET, Soulfunky, DJ M3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jkey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jkey/)*

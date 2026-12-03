@@ -1,8 +1,8 @@
 # SMT (2)
 
-SMT (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Club, Buenos Aires on Sat, 19 Dec 2026.
+SMT (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Club, Buenos Aires on Sat, 19 Dec 2026.
 
-SMT is a techno and trance artist based in Argentina, with 23 gigs on soundcheck across Buenos Aires, Peru and Santiago. Often billed alongside Bondarük, HERS and Gaston Fiore. Next up: Under Club, Buenos Aires on Sat 19 Dec.
+SMT is a techno and trance artist based in Argentina, with 23 gigs on soundcheck across Buenos Aires, Peru and Santiago. Often billed alongside Bondarük, HERS and cufaxx. Next up: Under Club, Buenos Aires on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SMT is a techno and trance artist based in Argentina, with 23 gigs on soundcheck
 
 ## Shares bills with
 
-Bondarük, HERS, Gaston Fiore
+Bondarük, HERS, cufaxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smt-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smt-2/)*

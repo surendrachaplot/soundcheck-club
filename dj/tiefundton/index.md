@@ -1,6 +1,6 @@
 # Tiefundton
 
-Tiefundton is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
+Tiefundton is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
 
 Tiefundton is a techno and trance artist based in Germany, with 38 gigs on soundcheck across Augsburg, Berlin, Cologne and Dortmund / Essen and 7 more. Often billed alongside TAKTSTÖRER, Patrick Scuro and Thomas Lizzara. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Tiefundton is a techno and trance artist based in Germany, with 38 gigs on sound
 
 TAKTSTÖRER, Patrick Scuro, Thomas Lizzara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiefundton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiefundton/)*

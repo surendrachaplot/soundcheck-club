@@ -1,8 +1,8 @@
 # Odd Familiar
 
-Odd Familiar is a House and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Sat, 19 Dec 2026.
+Odd Familiar is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bambi's, Toronto on Sat, 19 Dec 2026.
 
-Odd Familiar is a house and experimental artist based in United Kingdom, with 8 gigs on soundcheck across London, Tokyo and Toronto. Often billed alongside Madelic, AKWA and Armând. Next up: Bambi's, Toronto on Sat 19 Dec.
+Odd Familiar is a house and electro artist based in United Kingdom, with 8 gigs on soundcheck across London, Tokyo and Toronto. Often billed alongside Madelic, AKWA and Armând. Next up: Bambi's, Toronto on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Odd Familiar is a house and experimental artist based in United Kingdom, with 8 
 
 Madelic, AKWA, Armând
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oddfamiliar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oddfamiliar/)*

@@ -1,8 +1,8 @@
 # Timstagram
 
-Timstagram is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Absturz, Leipzig on Sat, 5 Dec 2026.
+Timstagram is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Absturz, Leipzig on Sat, 5 Dec 2026.
 
-Timstagram is a techno and trance artist based in Germany, with 22 gigs on soundcheck across Leipzig. Often billed alongside DZBL, DJ Schnürschuh and KETA PERRY. Next up: Absturz, Leipzig on Sat 5 Dec.
+Timstagram is a techno and trance artist based in Germany, with 22 gigs on soundcheck across Leipzig. Often billed alongside DZBL, DJ Schnürschuh and itsadisasta. Next up: Absturz, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Timstagram is a techno and trance artist based in Germany, with 22 gigs on sound
 
 ## Shares bills with
 
-DZBL, DJ Schnürschuh, KETA PERRY
+DZBL, DJ Schnürschuh, itsadisasta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timstagram/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/timstagram/)*

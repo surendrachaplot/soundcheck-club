@@ -1,8 +1,8 @@
 # Łomża
 
-Łomża is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 12 Dec 2026.
+Łomża is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 12 Dec 2026.
 
-Łomża is a techno and house artist based in Poland, with 6 gigs on soundcheck across Warsaw. Often billed alongside Pancha, Dynamic Goose and BEXA. Next up: K-Bar Powiśle, Warsaw on Sat 12 Dec.
+Łomża is a techno and electro artist based in Poland, with 6 gigs on soundcheck across Warsaw. Often billed alongside Pancha, Dynamic Goose and BEXA. Next up: K-Bar Powiśle, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@
 
 Pancha, Dynamic Goose, BEXA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lomza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lomza/)*

@@ -1,6 +1,6 @@
 # Pseudobaul
 
-Pseudobaul is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
+Pseudobaul is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
 
 Pseudobaul is a house and minimal artist based in South Korea, with 111 gigs on soundcheck across Seoul. Often billed alongside Haemi Park, DJ Funny and SINAHILL. Next up: Stoked&stoned, Seoul on Mon 30 Nov.
 
@@ -26,4 +26,4 @@ Pseudobaul is a house and minimal artist based in South Korea, with 111 gigs on 
 
 Haemi Park, DJ Funny, SINAHILL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pseudobaul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pseudobaul/)*

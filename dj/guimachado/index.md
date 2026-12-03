@@ -1,0 +1,28 @@
+# Gui Machado
+
+Gui Machado is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - East Williamsburg, New York City on Thu, 31 Dec 2026.
+
+Gui Machado is a house and techno artist based in Brazil, with 52 gigs on soundcheck across Miami, New York City and Rio de Janeiro. Often billed alongside Kiyoshi, Omer Mil and Armii1n. Next up: TBA - East Williamsburg, New York City on Thu 31 Dec.
+
+## Upcoming shows
+
+| Date | Venue | City |
+| --- | --- | --- |
+| Thu, 31 Dec 2026 | TBA - East Williamsburg | New York City |
+
+## Recently played
+
+- TBA - East Williamsburg, New York City · Sat, 31 Oct 2026
+- Outer Heaven, New-york-city · Sat, 3 Oct 2026
+- Green Room NYC, New York City · Sun, 20 Sept 2026
+- Green Room NYC, New York City · Fri, 21 Aug 2026
+- Outer Heaven, New York City · Fri, 7 Aug 2026
+- Green Room NYC, New York City · Fri, 24 Jul 2026
+- Green Room NYC, New York City · Fri, 12 Jun 2026
+- H0L0, New York City · Sat, 30 May 2026
+
+## Shares bills with
+
+Kiyoshi, Omer Mil, Armii1n
+
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guimachado/)*

@@ -1,6 +1,6 @@
 # Arca
 
-Arca is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hialeah Park Casino, Miami on Fri, 4 Dec 2026.
+Arca is a Experimental and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hialeah Park Casino, Miami on Fri, 4 Dec 2026.
 
 Arca is an experimental and electronica artist based in United States of America, with 39 gigs on soundcheck across Athens, Barcelona, Berlin and Buenos Aires and 15 more. Often billed alongside Nick León, Mica Levi and Juliana Huxtable. Next up: Hialeah Park Casino, Miami on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Arca is an experimental and electronica artist based in United States of America
 
 Nick León, Mica Levi, Juliana Huxtable
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arca/)*

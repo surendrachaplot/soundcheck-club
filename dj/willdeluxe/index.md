@@ -1,8 +1,8 @@
 # Will Deluxe
 
-Will Deluxe is a House and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Switch Bar, Barcelona on Fri, 4 Dec 2026.
+Will Deluxe is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch Bar, Barcelona on Fri, 4 Dec 2026.
 
-Will Deluxe is a house and ebm artist based in Spain, with 15 gigs on soundcheck across Barcelona. Often billed alongside Triad (Es), Akainu and Ale Hope. Next up: Switch Bar, Barcelona on Fri 4 Dec.
+Will Deluxe is a house and deep house artist based in Spain, with 15 gigs on soundcheck across Barcelona. Often billed alongside Triad (Es), Akainu and Ale Hope. Next up: Switch Bar, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Will Deluxe is a house and ebm artist based in Spain, with 15 gigs on soundcheck
 
 Triad (Es), Akainu, Ale Hope
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willdeluxe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willdeluxe/)*

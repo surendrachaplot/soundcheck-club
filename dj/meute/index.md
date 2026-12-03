@@ -1,8 +1,8 @@
 # MEUTE
 
-MEUTE is a Techno and Progressive House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
+MEUTE is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Foothills of Nandi, Karahalli, Bangalore on Sat, 5 Dec 2026.
 
-MEUTE is a techno and progressive house artist based in Germany, with 22 gigs on soundcheck across Amsterdam, Bangalore, Barcelona and Bologna and 13 more. Often billed alongside FISHER, Joris Voorn and KOMPROMAT. Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
+MEUTE is a techno and electronica artist based in Germany, with 22 gigs on soundcheck across Amsterdam, Bangalore, Barcelona and Bologna and 13 more. Often billed alongside FISHER, Joris Voorn and Kalash. Next up: TBA - Foothills of Nandi, Karahalli, Bangalore on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ MEUTE is a techno and progressive house artist based in Germany, with 22 gigs on
 
 ## Shares bills with
 
-FISHER, Joris Voorn, KOMPROMAT
+FISHER, Joris Voorn, Kalash
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meute/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/meute/)*

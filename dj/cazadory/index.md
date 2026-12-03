@@ -1,6 +1,6 @@
 # cazadory
 
-cazadory is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mr. Nancy’s, New York City on Sat, 5 Dec 2026.
+cazadory is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mr. Nancy’s, New York City on Sat, 5 Dec 2026.
 
 cazadory is a club and techno artist based in United States of America, with 16 gigs on soundcheck across New York City. Often billed alongside dj wagner, WADDLE and Antide. Next up: Mr. Nancy’s, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ cazadory is a club and techno artist based in United States of America, with 16 
 
 dj wagner, WADDLE, Antide
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cazadory/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cazadory/)*

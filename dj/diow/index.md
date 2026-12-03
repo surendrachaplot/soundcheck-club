@@ -1,8 +1,8 @@
 # DIOW
 
-DIOW is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Sun, 13 Dec 2026.
+DIOW is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Sun, 13 Dec 2026.
 
-DIOW is a techno and hardcore artist based in Spain, with 20 gigs on soundcheck across Madrid. Often billed alongside Reitze, JRG and 3polar. Next up: Skin Club, Madrid on Sun 13 Dec.
+DIOW is a techno and electro artist based in Spain, with 20 gigs on soundcheck across Madrid. Often billed alongside Reitze, JRG and 3polar. Next up: Skin Club, Madrid on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DIOW is a techno and hardcore artist based in Spain, with 20 gigs on soundcheck 
 
 Reitze, JRG, 3polar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diow/)*

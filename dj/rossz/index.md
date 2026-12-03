@@ -1,8 +1,8 @@
 # ROSS z
 
-ROSS z is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bridge 48, Barcelona on Thu, 3 Dec 2026.
+ROSS z is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bridge 48, Barcelona on Thu, 3 Dec 2026.
 
-ROSS z is a techno and tech house artist based in Italy, with 24 gigs on soundcheck across Barcelona, Berlin and Lausanne. Often billed alongside Freeka, DD.MATTS and Miguel Silva. Next up: Bridge 48, Barcelona on Thu 3 Dec.
+ROSS z is a techno and minimal techno artist based in Italy, with 24 gigs on soundcheck across Barcelona, Berlin and Lausanne. Often billed alongside Freeka, DD.MATTS and Miguel Silva. Next up: Bridge 48, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ ROSS z is a techno and tech house artist based in Italy, with 24 gigs on soundch
 
 Freeka, DD.MATTS, Miguel Silva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rossz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rossz/)*

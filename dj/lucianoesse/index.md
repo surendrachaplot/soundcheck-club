@@ -1,8 +1,8 @@
 # Luciano Esse
 
-Luciano Esse is a Minimal Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cocoricò, North on Thu, 31 Dec 2026.
+Luciano Esse is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cocoricò, North on Thu, 31 Dec 2026.
 
-Luciano Esse is a minimal techno and tech house artist based in Italy, with 7 gigs on soundcheck across Barcelona, Florence, Milan and North and 2 more. Often billed alongside 999999999, Alarico and Alignment. Next up: Cocoricò, North on Thu 31 Dec.
+Luciano Esse is an electronica and house artist based in Italy, with 7 gigs on soundcheck across Barcelona, Florence, Milan and North and 2 more. Often billed alongside 999999999, Alarico and Alignment. Next up: Cocoricò, North on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Luciano Esse is a minimal techno and tech house artist based in Italy, with 7 gi
 
 999999999, Alarico, Alignment
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucianoesse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucianoesse/)*

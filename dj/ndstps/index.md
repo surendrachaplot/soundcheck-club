@@ -1,8 +1,8 @@
 # NDSTPS
 
-NDSTPS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EL SÓTANO, Madrid on Thu, 17 Dec 2026.
+NDSTPS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EL SÓTANO, Madrid on Thu, 17 Dec 2026.
 
-NDSTPS is a techno and house artist based in Spain, with 29 gigs on soundcheck across Amsterdam, Berlin and Madrid. Often billed alongside Yeiks, BENZA and Reptile (ES). Next up: EL SÓTANO, Madrid on Thu 17 Dec.
+NDSTPS is a techno and house artist based in Spain, with 29 gigs on soundcheck across Amsterdam, Berlin and Madrid. Often billed alongside Yeiks, BENZA and exuvia. Next up: EL SÓTANO, Madrid on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ NDSTPS is a techno and house artist based in Spain, with 29 gigs on soundcheck a
 
 ## Shares bills with
 
-Yeiks, BENZA, Reptile (ES)
+Yeiks, BENZA, exuvia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ndstps/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ndstps/)*

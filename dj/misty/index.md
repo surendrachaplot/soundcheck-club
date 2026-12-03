@@ -1,8 +1,8 @@
 # Misty
 
-Misty is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
+Misty is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
 
-Misty is a techno and house artist based in Egypt, with 21 gigs on soundcheck across Amsterdam, Auckland, Dubai and Egypt and 7 more. Often billed alongside Cine, Jade and MINERVA. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
+Misty is a house and techno artist based in Egypt, with 21 gigs on soundcheck across Amsterdam, Auckland, Dubai and Egypt and 7 more. Often billed alongside Cine, Jade and Megatronic. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Misty is a techno and house artist based in Egypt, with 21 gigs on soundcheck ac
 
 ## Shares bills with
 
-Cine, Jade, MINERVA
+Cine, Jade, Megatronic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misty/)*

@@ -1,6 +1,6 @@
 # Teen A Teen
 
-Teen A Teen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
+Teen A Teen is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
 
 Teen A Teen is a techno and house artist based in Georgia, with 20 gigs on soundcheck across Berlin, Leipzig, Tbilisi and Warsaw. Often billed alongside Magrra, Mocongo and SADUN. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Teen A Teen is a techno and house artist based in Georgia, with 20 gigs on sound
 
 Magrra, Mocongo, SADUN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teenateen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/teenateen/)*

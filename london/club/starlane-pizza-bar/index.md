@@ -1,6 +1,6 @@
 # Starlane Pizza Bar
 
-Starlane Pizza Bar is a music venue in London with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RED FOX x ROUND ABOUT w/ Terry Francis, Trixie & Dig This" on Fri, 4 Dec 2026.
+Starlane Pizza Bar is a music venue in London with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "RED FOX x ROUND ABOUT w/ Terry Francis, Trixie & Dig This" on Fri, 4 Dec 2026.
 
 Starlane Pizza Bar is a music venue in London listed on soundcheck. 11 upcoming gigs, with line-ups including 100hz, Analog Disease, Andrea Giudice and Bruno Schmidt and 2 more. See dates, start times and who's playing. 12 Cody Road, E16 4SR London, United Kingdom.
 
@@ -23,4 +23,4 @@ Starlane Pizza Bar is a music venue in London listed on soundcheck. 11 upcoming 
 
 12 Cody Road, E16 4SR London, United Kingdom, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/starlane-pizza-bar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/starlane-pizza-bar/)*

@@ -1,8 +1,8 @@
 # Coda
 
-Coda is a music venue in Toronto with 16 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tommy Phillips + Cam Stockman" on Fri, 4 Dec 2026.
+Coda is a music venue in Toronto with 17 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Tommy Phillips + Cam Stockman" on Fri, 4 Dec 2026.
 
-Coda is a music venue in Toronto listed on soundcheck. 16 upcoming gigs, with line-ups including Addy, Batiste, Cam Stockman and CRISTI:ANA and 2 more. See dates, start times and who's playing. 794 Bathurst St.
+Coda is a music venue in Toronto listed on soundcheck. 17 upcoming gigs, with line-ups including Addy, Batiste, Cam Stockman and CRISTI:ANA and 2 more. See dates, start times and who's playing. 794 Bathurst St.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Coda is a music venue in Toronto listed on soundcheck. 16 upcoming gigs, with li
 
 794 Bathurst St, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/coda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/coda/)*

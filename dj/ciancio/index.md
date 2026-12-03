@@ -1,6 +1,6 @@
 # Ciancio
 
-Ciancio is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alcazar Live, Rome on Fri, 4 Dec 2026.
+Ciancio is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Alcazar Live, Rome on Fri, 4 Dec 2026.
 
 Ciancio is a deep house and house artist based in Italy, with 31 gigs on soundcheck across Madrid, Milan and Rome. Often billed alongside Oceanwax, FADDY and Lorenzo Dada. Next up: Alcazar Live, Rome on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Ciancio is a deep house and house artist based in Italy, with 31 gigs on soundch
 
 Oceanwax, FADDY, Lorenzo Dada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ciancio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ciancio/)*

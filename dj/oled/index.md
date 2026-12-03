@@ -1,8 +1,8 @@
 # OLED
 
-OLED is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Wed, 30 Dec 2026.
+OLED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DSTRKT Club Berlin, Berlin on Wed, 30 Dec 2026.
 
-OLED is a trance and techno artist based in Germany, with 21 gigs on soundcheck across Berlin. Often billed alongside elvito, Sievert Serviert and Alex Friday. Next up: DSTRKT Club Berlin, Berlin on Wed 30 Dec.
+OLED is a techno and trance artist based in Germany, with 21 gigs on soundcheck across Berlin. Often billed alongside elvito, Sievert Serviert and Alex Friday. Next up: DSTRKT Club Berlin, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ OLED is a trance and techno artist based in Germany, with 21 gigs on soundcheck 
 
 elvito, Sievert Serviert, Alex Friday
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oled/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oled/)*

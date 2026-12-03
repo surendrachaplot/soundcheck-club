@@ -1,8 +1,8 @@
 # BOOTHBUNNY
 
-BOOTHBUNNY is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mikropol, Berlin on Sat, 16 Jan 2027.
+BOOTHBUNNY is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mikropol, Berlin on Sat, 16 Jan 2027.
 
-BOOTHBUNNY is a trance and techno artist based in Germany, with 10 gigs on soundcheck across Amsterdam, Berlin and Hamburg. Often billed alongside NØVEX (DE), djst4rlight and AISHA. Next up: Mikropol, Berlin on Sat 16 Jan.
+BOOTHBUNNY is a techno and trance artist based in Germany, with 10 gigs on soundcheck across Amsterdam, Berlin and Hamburg. Often billed alongside djst4rlight, NØVEX (DE) and Aether.Olivier. Next up: Mikropol, Berlin on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ BOOTHBUNNY is a trance and techno artist based in Germany, with 10 gigs on sound
 
 ## Shares bills with
 
-NØVEX (DE), djst4rlight, AISHA
+djst4rlight, NØVEX (DE), Aether.Olivier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boothbunny/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boothbunny/)*

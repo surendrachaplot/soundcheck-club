@@ -1,6 +1,6 @@
 # Nam Phùng
 
-Nam Phùng is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Fri, 11 Dec 2026.
+Nam Phùng is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unmute, Hanoi on Fri, 11 Dec 2026.
 
 Nam Phùng is a techno and house artist based in Vietnam, with 28 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside Emmytee, Komga and Lam Dao. Next up: Unmute, Hanoi on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Nam Phùng is a techno and house artist based in Vietnam, with 28 gigs on soundc
 
 Emmytee, Komga, Lam Dao
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/namphung/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/namphung/)*

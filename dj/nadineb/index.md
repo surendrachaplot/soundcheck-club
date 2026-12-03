@@ -1,6 +1,6 @@
 # Nadine B
 
-Nadine B is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lucky Cat, Sydney on Fri, 4 Dec 2026.
+Nadine B is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lucky Cat, Sydney on Fri, 4 Dec 2026.
 
 Nadine B is a techno and progressive house artist based in Lebanon, with 20 gigs on soundcheck across Sydney. Often billed alongside LIIA, PAPCO and Aaiste. Next up: The Lucky Cat, Sydney on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Nadine B is a techno and progressive house artist based in Lebanon, with 20 gigs
 
 LIIA, PAPCO, Aaiste
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadineb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadineb/)*

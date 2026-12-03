@@ -1,6 +1,6 @@
 # Felizeta
 
-Felizeta is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
+Felizeta is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Boho House Wynwood, Miami on Sat, 5 Dec 2026.
 
 Felizeta is a techno and trance artist based in Argentina, with 20 gigs on soundcheck across Miami. Often billed alongside DomnRob, Kevin Bithell and Madison Kay. Next up: Boho House Wynwood, Miami on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Felizeta is a techno and trance artist based in Argentina, with 20 gigs on sound
 
 DomnRob, Kevin Bithell, Madison Kay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felizeta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felizeta/)*

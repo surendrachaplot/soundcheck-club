@@ -1,8 +1,8 @@
 # Sin City
 
-Sin City is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Fri, 18 Dec 2026.
+Sin City is a Electronica and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bambi's, Toronto on Fri, 18 Dec 2026.
 
-Sin City is an electronica and experimental artist based in Canada, with 5 gigs on soundcheck across Toronto. Often billed alongside Alister Johnson, Vjollca and Chiara. Next up: Bambi's, Toronto on Fri 18 Dec.
+Sin City is an electronica and acid artist based in Canada, with 5 gigs on soundcheck across Toronto. Often billed alongside Alister Johnson, Vjollca and badtrpboi. Next up: Bambi's, Toronto on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Sin City is an electronica and experimental artist based in Canada, with 5 gigs 
 
 ## Shares bills with
 
-Alister Johnson, Vjollca, Chiara
+Alister Johnson, Vjollca, badtrpboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sincity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sincity/)*

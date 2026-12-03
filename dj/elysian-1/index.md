@@ -1,6 +1,6 @@
 # Elysian (1)
 
-Elysian (1) is a Club and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Premises, Chicago on Sat, 5 Dec 2026.
+Elysian (1) is a Club and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Premises, Chicago on Sat, 5 Dec 2026.
 
 Elysian is a club and ghetto tech artist based in United States of America, with 8 gigs on soundcheck across Boston, Chicago, Mykonos and New York City. Often billed alongside Christinathesaintt, proswervez and zzzzach. Next up: TBA - Premises, Chicago on Sat 5 Dec.
 
@@ -24,4 +24,4 @@ Elysian is a club and ghetto tech artist based in United States of America, with
 
 Christinathesaintt, proswervez, zzzzach
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elysian-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elysian-1/)*

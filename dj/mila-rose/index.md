@@ -1,8 +1,8 @@
 # Mila-Rose
 
-Mila-Rose is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Old Town, Woodstock, Cape Town on Sat, 19 Dec 2026.
+Mila-Rose is a Afro House and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Old Town, Woodstock, Cape Town on Sat, 19 Dec 2026.
 
-Mila-Rose is an afro house and afro tech artist based in South Africa, with 10 gigs on soundcheck across Cape Town and London. Often billed alongside Avi Subban, Dwson and STOFFELA. Next up: Old Town, Woodstock, Cape Town on Sat 19 Dec.
+Mila-Rose is an afro house and afro tech artist based in South Africa, with 10 gigs on soundcheck across Cape Town and London. Often billed alongside Avi Subban, blaqkongo and Dwson. Next up: Old Town, Woodstock, Cape Town on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mila-Rose is an afro house and afro tech artist based in South Africa, with 10 g
 
 ## Shares bills with
 
-Avi Subban, Dwson, STOFFELA
+Avi Subban, blaqkongo, Dwson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mila-rose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mila-rose/)*

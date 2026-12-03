@@ -1,6 +1,6 @@
 # Tiago Carvalho
 
-Tiago Carvalho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Thu, 10 Dec 2026.
+Tiago Carvalho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 5A, Lisbon on Thu, 10 Dec 2026.
 
 Tiago Carvalho is a house and techno artist based in Portugal, with 38 gigs on soundcheck across Lisbon and Porto. Often billed alongside Diana Oliveira, David Moreira and Miguel Nery. Next up: 5A, Lisbon on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Tiago Carvalho is a house and techno artist based in Portugal, with 38 gigs on s
 
 Diana Oliveira, David Moreira (2), Miguel Nery
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagocarvalho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiagocarvalho/)*

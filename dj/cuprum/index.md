@@ -1,6 +1,6 @@
 # cuprum
 
-cuprum is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nué Seoul, Seoul on Fri, 4 Dec 2026.
+cuprum is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nué Seoul, Seoul on Fri, 4 Dec 2026.
 
 cuprum is a house and techno artist based in South Korea, with 13 gigs on soundcheck across Seoul. Often billed alongside Aiden Lee, 01 and Mingsturn. Next up: Nué Seoul, Seoul on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ cuprum is a house and techno artist based in South Korea, with 13 gigs on soundc
 
 Aiden Lee, 01 (1), Mingsturn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuprum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cuprum/)*

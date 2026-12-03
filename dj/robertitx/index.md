@@ -1,8 +1,8 @@
 # Robertitx
 
-Robertitx is a Latin Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Walter Where?House, Phoenix on Sat, 24 Apr 2027.
+Robertitx is a Club and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Walter Where?House, Phoenix on Sat, 24 Apr 2027.
 
-Robertitx is a latin bass and club artist based in United States of America, with 12 gigs on soundcheck across Boston, California, Los Angeles and Phoenix and 1 more. Often billed alongside Diablito, Pondi Map and Oscat. Next up: Walter Where?House, Phoenix on Sat 24 Apr.
+Robertitx is a club and latin bass artist based in United States of America, with 12 gigs on soundcheck across Boston, California, Los Angeles and Phoenix and 1 more. Often billed alongside Diablito, Pondi Map and Oscat. Next up: Walter Where?House, Phoenix on Sat 24 Apr.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Robertitx is a latin bass and club artist based in United States of America, wit
 
 Diablito, Pondi Map, Oscat (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertitx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertitx/)*

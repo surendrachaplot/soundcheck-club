@@ -1,8 +1,8 @@
 # All Of Me
 
-All Of Me is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Orla 21, Rio de Janeiro on Sat, 26 Dec 2026.
+All Of Me is a Progressive House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Orla 21, Rio de Janeiro on Sat, 26 Dec 2026.
 
-All Of Me is a progressive house and techno artist based in Brazil, with 6 gigs on soundcheck across Rio de Janeiro. Often billed alongside Doguez, Reiko and D-Nox. Next up: Orla 21, Rio de Janeiro on Sat 26 Dec.
+All Of Me is a progressive house and techno artist based in Brazil, with 6 gigs on soundcheck across Rio de Janeiro. Often billed alongside Doguez, Reiko and call_me_rapha. Next up: Orla 21, Rio de Janeiro on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ All Of Me is a progressive house and techno artist based in Brazil, with 6 gigs 
 
 ## Shares bills with
 
-Doguez, Reiko, D-Nox
+Doguez, Reiko, call_me_rapha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allofme/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allofme/)*

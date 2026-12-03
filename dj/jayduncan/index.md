@@ -1,14 +1,15 @@
 # Jay Duncan
 
-Jay Duncan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gaffe, London on Sat, 12 Dec 2026.
+Jay Duncan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gaffe, London on Sat, 12 Dec 2026.
 
-Jay Duncan is a techno and house artist based in United Kingdom, with 76 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 13 more. Often billed alongside Lukas Wigflex, Bethan and FAFF. Next up: Gaffe, London on Sat 12 Dec.
+Jay Duncan is a techno and house artist based in United Kingdom, with 77 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 13 more. Often billed alongside Lukas Wigflex, babyschön and Bethan. Next up: Gaffe, London on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Gaffe | London |
+| Thu, 31 Dec 2026 | Tresor / Globus | Berlin |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Jay Duncan is a techno and house artist based in United Kingdom, with 76 gigs on
 
 ## Shares bills with
 
-Lukas Wigflex, Bethan, FAFF
+Lukas Wigflex, babyschön, Bethan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayduncan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayduncan/)*

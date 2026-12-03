@@ -1,8 +1,8 @@
 # Fox (US)
 
-Fox (US) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 12 Dec 2026.
+Fox (US) is a House and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Sat, 12 Dec 2026.
 
-Fox (US) is a house and techno artist based in United States of America, with 33 gigs on soundcheck across Barcelona, Bristol, Copenhagen and Leeds and 11 more. Often billed alongside CBS, PC (MX) and ROKU. Next up: TRANSMISSION DC, Washington DC on Sat 12 Dec.
+Fox (US) is a house and drum & bass artist based in United States of America, with 33 gigs on soundcheck across Barcelona, Bristol, Copenhagen and Leeds and 11 more. Often billed alongside CBS, PC (MX) and ROKU. Next up: TRANSMISSION DC, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Fox (US) is a house and techno artist based in United States of America, with 33
 
 CBS, PC (MX), ROKU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fox-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fox-us/)*

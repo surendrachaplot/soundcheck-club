@@ -1,6 +1,6 @@
 # Doug Gomez
 
-Doug Gomez is a Afro House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
+Doug Gomez is a Afro House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
 
 Doug Gomez is an afro house and deep house artist, with 5 gigs on soundcheck across Alicante, Chicago, Detroit and London and 1 more. Often billed alongside Rap Saunders, Alton Miller and Alvin Shavers. Next up: Hotel Montepiedra, Alicante on Thu 27 May.
 
@@ -21,4 +21,4 @@ Doug Gomez is an afro house and deep house artist, with 5 gigs on soundcheck acr
 
 Rap Saunders, Alton Miller, Alvin Shavers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/douggomez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/douggomez/)*

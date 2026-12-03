@@ -1,8 +1,8 @@
 # Kid Simius
 
-Kid Simius is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 5 Dec 2026.
+Kid Simius is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 5 Dec 2026.
 
-Kid Simius is a house and techno artist based in Spain, with 59 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 26 more. Often billed alongside Sarah Wild, Biesmans and Natalie Robinson. Next up: Studio Club Malaga, Malaga on Sat 5 Dec.
+Kid Simius is a house and techno artist based in Spain, with 59 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 26 more. Often billed alongside Sarah Wild, Biesmans and julës jay. Next up: Studio Club Malaga, Malaga on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Kid Simius is a house and techno artist based in Spain, with 59 gigs on soundche
 
 ## Shares bills with
 
-Sarah Wild, Biesmans, Natalie Robinson
+Sarah Wild, Biesmans, julës jay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidsimius/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidsimius/)*

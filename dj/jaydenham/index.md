@@ -1,8 +1,8 @@
 # Jay Denham
 
-Jay Denham is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nowadays, New York City on Sat, 19 Dec 2026.
+Jay Denham is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nowadays, New York City on Sat, 19 Dec 2026.
 
-Jay Denham is a techno and electro artist based in United States of America, with 10 gigs on soundcheck across Detroit, New York City and San Francisco/Oakland. Often billed alongside BMG, Bileebob and Claude Young. Next up: Nowadays, New York City on Sat 19 Dec.
+Jay Denham is a techno and electro artist based in United States of America, with 10 gigs on soundcheck across Detroit, New York City and San Francisco/Oakland. Often billed alongside Bileebob, BMG and Claude Young. Next up: Nowadays, New York City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jay Denham is a techno and electro artist based in United States of America, wit
 
 ## Shares bills with
 
-BMG, Bileebob, Claude Young
+Bileebob, BMG, Claude Young
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaydenham/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaydenham/)*

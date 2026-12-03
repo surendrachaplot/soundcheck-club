@@ -1,6 +1,6 @@
 # Eric D. Clark
 
-Eric D. Clark is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Thu, 3 Dec 2026.
+Eric D. Clark is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Thu, 3 Dec 2026.
 
 Eric D. Clark is a house and deep house artist based in United States of America, with 37 gigs on soundcheck across Berlin, Hamburg, Lisbon and Los Angeles and 2 more. Often billed alongside DJ KILLING, Haider and travaspango. Next up: Kater, Berlin on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Eric D. Clark is a house and deep house artist based in United States of America
 
 DJ KILLING, Haider, travaspango
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericd.clark/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericd.clark/)*

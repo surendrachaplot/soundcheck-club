@@ -1,14 +1,15 @@
 # kyo (3)
 
-kyo (3) is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Osaka, Osaka on Sat, 19 Dec 2026.
+kyo (3) is a Garage and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Osaka, Osaka on Sat, 19 Dec 2026.
 
-kyo is a garage and bass artist based in Japan, with 15 gigs on soundcheck across Chubu, Osaka, Seoul and Tokyo. Often billed alongside Genick, MOOTOE and Jacotanu. Next up: Circus Osaka, Osaka on Sat 19 Dec.
+kyo is a garage and bass artist based in Japan, with 16 gigs on soundcheck across Chubu, Osaka, Seoul and Tokyo. Often billed alongside Genick, MOOTOE and Jacotanu. Next up: Circus Osaka, Osaka on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Circus Osaka | Osaka |
+| Fri, 25 Dec 2026 | Circus Osaka | Osaka |
 | Sat, 26 Dec 2026 | Club JB's | Chubu |
 | Sun, 27 Dec 2026 | club asia | Tokyo |
 
@@ -27,4 +28,4 @@ kyo is a garage and bass artist based in Japan, with 15 gigs on soundcheck acros
 
 Genick, MOOTOE, Jacotanu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyo-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyo-3/)*

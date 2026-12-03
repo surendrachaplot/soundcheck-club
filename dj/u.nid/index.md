@@ -1,8 +1,8 @@
 # U.NID
 
-U.NID is a Tech House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Couleur Locale, Athens on Sat, 5 Dec 2026.
+U.NID is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Couleur Locale, Athens on Sat, 5 Dec 2026.
 
-U.NID is a tech house and deep house artist based in Greece, with 15 gigs on soundcheck across Athens and Seoul. Often billed alongside KikoMike, ReZo and CJ Jeff. Next up: Couleur Locale, Athens on Sat 5 Dec.
+U.NID is a deep house and tech house artist based in Greece, with 15 gigs on soundcheck across Athens and Seoul. Often billed alongside KikoMike, ReZo and badassgatsby. Next up: Couleur Locale, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ U.NID is a tech house and deep house artist based in Greece, with 15 gigs on sou
 
 ## Shares bills with
 
-KikoMike, ReZo, CJ Jeff
+KikoMike, ReZo, badassgatsby
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/u.nid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/u.nid/)*

@@ -1,6 +1,6 @@
 # Toldi Klub
 
-Toldi Klub is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CONTIGO IS BACK!" on Thu, 3 Dec 2026.
+Toldi Klub is a music venue in Budapest with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "CONTIGO IS BACK!" on Thu, 3 Dec 2026.
 
 Toldi Klub is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, with line-ups including AIRKEY, Chrom, Cvrdwell and Daniel Santiago and 2 more. See dates, start times and who's playing. Bajcsy-Zsilinszky út 36-38, 1054 Budapest.
 
@@ -21,4 +21,4 @@ Toldi Klub is a music venue in Budapest listed on soundcheck. 8 upcoming gigs, w
 
 Bajcsy-Zsilinszky út 36-38, 1054 Budapest, Budapest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/toldi-klub/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/toldi-klub/)*

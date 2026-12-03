@@ -1,6 +1,6 @@
 # Fatzo
 
-Fatzo is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Church Nightclub, Denver on Fri, 4 Dec 2026.
+Fatzo is a House and Tech House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Church Nightclub, Denver on Fri, 4 Dec 2026.
 
 Fatzo is a house and tech house artist based in France, with 146 gigs on soundcheck across Amsterdam, Antwerp, Austin and Bali and 44 more. Often billed alongside Oden, Sam Divine and Danny Howard. Next up: The Church Nightclub, Denver on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Fatzo is a house and tech house artist based in France, with 146 gigs on soundch
 
 Oden, Sam Divine, Danny Howard
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatzo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatzo/)*

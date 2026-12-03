@@ -1,6 +1,6 @@
 # Oneman
 
-Oneman is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fox and Firkin, London on Thu, 31 Dec 2026.
+Oneman is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fox and Firkin, London on Thu, 31 Dec 2026.
 
 Oneman is a garage and bass artist based in United Kingdom, with 94 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 14 more. Often billed alongside RIZ LA TEEF, Lu.Re and Flowdan. Next up: The Fox and Firkin, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Oneman is a garage and bass artist based in United Kingdom, with 94 gigs on soun
 
 RIZ LA TEEF, Lu.Re, Flowdan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oneman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oneman/)*

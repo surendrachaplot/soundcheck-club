@@ -1,6 +1,6 @@
 # Bakked
 
-Bakked is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
+Bakked is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
 Bakked is a house and techno artist based in Italy, with 33 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Denaila, Cristian Sarde and Alex Dima. Next up: Bunker, Turin on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Bakked is a house and techno artist based in Italy, with 33 gigs on soundcheck a
 
 Denaila, Cristian Sarde, Alex Dima
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakked/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bakked/)*

@@ -1,6 +1,6 @@
 # UNLOCKED
 
-UNLOCKED is a music venue in London with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Nervous Records In London: 35 Year Anniversary" on Thu, 3 Dec 2026.
+UNLOCKED is a music venue in London with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Nervous Records In London: 35 Year Anniversary" on Thu, 3 Dec 2026.
 
 UNLOCKED is a music venue in London listed on soundcheck. 5 upcoming gigs, with line-ups including ACID HARRY, Amy Cutter, Black Sun Empire and CJ Mackintosh and 2 more. See dates, start times and who's playing. 118, Curtain Road, London, EC2A 3AY.
 
@@ -18,4 +18,4 @@ UNLOCKED is a music venue in London listed on soundcheck. 5 upcoming gigs, with 
 
 118, Curtain Road, London, EC2A 3AY, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/unlocked/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/unlocked/)*

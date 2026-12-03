@@ -1,8 +1,8 @@
 # Keporkak
 
-Keporkak is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 5 Dec 2026.
+Keporkak is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 5 Dec 2026.
 
-Keporkak is a techno and trance artist based in Slovakia, with 11 gigs on soundcheck across Bratislava and Prague. Often billed alongside MURKEZZI, Fantomass and Barbellay. Next up: Radost Music Club, Bratislava on Sat 5 Dec.
+Keporkak is a techno and gabber artist based in Slovakia, with 11 gigs on soundcheck across Bratislava and Prague. Often billed alongside MURKEZZI, Fantomass and Barbellay. Next up: Radost Music Club, Bratislava on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Keporkak is a techno and trance artist based in Slovakia, with 11 gigs on soundc
 
 MURKEZZI, Fantomass, Barbellay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keporkak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keporkak/)*

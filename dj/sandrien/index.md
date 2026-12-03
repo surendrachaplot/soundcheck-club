@@ -1,8 +1,8 @@
 # Sandrien
 
-Sandrien is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NAR, Utrecht on Fri, 4 Dec 2026.
+Sandrien is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NAR, Utrecht on Fri, 4 Dec 2026.
 
-Sandrien is a techno and house artist based in Netherlands, with 192 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 41 more. Often billed alongside DVS1, JakoJako and Fafi Abdel Nour. Next up: NAR, Utrecht on Fri 4 Dec.
+Sandrien is a techno and house artist based in Netherlands, with 193 gigs on soundcheck across Amsterdam, Athens, Barcelona and Beijing and 41 more. Often billed alongside DVS1, JakoJako and Fafi Abdel Nour. Next up: NAR, Utrecht on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Sandrien is a techno and house artist based in Netherlands, with 192 gigs on sou
 | Fri, 11 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 26 Dec 2026 | PIP Den Haag | The Hague |
 | Fri, 1 Jan 2027 | RADION | Amsterdam |
+| Sat, 13 Feb 2027 | The Bassement | Madrid |
 | Fri, 16 Apr 2027 | TBA - Campground 1H from DTLA | Los-angeles |
 | Fri, 2 Jul 2027 | TBA - Veta Festival, Barruelo de Santullán | North |
 
@@ -31,4 +32,4 @@ Sandrien is a techno and house artist based in Netherlands, with 192 gigs on sou
 
 DVS1, JakoJako, Fafi Abdel Nour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sandrien/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sandrien/)*

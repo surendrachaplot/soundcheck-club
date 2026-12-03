@@ -1,8 +1,8 @@
 # VILLANELLE
 
-VILLANELLE is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DETROIT CLUB, Barcelona on Sun, 27 Dec 2026.
+VILLANELLE is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DETROIT CLUB, Barcelona on Sun, 27 Dec 2026.
 
-VILLANELLE is a techno artist based in Spain, with 3 gigs on soundcheck across Barcelona. Often billed alongside DSNGDMANN, Daryl Kaplan and NX1. Next up: DETROIT CLUB, Barcelona on Sun 27 Dec.
+VILLANELLE is a techno artist based in Spain, with 3 gigs on soundcheck across Barcelona. Often billed alongside Daryl Kaplan, DSNGDMANN and NX1. Next up: DETROIT CLUB, Barcelona on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ VILLANELLE is a techno artist based in Spain, with 3 gigs on soundcheck across B
 
 ## Shares bills with
 
-DSNGDMANN, Daryl Kaplan, NX1
+Daryl Kaplan, DSNGDMANN, NX1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villanelle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/villanelle/)*

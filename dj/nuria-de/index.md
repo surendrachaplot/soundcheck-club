@@ -1,6 +1,6 @@
 # NÚRIA (DE)
 
-NÚRIA (DE) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+NÚRIA (DE) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
 NÚRIA (DE) is a techno and house artist based in Germany, with 81 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dresden and 10 more. Often billed alongside Karim Alkhayat, KEN (DE) and Maurice Mino. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ NÚRIA (DE) is a techno and house artist based in Germany, with 81 gigs on sound
 
 Karim Alkhayat, KEN (DE), Maurice Mino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuria-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuria-de/)*

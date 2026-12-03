@@ -1,8 +1,8 @@
 # D-LIA
 
-D-LIA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
+D-LIA is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Thu, 3 Dec 2026.
 
-D-LIA is a house and disco artist based in United Kingdom, with 23 gigs on soundcheck across Leeds and Manchester. Often billed alongside HSTN, RYLO (UK) and imad:re. Next up: Stage and Radio, Manchester on Thu 3 Dec.
+D-LIA is a house and disco artist based in United Kingdom, with 23 gigs on soundcheck across Leeds and Manchester. Often billed alongside HSTN, imad:re and RYLO (UK). Next up: Stage and Radio, Manchester on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ D-LIA is a house and disco artist based in United Kingdom, with 23 gigs on sound
 
 ## Shares bills with
 
-HSTN, RYLO (UK), imad:re
+HSTN, imad:re, RYLO (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d-lia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/d-lia/)*

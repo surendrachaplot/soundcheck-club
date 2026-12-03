@@ -1,6 +1,6 @@
 # Sora Éke
 
-Sora Éke is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
+Sora Éke is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
 
 Sora Éke is a techno and industrial artist based in Spain, with 36 gigs on soundcheck across Barcelona, Berlin, Madrid and Paris and 1 more. Often billed alongside Bluntz, Presunta and Quka. Next up: Skin Club, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Sora Éke is a techno and industrial artist based in Spain, with 36 gigs on soun
 
 Bluntz (2), Presunta (2), Quka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soraeke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soraeke/)*

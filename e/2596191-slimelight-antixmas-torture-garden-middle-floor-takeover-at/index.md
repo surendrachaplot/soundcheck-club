@@ -1,6 +1,6 @@
 # Slimelight AntiXmas: Torture Garden middle floor takeover at Electrowerkz
 
-Slimelight AntiXmas: Torture Garden middle floor takeover at Electrowerkz on Fri 11 Dec, London. 4 artists: Claudia Kane, Dj.Malefica, Ricardo Castro and Steve Weeks. EBM and Post-Punk. See the line-up on soundcheck.
+Slimelight AntiXmas: Torture Garden middle floor takeover at Electrowerkz on Fri 11 Dec, London. 5 artists: Chris de Buerre, Claudia Kane, Dj.Malefica and Ricardo Castro and 1 more. EBM and Post-Punk. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,6 +10,7 @@ Slimelight AntiXmas: Torture Garden middle floor takeover at Electrowerkz on Fri
 
 ## Line-up
 
+- Chris de Buerre
 - Claudia Kane
 - Dj.Malefica
 - Ricardo Castro

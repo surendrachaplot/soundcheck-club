@@ -1,8 +1,8 @@
 # Qnoe
 
-Qnoe is a Garage and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
+Qnoe is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Fri, 4 Dec 2026.
 
-Qnoe is a garage and club artist based in Germany, with 8 gigs on soundcheck across Bavaria, Berlin, Hamburg and Leipzig and 3 more. Often billed alongside DJ Business, Eluzid and 45 Tours Mon Amour. Next up: elipamanoke, Leipzig on Fri 4 Dec.
+Qnoe is a bass and club artist based in Germany, with 8 gigs on soundcheck across Bavaria, Berlin, Hamburg and Leipzig and 3 more. Often billed alongside DJ Business, Eluzid and 45 Tours Mon Amour. Next up: elipamanoke, Leipzig on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Qnoe is a garage and club artist based in Germany, with 8 gigs on soundcheck acr
 
 DJ Business (2), Eluzid, 45 Tours Mon Amour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qnoe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/qnoe/)*

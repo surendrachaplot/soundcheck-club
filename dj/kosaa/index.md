@@ -1,8 +1,8 @@
 # KOSAA
 
-KOSAA is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sat, 19 Dec 2026.
+KOSAA is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sat, 19 Dec 2026.
 
-KOSAA is a techno artist based in Poland, with 10 gigs on soundcheck across Manchester, Poznan and Warsaw. Often billed alongside Adrian Skiba, DJ Loose and FJAAK. Next up: Mastak, Warsaw on Sat 19 Dec.
+KOSAA is a techno artist based in Poland, with 10 gigs on soundcheck across Manchester, Poznan and Warsaw. Often billed alongside Adrian Skiba, bolo and DJ Loose. Next up: Mastak, Warsaw on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ KOSAA is a techno artist based in Poland, with 10 gigs on soundcheck across Manc
 
 ## Shares bills with
 
-Adrian Skiba, DJ Loose, FJAAK
+Adrian Skiba, bolo, DJ Loose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosaa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kosaa/)*

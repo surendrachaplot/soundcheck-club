@@ -1,8 +1,8 @@
 # Nausheen Gun Kelly
 
-Nausheen Gun Kelly is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Fri, 4 Dec 2026.
+Nausheen Gun Kelly is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Fri, 4 Dec 2026.
 
-Nausheen Gun Kelly is a techno and idm artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside Arsonist, Bclip and Billy Dublewicz. Next up: Club 77, Sydney on Fri 4 Dec.
+Nausheen Gun Kelly is a techno and idm artist based in Australia, with 6 gigs on soundcheck across Sydney. Often billed alongside Arsonist, bacteria grl and Bclip. Next up: Club 77, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Nausheen Gun Kelly is a techno and idm artist based in Australia, with 6 gigs on
 
 ## Shares bills with
 
-Arsonist, Bclip, Billy Dublewicz
+Arsonist, bacteria grl, Bclip
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nausheengunkelly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nausheengunkelly/)*

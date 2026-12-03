@@ -1,6 +1,6 @@
 # RP Boo
 
-RP Boo is a Footwork and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Regency Ballroom, San Francisco/Oakland on Sat, 19 Dec 2026.
+RP Boo is a Footwork and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Regency Ballroom, San Francisco/Oakland on Sat, 19 Dec 2026.
 
 RP Boo is a footwork and house artist based in United States of America, with 89 gigs on soundcheck across Amsterdam, Baltimore, Barcelona and Beijing and 32 more. Often billed alongside DJ Spinn, Crystallmess and Kode9. Next up: The Regency Ballroom, San Francisco/Oakland on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ RP Boo is a footwork and house artist based in United States of America, with 89
 
 DJ Spinn, Crystallmess, Kode9
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rpboo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rpboo/)*

@@ -1,8 +1,8 @@
 # Klix (DE)
 
-Klix (DE) is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sat, 5 Dec 2026.
+Klix (DE) is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sat, 5 Dec 2026.
 
-Klix (DE) is a house and trance artist based in Germany, with 8 gigs on soundcheck across Berlin, Frankfurt and Heidelberg. Often billed alongside Monti1one, Tom Ries and Klix. Next up: Hoppetosse, Berlin on Sat 5 Dec.
+Klix (DE) is a house and progressive house artist based in Germany, with 8 gigs on soundcheck across Berlin, Frankfurt and Heidelberg. Often billed alongside Monti1one, Tom Ries and Klix. Next up: Hoppetosse, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Klix (DE) is a house and trance artist based in Germany, with 8 gigs on soundche
 
 Monti1one, Tom Ries, Klix (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klix-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klix-de/)*

@@ -1,6 +1,6 @@
 # The Nightlark
 
-The Nightlark is a Post-Punk and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Home Bar, Edinburgh on Sun, 27 Dec 2026.
+The Nightlark is a Post-Punk and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Home Bar, Edinburgh on Sun, 27 Dec 2026.
 
 The Nightlark is a post-punk and disco artist based in United Kingdom, with 47 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside Sacred Keys, Moth Girl and philomenah. Next up: Home Bar, Edinburgh on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ The Nightlark is a post-punk and disco artist based in United Kingdom, with 47 g
 
 Sacred Keys, Moth Girl, philomenah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenightlark/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenightlark/)*

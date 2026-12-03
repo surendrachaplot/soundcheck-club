@@ -1,8 +1,8 @@
 # Daro
 
-Daro is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
+Daro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Roof 175, Frankfurt on Sat, 26 Dec 2026.
 
-Daro is a techno and trance artist based in Poland, with 15 gigs on soundcheck across Frankfurt, Münster and Warsaw. Often billed alongside Mabu, HANICZ and KoZa. Next up: Roof 175, Frankfurt on Sat 26 Dec.
+Daro is a techno and house artist based in Poland, with 15 gigs on soundcheck across Frankfurt, Münster and Warsaw. Often billed alongside Mabu, HANICZ and KoZa. Next up: Roof 175, Frankfurt on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Daro is a techno and trance artist based in Poland, with 15 gigs on soundcheck a
 
 Mabu, HANICZ, KoZa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daro/)*

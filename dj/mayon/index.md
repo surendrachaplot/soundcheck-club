@@ -1,8 +1,8 @@
 # Mayon
 
-Mayon is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
+Mayon is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 18 Dec 2026.
 
-Mayon is a techno and club artist based in United States of America, with 17 gigs on soundcheck across Detroit and New York City. Often billed alongside BLKshine, Leonce and Madre Guía. Next up: Paragon, New York City on Fri 18 Dec.
+Mayon is a techno and club artist based in United States of America, with 17 gigs on soundcheck across Detroit and New York City. Often billed alongside BLKshine, ethereal.mvp and Leonce. Next up: Paragon, New York City on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mayon is a techno and club artist based in United States of America, with 17 gig
 
 ## Shares bills with
 
-BLKshine, Leonce, Madre Guía
+BLKshine, ethereal.mvp, Leonce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mayon/)*

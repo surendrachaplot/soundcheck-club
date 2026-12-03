@@ -1,6 +1,6 @@
 # Carl Cox
 
-Carl Cox is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Depot Mayfield, Manchester on Sat, 19 Dec 2026.
+Carl Cox is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Depot Mayfield, Manchester on Sat, 19 Dec 2026.
 
 Carl Cox is a techno and house artist based in United Kingdom, with 161 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 55 more. Often billed alongside Melon Bomb, Chelina Manuhutu and Christopher Coe. Next up: Depot Mayfield, Manchester on Sat 19 Dec.
 
@@ -30,4 +30,4 @@ Carl Cox is a techno and house artist based in United Kingdom, with 161 gigs on 
 
 Melon Bomb, Chelina Manuhutu, Christopher Coe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlcox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlcox/)*

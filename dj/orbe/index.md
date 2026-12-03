@@ -1,6 +1,6 @@
 # ORBE
 
-ORBE is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
+ORBE is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
 ORBE is a techno and house artist based in Spain, with 100 gigs on soundcheck across Amsterdam, Athens, Barcelona and Belgrade and 35 more. Often billed alongside Psyk, Fadi Mohem and MARRØN. Next up: FOLD, London on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ ORBE is a techno and house artist based in Spain, with 100 gigs on soundcheck ac
 
 Psyk, Fadi Mohem, MARRØN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/orbe/)*

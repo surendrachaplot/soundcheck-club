@@ -1,6 +1,6 @@
 # sclews
 
-sclews is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
+sclews is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
 
 sclews is an experimental and techno artist based in United Kingdom, with 10 gigs on soundcheck across Manchester, North and Sheffield. Often billed alongside Kop-Z, TOOT and Flames Disperse. Next up: The White Hotel, Manchester on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ sclews is an experimental and techno artist based in United Kingdom, with 10 gig
 
 Kop-Z, TOOT, Flames Disperse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sclews/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sclews/)*

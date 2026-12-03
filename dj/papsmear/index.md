@@ -1,8 +1,8 @@
 # Pap Smear
 
-Pap Smear is a Techno and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at VFD, London on Sat, 5 Dec 2026.
+Pap Smear is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at VFD, London on Sat, 5 Dec 2026.
 
-Pap Smear is a techno and pop artist, with 5 gigs on soundcheck across Berlin, Istanbul and London. Often billed alongside Mx. Sür, 4-i and Anja Aniqua. Next up: VFD, London on Sat 5 Dec.
+Pap Smear is a techno and experimental artist, with 5 gigs on soundcheck across Berlin, Istanbul and London. Often billed alongside Mx. Sür, 4-i and allesbut. Next up: VFD, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Pap Smear is a techno and pop artist, with 5 gigs on soundcheck across Berlin, I
 
 ## Shares bills with
 
-Mx. Sür, 4-i, Anja Aniqua
+Mx. Sür, 4-i, allesbut
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papsmear/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papsmear/)*

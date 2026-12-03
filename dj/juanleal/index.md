@@ -1,6 +1,6 @@
 # Juan Leal
 
-Juan Leal is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Espacio, Bogotá on Sat, 26 Dec 2026.
+Juan Leal is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Espacio, Bogotá on Sat, 26 Dec 2026.
 
 Juan Leal is a house and minimal artist based in Colombia, with 14 gigs on soundcheck across Bogotá. Often billed alongside Panthora, Febe and Moscofly. Next up: El Espacio, Bogotá on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Juan Leal is a house and minimal artist based in Colombia, with 14 gigs on sound
 
 Panthora, Febe, Moscofly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juanleal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juanleal/)*

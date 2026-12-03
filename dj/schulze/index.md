@@ -1,8 +1,8 @@
 # schulze
 
-schulze is a Breakbeat and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 11 Dec 2026.
+schulze is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 11 Dec 2026.
 
-schulze is a breakbeat and club artist based in Italy, with 10 gigs on soundcheck across Basel, Berlin and Zurich. Often billed alongside Tempestfeather, FISK and Frank and Geoff. Next up: Crack Bellmer, Berlin on Fri 11 Dec.
+schulze is a bass and breakbeat artist based in Italy, with 10 gigs on soundcheck across Basel, Berlin and Zurich. Often billed alongside Tempestfeather, FISK and Frank and Geoff. Next up: Crack Bellmer, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ schulze is a breakbeat and club artist based in Italy, with 10 gigs on soundchec
 
 Tempestfeather, FISK, Frank and Geoff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schulze/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schulze/)*

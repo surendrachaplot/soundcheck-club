@@ -1,6 +1,6 @@
 # Generali Minerali
 
-Generali Minerali is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 5 Dec 2026.
+Generali Minerali is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 5 Dec 2026.
 
 Generali Minerali is an electro and techno artist based in Georgia, with 139 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Leipzig and 5 more. Often billed alongside Minerali, Neon Warrior and Seqta. Next up: Mtkvarze, Tbilisi on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Generali Minerali is an electro and techno artist based in Georgia, with 139 gig
 
 Minerali, Neon Warrior, Seqta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/generaliminerali/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/generaliminerali/)*

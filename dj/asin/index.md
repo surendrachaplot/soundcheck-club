@@ -1,6 +1,6 @@
 # ASIN
 
-ASIN is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DeTour, Tokyo on Tue, 15 Dec 2026.
+ASIN is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DeTour, Tokyo on Tue, 15 Dec 2026.
 
 ASIN is a techno and industrial artist based in Japan, with 16 gigs on soundcheck across Seoul, Taiwan and Tokyo. Often billed alongside YOXIKI, CHIKA and YURI VALEN. Next up: DeTour, Tokyo on Tue 15 Dec.
 
@@ -26,4 +26,4 @@ ASIN is a techno and industrial artist based in Japan, with 16 gigs on soundchec
 
 YOXIKI, CHIKA, YURI VALEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asin/)*

@@ -1,6 +1,6 @@
 # Dahlia Stereo
 
-Dahlia Stereo is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "DAHLIA STEREO with Dam Swindle (Album Tour)" on Thu, 3 Dec 2026.
+Dahlia Stereo is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "DAHLIA STEREO with Dam Swindle (Album Tour)" on Thu, 3 Dec 2026.
 
 Dahlia Stereo is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, with line-ups including Dam Swindle, LARISHKA (UK), Luke Una and Rich Reason and 2 more. See dates, start times and who's playing. Unit 1-2, The Hive, 47 Lever st, Manchester M1 1FN.
 
@@ -17,4 +17,4 @@ Dahlia Stereo is a music venue in Manchester listed on soundcheck. 4 upcoming gi
 
 Unit 1-2, The Hive, 47 Lever st, Manchester M1 1FN, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/dahlia-stereo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/dahlia-stereo/)*

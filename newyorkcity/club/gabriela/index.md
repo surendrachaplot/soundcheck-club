@@ -1,6 +1,6 @@
 # Gabriela
 
-Gabriela is a music venue in New York City with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ROMANCE w Nadine + Rider" on Thu, 3 Dec 2026.
+Gabriela is a music venue in New York City with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "ROMANCE w Nadine + Rider" on Thu, 3 Dec 2026.
 
 Gabriela is a music venue in New York City listed on soundcheck. 14 upcoming gigs, with line-ups including Andi, Eli Escobar, G I N A and Ivan Berko and 2 more. See dates, start times and who's playing. 90 Wythe Ave, Brooklyn, NY 11249.
 
@@ -23,4 +23,4 @@ Gabriela is a music venue in New York City listed on soundcheck. 14 upcoming gig
 
 90 Wythe Ave, Brooklyn, NY 11249, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/gabriela/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/gabriela/)*

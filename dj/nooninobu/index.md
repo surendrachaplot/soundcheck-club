@@ -1,8 +1,8 @@
 # NOONI NOBU
 
-NOONI NOBU is a House and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Numm, Tokyo on Sat, 5 Dec 2026.
+NOONI NOBU is a Dub and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Numm, Tokyo on Sat, 5 Dec 2026.
 
-NOONI NOBU is a house and dub artist based in Japan, with 45 gigs on soundcheck across Tokyo. Often billed alongside Kitano, KDT and DJ ISE. Next up: Numm, Tokyo on Sat 5 Dec.
+NOONI NOBU is a dub and house artist based in Japan, with 45 gigs on soundcheck across Tokyo. Often billed alongside Kitano, KDT and DJ ISE. Next up: Numm, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ NOONI NOBU is a house and dub artist based in Japan, with 45 gigs on soundcheck 
 
 Kitano, KDT, DJ ISE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nooninobu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nooninobu/)*

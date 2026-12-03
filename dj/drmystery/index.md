@@ -1,8 +1,8 @@
 # DR MYSTERY
 
-DR MYSTERY is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at renae, Manchester on Fri, 18 Dec 2026.
+DR MYSTERY is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at renae, Manchester on Fri, 18 Dec 2026.
 
-DR MYSTERY is a techno and bass artist based in Latvia, with 34 gigs on soundcheck across London, Manchester, Riga and Sheffield. Often billed alongside Obeka, Henzo and KD22LR. Next up: renae, Manchester on Fri 18 Dec.
+DR MYSTERY is a techno and bass artist based in Latvia, with 34 gigs on soundcheck across London, Manchester, Riga and Sheffield. Often billed alongside Obeka, atalaya and Henzo. Next up: renae, Manchester on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DR MYSTERY is a techno and bass artist based in Latvia, with 34 gigs on soundche
 
 ## Shares bills with
 
-Obeka, Henzo, KD22LR
+Obeka, atalaya, Henzo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drmystery/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drmystery/)*

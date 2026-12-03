@@ -1,8 +1,8 @@
 # Pierre Arndt
 
-Pierre Arndt is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Fri, 11 Dec 2026.
+Pierre Arndt is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Fri, 11 Dec 2026.
 
-Pierre Arndt is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Leipzig. Often billed alongside ILOVDADDYZ, genelle and Laviena. Next up: elipamanoke, Leipzig on Fri 11 Dec.
+Pierre Arndt is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Leipzig. Often billed alongside genelle, ILOVDADDYZ and Laviena. Next up: elipamanoke, Leipzig on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Pierre Arndt is a techno and trance artist based in Germany, with 7 gigs on soun
 
 ## Shares bills with
 
-ILOVDADDYZ, genelle, Laviena
+genelle, ILOVDADDYZ, Laviena
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierrearndt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierrearndt/)*

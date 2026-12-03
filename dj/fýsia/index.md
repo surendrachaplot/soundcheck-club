@@ -1,6 +1,6 @@
 # fýsia
 
-fýsia is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+fýsia is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
 fýsia is a techno and experimental artist based in Japan, with 14 gigs on soundcheck across Osaka and Tokyo. Often billed alongside AMG SAIMURA (TECHVANE), HSC and Holdyourcat. Next up: HVEN, Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ fýsia is a techno and experimental artist based in Japan, with 14 gigs on sound
 
 AMG SAIMURA (TECHVANE), HSC (1), Holdyourcat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fýsia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fýsia/)*

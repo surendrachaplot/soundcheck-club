@@ -1,8 +1,8 @@
 # Devika
 
-Devika is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Patision65, Athens on Sat, 5 Dec 2026.
+Devika is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Patision65, Athens on Sat, 5 Dec 2026.
 
-Devika is a techno and electro artist based in Greece, with 25 gigs on soundcheck across Athens and Berlin. Often billed alongside Katra, 3.14 and ANFS. Next up: Patision65, Athens on Sat 5 Dec.
+Devika is a techno and downtempo artist based in Greece, with 25 gigs on soundcheck across Athens and Berlin. Often billed alongside Katra, 3.14 and ANFS. Next up: Patision65, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Devika is a techno and electro artist based in Greece, with 25 gigs on soundchec
 
 Katra, 3.14, ANFS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devika/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/devika/)*

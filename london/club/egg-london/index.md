@@ -1,6 +1,6 @@
 # Egg London
 
-Egg London is a music venue in London with 32 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Wednesday Club: House, Tech House, Electro & Hip Hop" on Wed, 2 Dec 2026.
+Egg London is a music venue in London with 32 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Distinct Ldn" on Fri, 4 Dec 2026.
 
 Egg London is a music venue in London listed on soundcheck. 32 upcoming gigs, with line-ups including ACA (YU), Ahotna, Aidyscape and Andrew Sharpe and 2 more. See dates, start times and who's playing. 5-13 Vale Royal, London, N7 9AP.
 
@@ -8,7 +8,6 @@ Egg London is a music venue in London listed on soundcheck. 32 upcoming gigs, wi
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Wednesday Club: House, Tech House, Electro & Hip Hop |  |
 | Fri, 4 Dec 2026 | Distinct Ldn | AR (UK), Dweezyd, Miss Chants |
 | Fri, 4 Dec 2026 | Maloka Club: House, Latin, Afro House |  |
 | Fri, 4 Dec 2026 | MALOKA CLUB – Rnb, Reggaeton, Pop – LAST FREE TICKET + FREE DRINK |  |
@@ -18,9 +17,10 @@ Egg London is a music venue in London listed on soundcheck. 32 upcoming gigs, wi
 | Wed, 9 Dec 2026 | Wednesday Club: House, Tech House, Electro & Hip Hop |  |
 | Fri, 11 Dec 2026 | Egg LDN Pres: House, Deep House & Deep Tech |  |
 | Sat, 12 Dec 2026 | Bass Face // DNB, HOUSE:TECHNO, UKG // 360° SPECIAL *HEADLINERS* LAST FREE TICKETS + FREE DRINK |  |
+| Sat, 12 Dec 2026 | XXL DNB – 140, BASS, GRIME, BREAKS, MINIMAL, ROLLERS – LAST FREE TICKETS + FREE DRINK |  |
 
 ## Address
 
 5-13 Vale Royal, London, N7 9AP, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/egg-london/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/egg-london/)*

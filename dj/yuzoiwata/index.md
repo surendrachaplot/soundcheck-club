@@ -1,8 +1,8 @@
 # Yuzo Iwata
 
-Yuzo Iwata is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
+Yuzo Iwata is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sun, 13 Dec 2026.
 
-Yuzo Iwata is a techno and house artist based in Japan, with 49 gigs on soundcheck across Bangkok, Berlin, Kyoto and Manila and 7 more. Often billed alongside Courtney Bailey, Alicia Carrera and David Fogarty. Next up: Hoppetosse, Berlin on Sun 13 Dec.
+Yuzo Iwata is a house and techno artist based in Japan, with 49 gigs on soundcheck across Bangkok, Berlin, Kyoto and Manila and 7 more. Often billed alongside Courtney Bailey, Alicia Carrera and David Fogarty. Next up: Hoppetosse, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Yuzo Iwata is a techno and house artist based in Japan, with 49 gigs on soundche
 
 Courtney Bailey, Alicia Carrera, David Fogarty
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuzoiwata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuzoiwata/)*

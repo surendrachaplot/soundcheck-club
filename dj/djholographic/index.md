@@ -1,6 +1,6 @@
 # DJ Holographic
 
-DJ Holographic is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+DJ Holographic is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 DJ Holographic is a house and techno artist based in United States of America, with 250 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 59 more. Often billed alongside Carl Craig, DJ Minx and Âme. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -18,6 +18,7 @@ DJ Holographic is a house and techno artist based in United States of America, w
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Le Nocturne, Chicago · Sun, 29 Nov 2026
 - Loso, Richmond · Wed, 25 Nov 2026
 - Parque Fundidora, Monterrey · Fri, 13 Nov 2026
@@ -25,10 +26,9 @@ DJ Holographic is a house and techno artist based in United States of America, w
 - Brookside at the Rose Bowl, Los Angeles · Sat, 7 Nov 2026
 - Hizz Lounge, Detroit · Sun, 1 Nov 2026
 - La Station - Gare des Mines, Paris · Fri, 30 Oct 2026
-- Madam, Amsterdam · Sun, 25 Oct 2026
 
 ## Shares bills with
 
 Carl Craig, DJ Minx, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djholographic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djholographic/)*

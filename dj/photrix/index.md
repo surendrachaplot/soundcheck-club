@@ -1,8 +1,8 @@
 # Photrix
 
-Photrix is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
+Photrix is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Sat, 5 Dec 2026.
 
-Photrix is a techno and progressive house artist based in United Kingdom, with 17 gigs on soundcheck across London. Often billed alongside AVANTIME, Alex Taliana and Bushy Squirrel. Next up: Hackney Bridge, London on Sat 5 Dec.
+Photrix is a techno and progressive house artist based in United Kingdom, with 17 gigs on soundcheck across London. Often billed alongside Alex Taliana, AVANTIME and Bushy Squirrel. Next up: Hackney Bridge, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Photrix is a techno and progressive house artist based in United Kingdom, with 1
 
 ## Shares bills with
 
-AVANTIME, Alex Taliana, Bushy Squirrel
+Alex Taliana, AVANTIME, Bushy Squirrel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/photrix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/photrix/)*

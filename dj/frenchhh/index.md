@@ -1,8 +1,8 @@
 # Frenchhh
 
-Frenchhh is a House and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sun, 6 Dec 2026.
+Frenchhh is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Sun, 6 Dec 2026.
 
-Frenchhh is a house and ghetto tech artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Elliot Schooling, Liam Palmer and Summer Ghemati. Next up: fabric, London on Sun 6 Dec.
+Frenchhh is a house and deep house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Elliot Schooling, Liam Palmer and Summer Ghemati. Next up: fabric, London on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Frenchhh is a house and ghetto tech artist based in United Kingdom, with 14 gigs
 
 Elliot Schooling, Liam Palmer, Summer Ghemati
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frenchhh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frenchhh/)*

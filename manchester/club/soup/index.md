@@ -1,8 +1,8 @@
 # Soup
 
-Soup is a music venue in Manchester with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER" on Thu, 3 Dec 2026.
+Soup is a music venue in Manchester with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Happy Sticks(mas) £3 TICKET , SOULFUL HOUSE + DISCO FUNDRAISER" on Thu, 3 Dec 2026.
 
-Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with line-ups including Bobby Scallop, Cowper, Fenton Haslam and Frank Haag and 2 more. See dates, start times and who's playing. 31-33 Spear Street, Manchester, M1 1DF, United Kingdom.
+Soup is a music venue in Manchester listed on soundcheck. 10 upcoming gigs, with line-ups including Allius, Bobby Scallop, Cersy and Cowper and 2 more. See dates, start times and who's playing. 31-33 Spear Street, Manchester, M1 1DF, United Kingdom.
 
 ## What's on
 
@@ -13,6 +13,7 @@ Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with 
 | Sat, 5 Dec 2026 | Soup presents: Lupini & Cowper [all night long] | Cowper, Lupini |
 | Fri, 11 Dec 2026 | Nossa! presents: Miss Mash, Bouke, Residents | Hannah O'Gorman, Keltoi, Miss Mash |
 | Sat, 12 Dec 2026 | Christmas Soul Sessions with Levi Love and friends | Levi Love |
+| Sat, 12 Dec 2026 | Soup x Dig My Box present: Allius & Cersy [all night long] | Allius, Cersy |
 | Fri, 18 Dec 2026 | MAS: 3rd Birthday with Or:la, Frank Haag[mcr debut], Bobby Scallop + Fenton Haslam | Bobby Scallop, Fenton Haslam, Frank Haag, Or:la |
 | Thu, 31 Dec 2026 | Soup NYE | Keltoi, Kusasa, Mikey D.O.N |
 | Fri, 22 Jan 2027 | Bait label night |  |
@@ -22,4 +23,4 @@ Soup is a music venue in Manchester listed on soundcheck. 9 upcoming gigs, with 
 
 31-33 Spear Street, Manchester, M1 1DF, United Kingdom, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/soup/)*

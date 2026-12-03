@@ -1,8 +1,8 @@
 # B.Smile
 
-B.Smile is a Reggaeton and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hotel Downtown Mexico, Mexico City on Thu, 31 Dec 2026.
+B.Smile is a Afrobeat and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hotel Downtown Mexico, Mexico City on Thu, 31 Dec 2026.
 
-B.Smile is a reggaeton and afrobeats artist based in Haiti, with 4 gigs on soundcheck across Mexico City. Often billed alongside Irena Stanisic, The Bradley Way and Bastian Bell. Next up: Hotel Downtown Mexico, Mexico City on Thu 31 Dec.
+B.Smile is an afrobeat and afrobeats artist based in Haiti, with 4 gigs on soundcheck across Mexico City. Often billed alongside Irena Stanisic, The Bradley Way and Bastian Bell. Next up: Hotel Downtown Mexico, Mexico City on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ B.Smile is a reggaeton and afrobeats artist based in Haiti, with 4 gigs on sound
 
 Irena Stanisic, The Bradley Way, Bastian Bell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b.smile/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b.smile/)*

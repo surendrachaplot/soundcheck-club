@@ -1,6 +1,6 @@
 # PiERO
 
-PiERO is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
+PiERO is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blvck Water, Osaka on Sat, 12 Dec 2026.
 
 PiERO is a psytrance and techno artist, with 42 gigs on soundcheck across Kanto, Osaka and Tokyo. Often billed alongside Tom Monkey, MARIHO and MASOI. Next up: Blvck Water, Osaka on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ PiERO is a psytrance and techno artist, with 42 gigs on soundcheck across Kanto,
 
 Tom Monkey, MARIHO, MASOI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/piero/)*

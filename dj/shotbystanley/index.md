@@ -1,8 +1,8 @@
 # shot by stanley
 
-shot by stanley is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
+shot by stanley is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Fri, 4 Dec 2026.
 
-shot by stanley is a techno and house artist based in Colombia, with 20 gigs on soundcheck across Berlin, Chicago, Munich and South East and 2 more. Often billed alongside ALXJ, Pysh and Bombata. Next up: Zur Klappe, Berlin on Fri 4 Dec.
+shot by stanley is a house and techno artist based in Colombia, with 20 gigs on soundcheck across Berlin, Chicago, Munich and South East and 2 more. Often billed alongside ALXJ, Pysh and Bombata. Next up: Zur Klappe, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ shot by stanley is a techno and house artist based in Colombia, with 20 gigs on 
 
 ALXJ, Pysh, Bombata
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shotbystanley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shotbystanley/)*

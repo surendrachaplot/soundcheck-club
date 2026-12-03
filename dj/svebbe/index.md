@@ -1,6 +1,6 @@
 # Svebbe
 
-Svebbe is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gehør, Oslo on Thu, 3 Dec 2026.
+Svebbe is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gehør, Oslo on Thu, 3 Dec 2026.
 
 Svebbe is a house and bass artist based in Norway, with 19 gigs on soundcheck across Edinburgh and Oslo. Often billed alongside DJ Sprinter, LWS and Morstaq. Next up: Gehør, Oslo on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Svebbe is a house and bass artist based in Norway, with 19 gigs on soundcheck ac
 
 DJ Sprinter, LWS, Morstaq
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svebbe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/svebbe/)*

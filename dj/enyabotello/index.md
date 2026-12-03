@@ -1,6 +1,6 @@
 # Enya Botello
 
-Enya Botello is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Thu, 3 Dec 2026.
+Enya Botello is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fünk, Mexico City on Thu, 3 Dec 2026.
 
 Enya Botello is a techno and house artist based in Mexico, with 215 gigs on soundcheck across Bogotá, Guadalajara, London and Mexico City and 4 more. Often billed alongside Eliel Capa, Deejay Energy and Magnolia Coronado. Next up: Fünk, Mexico City on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ Enya Botello is a techno and house artist based in Mexico, with 215 gigs on soun
 
 Eliel Capa, Deejay Energy, Magnolia Coronado
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enyabotello/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enyabotello/)*

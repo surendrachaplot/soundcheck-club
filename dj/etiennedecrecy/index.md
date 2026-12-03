@@ -1,6 +1,6 @@
 # Etienne De Crecy
 
-Etienne De Crecy is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unité.22, Marseille on Fri, 11 Dec 2026.
+Etienne De Crecy is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unité.22, Marseille on Fri, 11 Dec 2026.
 
 Etienne De Crecy is a house and electro artist based in France, with 75 gigs on soundcheck across Barcelona, Belfast, Berlin and Birmingham and 22 more. Often billed alongside Cassius, Alan Braxe and Emma B. Next up: Unité.22, Marseille on Fri 11 Dec.
 
@@ -30,4 +30,4 @@ Etienne De Crecy is a house and electro artist based in France, with 75 gigs on 
 
 Cassius, Alan Braxe, Emma B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etiennedecrecy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etiennedecrecy/)*

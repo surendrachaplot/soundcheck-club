@@ -1,14 +1,15 @@
 # George T
 
-George T is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 5 Dec 2026.
+George T is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sneaky Pete's, Edinburgh on Sat, 5 Dec 2026.
 
-George T is a house and electronica artist based in United Kingdom, with 18 gigs on soundcheck across Edinburgh. Often billed alongside Mairi 'b' Pots, discjocelyne and Dani Sonder. Next up: Sneaky Pete's, Edinburgh on Sat 5 Dec.
+George T is a house and electronica artist based in United Kingdom, with 19 gigs on soundcheck across Edinburgh. Often billed alongside discjocelyne, Mairi 'b' Pots and Dani Sonder. Next up: Sneaky Pete's, Edinburgh on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Sneaky Pete's | Edinburgh |
+| Sat, 12 Dec 2026 | The Hub | Edinburgh |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ George T is a house and electronica artist based in United Kingdom, with 18 gigs
 
 ## Shares bills with
 
-Mairi 'b' Pots, discjocelyne, Dani Sonder
+discjocelyne, Mairi 'b' Pots, Dani Sonder
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georget/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/georget/)*

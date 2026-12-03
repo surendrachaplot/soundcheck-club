@@ -1,6 +1,6 @@
 # Olita (UK)
 
-Olita (UK) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Sun, 6 Dec 2026.
+Olita (UK) is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Starlane Pizza Bar, London on Sun, 6 Dec 2026.
 
 Olita (UK) is a house and techno artist based in United Kingdom, with 70 gigs on soundcheck across Antwerp, Berlin, Birmingham and London and 6 more. Often billed alongside Sam Bangura, Neb Spook and Harry McCanna. Next up: Starlane Pizza Bar, London on Sun 6 Dec.
 
@@ -28,4 +28,4 @@ Olita (UK) is a house and techno artist based in United Kingdom, with 70 gigs on
 
 Sam Bangura, Neb Spook, Harry McCanna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olitauk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olitauk/)*

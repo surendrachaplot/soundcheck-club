@@ -1,6 +1,6 @@
 # Kitty Logic
 
-Kitty Logic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Los Angeles (Warehouse), Los Angeles on Sat, 26 Dec 2026.
+Kitty Logic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Los Angeles (Warehouse), Los Angeles on Sat, 26 Dec 2026.
 
 Kitty Logic is a techno and house artist based in United States of America, with 34 gigs on soundcheck across Los Angeles, San Diego and Vancouver. Often billed alongside BLANC MAMBA, VAP1D and Boris. Next up: TBA - Los Angeles (Warehouse), Los Angeles on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Kitty Logic is a techno and house artist based in United States of America, with
 
 BLANC MAMBA, VAP1D, Boris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittylogic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kittylogic/)*

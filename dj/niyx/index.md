@@ -1,8 +1,8 @@
 # Niyx
 
-Niyx is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+Niyx is a Club and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
-Niyx is a club and ghetto tech artist based in United States of America, with 11 gigs on soundcheck across New York City. Often billed alongside HOPESTARXX, silkshirt and BRATATTACK. Next up: Mood Ring, New York City on Fri 11 Dec.
+Niyx is a club and electronica artist based in United States of America, with 11 gigs on soundcheck across New York City. Often billed alongside HOPESTARXX, silkshirt and BRATATTACK. Next up: Mood Ring, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Niyx is a club and ghetto tech artist based in United States of America, with 11
 
 HOPESTARXX, silkshirt, BRATATTACK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niyx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/niyx/)*

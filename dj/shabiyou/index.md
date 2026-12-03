@@ -1,8 +1,8 @@
 # Shabiyou
 
-Shabiyou is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
+Shabiyou is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
 
-Shabiyou is a house and trance artist based in Switzerland, with 7 gigs on soundcheck across Zurich. Often billed alongside Luka (CH), DJ Equipment and David Löhlein. Next up: Kauz, Zurich on Thu 31 Dec.
+Shabiyou is a house and trance artist based in Switzerland, with 7 gigs on soundcheck across Zurich. Often billed alongside Luka (CH), David Löhlein and DJ Equipment. Next up: Kauz, Zurich on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Shabiyou is a house and trance artist based in Switzerland, with 7 gigs on sound
 
 ## Shares bills with
 
-Luka (CH), DJ Equipment, David Löhlein
+Luka (CH), David Löhlein, DJ Equipment
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabiyou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shabiyou/)*

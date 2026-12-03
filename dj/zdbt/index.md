@@ -1,6 +1,6 @@
 # ZDBT
 
-ZDBT is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 30 Jan 2027.
+ZDBT is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Société des arts technologiques, Montreal on Sat, 30 Jan 2027.
 
 ZDBT is a techno and house artist based in Canada, with 61 gigs on soundcheck across Berlin, Calgary, Detroit and Helsinki and 6 more. Often billed alongside Syd Woz, Dairy Free and Frankie Teardrop. Next up: Société des arts technologiques, Montreal on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ ZDBT is a techno and house artist based in Canada, with 61 gigs on soundcheck ac
 
 Syd Woz, Dairy Free, Frankie Teardrop
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zdbt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zdbt/)*

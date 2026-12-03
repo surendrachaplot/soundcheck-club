@@ -1,6 +1,6 @@
 # Twisted Lime
 
-Twisted Lime is a music venue in Hobart with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "know.clu" on Fri, 4 Dec 2026.
+Twisted Lime is a music venue in Hobart with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "know.clu" on Fri, 4 Dec 2026.
 
 Twisted Lime is a music venue in Hobart listed on soundcheck. 1 upcoming gig, with line-ups including know.clu and Sophentai. See dates, start times and who's playing. 1/112 Liverpool St, Hobart TAS 7000, Australia.
 
@@ -14,4 +14,4 @@ Twisted Lime is a music venue in Hobart listed on soundcheck. 1 upcoming gig, wi
 
 1/112 Liverpool St, Hobart TAS 7000, Australia, Hobart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hobart/club/twisted-lime/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hobart/club/twisted-lime/)*

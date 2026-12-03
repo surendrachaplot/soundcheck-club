@@ -1,8 +1,8 @@
 # BLUMITSU
 
-BLUMITSU is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+BLUMITSU is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-BLUMITSU is a techno and bass artist based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 15 more. Often billed alongside Jossy Mitsu, Bluetoof and Aletha. Next up: The Garden Tisno, London on Thu 22 Jul.
+BLUMITSU is a bass and techno artist based in United Kingdom, with 44 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 15 more. Often billed alongside Jossy Mitsu, Bluetoof and Aletha. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BLUMITSU is a techno and bass artist based in United Kingdom, with 44 gigs on so
 
 Jossy Mitsu, Bluetoof, Aletha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blumitsu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blumitsu/)*

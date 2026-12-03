@@ -1,6 +1,6 @@
 # Zach Davis
 
-Zach Davis is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
+Zach Davis is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sat, 12 Dec 2026.
 
 Zach Davis is a techno and experimental artist based in United States of America, with 5 gigs on soundcheck across New York City. Often billed alongside Friedberg, DREAMINSLOW and 98dots. Next up: Bossa Nova Civic Club, New York City on Sat 12 Dec.
 
@@ -21,4 +21,4 @@ Zach Davis is a techno and experimental artist based in United States of America
 
 Friedberg, DREAMINSLOW, 98dots
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zachdavis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zachdavis/)*

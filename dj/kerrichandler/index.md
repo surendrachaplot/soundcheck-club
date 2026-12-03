@@ -1,14 +1,15 @@
 # Kerri Chandler
 
-Kerri Chandler is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, New York City on Sat, 12 Dec 2026.
+Kerri Chandler is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, New York City on Sat, 12 Dec 2026.
 
-Kerri Chandler is a house and techno artist based in United States of America, with 165 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 39 more. Often billed alongside Seth Troxler, CHRIS STASSY and DJ Deep. Next up: TBA - Secret Location, New York City on Sat 12 Dec.
+Kerri Chandler is a house and techno artist based in United States of America, with 166 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 39 more. Often billed alongside Seth Troxler, CHRIS STASSY and DJ Deep. Next up: TBA - Secret Location, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA - Secret Location | New York City |
+| Fri, 29 Jan 2027 | Magazzini Generali | Milan |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kerri Chandler is a house and techno artist based in United States of America, w
 
 Seth Troxler, CHRIS STASSY, DJ Deep
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrichandler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kerrichandler/)*

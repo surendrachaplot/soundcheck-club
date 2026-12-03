@@ -1,8 +1,8 @@
 # v.o.c tokyo
 
-v.o.c tokyo is a Footwork and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shinjuku Duusraa, Tokyo on Sat, 19 Dec 2026.
+v.o.c tokyo is a Footwork and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shinjuku Duusraa, Tokyo on Sat, 19 Dec 2026.
 
-v.o.c tokyo is a footwork and ghetto tech artist based in Japan, with 11 gigs on soundcheck across Tokyo. Often billed alongside Acrocanthosaurus, Oyubi and SPRAYBOX. Next up: Shinjuku Duusraa, Tokyo on Sat 19 Dec.
+v.o.c tokyo is a footwork and ghetto tech artist based in Japan, with 11 gigs on soundcheck across Tokyo. Often billed alongside Acrocanthosaurus, moemiki and Oyubi. Next up: Shinjuku Duusraa, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ v.o.c tokyo is a footwork and ghetto tech artist based in Japan, with 11 gigs on
 
 ## Shares bills with
 
-Acrocanthosaurus, Oyubi, SPRAYBOX
+Acrocanthosaurus, moemiki, Oyubi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/v.o.ctokyo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/v.o.ctokyo/)*

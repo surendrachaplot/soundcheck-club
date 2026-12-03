@@ -1,6 +1,6 @@
 # The Ivy
 
-The Ivy is a music venue in Sydney with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Defected Sydney 2026" on Sat, 12 Dec 2026.
+The Ivy is a music venue in Sydney with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Defected Sydney 2026" on Sat, 12 Dec 2026.
 
 The Ivy is a music venue in Sydney listed on soundcheck. 4 upcoming gigs, with line-ups including Anetha, Bari, Benwal and Casual P and 2 more. See dates, start times and who's playing. 320-330 George St; Sydney, NSW 2000; Australia.
 
@@ -17,4 +17,4 @@ The Ivy is a music venue in Sydney listed on soundcheck. 4 upcoming gigs, with l
 
 320-330 George St; Sydney, NSW 2000; Australia, Sydney
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-ivy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/the-ivy/)*

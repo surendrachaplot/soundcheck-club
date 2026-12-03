@@ -1,6 +1,6 @@
 # Salon des Amateurs
 
-Salon des Amateurs is a music venue in Düsseldorf with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Keshavara (live)" on Sat, 5 Dec 2026.
+Salon des Amateurs is a music venue in Düsseldorf with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Keshavara (live)" on Sat, 5 Dec 2026.
 
 Salon des Amateurs is a music venue in Düsseldorf listed on soundcheck. 3 upcoming gigs, with line-ups including Das Firmament, Keshavara, Teuro and Trancesetters of Westphalia and 2 more. See dates, start times and who's playing. Grabbeplatz 4; 40213 Düsseldorf; Germany.
 
@@ -16,4 +16,4 @@ Salon des Amateurs is a music venue in Düsseldorf listed on soundcheck. 3 upcom
 
 Grabbeplatz 4; 40213 Düsseldorf; Germany, Düsseldorf
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dusseldorf/club/salon-des-amateurs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dusseldorf/club/salon-des-amateurs/)*

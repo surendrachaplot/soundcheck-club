@@ -1,6 +1,6 @@
 # Matthias Abe
 
-Matthias Abe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Mon, 7 Dec 2026.
+Matthias Abe is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Mon, 7 Dec 2026.
 
 Matthias Abe is a house and techno artist, with 69 gigs on soundcheck across Kyoto and Osaka. Often billed alongside DJ Master Kohta, Mario Kassian and EUREKA. Next up: West Harlem, Kyoto on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Matthias Abe is a house and techno artist, with 69 gigs on soundcheck across Kyo
 
 DJ Master Kohta, Mario Kassian, EUREKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthiasabe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthiasabe/)*

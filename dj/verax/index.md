@@ -1,8 +1,8 @@
 # VERA X
 
-VERA X is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
+VERA X is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
 
-VERA X is a techno and acid artist based in Czech Republic, with 11 gigs on soundcheck across Colombia and Prague. Often billed alongside TPR (CZ), 2NDRA and ALICE ASTER. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
+VERA X is an acid and techno artist based in Czech Republic, with 11 gigs on soundcheck across Colombia and Prague. Often billed alongside TPR (CZ), 2NDRA and ALICE ASTER. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ VERA X is a techno and acid artist based in Czech Republic, with 11 gigs on soun
 
 TPR (CZ), 2NDRA, ALICE ASTER
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/verax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/verax/)*

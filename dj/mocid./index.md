@@ -1,8 +1,8 @@
 # MOCID.
 
-MOCID. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
+MOCID. is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Castle Mandawa, Rajasthan, Other-regions on Fri, 18 Dec 2026.
 
-MOCID. is a house and techno artist based in India, with 5 gigs on soundcheck across Bangkok, Delhi and Other Regions. Often billed alongside .g (TH), ANSWER (IN) and Aiden Francis. Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
+MOCID. is a house and minimal artist based in India, with 5 gigs on soundcheck across Bangkok, Delhi and Other Regions. Often billed alongside .g (TH), Aiden Francis and ANSWER (IN). Next up: Castle Mandawa, Rajasthan, Other Regions on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ MOCID. is a house and techno artist based in India, with 5 gigs on soundcheck ac
 
 ## Shares bills with
 
-.g (TH), ANSWER (IN), Aiden Francis
+.g (TH), Aiden Francis, ANSWER (IN)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mocid./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mocid./)*

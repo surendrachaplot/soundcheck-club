@@ -1,8 +1,8 @@
 # FENIM0RE
 
-FENIM0RE is a Techno and Trance artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Central Sector Tirana, Tirana on Fri, 4 Dec 2026.
+FENIM0RE is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Central Sector Tirana, Tirana on Fri, 4 Dec 2026.
 
-FENIM0RE is a techno and trance artist based in Germany, with 82 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 37 more. Often billed alongside future.666, ÜBERKIKZ and DJ Hyperdrive. Next up: Central Sector Tirana, Tirana on Fri 4 Dec.
+FENIM0RE is a techno and house artist based in Germany, with 82 gigs on soundcheck across Alicante, Amsterdam, Antwerp and Athens and 37 more. Often billed alongside future.666, ÜBERKIKZ and DJ Hyperdrive. Next up: Central Sector Tirana, Tirana on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -36,4 +36,4 @@ FENIM0RE is a techno and trance artist based in Germany, with 82 gigs on soundch
 
 future.666, ÜBERKIKZ, DJ Hyperdrive
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fenim0re/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fenim0re/)*

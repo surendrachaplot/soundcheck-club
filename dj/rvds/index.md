@@ -1,6 +1,6 @@
 # RVDS
 
-RVDS is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 24 Dec 2026.
+RVDS is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 24 Dec 2026.
 
 RVDS is an electro and experimental artist based in Germany, with 19 gigs on soundcheck across Athens, Berlin and Hamburg. Often billed alongside Nika Son, Newinfluenzer and BOBBIE*. Next up: Golden Pudel Club, Hamburg on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ RVDS is an electro and experimental artist based in Germany, with 19 gigs on sou
 
 Nika Son, Newinfluenzer, BOBBIE*
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rvds/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rvds/)*

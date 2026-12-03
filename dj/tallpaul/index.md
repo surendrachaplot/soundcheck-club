@@ -1,6 +1,6 @@
 # Tall Paul
 
-Tall Paul is a House and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sat, 13 Feb 2027.
+Tall Paul is a House and Trance artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SWG3, Glasgow on Sat, 13 Feb 2027.
 
 Tall Paul is a house and trance artist based in United Kingdom, with 42 gigs on soundcheck across Adelaide, Auckland, Birmingham and Brisbane and 10 more. Often billed alongside Seb Fontaine, Todd Terry and Grooverider. Next up: SWG3, Glasgow on Sat 13 Feb.
 
@@ -30,4 +30,4 @@ Tall Paul is a house and trance artist based in United Kingdom, with 42 gigs on 
 
 Seb Fontaine, Todd Terry, Grooverider
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tallpaul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tallpaul/)*

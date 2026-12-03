@@ -1,8 +1,8 @@
 # Matteo Diop
 
-Matteo Diop is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Espace Alexandre III / Bridge, Paris on Fri, 11 Dec 2026.
+Matteo Diop is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Espace Alexandre III / Bridge, Paris on Fri, 11 Dec 2026.
 
-Matteo Diop is a house and tech house artist based in France, with 31 gigs on soundcheck across Ibiza, London, Munich and Naples and 4 more. Often billed alongside II FACES, Parea and AVAION. Next up: Espace Alexandre III / Bridge, Paris on Fri 11 Dec.
+Matteo Diop is a house and tech house artist based in France, with 31 gigs on soundcheck across Ibiza, London, Munich and Naples and 4 more. Often billed alongside II FACES, Parea and Arthur Nozen. Next up: Espace Alexandre III / Bridge, Paris on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Matteo Diop is a house and tech house artist based in France, with 31 gigs on so
 
 ## Shares bills with
 
-II FACES, Parea, AVAION
+II FACES, Parea, Arthur Nozen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matteodiop/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matteodiop/)*

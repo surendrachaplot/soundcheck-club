@@ -1,8 +1,8 @@
 # Catania
 
-Catania is a Electro and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
+Catania is a Breakbeat and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
 
-Catania is an electro and breakbeat artist based in Gibraltar, with 12 gigs on soundcheck across Berlin, Leeds, Lisbon and London and 3 more. Often billed alongside Cavilla, Roya Brehl and Mati Espina. Next up: Collect LX Factory, Lisbon on Fri 11 Dec.
+Catania is a breakbeat and electro artist based in Gibraltar, with 12 gigs on soundcheck across Berlin, Leeds, Lisbon and London and 3 more. Often billed alongside Cavilla, Roya Brehl and Mati Espina. Next up: Collect LX Factory, Lisbon on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Catania is an electro and breakbeat artist based in Gibraltar, with 12 gigs on s
 
 Cavilla, Roya Brehl, Mati Espina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catania/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catania/)*

@@ -1,8 +1,8 @@
 # Manifest Destiny
 
-Manifest Destiny is a Hardcore and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Manifest Destiny is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
-Manifest Destiny is a hardcore and trance artist, with 8 gigs on soundcheck across Antwerp, Cologne, Frankfurt and Glasgow and 2 more. Often billed alongside Unproven, Angerfist and Barber. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
+Manifest Destiny is a hardcore and gabber artist, with 8 gigs on soundcheck across Antwerp, Cologne, Frankfurt and Glasgow and 2 more. Often billed alongside Unproven, Angerfist and Barber. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Manifest Destiny is a hardcore and trance artist, with 8 gigs on soundcheck acro
 
 Unproven, Angerfist, Barber
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manifestdestiny/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manifestdestiny/)*

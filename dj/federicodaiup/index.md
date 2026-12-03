@@ -1,14 +1,17 @@
 # Federico Daiup
 
-Federico Daiup is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Downtown Los Angeles, Los Angeles on Sat, 12 Dec 2026.
+Federico Daiup is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Only the Wild Ones, Los Angeles on Sun, 6 Dec 2026.
 
-Federico Daiup is a house and minimal artist based in Argentina, with 12 gigs on soundcheck across Los Angeles, Miami and Seattle. Often billed alongside Colored Craig, Bodeler and Konifer. Next up: TBA - Downtown Los Angeles, Los Angeles on Sat 12 Dec.
+Federico Daiup is a house and deep house artist based in Argentina, with 15 gigs on soundcheck across Los Angeles, Miami and Seattle. Often billed alongside Colored Craig, Bodeler and Clint Stewart. Next up: Only the Wild Ones, Los Angeles on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sun, 6 Dec 2026 | Only the Wild Ones | Los Angeles |
+| Sun, 6 Dec 2026 | Only the Wild Ones | Los Angeles |
 | Sat, 12 Dec 2026 | TBA - Downtown Los Angeles | Los Angeles |
+| Sun, 20 Dec 2026 | Only the Wild Ones | Los Angeles |
 
 ## Recently played
 
@@ -23,6 +26,6 @@ Federico Daiup is a house and minimal artist based in Argentina, with 12 gigs on
 
 ## Shares bills with
 
-Colored Craig, Bodeler, Konifer
+Colored Craig, Bodeler, Clint Stewart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/federicodaiup/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/federicodaiup/)*

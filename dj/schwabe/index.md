@@ -1,8 +1,8 @@
 # schwabe
 
-schwabe is a Downtempo and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dim, Belgrade on Thu, 31 Dec 2026.
+schwabe is a Downtempo and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dim, Belgrade on Thu, 31 Dec 2026.
 
-schwabe is a downtempo and house artist based in Serbia, with 35 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside Ali Guney, Kӣr and Mimi. Next up: Dim, Belgrade on Thu 31 Dec.
+schwabe is a downtempo and house artist based in Serbia, with 35 gigs on soundcheck across Belgrade and Zagreb. Often billed alongside Ali Guney, Kӣr and mdngt. Next up: Dim, Belgrade on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ schwabe is a downtempo and house artist based in Serbia, with 35 gigs on soundch
 
 ## Shares bills with
 
-Ali Guney, Kӣr, Mimi
+Ali Guney, Kӣr, mdngt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schwabe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/schwabe/)*

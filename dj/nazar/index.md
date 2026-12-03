@@ -1,8 +1,8 @@
 # Nazar
 
-Nazar is a Experimental and Kuduro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
+Nazar is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
 
-Nazar is an experimental and kuduro artist based in United Kingdom, with 44 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Bergen and 17 more. Often billed alongside Ikonika, The Bug and gyrofield. Next up: Ormside Projects, London on Fri 4 Dec.
+Nazar is an experimental and club artist based in United Kingdom, with 44 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Bergen and 17 more. Often billed alongside gyrofield, Ikonika and The Bug. Next up: Ormside Projects, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nazar is an experimental and kuduro artist based in United Kingdom, with 44 gigs
 
 ## Shares bills with
 
-Ikonika, The Bug, gyrofield
+gyrofield, Ikonika, The Bug
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nazar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nazar/)*

@@ -1,8 +1,8 @@
 # RamonPang
 
-RamonPang is a Garage and IDM artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Process PDX, Portland on Thu, 17 Dec 2026.
+RamonPang is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Process PDX, Portland on Thu, 17 Dec 2026.
 
-RamonPang is a garage and idm artist based in Philippines, with 32 gigs on soundcheck across Los Angeles, Melbourne, New York City and Osaka and 4 more. Often billed alongside Daddy Kev, Clearcast and Ninajirachi. Next up: Process PDX, Portland on Thu 17 Dec.
+RamonPang is a garage and bass artist based in Philippines, with 32 gigs on soundcheck across Los Angeles, Melbourne, New York City and Osaka and 4 more. Often billed alongside Daddy Kev, canary yellow and Clearcast. Next up: Process PDX, Portland on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ RamonPang is a garage and idm artist based in Philippines, with 32 gigs on sound
 
 ## Shares bills with
 
-Daddy Kev, Clearcast, Ninajirachi
+Daddy Kev, canary yellow, Clearcast
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramonpang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramonpang/)*

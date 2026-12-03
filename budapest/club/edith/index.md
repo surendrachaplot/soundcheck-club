@@ -1,6 +1,6 @@
 # Edith
 
-Edith is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Neon Hearts - 80s/New Wave/Synthpop/Italo night" on Fri, 4 Dec 2026.
+Edith is a music venue in Budapest with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Neon Hearts - 80s/New Wave/Synthpop/Italo night" on Fri, 4 Dec 2026.
 
 Edith is a music venue in Budapest listed on soundcheck. 3 upcoming gigs, with line-ups including LVL (CAN) and Vatsanah. See dates, start times and who's playing. Budapest, Nagymező u. 25, 1065 Ungarn.
 
@@ -16,4 +16,4 @@ Edith is a music venue in Budapest listed on soundcheck. 3 upcoming gigs, with l
 
 Budapest, Nagymező u. 25, 1065 Ungarn, Budapest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/edith/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/budapest/club/edith/)*

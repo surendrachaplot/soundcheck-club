@@ -1,8 +1,8 @@
 # vanX
 
-vanX is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
+vanX is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Thu, 24 Dec 2026.
 
-vanX is a house and electro artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Lena Brumby, scram and Alex.Do. Next up: ://about blank, Berlin on Thu 24 Dec.
+vanX is a house and electro artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside Lena Brumby, scram and a:tok. Next up: ://about blank, Berlin on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ vanX is a house and electro artist based in Germany, with 7 gigs on soundcheck a
 
 ## Shares bills with
 
-Lena Brumby, scram, Alex.Do
+Lena Brumby, scram, a:tok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanx/)*

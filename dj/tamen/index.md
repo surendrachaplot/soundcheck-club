@@ -1,8 +1,8 @@
 # Tamen
 
-Tamen is a Jungle and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
+Tamen is a Jungle and Drum & Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
 
-Tamen is a jungle and drum & bass artist based in Ireland, with 34 gigs on soundcheck across Amsterdam, Barcelona, Brisbane and Brussels and 11 more. Often billed alongside Pugilist, Déandrah and Emelyne. Next up: OT301, Amsterdam on Thu 10 Dec.
+Tamen is a jungle and drum & bass artist based in Ireland, with 34 gigs on soundcheck across Amsterdam, Barcelona, Brisbane and Brussels and 11 more. Often billed alongside Pugilist, Déandrah and dj Lis. Next up: OT301, Amsterdam on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Tamen is a jungle and drum & bass artist based in Ireland, with 34 gigs on sound
 
 ## Shares bills with
 
-Pugilist, Déandrah, Emelyne
+Pugilist, Déandrah, dj Lis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamen/)*

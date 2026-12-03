@@ -1,8 +1,8 @@
 # Tom Ries
 
-Tom Ries is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sat, 5 Dec 2026.
+Tom Ries is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sat, 5 Dec 2026.
 
-Tom Ries is a house and techno artist based in Germany, with 25 gigs on soundcheck across Berlin, Frankfurt, London and Seoul and 1 more. Often billed alongside Markus Sommer, Klix and Klix (DE). Next up: Hoppetosse, Berlin on Sat 5 Dec.
+Tom Ries is a house and techno artist based in Germany, with 26 gigs on soundcheck across Berlin, Frankfurt, London and Seoul and 1 more. Often billed alongside Markus Sommer, Klix and Klix (DE). Next up: Hoppetosse, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Tom Ries is a house and techno artist based in Germany, with 25 gigs on soundche
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Hoppetosse | Berlin |
 | Fri, 18 Dec 2026 | Golden Gate | Berlin |
+| Fri, 1 Jan 2027 | Tokonoma Club | Frankfurt |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ Tom Ries is a house and techno artist based in Germany, with 25 gigs on soundche
 
 Markus Sommer, Klix (3), Klix (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomries/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomries/)*

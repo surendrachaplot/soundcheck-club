@@ -1,8 +1,8 @@
 # BIANKA
 
-BIANKA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+BIANKA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
-BIANKA is a techno and house artist based in Venezuela, with 42 gigs on soundcheck across Amsterdam, Berlin, Bucharest and Cologne and 6 more. Often billed alongside Hashashin, Maria Cue and Valody. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
+BIANKA is a techno and bass artist based in Venezuela, with 42 gigs on soundcheck across Amsterdam, Berlin, Bucharest and Cologne and 6 more. Often billed alongside Hashashin, Maria Cue and Valody. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ BIANKA is a techno and house artist based in Venezuela, with 42 gigs on soundche
 
 Hashashin, Maria Cue, Valody
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bianka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bianka/)*

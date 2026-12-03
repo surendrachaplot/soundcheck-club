@@ -1,8 +1,8 @@
 # Sheba Q
 
-Sheba Q is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
+Sheba Q is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 4 Dec 2026.
 
-Sheba Q is a jungle and drum & bass artist based in United Kingdom, with 31 gigs on soundcheck across Berlin, Brighton, Bristol and Budapest and 6 more. Often billed alongside Jamiu, DJ Flight and Dillinja. Next up: fabric, London on Fri 4 Dec.
+Sheba Q is a jungle and drum & bass artist based in United Kingdom, with 31 gigs on soundcheck across Berlin, Brighton, Bristol and Budapest and 6 more. Often billed alongside Jamiu, Dillinja and DJ Flight. Next up: fabric, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sheba Q is a jungle and drum & bass artist based in United Kingdom, with 31 gigs
 
 ## Shares bills with
 
-Jamiu, DJ Flight, Dillinja
+Jamiu, Dillinja, DJ Flight
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shebaq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shebaq/)*

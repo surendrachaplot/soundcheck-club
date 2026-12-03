@@ -1,8 +1,8 @@
 # phanom
 
-phanom is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lavallée, Brussels on Fri, 18 Dec 2026.
+phanom is a Electro and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lavallée, Brussels on Fri, 18 Dec 2026.
 
-phanom is a techno and electro artist based in Belgium, with 45 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 1 more. Often billed alongside Hadone, A. Brehme and Altinbas. Next up: Lavallée, Brussels on Fri 18 Dec.
+phanom is an electro and jungle artist based in Belgium, with 45 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 1 more. Often billed alongside Hadone, A. Brehme and Altinbas. Next up: Lavallée, Brussels on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ phanom is a techno and electro artist based in Belgium, with 45 gigs on soundche
 
 Hadone, A. Brehme, Altinbas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phanom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phanom/)*

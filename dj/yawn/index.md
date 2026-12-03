@@ -1,6 +1,6 @@
 # yawn
 
-yawn is a Experimental and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, New York City on Fri, 4 Dec 2026.
+yawn is a Experimental and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, New York City on Fri, 4 Dec 2026.
 
 yawn is an experimental and tech house artist, with 6 gigs on soundcheck across New York City and Vancouver. Often billed alongside Gulod Tanawin, Idlefon and Jaiwoo. Next up: TBA, New York City on Fri 4 Dec.
 
@@ -22,4 +22,4 @@ yawn is an experimental and tech house artist, with 6 gigs on soundcheck across 
 
 Gulod Tanawin, Idlefon, Jaiwoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yawn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yawn/)*

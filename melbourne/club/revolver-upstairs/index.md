@@ -1,8 +1,8 @@
 # Revolver Upstairs
 
-Revolver Upstairs is a music venue in Melbourne with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "3181 Thursdays" on Thu, 3 Dec 2026.
+Revolver Upstairs is a music venue in Melbourne with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "3181 Thursdays" on Thu, 3 Dec 2026.
 
-Revolver Upstairs is a music venue in Melbourne listed on soundcheck. 14 upcoming gigs, with line-ups including Beatski, bellxsxs, Ben Silver (AUS) and CAGED and 2 more. See dates, start times and who's playing. 229 Chapel St, Prahran VIC 3181, Australia.
+Revolver Upstairs is a music venue in Melbourne listed on soundcheck. 15 upcoming gigs, with line-ups including Beatski, bellxsxs, Ben Silver (AUS) and CAGED and 2 more. See dates, start times and who's playing. 229 Chapel St, Prahran VIC 3181, Australia.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Revolver Upstairs is a music venue in Melbourne listed on soundcheck. 14 upcomin
 
 229 Chapel St, Prahran VIC 3181, Australia, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/revolver-upstairs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/revolver-upstairs/)*

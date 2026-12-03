@@ -1,6 +1,6 @@
 # Frits Wentink
 
-Frits Wentink is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Check Confirmation, Calgary on Fri, 4 Dec 2026.
+Frits Wentink is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Check Confirmation, Calgary on Fri, 4 Dec 2026.
 
 Frits Wentink is a house and deep house artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Calgary and 7 more. Often billed alongside Serge, Wolf Music and Ben Diggins. Next up: TBA - Check Confirmation, Calgary on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Frits Wentink is a house and deep house artist based in Netherlands, with 20 gig
 
 Serge, Wolf Music, Ben Diggins
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fritswentink/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fritswentink/)*

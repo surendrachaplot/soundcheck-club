@@ -1,6 +1,6 @@
 # Pooja B
 
-Pooja B is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
+Pooja B is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
 
 Pooja B is a techno and house artist based in India, with 75 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Dubai and 15 more. Often billed alongside Gioski, Cristian Marras and DE FEO. Next up: FOLD, London on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Pooja B is a techno and house artist based in India, with 75 gigs on soundcheck 
 
 Gioski, Cristian Marras, DE FEO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/poojab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/poojab/)*

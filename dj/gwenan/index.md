@@ -1,13 +1,14 @@
 # Gwenan
 
-Gwenan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Carreglwyd Estate, West-wales on Thu, 10 Jun 2027.
+Gwenan is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Collect LX Factory, Lisbon on Sat, 19 Dec 2026.
 
-Gwenan is a house and techno artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside Eli Verveine, Joe Delon and Vera. Next up: Carreglwyd Estate, West Wales on Thu 10 Jun.
+Gwenan is a house and techno artist based in United Kingdom, with 94 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside Eli Verveine, Joe Delon and Vera. Next up: Collect LX Factory, Lisbon on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Collect LX Factory | Lisbon |
 | Thu, 10 Jun 2027 | Carreglwyd Estate | West-wales |
 
 ## Recently played
@@ -25,4 +26,4 @@ Gwenan is a house and techno artist based in United Kingdom, with 93 gigs on sou
 
 Eli Verveine, Joe Delon, Vera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gwenan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gwenan/)*

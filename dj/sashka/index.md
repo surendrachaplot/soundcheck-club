@@ -1,8 +1,8 @@
 # SashKa
 
-SashKa is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
+SashKa is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret Location via Telegram , Berlin on Sat, 12 Dec 2026.
 
-SashKa is a techno and hardcore artist, with 11 gigs on soundcheck across Berlin and London. Often billed alongside DJ Tsar, LUNAUR.AA and Labåzuy. Next up: TBA - secret Location via Telegram , Berlin on Sat 12 Dec.
+SashKa is a techno and hardcore artist, with 11 gigs on soundcheck across Berlin and London. Often billed alongside DJ Tsar, Labåzuy and Lau.tastic. Next up: TBA - secret Location via Telegram , Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SashKa is a techno and hardcore artist, with 11 gigs on soundcheck across Berlin
 
 ## Shares bills with
 
-DJ Tsar, LUNAUR.AA, Labåzuy
+DJ Tsar, Labåzuy, Lau.tastic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sashka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sashka/)*

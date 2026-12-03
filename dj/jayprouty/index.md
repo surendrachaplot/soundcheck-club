@@ -1,6 +1,6 @@
 # Jay Prouty
 
-Jay Prouty is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moondog Hifi, New York City on Sat, 5 Dec 2026.
+Jay Prouty is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moondog Hifi, New York City on Sat, 5 Dec 2026.
 
 Jay Prouty is a house and techno artist based in United States of America, with 56 gigs on soundcheck across Detroit, New York City and Washington DC. Often billed alongside Asha Jasz, David Paglia and Elon. Next up: Moondog Hifi, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Jay Prouty is a house and techno artist based in United States of America, with 
 
 Asha Jasz, David Paglia, Elon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayprouty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jayprouty/)*

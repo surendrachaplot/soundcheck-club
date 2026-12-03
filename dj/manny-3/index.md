@@ -1,6 +1,6 @@
 # Manny (us)
 
-Manny (us) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at feedbk, New York City on Fri, 4 Dec 2026.
+Manny (us) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at feedbk, New York City on Fri, 4 Dec 2026.
 
 Manny (us) is a house and techno artist based in United States of America, with 26 gigs on soundcheck across Boston, New York City and Washington DC. Often billed alongside Max Sprauer, Hugo (US) and Burchan Acar. Next up: feedbk, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Manny (us) is a house and techno artist based in United States of America, with 
 
 Max Sprauer, Hugo (US), Burchan Acar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manny-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manny-3/)*

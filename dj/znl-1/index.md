@@ -1,8 +1,8 @@
 # znl (1)
 
-znl (1) is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET, Washington DC on Fri, 8 Jan 2027.
+znl (1) is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET, Washington DC on Fri, 8 Jan 2027.
 
-znl is a club and house artist based in United States of America, with 21 gigs on soundcheck across New York City and Washington DC. Often billed alongside CYB3R T0NIN, Rommy and belizenotbrazil. Next up: TBA - SECRET, Washington DC on Fri 8 Jan.
+znl is a club and house artist based in United States of America, with 21 gigs on soundcheck across New York City and Washington DC. Often billed alongside belizenotbrazil, CYB3R T0NIN and Rommy. Next up: TBA - SECRET, Washington DC on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ znl is a club and house artist based in United States of America, with 21 gigs o
 
 ## Shares bills with
 
-CYB3R T0NIN, Rommy, belizenotbrazil
+belizenotbrazil, CYB3R T0NIN, Rommy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/znl-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/znl-1/)*

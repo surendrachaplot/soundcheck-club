@@ -1,8 +1,8 @@
 # Parallel 9
 
-Parallel 9 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
+Parallel 9 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
 
-Parallel 9 is a house and techno artist based in Netherlands, with 2 gigs on soundcheck across Auckland and Croatia. Often billed alongside Sterac Electronics, ADRIATIC COASTING and AROHA. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
+Parallel 9 is a house and techno artist based in Netherlands, with 2 gigs on soundcheck across Auckland and Croatia. Often billed alongside Sterac Electronics, ADRIATIC COASTING and Amz. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Parallel 9 is a house and techno artist based in Netherlands, with 2 gigs on sou
 
 ## Shares bills with
 
-Sterac Electronics, ADRIATIC COASTING, AROHA
+Sterac Electronics, ADRIATIC COASTING, Amz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parallel9/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parallel9/)*

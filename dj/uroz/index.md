@@ -1,8 +1,8 @@
 # uroz
 
-uroz is a Techno and EBM artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Mon, 7 Dec 2026.
+uroz is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Mon, 7 Dec 2026.
 
-uroz is a techno and ebm artist based in Spain, with 242 gigs on soundcheck across Barcelona, Porto and Valencia. Often billed alongside Rubén Seoane, Jen Cruz and Javi gOn. Next up: Moog Club, Barcelona on Mon 7 Dec.
+uroz is a techno and acid artist based in Spain, with 242 gigs on soundcheck across Barcelona, Porto and Valencia. Often billed alongside Rubén Seoane, Jen Cruz and Javi gOn. Next up: Moog Club, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ uroz is a techno and ebm artist based in Spain, with 242 gigs on soundcheck acro
 
 Rubén Seoane, Jen Cruz, Javi gOn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uroz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uroz/)*

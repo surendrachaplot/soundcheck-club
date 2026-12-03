@@ -1,13 +1,14 @@
 # Roma Ptashenko
 
-Roma Ptashenko is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Tue, 1 Dec 2026. Next at TBA - Fabula, Rest-of-russia on Sat, 5 Dec 2026.
+Roma Ptashenko is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RNDM, Moscow on Fri, 4 Dec 2026.
 
-Roma Ptashenko is a techno and acid artist based in Russia, with 3 gigs on soundcheck across Bali, Belgrade and Rest Of Russia. Often billed alongside Abelle, Anelle and Annie. Next up: TBA - Fabula, Rest Of Russia on Sat 5 Dec.
+Roma Ptashenko is a techno and acid artist based in Russia, with 4 gigs on soundcheck across Bali, Belgrade, Moscow and Rest Of Russia. Often billed alongside Abelle, Anelle and Annie. Next up: RNDM, Moscow on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | RNDM | Moscow |
 | Sat, 5 Dec 2026 | TBA - Fabula | Rest-of-russia |
 
 ## Recently played
@@ -19,4 +20,4 @@ Roma Ptashenko is a techno and acid artist based in Russia, with 3 gigs on sound
 
 Abelle, Anelle, Annie
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romaptashenko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/romaptashenko/)*

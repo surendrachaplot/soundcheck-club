@@ -1,8 +1,8 @@
 # Sylvie Miles
 
-Sylvie Miles is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Die Rakete, Nürnberg on Fri, 11 Dec 2026.
+Sylvie Miles is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Die Rakete, Nürnberg on Fri, 11 Dec 2026.
 
-Sylvie Miles is a techno and house artist based in Germany, with 48 gigs on soundcheck across Amsterdam, Bavaria, Berlin and Cologne and 8 more. Often billed alongside Mark Dekoda, Klanglos and OLEA. Next up: Die Rakete, Nürnberg on Fri 11 Dec.
+Sylvie Miles is a techno and house artist based in Germany, with 49 gigs on soundcheck across Amsterdam, Bavaria, Berlin and Cologne and 9 more. Often billed alongside Mark Dekoda, Klanglos and OLEA. Next up: Die Rakete, Nürnberg on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Sylvie Miles is a techno and house artist based in Germany, with 48 gigs on soun
 | Sat, 6 Feb 2027 | Fusion Club | Münster |
 | Fri, 23 Jul 2027 | Open Beatz Festival | Bavaria |
 | Fri, 6 Aug 2027 | Base Events Venue | Cyprus |
+| Sat, 5 Feb 2028 | Fusion Club | M-nster |
 
 ## Recently played
 
@@ -29,4 +30,4 @@ Sylvie Miles is a techno and house artist based in Germany, with 48 gigs on soun
 
 Mark Dekoda, Klanglos, OLEA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sylviemiles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sylviemiles/)*

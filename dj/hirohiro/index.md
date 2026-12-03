@@ -1,8 +1,8 @@
 # HiroHiro
 
-HiroHiro is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Akihabara IV, Tokyo on Sat, 9 Jan 2027.
+HiroHiro is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Akihabara IV, Tokyo on Sat, 9 Jan 2027.
 
-HiroHiro is a hardcore and techno artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside ATMK, SEIGI. and DJ Shimamura. Next up: Akihabara IV, Tokyo on Sat 9 Jan.
+HiroHiro is a hardcore and techno artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside ATMK, SEIGI. and Daniel Seven. Next up: Akihabara IV, Tokyo on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ HiroHiro is a hardcore and techno artist based in Japan, with 6 gigs on soundche
 
 ## Shares bills with
 
-ATMK, SEIGI., DJ Shimamura
+ATMK, SEIGI., Daniel Seven
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hirohiro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hirohiro/)*

@@ -1,8 +1,8 @@
 # ish (JP)
 
-ish (JP) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Thu, 17 Dec 2026.
+ish (JP) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Thu, 17 Dec 2026.
 
-ish (JP) is a house and techno artist based in Japan, with 14 gigs on soundcheck across Kyoto. Often billed alongside nap(JP), Kross Section and kimryo. Next up: West Harlem, Kyoto on Thu 17 Dec.
+ish (JP) is a house and techno artist based in Japan, with 14 gigs on soundcheck across Kyoto. Often billed alongside nap(JP), kimryo and Kross Section. Next up: West Harlem, Kyoto on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ish (JP) is a house and techno artist based in Japan, with 14 gigs on soundcheck
 
 ## Shares bills with
 
-nap(JP), Kross Section, kimryo
+nap(JP), kimryo, Kross Section
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishjp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ishjp/)*

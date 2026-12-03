@@ -1,6 +1,6 @@
 # blankphosphenes
 
-blankphosphenes is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
+blankphosphenes is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
 
 blankphosphenes is a hardcore and techno artist based in United States of America, with 31 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Hissyfit, Franxx and Gabberbitch69. Next up: 618 DC, Washington DC on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ blankphosphenes is a hardcore and techno artist based in United States of Americ
 
 Hissyfit, Franxx, Gabberbitch69
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blankphosphenes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blankphosphenes/)*

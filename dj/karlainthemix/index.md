@@ -1,8 +1,8 @@
 # Karlainthemix
 
-Karlainthemix is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
+Karlainthemix is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hotel Montepiedra, Alicante on Thu, 27 May 2027.
 
-Karlainthemix is a house and deep house artist based in Finland, with 22 gigs on soundcheck across Alicante, Amsterdam, Chicago and Helsinki and 6 more. Often billed alongside Afshin, Greg Gauthier and Kapela. Next up: Hotel Montepiedra, Alicante on Thu 27 May.
+Karlainthemix is a house and afro house artist based in Finland, with 22 gigs on soundcheck across Alicante, Amsterdam, Chicago and Helsinki and 6 more. Often billed alongside Afshin, Greg Gauthier and Kapela. Next up: Hotel Montepiedra, Alicante on Thu 27 May.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Karlainthemix is a house and deep house artist based in Finland, with 22 gigs on
 
 Afshin, Greg Gauthier, Kapela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlainthemix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlainthemix/)*

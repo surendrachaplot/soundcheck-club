@@ -1,6 +1,6 @@
 # Simik
 
-Simik is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
+Simik is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
 
 Simik is a techno and house artist based in Portugal, with 25 gigs on soundcheck across Amsterdam, Berlin, London and Manchester and 2 more. Often billed alongside Chris Husky, Paperplane and Yova Yager. Next up: FOLD, London on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Simik is a techno and house artist based in Portugal, with 25 gigs on soundcheck
 
 Chris Husky, Paperplane, Yova Yager
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simik/)*

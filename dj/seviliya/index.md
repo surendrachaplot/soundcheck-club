@@ -1,8 +1,8 @@
 # Seviliya
 
-Seviliya is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
+Seviliya is a Club and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chausseestrasse 131, Berlin on Fri, 4 Dec 2026.
 
-Seviliya is a club and techno artist based in Ukraine, with 17 gigs on soundcheck across Berlin and Warsaw. Often billed alongside Oleg Deluxe, Warlord® and e03. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
+Seviliya is a club and experimental artist based in Ukraine, with 17 gigs on soundcheck across Berlin and Warsaw. Often billed alongside e03, Oleg Deluxe and Warlord®. Next up: Chausseestrasse 131, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Seviliya is a club and techno artist based in Ukraine, with 17 gigs on soundchec
 
 ## Shares bills with
 
-Oleg Deluxe, Warlord®, e03 (1)
+e03 (1), Oleg Deluxe, Warlord®
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seviliya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seviliya/)*

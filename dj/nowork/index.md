@@ -1,8 +1,8 @@
 # No Work
 
-No Work is a Drum & Bass and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 17 Dec 2026.
+No Work is a Acid and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 17 Dec 2026.
 
-No Work is a drum & bass and acid artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Rowant, Control Freak and BABY MONET. Next up: The Greyhound, London on Thu 17 Dec.
+No Work is an acid and drum & bass artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Rowant, Control Freak and BABY MONET. Next up: The Greyhound, London on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ No Work is a drum & bass and acid artist based in United Kingdom, with 7 gigs on
 
 Rowant, Control Freak, BABY MONET
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nowork/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nowork/)*

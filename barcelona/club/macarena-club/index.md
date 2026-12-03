@@ -1,14 +1,13 @@
 # Macarena Club
 
-Macarena Club is a music venue in Barcelona with 32 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Original Silk" on Wed, 2 Dec 2026.
+Macarena Club is a music venue in Barcelona with 31 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Dissonanza" on Thu, 3 Dec 2026.
 
-Macarena Club is a music venue in Barcelona listed on soundcheck. 32 upcoming gigs, with line-ups including Jo-Sie, AFFKT, Aleski and Alex Picone and 2 more. See dates, start times and who's playing. Carrer Nou de Sant Francesc, 5; 08002 Barcelona; Spain.
+Macarena Club is a music venue in Barcelona listed on soundcheck. 31 upcoming gigs, with line-ups including Jo-Sie, AFFKT, Aleski and Alex Picone and 2 more. See dates, start times and who's playing. Carrer Nou de Sant Francesc, 5; 08002 Barcelona; Spain.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | Original Silk | Jones May, Pau Guilera |
 | Thu, 3 Dec 2026 | Dissonanza | Ivan Pugliares, SABALZA |
 | Fri, 4 Dec 2026 | Sleep is Comercial | Clock Poets |
 | Sat, 5 Dec 2026 | Tempesta Music | Dj Kosmos, Mr. B |
@@ -18,9 +17,10 @@ Macarena Club is a music venue in Barcelona listed on soundcheck. 32 upcoming gi
 | Wed, 9 Dec 2026 | Mise en Place | Angelo Cortines, Brizas, MAF |
 | Thu, 10 Dec 2026 | Auténtico | Paul Darey, Stefano Noferini |
 | Fri, 11 Dec 2026 | Micro |  |
+| Sat, 12 Dec 2026 | House of Ley (Daytime) | Ley DJ |
 
 ## Address
 
 Carrer Nou de Sant Francesc, 5; 08002 Barcelona; Spain, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/macarena-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/macarena-club/)*

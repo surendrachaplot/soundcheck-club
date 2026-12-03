@@ -1,8 +1,8 @@
 # PLK
 
-PLK is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
+PLK is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Brussels Expo, Brussels on Wed, 30 Dec 2026.
 
-PLK is an experimental and pop artist based in Poland, with 10 gigs on soundcheck across Berlin, Brussels, Krakow and Mexico City and 1 more. Often billed alongside KAROLINDA, Angerfist and DiV4. Next up: Brussels Expo, Brussels on Wed 30 Dec.
+PLK is a bass and experimental artist based in Poland, with 10 gigs on soundcheck across Berlin, Brussels, Krakow and Mexico City and 1 more. Often billed alongside KAROLINDA, Angerfist and ascendant vierge. Next up: Brussels Expo, Brussels on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ PLK is an experimental and pop artist based in Poland, with 10 gigs on soundchec
 
 ## Shares bills with
 
-KAROLINDA, Angerfist, DiV4
+KAROLINDA, Angerfist, ascendant vierge
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plk-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/plk-1/)*

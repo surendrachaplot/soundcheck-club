@@ -1,8 +1,8 @@
 # DR BUMBERCREASE
 
-DR BUMBERCREASE is a Hardcore and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+DR BUMBERCREASE is a Hardcore and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
-DR BUMBERCREASE is a hardcore and drum & bass artist based in United Kingdom, with 7 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside alterum, Amelia Leigh and BUTCHABOI. Next up: Beaver Works, Leeds on Fri 11 Dec.
+DR BUMBERCREASE is a hardcore and drum & bass artist based in United Kingdom, with 7 gigs on soundcheck across Leeds, London and Manchester. Often billed alongside alterum, Amelia Leigh and Ben Suff Donk. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ DR BUMBERCREASE is a hardcore and drum & bass artist based in United Kingdom, wi
 
 ## Shares bills with
 
-alterum, Amelia Leigh, BUTCHABOI
+alterum, Amelia Leigh, Ben Suff Donk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drbumbercrease/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drbumbercrease/)*

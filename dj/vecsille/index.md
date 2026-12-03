@@ -1,6 +1,6 @@
 # VECSILLE
 
-VECSILLE is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 5 Dec 2026.
+VECSILLE is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 5 Dec 2026.
 
 VECSILLE is a garage and bass artist, with 81 gigs on soundcheck across Hong Kong and Tokyo. Often billed alongside MOOTOE, Ogasawara and ATAMI. Next up: Circus Tokyo, Tokyo on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ VECSILLE is a garage and bass artist, with 81 gigs on soundcheck across Hong Kon
 
 MOOTOE, Ogasawara, ATAMI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vecsille/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vecsille/)*

@@ -1,6 +1,6 @@
 # Partok
 
-Partok is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WAS., Utrecht on Fri, 1 Jan 2027.
+Partok is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WAS., Utrecht on Fri, 1 Jan 2027.
 
 Partok is a house and techno artist, with 133 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 43 more. Often billed alongside Roi Perez, David Elimelech and BASHKKA. Next up: WAS., Utrecht on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Partok is a house and techno artist, with 133 gigs on soundcheck across Amsterda
 
 Roi Perez, David Elimelech, BASHKKA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partok/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/partok/)*

@@ -1,8 +1,8 @@
 # SIVINSKI
 
-SIVINSKI is a Techno and Minimal Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at D9 Aribau, Barcelona on Fri, 4 Dec 2026.
+SIVINSKI is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at D9 Aribau, Barcelona on Fri, 4 Dec 2026.
 
-SIVINSKI is a techno and minimal techno artist based in Argentina, with 14 gigs on soundcheck across Barcelona, Berlin, Milan and Turin. Often billed alongside AGUSTIN BARBEI, ARIHA and Alfa Cornae. Next up: D9 Aribau, Barcelona on Fri 4 Dec.
+SIVINSKI is a techno and electro artist based in Argentina, with 14 gigs on soundcheck across Barcelona, Berlin, Milan and Turin. Often billed alongside AGUSTIN BARBEI, Alfa Cornae and Amo (IT). Next up: D9 Aribau, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ SIVINSKI is a techno and minimal techno artist based in Argentina, with 14 gigs 
 
 ## Shares bills with
 
-AGUSTIN BARBEI, ARIHA, Alfa Cornae
+AGUSTIN BARBEI, Alfa Cornae, Amo (IT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sivinski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sivinski/)*

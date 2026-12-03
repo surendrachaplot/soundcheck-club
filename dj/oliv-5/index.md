@@ -1,6 +1,6 @@
 # OLIV
 
-OLIV is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 4 Dec 2026.
+OLIV is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Fri, 4 Dec 2026.
 
 OLIV is a house and techno artist based in Germany, with 66 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 5 more. Often billed alongside SAM, jewelry and Felix Lücke. Next up: Renate, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ OLIV is a house and techno artist based in Germany, with 66 gigs on soundcheck a
 
 SAM (9), jewelry, Felix Lücke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oliv-5/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oliv-5/)*

@@ -1,8 +1,8 @@
 # shanlifiction
 
-shanlifiction is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Slaktkyrkan, Stockholm on Sat, 5 Dec 2026.
+shanlifiction is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Slaktkyrkan, Stockholm on Sat, 5 Dec 2026.
 
-shanlifiction is a techno and drum & bass artist based in Sweden, with 5 gigs on soundcheck across Stockholm. Often billed alongside OSO, DJ Godfather and DJ speedway. Next up: Slaktkyrkan, Stockholm on Sat 5 Dec.
+shanlifiction is a drum & bass and techno artist based in Sweden, with 5 gigs on soundcheck across Stockholm. Often billed alongside OSO, Dillinja and DJ Godfather. Next up: Slaktkyrkan, Stockholm on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ shanlifiction is a techno and drum & bass artist based in Sweden, with 5 gigs on
 
 ## Shares bills with
 
-OSO (3), DJ Godfather, DJ speedway
+OSO (3), Dillinja, DJ Godfather
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanlifiction/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanlifiction/)*

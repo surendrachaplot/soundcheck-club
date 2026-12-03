@@ -1,8 +1,8 @@
 # NAGATA
 
-NAGATA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Teranoma Tidepool, Osaka on Sat, 9 Jan 2027.
+NAGATA is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Teranoma Tidepool, Osaka on Sat, 9 Jan 2027.
 
-NAGATA is a house and techno artist, with 35 gigs on soundcheck across Berlin, Kyoto, Leeds and Osaka and 1 more. Often billed alongside Mercy., Motel Paraiso and sumi’. Next up: Teranoma Tidepool, Osaka on Sat 9 Jan.
+NAGATA is a house and deep house artist, with 35 gigs on soundcheck across Berlin, Kyoto, Leeds and Osaka and 1 more. Often billed alongside Mercy., Motel Paraiso and sumi’. Next up: Teranoma Tidepool, Osaka on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ NAGATA is a house and techno artist, with 35 gigs on soundcheck across Berlin, K
 
 Mercy., Motel Paraiso, sumi’
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nagata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nagata/)*

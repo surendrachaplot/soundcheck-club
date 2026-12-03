@@ -1,8 +1,8 @@
 # RYOKO2000
 
-RYOKO2000 is a Pop and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 26 Dec 2026.
+RYOKO2000 is a Club and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nakano Heavysick Zero, Tokyo on Sat, 26 Dec 2026.
 
-RYOKO2000 is a pop and club artist based in Japan, with 9 gigs on soundcheck across Tokyo. Often billed alongside okadada, NordOst and lilbesh ramko. Next up: Nakano Heavysick Zero, Tokyo on Sat 26 Dec.
+RYOKO2000 is a club and pop artist based in Japan, with 9 gigs on soundcheck across Tokyo. Often billed alongside okadada, lilbesh ramko and NordOst. Next up: Nakano Heavysick Zero, Tokyo on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ RYOKO2000 is a pop and club artist based in Japan, with 9 gigs on soundcheck acr
 
 ## Shares bills with
 
-okadada, NordOst, lilbesh ramko
+okadada, lilbesh ramko, NordOst
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryoko2000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryoko2000/)*

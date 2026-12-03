@@ -1,6 +1,6 @@
 # Start.Bahn - Genezarethkirche
 
-Start.Bahn - Genezarethkirche is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "lowpass w/ Luigi Tozzi  presents Deep Blue (live), Peryl (live), Serenus (live), APRS (live)" on Thu, 3 Dec 2026.
+Start.Bahn - Genezarethkirche is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "lowpass w/ Luigi Tozzi  presents Deep Blue (live), Peryl (live), Serenus (live), APRS (live)" on Thu, 3 Dec 2026.
 
 Start.Bahn - Genezarethkirche is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including APRS, inbuilt obsolescence, Javier Marimon and Luigi Tozzi and 2 more. See dates, start times and who's playing. Herrfurthplatz 14, 12049 Berlin.
 
@@ -15,4 +15,4 @@ Start.Bahn - Genezarethkirche is a music venue in Berlin listed on soundcheck. 2
 
 Herrfurthplatz 14, 12049 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/start-bahn-genezarethkirche/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/start-bahn-genezarethkirche/)*

@@ -1,8 +1,8 @@
 # Benjamin Freeney
 
-Benjamin Freeney is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ikii, Berlin on Wed, 16 Dec 2026.
+Benjamin Freeney is a Ambient and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ikii, Berlin on Wed, 16 Dec 2026.
 
-Benjamin Freeney is a techno and deep house artist based in Germany, with 7 gigs on soundcheck across Berlin and London. Often billed alongside 0dysseus, DJ Treibsand and Lawrence. Next up: Ikii, Berlin on Wed 16 Dec.
+Benjamin Freeney is an ambient and deep house artist based in Germany, with 7 gigs on soundcheck across Berlin and London. Often billed alongside 0dysseus, DJ Treibsand and Lawrence. Next up: Ikii, Berlin on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Benjamin Freeney is a techno and deep house artist based in Germany, with 7 gigs
 
 0dysseus, DJ Treibsand, Lawrence
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjaminfreeney/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjaminfreeney/)*

@@ -1,8 +1,8 @@
 # Mykki Blanco
 
-Mykki Blanco is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Thu, 17 Dec 2026.
+Mykki Blanco is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Thu, 17 Dec 2026.
 
-Mykki Blanco is a house and techno artist based in United States of America, with 34 gigs on soundcheck across Basel, Berlin, Bristol and Brussels and 17 more. Often billed alongside COBRAH, Olof Dreijer and 2ManyDJs. Next up: Skin Club, Madrid on Thu 17 Dec.
+Mykki Blanco is a house and bass artist based in United States of America, with 34 gigs on soundcheck across Basel, Berlin, Bristol and Brussels and 17 more. Often billed alongside COBRAH, Olof Dreijer and 2ManyDJs. Next up: Skin Club, Madrid on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mykki Blanco is a house and techno artist based in United States of America, wit
 
 COBRAH, Olof Dreijer, 2ManyDJs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mykkiblanco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mykkiblanco/)*

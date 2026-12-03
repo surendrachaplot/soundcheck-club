@@ -1,6 +1,6 @@
 # Zelev
 
-Zelev is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
+Zelev is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
 
 Zelev is a house artist, with 9 gigs on soundcheck across Berlin, Hamburg, New York City and Zurich. Often billed alongside Nils Ohrmann, A.B.U. and AANN. Next up: Golden Gate, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Zelev is a house artist, with 9 gigs on soundcheck across Berlin, Hamburg, New Y
 
 Nils Ohrmann, A.B.U., AANN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zelev/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zelev/)*

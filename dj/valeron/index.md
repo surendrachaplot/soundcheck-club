@@ -1,6 +1,6 @@
 # Valeron
 
-Valeron is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Caaza, Athens on Fri, 4 Dec 2026.
+Valeron is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Caaza, Athens on Fri, 4 Dec 2026.
 
 Valeron is an afro house and house artist based in Greece, with 42 gigs on soundcheck across Amsterdam, Athens, Dubai and Istanbul and 4 more. Often billed alongside Chris child, Tourist Ath and &ME. Next up: Caaza, Athens on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Valeron is an afro house and house artist based in Greece, with 42 gigs on sound
 
 Chris child, Tourist Ath, &ME
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeron/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeron/)*

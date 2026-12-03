@@ -1,6 +1,6 @@
 # Faster Horses
 
-Faster Horses is a Techno and Trance artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Faster Horses is a Techno and Trance artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
 Faster Horses is a techno and trance artist based in United Kingdom, with 272 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Austin and 67 more. Often billed alongside Azyr, Leaha and Kander. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Faster Horses is a techno and trance artist based in United Kingdom, with 272 gi
 
 Azyr, Leaha, Kander
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fasterhorses/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fasterhorses/)*

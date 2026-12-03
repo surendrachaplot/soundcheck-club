@@ -1,6 +1,6 @@
 # Doc Brown
 
-Doc Brown is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1-800-Lucky, Miami on Sun, 13 Dec 2026.
+Doc Brown is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1-800-Lucky, Miami on Sun, 13 Dec 2026.
 
 Doc Brown is a tech house and house artist based in United States of America, with 25 gigs on soundcheck across Amsterdam, London, Miami and New York City and 1 more. Often billed alongside Nicole Fiallo, Essential Freaks and Redux Saints. Next up: 1-800-Lucky, Miami on Sun 13 Dec.
 
@@ -27,4 +27,4 @@ Doc Brown is a tech house and house artist based in United States of America, wi
 
 Nicole Fiallo, Essential Freaks, Redux Saints
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/docbrown/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/docbrown/)*

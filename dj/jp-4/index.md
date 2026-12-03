@@ -1,8 +1,8 @@
 # JP (4)
 
-JP (4) is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ruis Alkmaar, Amsterdam on Sat, 19 Dec 2026.
+JP (4) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ruis Alkmaar, Amsterdam on Sat, 19 Dec 2026.
 
-JP is a techno and house artist based in United Kingdom, with 31 gigs on soundcheck across Amsterdam, Ghent, Liverpool and London and 7 more. Often billed alongside Alexander Koning, Erick E and Rossi. Next up: Ruis Alkmaar, Amsterdam on Sat 19 Dec.
+JP is a house and techno artist based in United Kingdom, with 31 gigs on soundcheck across Amsterdam, Ghent, Liverpool and London and 7 more. Often billed alongside Alexander Koning, Erick E and Rossi. Next up: Ruis Alkmaar, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ JP is a techno and house artist based in United Kingdom, with 31 gigs on soundch
 
 Alexander Koning, Erick E, Rossi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jp-4/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jp-4/)*

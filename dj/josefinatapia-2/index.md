@@ -1,6 +1,6 @@
 # Josefina Tapia (2)
 
-Josefina Tapia (2) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Sun, 13 Dec 2026.
+Josefina Tapia (2) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Sun, 13 Dec 2026.
 
 Josefina Tapia is a house and electro artist based in Chile, with 42 gigs on soundcheck across Berlin, Brussels, Budapest and Copenhagen and 5 more. Often billed alongside Nils Ohrmann, Bambi-S and Clemente (DE). Next up: Paloma, Berlin on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Josefina Tapia is a house and electro artist based in Chile, with 42 gigs on sou
 
 Nils Ohrmann, Bambi-S, Clemente (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josefinatapia-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josefinatapia-2/)*

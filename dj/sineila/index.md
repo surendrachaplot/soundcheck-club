@@ -1,6 +1,6 @@
 # sineila
 
-sineila is a Pop and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
+sineila is a Pop and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
 
 sineila is a pop and experimental artist, with 28 gigs on soundcheck across Montreal. Often billed alongside Outback, Baby Bimbo and fangsie. Next up: ESC, Montreal on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ sineila is a pop and experimental artist, with 28 gigs on soundcheck across Mont
 
 Outback, Baby Bimbo, fangsie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sineila/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sineila/)*

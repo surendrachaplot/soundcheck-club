@@ -1,8 +1,8 @@
 # Frida Darko
 
-Frida Darko is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lieberscholli, Munich on Fri, 11 Dec 2026.
+Frida Darko is a Techno and Downtempo artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lieberscholli, Munich on Fri, 11 Dec 2026.
 
-Frida Darko is a techno and house artist, with 105 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 20 more. Often billed alongside Oliver Koletzki, Urem and FLAVE. Next up: Lieberscholli, Munich on Fri 11 Dec.
+Frida Darko is a techno and downtempo artist, with 105 gigs on soundcheck across Amsterdam, Berlin, Cologne and Copenhagen and 20 more. Often billed alongside Oliver Koletzki, Urem and FLAVE. Next up: Lieberscholli, Munich on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Frida Darko is a techno and house artist, with 105 gigs on soundcheck across Ams
 
 Oliver Koletzki, Urem, FLAVE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fridadarko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fridadarko/)*

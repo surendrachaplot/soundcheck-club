@@ -1,6 +1,6 @@
 # Disk jockey samson
 
-Disk jockey samson is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
+Disk jockey samson is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
 
 Disk jockey samson is a techno and house artist based in Denmark, with 15 gigs on soundcheck across Copenhagen and Malmo. Often billed alongside Baime, Ida Aya and Kardinal Bertram. Next up: Inkonst, Malmo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Disk jockey samson is a techno and house artist based in Denmark, with 15 gigs o
 
 Baime, Ida Aya, Kardinal Bertram
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diskjockeysamson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diskjockeysamson/)*

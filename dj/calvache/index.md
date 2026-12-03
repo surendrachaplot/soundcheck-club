@@ -1,8 +1,8 @@
 # Calvache
 
-Calvache is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
+Calvache is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ampere, Antwerp on Sun, 27 Dec 2026.
 
-Calvache is a house and techno artist based in Belgium, with 6 gigs on soundcheck across Antwerp. Often billed alongside Veebo, Delbaen and Pirrès. Next up: Ampere, Antwerp on Sun 27 Dec.
+Calvache is a house and minimal artist based in Belgium, with 6 gigs on soundcheck across Antwerp. Often billed alongside Veebo, Delbaen and Pirrès. Next up: Ampere, Antwerp on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Calvache is a house and techno artist based in Belgium, with 6 gigs on soundchec
 
 Veebo, Delbaen, Pirrès
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calvache/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/calvache/)*

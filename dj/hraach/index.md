@@ -1,6 +1,6 @@
 # Hraach
 
-Hraach is a Deep House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gazebo, Stockholm on Thu, 31 Dec 2026.
+Hraach is a Deep House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gazebo, Stockholm on Thu, 31 Dec 2026.
 
 Hraach is a deep house and house artist based in Spain, with 22 gigs on soundcheck across Amsterdam, Ibiza, Istanbul and Krakow and 11 more. Often billed alongside Ahiram, Victor Norman and Armen Miran. Next up: Gazebo, Stockholm on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Hraach is a deep house and house artist based in Spain, with 22 gigs on soundche
 
 Ahiram, Victor Norman, Armen Miran
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hraach/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hraach/)*

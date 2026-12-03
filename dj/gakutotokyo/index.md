@@ -1,8 +1,8 @@
 # GAKUTO(TOKYO)
 
-GAKUTO(TOKYO) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shibuya Oiran, Tokyo on Sun, 27 Dec 2026.
+GAKUTO(TOKYO) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shibuya Oiran, Tokyo on Sun, 27 Dec 2026.
 
-GAKUTO(TOKYO) is a techno and house artist based in Japan, with 20 gigs on soundcheck across Chongqing, Kyoto, Osaka and Tokyo. Often billed alongside Tui, ceza and AKIRA  FLAMMA. Next up: Shibuya Oiran, Tokyo on Sun 27 Dec.
+GAKUTO(TOKYO) is a techno and house artist based in Japan, with 20 gigs on soundcheck across Chongqing, Kyoto, Osaka and Tokyo. Often billed alongside ceza, Tui and AKIRA  FLAMMA. Next up: Shibuya Oiran, Tokyo on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ GAKUTO(TOKYO) is a techno and house artist based in Japan, with 20 gigs on sound
 
 ## Shares bills with
 
-Tui (1), ceza, AKIRA  FLAMMA
+ceza, Tui (1), AKIRA  FLAMMA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gakutotokyo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gakutotokyo/)*

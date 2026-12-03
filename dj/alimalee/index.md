@@ -1,8 +1,8 @@
 # Alima Lee
 
-Alima Lee is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
+Alima Lee is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
 
-Alima Lee is a techno and club artist based in United States of America, with 38 gigs on soundcheck across Los Angeles, New York City and Paris. Often billed alongside Bapari, Kilbourne and Shane Thomas. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
+Alima Lee is a club and techno artist based in United States of America, with 38 gigs on soundcheck across Los Angeles, New York City and Paris. Often billed alongside Bapari, Kilbourne and Shane Thomas. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alima Lee is a techno and club artist based in United States of America, with 38
 
 Bapari, Kilbourne, Shane Thomas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alimalee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alimalee/)*

@@ -1,8 +1,8 @@
 # chlow333
 
-chlow333 is a Techno and Footwork artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 19 Dec 2026.
+chlow333 is a Footwork and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Sat, 19 Dec 2026.
 
-chlow333 is a techno and footwork artist based in United Kingdom, with 13 gigs on soundcheck across Brighton, Bristol, Leeds and London. Often billed alongside Rodney, PEPPA and Shirley Temper. Next up: M.O.T, London on Sat 19 Dec.
+chlow333 is a footwork and techno artist based in United Kingdom, with 13 gigs on soundcheck across Brighton, Bristol, Leeds and London. Often billed alongside Rodney, PEPPA and Shirley Temper. Next up: M.O.T, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ chlow333 is a techno and footwork artist based in United Kingdom, with 13 gigs o
 
 Rodney, PEPPA (2), Shirley Temper
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chlow333/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chlow333/)*

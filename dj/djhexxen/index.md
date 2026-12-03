@@ -1,6 +1,6 @@
 # DJ Hexxen
 
-DJ Hexxen is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+DJ Hexxen is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
 
 DJ Hexxen is an acid and techno artist based in United Kingdom, with 6 gigs on soundcheck across Brighton, Bristol and London. Often billed alongside El Tel The Transcender, Fresh Lov3 and MASS_IVe. Next up: Not For Sale Gallery, London on Fri 1 Jan.
 
@@ -22,4 +22,4 @@ DJ Hexxen is an acid and techno artist based in United Kingdom, with 6 gigs on s
 
 El Tel The Transcender, Fresh Lov3, MASS_IVe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhexxen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhexxen/)*

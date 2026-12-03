@@ -1,8 +1,8 @@
 # Staszko
 
-Staszko is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
+Staszko is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Fri, 4 Dec 2026.
 
-Staszko is a techno and industrial artist based in Germany, with 14 gigs on soundcheck across Gdansk, Hamburg and Wroclaw. Often billed alongside TRYPTAJ, SCHELLT and TZO. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
+Staszko is a techno and industrial artist based in Germany, with 14 gigs on soundcheck across Gdansk, Hamburg and Wroclaw. Often billed alongside TRYPTAJ, marcelitumelis and SCHELLT. Next up: Uebel & Gefährlich, Hamburg on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Staszko is a techno and industrial artist based in Germany, with 14 gigs on soun
 
 ## Shares bills with
 
-TRYPTAJ, SCHELLT, TZO (1)
+TRYPTAJ, marcelitumelis, SCHELLT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staszko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/staszko/)*

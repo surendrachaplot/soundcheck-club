@@ -1,8 +1,8 @@
 # DJ PGZ
 
-DJ PGZ is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
+DJ PGZ is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
 
-DJ PGZ is a techno and house artist based in Australia, with 84 gigs on soundcheck across Adelaide, Bali, Byron Bay and Hanoi and 5 more. Often billed alongside Yikes, Kia (AU) and Moopie. Next up: Club 77, Sydney on Sat 5 Dec.
+DJ PGZ is a techno and house artist based in Australia, with 84 gigs on soundcheck across Adelaide, Bali, Byron Bay and Hanoi and 5 more. Often billed alongside Yikes, dameeeela and Kia (AU). Next up: Club 77, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ DJ PGZ is a techno and house artist based in Australia, with 84 gigs on soundche
 
 ## Shares bills with
 
-Yikes, Kia (AU), Moopie
+Yikes, dameeeela, Kia (AU)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpgz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpgz/)*

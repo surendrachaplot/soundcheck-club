@@ -1,17 +1,18 @@
 # Aetha
 
-Aetha is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Fri, 13 Nov 2026. Next at Noce KRK, Krakow on Fri, 13 Nov 2026.
+Aetha is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Sat, 5 Dec 2026.
 
-Aetha is a techno and acid artist based in Poland, with 80 gigs on soundcheck across Berlin, Krakow, Warsaw and Wroclaw. Often billed alongside Hellix, diabot and Gabi Bury. Next up: Noce KRK, Krakow on Fri 13 Nov.
+Aetha is a techno and acid artist based in Poland, with 81 gigs on soundcheck across Berlin, Krakow, Warsaw and Wroclaw. Often billed alongside diabot, Hellix and Gabi Bury. Next up: Noce KRK, Krakow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 13 Nov 2026 | Noce KRK | Krakow |
+| Sat, 5 Dec 2026 | Noce KRK | Krakow |
 
 ## Recently played
 
+- Noce KRK, Krakow · Fri, 13 Nov 2026
 - Noce KRK, Krakow · Fri, 30 Oct 2026
 - Noce KRK, Krakow · Fri, 23 Oct 2026
 - Jasna 1, Warsaw · Sat, 19 Sept 2026
@@ -19,10 +20,9 @@ Aetha is a techno and acid artist based in Poland, with 80 gigs on soundcheck ac
 - Noce KRK, Krakow · Sat, 29 Aug 2026
 - Beatland Festival, Krakow · Sat, 25 Jul 2026
 - Noce KRK, Krakow · Fri, 26 Jun 2026
-- Noce KRK, Krakow · Thu, 18 Jun 2026
 
 ## Shares bills with
 
-Hellix, diabot, Gabi Bury
+diabot, Hellix, Gabi Bury
 
-*Updated Fri, 13 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/aetha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aetha/)*

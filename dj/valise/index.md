@@ -1,8 +1,8 @@
 # VALISE
 
-VALISE is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Sat, 9 Jan 2027.
+VALISE is a Trance and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Sat, 9 Jan 2027.
 
-VALISE is a trance and techno artist based in United States of America, with 10 gigs on soundcheck across Nantes, New York City and Paris. Often billed alongside ANNX, Aaron Dilloway and Adam Pits. Next up: Macadam, Nantes on Sat 9 Jan.
+VALISE is a trance and experimental artist based in United States of America, with 10 gigs on soundcheck across Nantes, New York City and Paris. Often billed alongside Aaron Dilloway, Adam Pits and ANNX. Next up: Macadam, Nantes on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ VALISE is a trance and techno artist based in United States of America, with 10 
 
 ## Shares bills with
 
-ANNX, Aaron Dilloway, Adam Pits
+Aaron Dilloway, Adam Pits, ANNX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valise/)*

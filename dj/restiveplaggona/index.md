@@ -1,8 +1,8 @@
 # Restive Plaggona
 
-Restive Plaggona is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Thu, 24 Dec 2026.
+Restive Plaggona is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Astron Club, Athens on Thu, 24 Dec 2026.
 
-Restive Plaggona is a techno and industrial artist, with 4 gigs on soundcheck across Amsterdam, Athens and Tbilisi. Often billed alongside 3.14, Ancient Methods and Bekha Mujiri. Next up: Astron Club, Athens on Thu 24 Dec.
+Restive Plaggona is an industrial and techno artist, with 4 gigs on soundcheck across Amsterdam, Athens and Tbilisi. Often billed alongside 3.14, Ancient Methods and Bekha Mujiri. Next up: Astron Club, Athens on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ Restive Plaggona is a techno and industrial artist, with 4 gigs on soundcheck ac
 
 3.14, Ancient Methods, Bekha Mujiri
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/restiveplaggona/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/restiveplaggona/)*

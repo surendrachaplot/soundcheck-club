@@ -1,8 +1,8 @@
 # Kauz
 
-Kauz is a music venue in Zurich with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "half notes // live-jazz im Kauz" on Thu, 3 Dec 2026.
+Kauz is a music venue in Zurich with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "half notes // live-jazz im Kauz" on Thu, 3 Dec 2026.
 
-Kauz is a music venue in Zurich listed on soundcheck. 10 upcoming gigs, with line-ups including Alessia Ceruti, Aline (CH), Atrice and Baerg and 2 more. See dates, start times and who's playing. Ausstellungsstrasse 21, Zurich, Switzerland.
+Kauz is a music venue in Zurich listed on soundcheck. 11 upcoming gigs, with line-ups including Alessia Ceruti, Aline (CH), Atrice and Baerg and 2 more. See dates, start times and who's playing. Ausstellungsstrasse 21, Zurich, Switzerland.
 
 ## What's on
 
@@ -15,12 +15,12 @@ Kauz is a music venue in Zurich listed on soundcheck. 10 upcoming gigs, with lin
 | Wed, 16 Dec 2026 | kaltstart |  |
 | Thu, 17 Dec 2026 | O/Y & KL!T 𝔸𝕝𝕝 ℕ𝕚𝕘𝕙𝕥 𝕃𝕠𝕟𝕘 | O/Y |
 | Thu, 24 Dec 2026 | besinnungslose weihnacht | Playlove, Styro 2000 |
+| Fri, 25 Dec 2026 | lush.xmas | Dualism, Mia Kaltes, Najesh & Artišoko |
 | Sat, 26 Dec 2026 | Claudio PRC & Rambadu | Atrice, Claudio PRC, Lucy D.T., Rambadu, hypnoe |
 | Thu, 31 Dec 2026 | 2026/Gone | DJ Equipment, Shabiyou, Zsófi |
-| Fri, 1 Jan 2027 | null ⁰¹ eins | Bonnie OK, Bufiman, DAISY, DJ Equipment, La Fiba, Luke Redford, Rearte |
 
 ## Address
 
 Ausstellungsstrasse 21, Zurich, Switzerland, Zurich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/kauz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/kauz/)*

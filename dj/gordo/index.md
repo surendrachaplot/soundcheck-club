@@ -1,6 +1,6 @@
 # Gordo
 
-Gordo is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Gordo is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Gordo is a house and tech house artist based in Guatemala, with 122 gigs on soundcheck across Amsterdam, Austin, Bali and Barcelona and 34 more. Often billed alongside Marco Carola, Wade and HoneyLuv. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -14,6 +14,7 @@ Gordo is a house and tech house artist based in Guatemala, with 122 gigs on soun
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Khoroum Valley, Egypt · Fri, 20 Nov 2026
 - E11EVEN MIAMI, Miami · Fri, 30 Oct 2026
 - Pure Nightclub, San Francisco/Oakland · Sat, 17 Oct 2026
@@ -21,10 +22,9 @@ Gordo is a house and tech house artist based in Guatemala, with 122 gigs on soun
 - Opium Barcelona, Barcelona · Wed, 23 Sept 2026
 - Pacha Ibiza, Ibiza · Tue, 22 Sept 2026
 - Pacha Ibiza, Ibiza · Tue, 15 Sept 2026
-- Fitz Club, Madrid · Sun, 13 Sept 2026
 
 ## Shares bills with
 
 Marco Carola, Wade, HoneyLuv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gordo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gordo/)*

@@ -1,6 +1,6 @@
 # Bicep at K.B. Hallen
 
-Bicep at K.B. Hallen on Wed 3 Mar, Copenhagen. 1 artist: Bicep. See the line-up on soundcheck.
+Bicep at K.B. Hallen on Wed 3 Mar, Copenhagen. 1 artist: Bicep. Breakbeat and House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Grandmixxer
 
-Grandmixxer is a Grime and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
+Grandmixxer is a Grime and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Sat, 23 Jan 2027.
 
 Grandmixxer is a grime and dub artist based in United Kingdom, with 28 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 5 more. Often billed alongside Manga Saint Hilare, Flowdan and Mantra. Next up: M.O.T, London on Sat 23 Jan.
 
@@ -25,4 +25,4 @@ Grandmixxer is a grime and dub artist based in United Kingdom, with 28 gigs on s
 
 Manga Saint Hilare, Flowdan, Mantra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grandmixxer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grandmixxer/)*

@@ -1,6 +1,6 @@
 # Reznik
 
-Reznik is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hungarian Railway Museum, Budapest on Sat, 12 Dec 2026.
+Reznik is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hungarian Railway Museum, Budapest on Sat, 12 Dec 2026.
 
 Reznik is a house and afro house artist based in Germany, with 53 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 22 more. Often billed alongside Seth Troxler, Argia and Dixon. Next up: Hungarian Railway Museum, Budapest on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Reznik is a house and afro house artist based in Germany, with 53 gigs on soundc
 
 Seth Troxler, Argia, Dixon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reznik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reznik/)*

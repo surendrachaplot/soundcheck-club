@@ -1,8 +1,8 @@
 # Being One
 
-Being One is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hyde Park Book Club, Leeds on Sat, 12 Dec 2026.
+Being One is a Dub and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hyde Park Book Club, Leeds on Sat, 12 Dec 2026.
 
-Being One is a dub and experimental artist based in United Kingdom, with 18 gigs on soundcheck across Leeds and London. Often billed alongside Anatta Sound, Lioness Power and Biome. Next up: Hyde Park Book Club, Leeds on Sat 12 Dec.
+Being One is a dub and dubstep artist based in United Kingdom, with 18 gigs on soundcheck across Leeds and London. Often billed alongside Anatta Sound, Lioness Power and Biome. Next up: Hyde Park Book Club, Leeds on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Being One is a dub and experimental artist based in United Kingdom, with 18 gigs
 
 Anatta Sound, Lioness Power, Biome
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beingone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beingone/)*

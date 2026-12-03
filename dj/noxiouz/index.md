@@ -1,6 +1,6 @@
 # Noxiouz
 
-Noxiouz is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Noxiouz is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
 Noxiouz is a hardcore and gabber artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Cologne, Frankfurt and Freiburg and 4 more. Often billed alongside The Dark Horror, Dimitri K and Lekkerfaces. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Noxiouz is a hardcore and gabber artist based in Netherlands, with 16 gigs on so
 
 The Dark Horror, Dimitri K, Lekkerfaces
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxiouz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noxiouz/)*

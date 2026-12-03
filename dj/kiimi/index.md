@@ -1,14 +1,15 @@
 # Kiimi
 
-Kiimi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - EAST LONDON, London on Sat, 5 Dec 2026.
+Kiimi is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - EAST LONDON, London on Sat, 5 Dec 2026.
 
-Kiimi is a house and techno artist based in United Kingdom, with 38 gigs on soundcheck across Amsterdam, Brighton, Bristol and Ibiza and 3 more. Often billed alongside HAAi, Lu.Re and Meg Ward. Next up: TBA - EAST LONDON, London on Sat 5 Dec.
+Kiimi is a house and techno artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Brighton, Bristol and Ibiza and 3 more. Often billed alongside HAAi, Lu.Re and Meg Ward. Next up: TBA - EAST LONDON, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | TBA - EAST LONDON | London |
+| Fri, 11 Dec 2026 | Oslo Hackney | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Kiimi is a house and techno artist based in United Kingdom, with 38 gigs on soun
 
 HAAi, Lu.Re, Meg Ward
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiimi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kiimi/)*

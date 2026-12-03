@@ -1,6 +1,6 @@
 # Roo Honeychild
 
-Roo Honeychild is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Commercial Rowing Club Dublin, Dublin on Fri, 18 Dec 2026.
+Roo Honeychild is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Commercial Rowing Club Dublin, Dublin on Fri, 18 Dec 2026.
 
 Roo Honeychild is a club and baile funk artist based in Ireland, with 59 gigs on soundcheck across Amsterdam, Cork, Dublin and Glasgow and 3 more. Often billed alongside Selky, JWY and E The Artist. Next up: Commercial Rowing Club Dublin, Dublin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Roo Honeychild is a club and baile funk artist based in Ireland, with 59 gigs on
 
 Selky, JWY (1), E The Artist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roohoneychild/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roohoneychild/)*

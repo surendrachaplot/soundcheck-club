@@ -1,8 +1,8 @@
 # Antony K
 
-Antony K is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Dusty Munky Bar, Cyprus on Sat, 5 Dec 2026.
+Antony K is a electronic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Dusty Munky Bar, Cyprus on Sat, 5 Dec 2026.
 
-Antony K is an electronic artist based in Cyprus, with 5 gigs on soundcheck across Berlin and Cyprus. Often billed alongside ION (CY), Kosta Kritikos and AWEN. Next up: Dusty Munky Bar, Cyprus on Sat 5 Dec.
+Antony K is an electronic artist based in Cyprus, with 5 gigs on soundcheck across Berlin and Cyprus. Often billed alongside ION (CY), Kosta Kritikos and Adam Beyer. Next up: Dusty Munky Bar, Cyprus on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Antony K is an electronic artist based in Cyprus, with 5 gigs on soundcheck acro
 
 ## Shares bills with
 
-ION (CY), Kosta Kritikos, AWEN
+ION (CY), Kosta Kritikos, Adam Beyer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antonyk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antonyk/)*

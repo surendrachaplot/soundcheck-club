@@ -1,8 +1,8 @@
 # Sovern
 
-Sovern is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Azul Rooftop Barceloneta, Barcelona on Sun, 6 Dec 2026.
+Sovern is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Azul Rooftop Barceloneta, Barcelona on Sun, 6 Dec 2026.
 
-Sovern is a house and techno artist based in Italy, with 6 gigs on soundcheck across Barcelona. Often billed alongside Armela, BERNOUT and Crisalide. Next up: Azul Rooftop Barceloneta, Barcelona on Sun 6 Dec.
+Sovern is a house and tech house artist based in Italy, with 6 gigs on soundcheck across Barcelona. Often billed alongside Armela, BERNOUT and Crisalide. Next up: Azul Rooftop Barceloneta, Barcelona on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Sovern is a house and techno artist based in Italy, with 6 gigs on soundcheck ac
 
 Armela, BERNOUT, Crisalide
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sovern/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sovern/)*

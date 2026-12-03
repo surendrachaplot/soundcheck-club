@@ -1,6 +1,6 @@
 # Cassa Cristano
 
-Cassa Cristano is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
+Cassa Cristano is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Airport Würzburg, Nürnberg on Fri, 4 Dec 2026.
 
 Cassa Cristano is a techno and trance artist based in Germany, with 88 gigs on soundcheck across Cologne, Frankfurt and Nürnberg. Often billed alongside Klang der Nacht, Mario Angelo and Mantraa. Next up: Airport Würzburg, Nürnberg on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Cassa Cristano is a techno and trance artist based in Germany, with 88 gigs on s
 
 Klang der Nacht, Mario Angelo, Mantraa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassacristano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cassacristano/)*

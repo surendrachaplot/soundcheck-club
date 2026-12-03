@@ -1,6 +1,6 @@
 # Marcelo Cura
 
-Marcelo Cura is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Switch Bar, Barcelona on Mon, 7 Dec 2026.
+Marcelo Cura is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Switch Bar, Barcelona on Mon, 7 Dec 2026.
 
 Marcelo Cura is a house and minimal artist, with 47 gigs on soundcheck across Barcelona and Mexico City. Often billed alongside Alexxx, IVAN POSEIDON and Rele. Next up: Switch Bar, Barcelona on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ Marcelo Cura is a house and minimal artist, with 47 gigs on soundcheck across Ba
 
 Alexxx, IVAN POSEIDON, Rele
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcelocura-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marcelocura-fr/)*

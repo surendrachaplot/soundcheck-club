@@ -1,8 +1,8 @@
 # aarnljot
 
-aarnljot is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Secret Location Oslo, Oslo on Thu, 31 Dec 2026.
+aarnljot is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Secret Location Oslo, Oslo on Thu, 31 Dec 2026.
 
-aarnljot is a techno and house artist based in Norway, with 4 gigs on soundcheck across Oslo. Often billed alongside Axel Boman, Aydin Imani and Brix. Next up: Secret Location Oslo, Oslo on Thu 31 Dec.
+aarnljot is a house and techno artist based in Norway, with 4 gigs on soundcheck across Oslo. Often billed alongside Axel Boman, Aydin Imani and Brix. Next up: Secret Location Oslo, Oslo on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ aarnljot is a techno and house artist based in Norway, with 4 gigs on soundcheck
 
 Axel Boman, Aydin Imani, Brix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aarnljot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aarnljot/)*

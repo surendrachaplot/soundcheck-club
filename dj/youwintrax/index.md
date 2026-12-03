@@ -1,6 +1,6 @@
 # Youwin Trax
 
-Youwin Trax is a House and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
+Youwin Trax is a House and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Techzity Vilnius, Lithuania on Thu, 31 Dec 2026.
 
 Youwin Trax is a house and ebm artist based in Lithuania, with 30 gigs on soundcheck across Lithuania and Vilnius. Often billed alongside Ambroza, Gemayel and Clicklounge. Next up: Techzity Vilnius, Lithuania on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Youwin Trax is a house and ebm artist based in Lithuania, with 30 gigs on soundc
 
 Ambroza, Gemayel, Clicklounge
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youwintrax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/youwintrax/)*

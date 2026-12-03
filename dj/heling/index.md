@@ -1,8 +1,8 @@
 # Heling
 
-Heling is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
+Heling is a Bass and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Synthasia Chamber, Seoul on Sat, 19 Dec 2026.
 
-Heling is a bass and experimental artist based in China, with 40 gigs on soundcheck across Beijing, Berlin, Chengdu and Hong Kong and 4 more. Often billed alongside JUGG, G0vernmentsLie and Zarah. Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
+Heling is a bass and ambient artist based in China, with 40 gigs on soundcheck across Beijing, Berlin, Chengdu and Hong Kong and 4 more. Often billed alongside JUGG, G0vernmentsLie and Zarah. Next up: Synthasia Chamber, Seoul on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Heling is a bass and experimental artist based in China, with 40 gigs on soundch
 
 JUGG, G0vernmentsLie, Zarah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heling/)*

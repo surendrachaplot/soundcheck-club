@@ -1,8 +1,8 @@
 # Menou/iwamaki
 
-Menou/iwamaki is a Ambient and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
+Menou/iwamaki is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
 
-Menou/iwamaki is an ambient and techno artist based in Japan, with 16 gigs on soundcheck across Barcelona, South Korea and Tokyo. Often billed alongside Hypnotic Black Magic, Toner(JP) and Yuto Takei. Next up: Bonobo, Tokyo on Thu 17 Dec.
+Menou/iwamaki is an ambient and experimental artist based in Japan, with 16 gigs on soundcheck across Barcelona, South Korea and Tokyo. Often billed alongside Hypnotic Black Magic, Toner(JP) and Yuto Takei. Next up: Bonobo, Tokyo on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Menou/iwamaki is an ambient and techno artist based in Japan, with 16 gigs on so
 
 Hypnotic Black Magic, Toner(JP), Yuto Takei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/menouiwamaki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/menouiwamaki/)*

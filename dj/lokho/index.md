@@ -1,8 +1,8 @@
 # LoKho
 
-LoKho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H0L0, New York City on Thu, 3 Dec 2026.
+LoKho is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at H0L0, New York City on Thu, 3 Dec 2026.
 
-LoKho is a house and techno artist, with 25 gigs on soundcheck across Brussels and New York City. Often billed alongside Abril IRL, Scribble and DNC. Next up: H0L0, New York City on Thu 3 Dec.
+LoKho is a house and techno artist, with 25 gigs on soundcheck across Brussels and New York City. Often billed alongside Abril IRL, Scribble and ceviché. Next up: H0L0, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ LoKho is a house and techno artist, with 25 gigs on soundcheck across Brussels a
 
 ## Shares bills with
 
-Abril IRL, Scribble, DNC (1)
+Abril IRL, Scribble, ceviché
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lokho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lokho/)*

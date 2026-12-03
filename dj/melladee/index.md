@@ -1,6 +1,6 @@
 # Mella Dee
 
-Mella Dee is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loft, Manchester on Fri, 4 Dec 2026.
+Mella Dee is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Loft, Manchester on Fri, 4 Dec 2026.
 
 Mella Dee is a house and techno artist based in United Kingdom, with 181 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Auckland and 55 more. Often billed alongside Saoirse, Reeshy and Samuel Deep. Next up: The Loft, Manchester on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Mella Dee is a house and techno artist based in United Kingdom, with 181 gigs on
 
 Saoirse, Reeshy, Samuel Deep
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melladee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melladee/)*

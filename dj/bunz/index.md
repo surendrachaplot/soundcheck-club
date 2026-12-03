@@ -1,6 +1,6 @@
 # BUNZ
 
-BUNZ is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
+BUNZ is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Fri, 11 Dec 2026.
 
 BUNZ is a techno and club artist based in United States of America, with 37 gigs on soundcheck across London, New York City and Seattle. Often billed alongside Peregrine (US), DJ Ant (US) and egavas. Next up: Mood Ring, New York City on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ BUNZ is a techno and club artist based in United States of America, with 37 gigs
 
 Peregrine (US), DJ Ant (US), egavas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunz/)*

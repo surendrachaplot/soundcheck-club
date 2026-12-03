@@ -1,8 +1,8 @@
 # FUKHED
 
-FUKHED is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
+FUKHED is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Love Inn, Bristol on Thu, 17 Dec 2026.
 
-FUKHED is a techno and house artist based in Australia, with 66 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Berlin and 14 more. Often billed alongside dameeeela, SPFDJ and cera. Next up: The Love Inn, Bristol on Thu 17 Dec.
+FUKHED is a techno and house artist based in Australia, with 66 gigs on soundcheck across Adelaide, Amsterdam, Bangkok and Berlin and 14 more. Often billed alongside dameeeela, cera and SPFDJ. Next up: The Love Inn, Bristol on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ FUKHED is a techno and house artist based in Australia, with 66 gigs on soundche
 
 ## Shares bills with
 
-dameeeela, SPFDJ, cera
+dameeeela, cera, SPFDJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fukhed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fukhed/)*

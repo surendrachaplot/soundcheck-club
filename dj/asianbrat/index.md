@@ -1,8 +1,8 @@
 # ASIAN BRAT
 
-ASIAN BRAT is a Garage and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+ASIAN BRAT is a Garage and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
-ASIAN BRAT is a garage and jungle artist based in United Kingdom, with 29 gigs on soundcheck across Berlin, Brighton, Bristol and London and 1 more. Often billed alongside Betsy Mae, Sexy Lady Massive and SIMMS. Next up: The Garden Tisno, London on Thu 22 Jul.
+ASIAN BRAT is a garage and jungle artist based in United Kingdom, with 29 gigs on soundcheck across Berlin, Brighton, Bristol and London and 1 more. Often billed alongside Betsy Mae, Sexy Lady Massive and Silva Snipa. Next up: The Garden Tisno, London on Thu 22 Jul.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ASIAN BRAT is a garage and jungle artist based in United Kingdom, with 29 gigs o
 
 ## Shares bills with
 
-Betsy Mae, Sexy Lady Massive, SIMMS
+Betsy Mae, Sexy Lady Massive, Silva Snipa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asianbrat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/asianbrat/)*

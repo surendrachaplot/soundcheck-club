@@ -1,6 +1,6 @@
 # DJ Assault
 
-DJ Assault is a Ghetto Tech and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Altrove, Milan on Fri, 4 Dec 2026.
+DJ Assault is a Ghetto Tech and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Altrove, Milan on Fri, 4 Dec 2026.
 
 DJ Assault is a ghetto tech and techno artist based in United States of America, with 190 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 52 more. Often billed alongside Fullbodydurag, Detroit In Effect and DJ Godfather. Next up: Altrove, Milan on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ DJ Assault is a ghetto tech and techno artist based in United States of America,
 
 Fullbodydurag, Detroit In Effect, DJ Godfather
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djassault/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djassault/)*

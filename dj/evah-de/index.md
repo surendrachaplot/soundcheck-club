@@ -1,8 +1,8 @@
 # evah
 
-evah is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 2 Dec 2026.
+evah is a House and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 2 Dec 2026.
 
-evah is a house and electro artist based in Germany, with 19 gigs on soundcheck across Bergen and Berlin. Often billed alongside Jessamine, Lena Brumby and Alex.Do. Next up: Tresor / Globus, Berlin on Wed 2 Dec.
+evah is a house and electro artist based in Germany, with 19 gigs on soundcheck across Bergen and Berlin. Often billed alongside Jessamine, Lena Brumby and a:tok. Next up: Tresor / Globus, Berlin on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ evah is a house and electro artist based in Germany, with 19 gigs on soundcheck 
 
 ## Recently played
 
+- Tresor / Globus, Berlin · Wed, 2 Dec 2026
 - ://about blank, Berlin · Sat, 1 Aug 2026
 - ://about blank, Berlin · Tue, 28 Jul 2026
 - ://about blank, Berlin · Fri, 24 Jul 2026
@@ -24,10 +25,9 @@ evah is a house and electro artist based in Germany, with 19 gigs on soundcheck 
 - ://about blank, Berlin · Tue, 23 Jun 2026
 - TBA - JK (near S Greifswalder), Berlin · Fri, 5 Jun 2026
 - Paloma, Berlin · Sun, 31 May 2026
-- ://about blank, Berlin · Sun, 24 May 2026
 
 ## Shares bills with
 
-Jessamine, Lena Brumby, Alex.Do
+Jessamine, Lena Brumby, a:tok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evah-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evah-de/)*

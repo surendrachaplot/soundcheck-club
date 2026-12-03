@@ -1,8 +1,8 @@
 # Campbell
 
-Campbell is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 5 Dec 2026.
+Campbell is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 5 Dec 2026.
 
-Campbell is a bass and dubstep artist based in Australia, with 17 gigs on soundcheck across Amsterdam, Berlin, Istanbul and London and 3 more. Often billed alongside Emelyne, Hally and MELTA. Next up: Revolver Upstairs, Melbourne on Sat 5 Dec.
+Campbell is a bass and dubstep artist based in Australia, with 17 gigs on soundcheck across Amsterdam, Berlin, Istanbul and London and 3 more. Often billed alongside Emelyne, Hally and Mattik (UK). Next up: Revolver Upstairs, Melbourne on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Campbell is a bass and dubstep artist based in Australia, with 17 gigs on soundc
 
 ## Shares bills with
 
-Emelyne, Hally, MELTA
+Emelyne, Hally, Mattik (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/campbell-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/campbell-au/)*

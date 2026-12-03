@@ -1,8 +1,8 @@
 # Negativ
 
-Negativ is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
+Negativ is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
 
-Negativ is a bass and dubstep artist, with 14 gigs on soundcheck across Amsterdam, Belfast, Frankfurt and Poznan and 1 more. Often billed alongside SHHME, long w and A.N.I.. Next up: SCHRON, Poznan on Fri 4 Dec.
+Negativ is a bass and dubstep artist, with 14 gigs on soundcheck across Amsterdam, Belfast, Frankfurt and Poznan and 1 more. Often billed alongside long w, SHHME and A.N.I.. Next up: SCHRON, Poznan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Negativ is a bass and dubstep artist, with 14 gigs on soundcheck across Amsterda
 
 ## Shares bills with
 
-SHHME, long w, A.N.I.
+long w, SHHME, A.N.I.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negativ/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negativ/)*

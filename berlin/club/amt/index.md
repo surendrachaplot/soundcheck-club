@@ -1,6 +1,6 @@
 # AMT
 
-AMT is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sexpressions " on Fri, 4 Dec 2026.
+AMT is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sexpressions: Ritual of Desire (2 Stages)" on Fri, 4 Dec 2026.
 
 AMT is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including ALAN JOE, ANAMORPH_, BAHAA AL DEEN and Bamela Paywatch and 2 more. See dates, start times and who's playing.
 
@@ -8,7 +8,7 @@ AMT is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
-| Fri, 4 Dec 2026 | Sexpressions  | Bobaz, DJ SEXSTASY, Elysion, GI.O, Rishka, Towicz, YAYA KOISARADAS |
+| Fri, 4 Dec 2026 | Sexpressions: Ritual of Desire (2 Stages) | Bobaz, DJ SEXSTASY, Elysion, GI.O, Rishka, Towicz, YAYA KOISARADAS |
 | Sat, 5 Dec 2026 | Moritz Biebl invites x CiaoCiao | BAHAA AL DEEN, Diva International, Karim Alkhayat, Madame Charlie, Moritz Biebl, Mython |
 | Tue, 8 Dec 2026 | Rx presents: Specific Objects / ANAMORPH/ SOCIAL VLAD  | ANAMORPH_, SOCIAL VLAD, Specific Objects |
 | Fri, 11 Dec 2026 | CLASH | ALAN JOE, Danny Roach, Lucas Abadi |
@@ -19,4 +19,4 @@ AMT is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line
 | Tue, 22 Dec 2026 | Rx 009 |  |
 | Tue, 29 Dec 2026 | Rx 010 |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/amt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/amt/)*

@@ -1,6 +1,6 @@
 # Bonnie OK
 
-Bonnie OK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+Bonnie OK is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
 Bonnie OK is a house and techno artist based in Switzerland, with 18 gigs on soundcheck across Frankfurt, Hamburg, Karlsruhe and Zurich. Often billed alongside DJ Equipment, Luka (CH) and Aline (CH). Next up: Kauz, Zurich on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Bonnie OK is a house and techno artist based in Switzerland, with 18 gigs on sou
 
 DJ Equipment, Luka (CH), Aline (CH)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonnieok/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonnieok/)*

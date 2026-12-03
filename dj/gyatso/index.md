@@ -1,6 +1,6 @@
 # Gyatso
 
-Gyatso is a Ghetto Tech and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mono, Rotterdam on Sat, 5 Dec 2026.
+Gyatso is a Ghetto Tech and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mono, Rotterdam on Sat, 5 Dec 2026.
 
 Gyatso is a ghetto tech and house artist based in Netherlands, with 73 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Belgrade and 9 more. Often billed alongside Franky Sticks, ZEP (NL) and SAIDAH. Next up: Mono, Rotterdam on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Gyatso is a ghetto tech and house artist based in Netherlands, with 73 gigs on s
 
 Franky Sticks, ZEP (NL), SAIDAH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gyatso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gyatso/)*

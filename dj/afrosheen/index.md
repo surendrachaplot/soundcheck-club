@@ -1,8 +1,8 @@
 # Afrosheen
 
-Afrosheen is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Night We Met, Nashville on Thu, 3 Dec 2026.
+Afrosheen is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Night We Met, Nashville on Thu, 3 Dec 2026.
 
-Afrosheen is a house and club artist based in United States of America, with 12 gigs on soundcheck across Nashville. Often billed alongside MGR Mike, Akanbi and D.Nasti. Next up: Night We Met, Nashville on Thu 3 Dec.
+Afrosheen is a club and house artist based in United States of America, with 12 gigs on soundcheck across Nashville. Often billed alongside MGR Mike, Akanbi and D.Nasti. Next up: Night We Met, Nashville on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Afrosheen is a house and club artist based in United States of America, with 12 
 
 MGR Mike, Akanbi, D.Nasti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afrosheen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afrosheen/)*

@@ -1,8 +1,8 @@
 # Iffie
 
-Iffie is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sauna Social Club, London on Fri, 4 Dec 2026.
+Iffie is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sauna Social Club, London on Fri, 4 Dec 2026.
 
-Iffie is a techno and ambient artist based in Greece, with 13 gigs on soundcheck across Athens, Berlin, Dresden and Greece and 1 more. Often billed alongside Axoon, Mordio and XDB. Next up: Sauna Social Club, London on Fri 4 Dec.
+Iffie is a techno and ambient artist based in Greece, with 13 gigs on soundcheck across Athens, Berlin, Dresden and Greece and 1 more. Often billed alongside a.metz, Axoon and Mordio. Next up: Sauna Social Club, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Iffie is a techno and ambient artist based in Greece, with 13 gigs on soundcheck
 
 ## Shares bills with
 
-Axoon, Mordio, XDB
+a.metz, Axoon, Mordio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iffie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/iffie/)*

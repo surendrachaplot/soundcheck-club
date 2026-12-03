@@ -1,6 +1,6 @@
 # Majistrate
 
-Majistrate is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
+Majistrate is a Drum & Bass and Jungle artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Prospect Building, Bristol on Fri, 4 Dec 2026.
 
 Majistrate is a drum & bass and jungle artist based in United Kingdom, with 34 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 4 more. Often billed alongside Logan D, Harry Shotta and Eksman. Next up: The Prospect Building, Bristol on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Majistrate is a drum & bass and jungle artist based in United Kingdom, with 34 g
 
 Logan D, Harry Shotta, Eksman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majistrate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majistrate/)*

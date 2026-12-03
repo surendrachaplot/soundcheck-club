@@ -1,6 +1,6 @@
 # CAMI/OH
 
-CAMI/OH is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Warehouse on Watts, Philadelphia on Thu, 31 Dec 2026.
+CAMI/OH is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Warehouse on Watts, Philadelphia on Thu, 31 Dec 2026.
 
 CAMI/OH is a bass and breakbeat artist based in United States of America, with 6 gigs on soundcheck across Philadelphia. Often billed alongside Feral Sound, low iron and Asat. Next up: Warehouse on Watts, Philadelphia on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ CAMI/OH is a bass and breakbeat artist based in United States of America, with 6
 
 Feral Sound, low iron, Asat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cami-oh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cami-oh/)*

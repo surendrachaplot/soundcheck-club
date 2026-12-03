@@ -1,6 +1,6 @@
 # Paradisco
 
-Paradisco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Bristol, Bristol on Sat, 27 Feb 2027.
+Paradisco is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Bristol, Bristol on Sat, 27 Feb 2027.
 
 Paradisco is a house and disco artist based in Greece, with 26 gigs on soundcheck across Athens and Bristol. Often billed alongside ClubKid, .Fro. and Akylla. Next up: Electric Bristol, Bristol on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Paradisco is a house and disco artist based in Greece, with 26 gigs on soundchec
 
 ClubKid, .Fro., Akylla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paradisco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paradisco/)*

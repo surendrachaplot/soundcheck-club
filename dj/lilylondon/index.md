@@ -1,6 +1,6 @@
 # Lily London
 
-Lily London is a Broken Beat and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
+Lily London is a Broken Beat and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
 
 Lily London is a broken beat and bass artist based in United Kingdom, with 37 gigs on soundcheck across Brighton and London. Often billed alongside Dreamrdreamr, Earful of Wax and Nancy June. Next up: Planet Wax, London on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Lily London is a broken beat and bass artist based in United Kingdom, with 37 gi
 
 Dreamrdreamr, Earful of Wax, Nancy June
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilylondon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilylondon/)*

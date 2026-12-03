@@ -1,8 +1,8 @@
 # Anatole Serret
 
-Anatole Serret is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Haven, Byron Bay on Fri, 11 Dec 2026.
+Anatole Serret is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Haven, Byron Bay on Fri, 11 Dec 2026.
 
-Anatole Serret is a house and techno artist, with 8 gigs on soundcheck across Byron Bay, Guadalajara, Melbourne and New York City and 1 more. Often billed alongside Sevda, Sophie Phare and ATRIP. Next up: Haven, Byron Bay on Fri 11 Dec.
+Anatole Serret is a house and techno artist, with 8 gigs on soundcheck across Byron Bay, Guadalajara, Melbourne and New York City and 1 more. Often billed alongside Sevda, Sophie Phare and Andre Zimmer. Next up: Haven, Byron Bay on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Anatole Serret is a house and techno artist, with 8 gigs on soundcheck across By
 
 ## Shares bills with
 
-Sevda, Sophie Phare, ATRIP
+Sevda, Sophie Phare, Andre Zimmer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anatoleserret/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anatoleserret/)*

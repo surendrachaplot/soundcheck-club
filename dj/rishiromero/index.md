@@ -1,6 +1,6 @@
 # Rishi Romero
 
-Rishi Romero is a Hip-Hop and R&B artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Leidse, Amsterdam on Fri, 4 Dec 2026.
+Rishi Romero is a Hip-Hop and R&B artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Leidse, Amsterdam on Fri, 4 Dec 2026.
 
 Rishi Romero is a hip-hop and r&b artist based in Netherlands, with 75 gigs on soundcheck across Amsterdam. Often billed alongside Oscar Osorio and Daff. Next up: Club Leidse, Amsterdam on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Rishi Romero is a hip-hop and r&b artist based in Netherlands, with 75 gigs on s
 
 Oscar Osorio, Daff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rishiromero/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rishiromero/)*

@@ -1,8 +1,8 @@
 # Pash
 
-Pash is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
+Pash is a Techno and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
 
-Pash is a techno and tech house artist, with 12 gigs on soundcheck across Auckland, Basel, Istanbul and Lisbon and 3 more. Often billed alongside 1luu, ANABE and AROHA. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
+Pash is a techno and afrobeat artist, with 12 gigs on soundcheck across Auckland, Basel, Istanbul and Lisbon and 3 more. Often billed alongside 1luu, ANABE and Anthik. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Pash is a techno and tech house artist, with 12 gigs on soundcheck across Auckla
 
 ## Shares bills with
 
-1luu, ANABE, AROHA
+1luu, ANABE, Anthik
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pash/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pash/)*

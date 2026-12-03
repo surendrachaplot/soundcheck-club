@@ -1,6 +1,6 @@
 # Icarian PB1
 
-Icarian PB1 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pekelnej Bar, Prague on Fri, 18 Dec 2026.
+Icarian PB1 is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pekelnej Bar, Prague on Fri, 18 Dec 2026.
 
 Icarian PB1 is a techno and tech house artist based in Czech Republic, with 75 gigs on soundcheck across Barcelona and Prague. Often billed alongside Orkus, Patricio Strix and Thomas Tesla. Next up: Pekelnej Bar, Prague on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Icarian PB1 is a techno and tech house artist based in Czech Republic, with 75 g
 
 Orkus, Patricio Strix, Thomas Tesla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/icarianpb1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/icarianpb1/)*

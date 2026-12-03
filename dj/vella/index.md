@@ -1,6 +1,6 @@
 # VELLA
 
-VELLA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nutone Sofia, Sofia on Sat, 12 Dec 2026.
+VELLA is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nutone Sofia, Sofia on Sat, 12 Dec 2026.
 
 VELLA is a techno and hardcore artist, with 19 gigs on soundcheck across Sofia. Often billed alongside Miss Lidiya, Shade. and Morøder. Next up: Nutone Sofia, Sofia on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ VELLA is a techno and hardcore artist, with 19 gigs on soundcheck across Sofia. 
 
 Miss Lidiya, Shade., Morøder
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vella/)*

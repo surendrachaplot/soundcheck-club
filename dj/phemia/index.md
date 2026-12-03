@@ -1,6 +1,6 @@
 # Phemia
 
-Phemia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
+Phemia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at C12, Brussels on Fri, 1 Jan 2027.
 
 Phemia is a techno and house artist based in Belgium, with 56 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent. Often billed alongside WLKR, Herton and Stanislawa. Next up: C12, Brussels on Fri 1 Jan.
 
@@ -26,4 +26,4 @@ Phemia is a techno and house artist based in Belgium, with 56 gigs on soundcheck
 
 WLKR, Herton, Stanislawa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phemia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phemia/)*

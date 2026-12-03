@@ -1,6 +1,6 @@
 # TBA - CASA NEOS
 
-TBA - CASA NEOS is a music venue in Miami with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CASA NEOS - Lounge - Miami Art Week Line Up" on Fri, 4 Dec 2026.
+TBA - CASA NEOS is a music venue in Miami with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "CASA NEOS - Lounge - Miami Art Week Line Up" on Fri, 4 Dec 2026.
 
 TBA - CASA NEOS is a music venue in Miami listed on soundcheck. 14 upcoming gigs, with line-ups including Alex Wann, AMÉMÉ, ANOTR and Carlita and 2 more. See dates, start times and who's playing.
 
@@ -19,4 +19,4 @@ TBA - CASA NEOS is a music venue in Miami listed on soundcheck. 14 upcoming gigs
 | Wed, 30 Dec 2026 | Moojo-Casa Neos Lounge-New Years Week | Moojo |
 | Wed, 30 Dec 2026 | Dixon-Casa Neos Beachclub-New Years Week | Dixon |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/tba-casa-neos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/miami/club/tba-casa-neos/)*

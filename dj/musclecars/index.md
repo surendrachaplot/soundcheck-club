@@ -1,6 +1,6 @@
 # MUSCLECARS
 
-MUSCLECARS is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
+MUSCLECARS is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Floyd, Miami on Wed, 2 Dec 2026.
 
 MUSCLECARS is a house and deep house artist based in United States of America, with 188 gigs on soundcheck across Adelaide, Amsterdam, Athens and Atlanta and 46 more. Often billed alongside Lakuti, Tama Sumo and Toribio. Next up: Floyd, Miami on Wed 2 Dec.
 
@@ -15,6 +15,7 @@ MUSCLECARS is a house and deep house artist based in United States of America, w
 
 ## Recently played
 
+- Floyd, Miami · Wed, 2 Dec 2026
 - Acadana, Hong Kong · Sat, 21 Nov 2026
 - BAR Inc, Osaka · Fri, 20 Nov 2026
 - MIDNIGHT EAST, Tokyo · Fri, 13 Nov 2026
@@ -22,10 +23,9 @@ MUSCLECARS is a house and deep house artist based in United States of America, w
 - smartbar, Chicago · Fri, 23 Oct 2026
 - ASIAT Park, Brussels · Sat, 17 Oct 2026
 - Doka, Amsterdam · Fri, 16 Oct 2026
-- Night Tales, London · Sat, 10 Oct 2026
 
 ## Shares bills with
 
 Lakuti, Tama Sumo, Toribio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musclecars/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/musclecars/)*

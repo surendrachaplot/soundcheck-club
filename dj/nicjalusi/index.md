@@ -1,8 +1,8 @@
 # Nic Jalusi
 
-Nic Jalusi is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlie, Munich on Thu, 31 Dec 2026.
+Nic Jalusi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlie, Munich on Thu, 31 Dec 2026.
 
-Nic Jalusi is a house and deep house artist based in Germany, with 32 gigs on soundcheck across Berlin, Leipzig, London and Munich and 2 more. Often billed alongside Balearic Eric, Super Sound Global and sianza. Next up: Charlie, Munich on Thu 31 Dec.
+Nic Jalusi is a house and club artist based in Germany, with 32 gigs on soundcheck across Berlin, Leipzig, London and Munich and 2 more. Often billed alongside Balearic Eric, Super Sound Global and sianza. Next up: Charlie, Munich on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nic Jalusi is a house and deep house artist based in Germany, with 32 gigs on so
 
 Balearic Eric, Super Sound Global, sianza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicjalusi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nicjalusi/)*

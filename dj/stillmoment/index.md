@@ -1,8 +1,8 @@
 # Stillmoment
 
-Stillmoment is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Bar, Tokyo on Sat, 5 Dec 2026.
+Stillmoment is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Bar, Tokyo on Sat, 5 Dec 2026.
 
-Stillmoment is a house and techno artist based in Japan, with 34 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside YO.AN, Haruka Katagata and Nari. Next up: Red Bar, Tokyo on Sat 5 Dec.
+Stillmoment is a house and techno artist based in Japan, with 34 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside YO.AN, Haruka Katagata and bungo. Next up: Red Bar, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Stillmoment is a house and techno artist based in Japan, with 34 gigs on soundch
 
 ## Shares bills with
 
-YO.AN, Haruka Katagata, Nari (2)
+YO.AN, Haruka Katagata, bungo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stillmoment/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stillmoment/)*

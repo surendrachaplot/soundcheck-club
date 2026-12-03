@@ -1,6 +1,6 @@
 # DIEBYVEG
 
-DIEBYVEG is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Telegraph Building, Belfast on Sat, 5 Dec 2026.
+DIEBYVEG is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Telegraph Building, Belfast on Sat, 5 Dec 2026.
 
 DIEBYVEG is a house and techno artist based in Ireland, with 49 gigs on soundcheck across Belfast, Dublin and London. Often billed alongside Puzzy Wrangler, Surferboy and Faster Horses. Next up: The Telegraph Building, Belfast on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ DIEBYVEG is a house and techno artist based in Ireland, with 49 gigs on soundche
 
 Puzzy Wrangler, Surferboy, Faster Horses
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diebyveg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diebyveg/)*

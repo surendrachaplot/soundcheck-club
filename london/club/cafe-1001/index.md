@@ -1,6 +1,6 @@
 # Cafe 1001
 
-Cafe 1001 is a music venue in London with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Do You! New Year's Eve with Charlie Bones + U-BEND" on Thu, 31 Dec 2026.
+Cafe 1001 is a music venue in London with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Do You! New Year's Eve with Charlie Bones + U-BEND" on Thu, 31 Dec 2026.
 
 Cafe 1001 is a music venue in London listed on soundcheck. 2 upcoming gigs, with line-ups including ARLYSS, Charlie Bones, Maison Blanche and U-BEND. See dates, start times and who's playing. 91 Brick Lane, London E1 6QL.
 
@@ -15,4 +15,4 @@ Cafe 1001 is a music venue in London listed on soundcheck. 2 upcoming gigs, with
 
 91 Brick Lane, London E1 6QL, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/cafe-1001/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/cafe-1001/)*

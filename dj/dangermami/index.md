@@ -1,6 +1,6 @@
 # Dangermami
 
-Dangermami is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
+Dangermami is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RSO.BERLIN, Berlin on Fri, 4 Dec 2026.
 
 Dangermami is a bass and techno artist, with 97 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 22 more. Often billed alongside MSJY, Marie Midori and DJ Fuckoff. Next up: RSO.BERLIN, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Dangermami is a bass and techno artist, with 97 gigs on soundcheck across Amster
 
 MSJY, Marie Midori, DJ Fuckoff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dangermami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dangermami/)*

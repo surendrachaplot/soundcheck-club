@@ -1,8 +1,8 @@
 # Alexia
 
-Alexia is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Oven Club, Valencia on Fri, 18 Dec 2026.
+Alexia is a Tech House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Oven Club, Valencia on Fri, 18 Dec 2026.
 
-Alexia is a tech house and house artist based in United States of America, with 10 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Croatia and 3 more. Often billed alongside S.Moreira, The Ghost and 131bpm. Next up: Oven Club, Valencia on Fri 18 Dec.
+Alexia is a tech house and deep house artist based in United States of America, with 10 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Croatia and 3 more. Often billed alongside S.Moreira, The Ghost and 131bpm. Next up: Oven Club, Valencia on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Alexia is a tech house and house artist based in United States of America, with 
 
 S.Moreira, The Ghost, 131bpm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexia/)*

@@ -1,6 +1,6 @@
 # MARINI
 
-MARINI is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hang Dai Chinese, Dublin on Tue, 22 Dec 2026.
+MARINI is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hang Dai Chinese, Dublin on Tue, 22 Dec 2026.
 
 MARINI is a house and disco artist based in Ireland, with 31 gigs on soundcheck across Amsterdam, Berlin, Dublin and London. Often billed alongside Ricky Chong, Aisling and Bevan. Next up: Hang Dai Chinese, Dublin on Tue 22 Dec.
 
@@ -25,4 +25,4 @@ MARINI is a house and disco artist based in Ireland, with 31 gigs on soundcheck 
 
 Ricky Chong, Aisling, Bevan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marini/)*

@@ -1,6 +1,6 @@
 # Technoseven Festival at TBA - Castañeda
 
-Technoseven Festival at TBA - Castañeda on Fri 18 Jun, North. 6 artists: Adriana Lopez, ANNĒ, Force Reaction and Laia and 2 more. See the line-up on soundcheck.
+Technoseven Festival at TBA - Castañeda on Fri 18 Jun, North. 8 artists: Adriana Lopez, Anika Kunst, ANNĒ and Force Reaction and 4 more. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -11,9 +11,11 @@ Technoseven Festival at TBA - Castañeda on Fri 18 Jun, North. 6 artists: Adrian
 ## Line-up
 
 - Adriana Lopez
+- Anika Kunst
 - ANNĒ
 - Force Reaction
 - Laia
+- Pushmann
 - Setaoc Mass
 - Sons Of Hidden
 

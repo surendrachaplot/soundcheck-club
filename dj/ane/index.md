@@ -1,8 +1,8 @@
 # Ane
 
-Ane is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Smolna, Warsaw on Fri, 4 Dec 2026.
+Ane is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Smolna, Warsaw on Fri, 4 Dec 2026.
 
-Ane is a techno and house artist based in Poland, with 14 gigs on soundcheck across Osaka, Poznan, Warsaw and Wroclaw. Often billed alongside Adam Obrębski, Aetha and Aksamit. Next up: Smolna, Warsaw on Fri 4 Dec.
+Ane is a house and techno artist based in Poland, with 14 gigs on soundcheck across Osaka, Poznan, Warsaw and Wroclaw. Often billed alongside Adam Obrębski, Aetha and Aksamit. Next up: Smolna, Warsaw on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ane is a techno and house artist based in Poland, with 14 gigs on soundcheck acr
 
 Adam Obrębski, Aetha, Aksamit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ane/)*

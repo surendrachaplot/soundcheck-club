@@ -1,6 +1,6 @@
 # STEEN
 
-STEEN is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SILO, New York City on Tue, 8 Dec 2026.
+STEEN is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SILO, New York City on Tue, 8 Dec 2026.
 
 STEEN is a techno and house artist based in United States of America, with 319 gigs on soundcheck across Houston, New York City and Okinawa. Often billed alongside Ben Zo, ceviché and Adam Hadari. Next up: SILO, New York City on Tue 8 Dec.
 
@@ -29,4 +29,4 @@ STEEN is a techno and house artist based in United States of America, with 319 g
 
 Ben Zo, ceviché, Adam Hadari
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/steen/)*

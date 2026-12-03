@@ -1,6 +1,6 @@
 # Xta'J
 
-Xta'J is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rooftop 105, Geneva on Sat, 5 Dec 2026.
+Xta'J is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rooftop 105, Geneva on Sat, 5 Dec 2026.
 
 Xta'J is a psytrance and techno artist based in Switzerland, with 11 gigs on soundcheck across Geneva, Hamburg, Lausanne and Zurich. Often billed alongside Dimka, EFFIM and Fernando De Matos. Next up: Rooftop 105, Geneva on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Xta'J is a psytrance and techno artist based in Switzerland, with 11 gigs on sou
 
 Dimka, EFFIM, Fernando De Matos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtaj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xtaj/)*

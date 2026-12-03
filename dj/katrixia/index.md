@@ -1,8 +1,8 @@
 # Katrixia
 
-Katrixia is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trojský Pivovar, Prague on Sat, 12 Dec 2026.
+Katrixia is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Trojský Pivovar, Prague on Sat, 12 Dec 2026.
 
-Katrixia is a techno and house artist based in Czech Republic, with 24 gigs on soundcheck across Prague. Often billed alongside SAVBEA, XENEA LUMRA and DJames. Next up: Trojský Pivovar, Prague on Sat 12 Dec.
+Katrixia is a techno and breakbeat artist based in Czech Republic, with 24 gigs on soundcheck across Prague. Often billed alongside SAVBEA, XENEA LUMRA and DJames. Next up: Trojský Pivovar, Prague on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Katrixia is a techno and house artist based in Czech Republic, with 24 gigs on s
 
 SAVBEA, XENEA LUMRA, DJames (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katrixia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katrixia/)*

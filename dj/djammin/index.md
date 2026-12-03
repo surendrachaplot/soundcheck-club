@@ -1,6 +1,6 @@
 # Djammin
 
-Djammin is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
+Djammin is a House and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UNLOCKED, London on Thu, 3 Dec 2026.
 
 Djammin is a house and tech house artist based in United Kingdom, with 41 gigs on soundcheck across Amsterdam, Bristol, Dubai and Ibiza and 7 more. Often billed alongside Meeshy, Ossie and Skepta. Next up: UNLOCKED, London on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Djammin is a house and tech house artist based in United Kingdom, with 41 gigs o
 
 Meeshy, Ossie, Skepta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djammin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djammin/)*

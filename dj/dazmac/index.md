@@ -1,8 +1,8 @@
 # Daz Mac
 
-Daz Mac is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 11 Dec 2026.
+Daz Mac is a Dub and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Eastern Bloc Records, Manchester on Fri, 11 Dec 2026.
 
-Daz Mac is a dub and dub techno artist based in United Kingdom, with 16 gigs on soundcheck across Manchester. Often billed alongside Quadrant Soundscape, Luke Daniels and DJ FABRICATION. Next up: Eastern Bloc Records, Manchester on Fri 11 Dec.
+Daz Mac is a dub and dub techno artist based in United Kingdom, with 16 gigs on soundcheck across Manchester. Often billed alongside Quadrant Soundscape, Luke Daniels and Damo B. Next up: Eastern Bloc Records, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Daz Mac is a dub and dub techno artist based in United Kingdom, with 16 gigs on 
 
 ## Shares bills with
 
-Quadrant Soundscape, Luke Daniels, DJ FABRICATION
+Quadrant Soundscape, Luke Daniels, Damo B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dazmac/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dazmac/)*

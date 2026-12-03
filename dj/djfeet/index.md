@@ -1,8 +1,8 @@
 # DJ Feet
 
-DJ Feet is a Jazz and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Villanos, Madrid on Fri, 29 Jan 2027.
+DJ Feet is a Ambient and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Villanos, Madrid on Fri, 29 Jan 2027.
 
-DJ Feet is a jazz and jungle artist based in Spain, with 19 gigs on soundcheck across Madrid. Often billed alongside Keftagine, DJ Gostoso and Alvaro Cabana. Next up: Sala Villanos, Madrid on Fri 29 Jan.
+DJ Feet is an ambient and club artist based in Spain, with 19 gigs on soundcheck across Madrid. Often billed alongside Keftagine, DJ Gostoso and Alvaro Cabana. Next up: Sala Villanos, Madrid on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Feet is a jazz and jungle artist based in Spain, with 19 gigs on soundcheck a
 
 Keftagine, DJ Gostoso, Alvaro Cabana
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfeet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djfeet/)*

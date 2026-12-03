@@ -1,8 +1,8 @@
 # Ana Molina
 
-Ana Molina is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prince Charles, Berlin on Thu, 31 Dec 2026.
+Ana Molina is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Prince Charles, Berlin on Thu, 31 Dec 2026.
 
-Ana Molina is a house and disco artist based in Spain, with 28 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Black Loops, Emanuele Barilli and Ruff Stuff. Next up: Prince Charles, Berlin on Thu 31 Dec.
+Ana Molina is a house and disco artist based in Spain, with 28 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Black Loops, Emanuele Barilli and jiyun kim. Next up: Prince Charles, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ana Molina is a house and disco artist based in Spain, with 28 gigs on soundchec
 
 ## Shares bills with
 
-Black Loops, Emanuele Barilli, Ruff Stuff
+Black Loops, Emanuele Barilli, jiyun kim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamolina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anamolina/)*

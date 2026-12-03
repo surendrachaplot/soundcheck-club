@@ -1,6 +1,6 @@
 # Rozzer
 
-Rozzer is a Electronica and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - LFO.exp, Madrid on Fri, 11 Dec 2026.
+Rozzer is a Electronica and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - LFO.exp, Madrid on Fri, 11 Dec 2026.
 
 Rozzer is an electronica and club artist based in Spain, with 18 gigs on soundcheck across London and Madrid. Often billed alongside Rubén Secaduras, Facs and Groovemami. Next up: TBA - LFO.exp, Madrid on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Rozzer is an electronica and club artist based in Spain, with 18 gigs on soundch
 
 Rubén Secaduras, Facs, Groovemami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rozzer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rozzer/)*

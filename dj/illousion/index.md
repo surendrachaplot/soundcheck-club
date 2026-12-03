@@ -1,8 +1,8 @@
 # illousion
 
-illousion is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
+illousion is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
 
-illousion is a techno and house artist, with 31 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Carlotta Jacobi, Big Honey and I$A. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
+illousion is a techno and house artist based in Germany, with 31 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Carlotta Jacobi, Big Honey and I$A. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ illousion is a techno and house artist, with 31 gigs on soundcheck across Berlin
 
 Carlotta Jacobi, Big Honey, I$A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illousion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/illousion/)*

@@ -1,8 +1,8 @@
 # Greg Downey
 
-Greg Downey is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
+Greg Downey is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Sat, 5 Dec 2026.
 
-Greg Downey is a trance and techno artist based in United Kingdom, with 7 gigs on soundcheck across Berlin, Bucharest, Los Angeles and Manchester and 1 more. Often billed alongside DJ 34, John Askew and Simon Patterson. Next up: ZEROTOKYO, Tokyo on Sat 5 Dec.
+Greg Downey is a trance and techno artist based in United Kingdom, with 7 gigs on soundcheck across Berlin, Bucharest, Los Angeles and Manchester and 1 more. Often billed alongside DJ 34, John Askew and ndk. Next up: ZEROTOKYO, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Greg Downey is a trance and techno artist based in United Kingdom, with 7 gigs o
 
 ## Shares bills with
 
-DJ 34, John Askew, Simon Patterson
+DJ 34, John Askew, ndk (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregdowney/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gregdowney/)*

@@ -1,8 +1,8 @@
 # Ryosuke Kiyasu
 
-Ryosuke Kiyasu is a Noise and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Multiple Venues, Barcelona on Wed, 28 Apr 2027.
+Ryosuke Kiyasu is a Noise and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Multiple Venues, Barcelona on Wed, 28 Apr 2027.
 
-Ryosuke Kiyasu is a noise and experimental artist based in Japan, with 19 gigs on soundcheck across Antwerp, Barcelona, Copenhagen and Florence and 10 more. Often billed alongside FUJI TRILL, Isabelle Beaucamp and YUUKI YOSHIYAMA. Next up: TBA - Multiple Venues, Barcelona on Wed 28 Apr.
+Ryosuke Kiyasu is a noise and experimental artist based in Japan, with 19 gigs on soundcheck across Antwerp, Barcelona, Copenhagen and Florence and 10 more. Often billed alongside FUJI TRILL, Isabelle Beaucamp and migeru. Next up: TBA - Multiple Venues, Barcelona on Wed 28 Apr.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ryosuke Kiyasu is a noise and experimental artist based in Japan, with 19 gigs o
 
 ## Shares bills with
 
-FUJI TRILL, Isabelle Beaucamp, YUUKI YOSHIYAMA
+FUJI TRILL, Isabelle Beaucamp, migeru
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryosukekiyasu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryosukekiyasu/)*

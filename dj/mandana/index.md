@@ -1,8 +1,8 @@
 # Mandana
 
-Mandana is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
+Mandana is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hexagon Brussels, Brussels on Thu, 31 Dec 2026.
 
-Mandana is a house and electro artist based in Belgium, with 43 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 4 more. Often billed alongside DJ Rino, Dana Kuehr and Alfred Anders. Next up: Hexagon Brussels, Brussels on Thu 31 Dec.
+Mandana is a house and electro artist based in Belgium, with 43 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brussels and 4 more. Often billed alongside Dana Kuehr, DJ Rino and Alfred Anders. Next up: Hexagon Brussels, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Mandana is a house and electro artist based in Belgium, with 43 gigs on soundche
 
 ## Shares bills with
 
-DJ Rino, Dana Kuehr, Alfred Anders
+Dana Kuehr, DJ Rino, Alfred Anders
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mandana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mandana/)*

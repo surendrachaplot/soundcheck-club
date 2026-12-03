@@ -1,8 +1,8 @@
 # Benny2
 
-Benny2 is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Radio, Amsterdam on Sat, 12 Dec 2026.
+Benny2 is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Radio, Amsterdam on Sat, 12 Dec 2026.
 
-Benny2 is a house and techno artist based in Netherlands, with 32 gigs on soundcheck across Amsterdam and The Hague. Often billed alongside Jan Koster, Moody Mehran and SAIDAH. Next up: Radio Radio, Amsterdam on Sat 12 Dec.
+Benny2 is a house and club artist based in Netherlands, with 32 gigs on soundcheck across Amsterdam and The Hague. Often billed alongside Jan Koster, mance and Moody Mehran. Next up: Radio Radio, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Benny2 is a house and techno artist based in Netherlands, with 32 gigs on soundc
 
 ## Shares bills with
 
-Jan Koster, Moody Mehran, SAIDAH
+Jan Koster, mance, Moody Mehran
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benny2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benny2/)*

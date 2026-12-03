@@ -1,6 +1,6 @@
 # Uncle G
 
-Uncle G is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Sun, 6 Dec 2026.
+Uncle G is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Sun, 6 Dec 2026.
 
 Uncle G is a drum & bass and jungle artist based in United Kingdom, with 119 gigs on soundcheck across London. Often billed alongside Dexta, Controlled Weirdness and Abby Daze. Next up: Planet Wax, London on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Uncle G is a drum & bass and jungle artist based in United Kingdom, with 119 gig
 
 Dexta, Controlled Weirdness, Abby Daze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uncleg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uncleg/)*

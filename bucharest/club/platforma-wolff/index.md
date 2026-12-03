@@ -1,6 +1,6 @@
 # Platforma Wolff
 
-Platforma Wolff is a music venue in Bucharest with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PW x SNRS • Suciu (all night long)" on Fri, 4 Dec 2026.
+Platforma Wolff is a music venue in Bucharest with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PW x SNRS • Suciu (all night long)" on Fri, 4 Dec 2026.
 
 Platforma Wolff is a music venue in Bucharest listed on soundcheck. 8 upcoming gigs, with line-ups including Barbu, Bodin, Calibre and Carl H and 2 more. See dates, start times and who's playing. 1, Doctor Constantin Istrati Street, Sector 4, 040542, Bucharest.
 
@@ -21,4 +21,4 @@ Platforma Wolff is a music venue in Bucharest listed on soundcheck. 8 upcoming g
 
 1, Doctor Constantin Istrati Street, Sector 4, 040542, Bucharest, Bucharest
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/platforma-wolff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bucharest/club/platforma-wolff/)*

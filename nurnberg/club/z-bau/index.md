@@ -1,6 +1,6 @@
 # Z-Bau
 
-Z-Bau is a music venue in Nürnberg with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Z33 x A.N.I. All Night Long" on Sat, 12 Dec 2026.
+Z-Bau is a music venue in Nürnberg with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Z33 x A.N.I. All Night Long" on Sat, 12 Dec 2026.
 
 Z-Bau is a music venue in Nürnberg listed on soundcheck. 4 upcoming gigs, with line-ups including A.N.I., ASLO, Dominique Lamee and HNAS and 2 more. See dates, start times and who's playing. Frankenstr.200.
 
@@ -17,4 +17,4 @@ Z-Bau is a music venue in Nürnberg listed on soundcheck. 4 upcoming gigs, with 
 
 Frankenstr.200, Nürnberg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/z-bau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/nurnberg/club/z-bau/)*

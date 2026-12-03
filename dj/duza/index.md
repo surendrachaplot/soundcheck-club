@@ -1,8 +1,8 @@
 # DUZA
 
-DUZA is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Fri, 4 Dec 2026.
+DUZA is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Daomé, Montreal on Fri, 4 Dec 2026.
 
-DUZA is a house and disco artist based in Canada, with 31 gigs on soundcheck across Montreal. Often billed alongside Manuel Falardeau, FREEEMAN and Napo Lugo. Next up: Salon Daomé, Montreal on Fri 4 Dec.
+DUZA is a house and disco artist based in Canada, with 31 gigs on soundcheck across Montreal. Often billed alongside Manuel Falardeau, FREEEMAN and kirillz. Next up: Salon Daomé, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ DUZA is a house and disco artist based in Canada, with 31 gigs on soundcheck acr
 
 ## Shares bills with
 
-Manuel Falardeau, FREEEMAN, Napo Lugo
+Manuel Falardeau, FREEEMAN, kirillz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/duza/)*

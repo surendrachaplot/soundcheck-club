@@ -1,8 +1,8 @@
 # ELISAVETA
 
-ELISAVETA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
+ELISAVETA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
 
-ELISAVETA is a techno and trance artist based in Greece, with 17 gigs on soundcheck across Athens. Often billed alongside Cirkle, Até. and a.metz. Next up: Universe Athens, Athens on Thu 31 Dec.
+ELISAVETA is a techno and trance artist based in Greece, with 17 gigs on soundcheck across Athens. Often billed alongside Cirkle, a.metz and Até.. Next up: Universe Athens, Athens on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ELISAVETA is a techno and trance artist based in Greece, with 17 gigs on soundch
 
 ## Shares bills with
 
-Cirkle, Até., a.metz
+Cirkle, a.metz, Até.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elisaveta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elisaveta/)*

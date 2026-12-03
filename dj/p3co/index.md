@@ -1,8 +1,8 @@
 # P3CO
 
-P3CO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
+P3CO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ctrllab Art House and Gallery, Montreal on Fri, 4 Dec 2026.
 
-P3CO is a techno and trance artist based in Canada, with 7 gigs on soundcheck across Montreal. Often billed alongside EMN, HURIØN and Ratchet. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
+P3CO is a techno and trance artist based in Canada, with 7 gigs on soundcheck across Montreal. Often billed alongside EMN, fangsie and HURIØN. Next up: Ctrllab Art House and Gallery, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ P3CO is a techno and trance artist based in Canada, with 7 gigs on soundcheck ac
 
 ## Shares bills with
 
-EMN (1), HURIØN, Ratchet
+EMN (1), fangsie, HURIØN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p3co/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/p3co/)*

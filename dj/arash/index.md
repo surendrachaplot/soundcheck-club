@@ -1,6 +1,6 @@
 # Arash
 
-Arash is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Yan Gastro, Istanbul on Fri, 4 Dec 2026.
+Arash is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Yan Gastro, Istanbul on Fri, 4 Dec 2026.
 
 Arash is a house and tech house artist, with 4 gigs on soundcheck across Bali, Budapest and Istanbul. Often billed alongside CRB, HAYAM and Kiuz. Next up: Yan Gastro, Istanbul on Fri 4 Dec.
 
@@ -20,4 +20,4 @@ Arash is a house and tech house artist, with 4 gigs on soundcheck across Bali, B
 
 CRB, HAYAM, Kiuz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arash/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arash/)*

@@ -1,8 +1,8 @@
 # Hijo Pródigo
 
-Hijo Pródigo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Animal, New York City on Fri, 4 Dec 2026.
+Hijo Pródigo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Animal, New York City on Fri, 4 Dec 2026.
 
-Hijo Pródigo is a techno and house artist, with 6 gigs on soundcheck across Chicago and New York City. Often billed alongside Glamour Cadaver, Ariel Zetina and Carly Zeng. Next up: Animal, New York City on Fri 4 Dec.
+Hijo Pródigo is a house and techno artist, with 6 gigs on soundcheck across Chicago and New York City. Often billed alongside Glamour Cadaver, Ariel Zetina and Carly Zeng. Next up: Animal, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Hijo Pródigo is a techno and house artist, with 6 gigs on soundcheck across Chi
 
 Glamour Cadaver, Ariel Zetina, Carly Zeng
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hijoprodigo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hijoprodigo/)*

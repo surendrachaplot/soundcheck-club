@@ -1,8 +1,8 @@
 # Salomelody
 
-Salomelody is a Neo Perreo and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sebastian de los Milagros Zipolite, Oaxaca on Thu, 31 Dec 2026.
+Salomelody is a Latin Bass and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sebastian de los Milagros Zipolite, Oaxaca on Thu, 31 Dec 2026.
 
-Salomelody is a neo perreo and latin bass artist, with 24 gigs on soundcheck across Barcelona, Bogotá, Boston and Madrid and 7 more. Often billed alongside Linapary, AMANTRA and BZZHOUND. Next up: Sebastian de los Milagros Zipolite, Oaxaca on Thu 31 Dec.
+Salomelody is a latin bass and neo perreo artist, with 24 gigs on soundcheck across Barcelona, Bogotá, Boston and Madrid and 7 more. Often billed alongside Linapary, AMANTRA and Brianathegemini. Next up: Sebastian de los Milagros Zipolite, Oaxaca on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Salomelody is a neo perreo and latin bass artist, with 24 gigs on soundcheck acr
 
 ## Shares bills with
 
-Linapary, AMANTRA, BZZHOUND
+Linapary, AMANTRA, Brianathegemini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salomelody/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salomelody/)*

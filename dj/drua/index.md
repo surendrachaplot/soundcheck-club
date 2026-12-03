@@ -1,6 +1,6 @@
 # Drua
 
-Drua is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sugar Club, Dublin on Tue, 22 Dec 2026.
+Drua is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sugar Club, Dublin on Tue, 22 Dec 2026.
 
 Drua is a techno and trance artist based in Ireland, with 11 gigs on soundcheck across Amsterdam, Dublin, London and Tokyo. Often billed alongside Selky, Ardishko and Asphalt DJ. Next up: The Sugar Club, Dublin on Tue 22 Dec.
 
@@ -25,4 +25,4 @@ Drua is a techno and trance artist based in Ireland, with 11 gigs on soundcheck 
 
 Selky, Ardishko, Asphalt DJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drua/)*

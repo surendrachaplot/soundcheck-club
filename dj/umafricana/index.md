@@ -1,8 +1,8 @@
 # UMAFRICANA
 
-UMAFRICANA is a Afro House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Østre, Bergen on Sat, 5 Dec 2026.
+UMAFRICANA is a Afro House and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Østre, Bergen on Sat, 5 Dec 2026.
 
-UMAFRICANA is an afro house and club artist based in Portugal, with 28 gigs on soundcheck across Bergen, Lisbon, London and Paris and 1 more. Often billed alongside Von Di, Marcolan and Saint Caboclo. Next up: Østre, Bergen on Sat 5 Dec.
+UMAFRICANA is an afro house and afrobeat artist based in Portugal, with 28 gigs on soundcheck across Bergen, Lisbon, London and Paris and 1 more. Often billed alongside Von Di, Marcolan and Saint Caboclo. Next up: Østre, Bergen on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ UMAFRICANA is an afro house and club artist based in Portugal, with 28 gigs on s
 
 Von Di, Marcolan, Saint Caboclo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umafricana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/umafricana/)*

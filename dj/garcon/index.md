@@ -1,6 +1,6 @@
 # Garçon
 
-Garçon is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
+Garçon is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at UMI, Brussels on Sat, 5 Dec 2026.
 
 Garçon is a techno and house artist based in Switzerland, with 100 gigs on soundcheck across Amsterdam, Barcelona, Basel and Beijing and 31 more. Often billed alongside Agonis, Timnah and Konduku. Next up: UMI, Brussels on Sat 5 Dec.
 
@@ -30,4 +30,4 @@ Garçon is a techno and house artist based in Switzerland, with 100 gigs on soun
 
 Agonis, Timnah, Konduku
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garcon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garcon/)*

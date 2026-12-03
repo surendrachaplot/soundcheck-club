@@ -1,6 +1,6 @@
 # FLEXTASY
 
-FLEXTASY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
+FLEXTASY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Fri, 18 Dec 2026.
 
 FLEXTASY is a techno and house artist based in Germany, with 41 gigs on soundcheck across Berlin, Dortmund / Essen, Munich and Münster. Often billed alongside KEN (DE), WOODPECKER and DJ PayPaul. Next up: KitKatClub, Berlin on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ FLEXTASY is a techno and house artist based in Germany, with 41 gigs on soundche
 
 KEN (DE), WOODPECKER, DJ PayPaul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flextasy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flextasy/)*

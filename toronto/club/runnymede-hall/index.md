@@ -1,6 +1,6 @@
 # Runnymede Hall
 
-Runnymede Hall is a music venue in Toronto with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Lens" on Fri, 4 Dec 2026.
+Runnymede Hall is a music venue in Toronto with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Lens" on Fri, 4 Dec 2026.
 
 Runnymede Hall is a music venue in Toronto listed on soundcheck. 2 upcoming gigs, with line-ups including Lens, S.P.Y. and Technimatic. See dates, start times and who's playing. 821 Runnymede Rd.
 
@@ -15,4 +15,4 @@ Runnymede Hall is a music venue in Toronto listed on soundcheck. 2 upcoming gigs
 
 821 Runnymede Rd, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/runnymede-hall/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/runnymede-hall/)*

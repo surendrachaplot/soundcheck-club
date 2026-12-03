@@ -1,6 +1,6 @@
 # THEMBA
 
-THEMBA is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - CASA NEOS, Miami on Thu, 31 Dec 2026.
+THEMBA is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - CASA NEOS, Miami on Thu, 31 Dec 2026.
 
 THEMBA is an afro house and house artist based in South Africa, with 138 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 52 more. Often billed alongside Black Coffee, Miss Monique and Franky Wah. Next up: TBA - CASA NEOS, Miami on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ THEMBA is an afro house and house artist based in South Africa, with 138 gigs on
 
 Black Coffee, Miss Monique, Franky Wah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/themba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/themba/)*

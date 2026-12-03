@@ -1,8 +1,8 @@
 # David Carro
 
-David Carro is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SLVJ Madrid Velazquez, Madrid on Thu, 3 Dec 2026.
+David Carro is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SLVJ Madrid Velazquez, Madrid on Thu, 3 Dec 2026.
 
-David Carro is a tech house and house artist based in Spain, with 19 gigs on soundcheck across Ibiza and Madrid. Often billed alongside Bianca, D. Cortés and Cley Rox. Next up: SLVJ Madrid Velazquez, Madrid on Thu 3 Dec.
+David Carro is a house and tech house artist based in Spain, with 19 gigs on soundcheck across Ibiza and Madrid. Often billed alongside Bianca, D. Cortés and Cley Rox. Next up: SLVJ Madrid Velazquez, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ David Carro is a tech house and house artist based in Spain, with 19 gigs on sou
 
 Bianca, D. Cortés, Cley Rox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidcarro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidcarro/)*

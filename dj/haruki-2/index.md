@@ -1,6 +1,6 @@
 # HARUKI (2)
 
-HARUKI (2) is a Drum & Bass and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cats, Osaka on Sat, 5 Dec 2026.
+HARUKI (2) is a Drum & Bass and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cats, Osaka on Sat, 5 Dec 2026.
 
 HARUKI is a drum & bass and acid artist based in Japan, with 11 gigs on soundcheck across Osaka. Often billed alongside CHISE, TERU and Will A. Next up: Cats, Osaka on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ HARUKI is a drum & bass and acid artist based in Japan, with 11 gigs on soundche
 
 CHISE, TERU, Will A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haruki-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/haruki-2/)*

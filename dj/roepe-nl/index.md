@@ -1,8 +1,8 @@
 # Røpe
 
-Røpe is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Fri, 25 Dec 2026.
+Røpe is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LAUT, Barcelona on Fri, 25 Dec 2026.
 
-Røpe is a techno and dub techno artist based in Spain, with 18 gigs on soundcheck across Barcelona. Often billed alongside Alex Lauks, MarioF and Dario Duegra. Next up: LAUT, Barcelona on Fri 25 Dec.
+Røpe is a techno and dub techno artist based in Spain, with 18 gigs on soundcheck across Barcelona. Often billed alongside Alex Lauks, MarioF and Ángel Molina. Next up: LAUT, Barcelona on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Røpe is a techno and dub techno artist based in Spain, with 18 gigs on soundche
 
 ## Shares bills with
 
-Alex Lauks, MarioF, Dario Duegra
+Alex Lauks, MarioF, Ángel Molina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roepe-nl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roepe-nl/)*

@@ -1,8 +1,8 @@
 # François Dulac
 
-François Dulac is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 5 Dec 2026.
+François Dulac is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 5 Dec 2026.
 
-François Dulac is a techno and house artist based in United Kingdom, with 6 gigs on soundcheck across Berlin. Often billed alongside hi.fí, Femur and Ahni. Next up: Renate, Berlin on Sat 5 Dec.
+François Dulac is a house and techno artist based in United Kingdom, with 6 gigs on soundcheck across Berlin. Often billed alongside hi.fí, Femur and Ahni. Next up: Renate, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ François Dulac is a techno and house artist based in United Kingdom, with 6 gig
 
 hi.fí, Femur, Ahni
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/françoisdulac/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/françoisdulac/)*

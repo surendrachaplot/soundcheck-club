@@ -1,8 +1,8 @@
 # g.io
 
-g.io is a Electronica and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DIY GREENPOINT, New York City on Thu, 7 Jan 2027.
+g.io is a Electronica and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DIY GREENPOINT, New York City on Thu, 7 Jan 2027.
 
-g.io is an electronica and trance artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside ARCHANGEL (US), dj mangovape and jauwshewuh. Next up: TBA - DIY GREENPOINT, New York City on Thu 7 Jan.
+g.io is an electronica and breakbeat artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside ARCHANGEL (US), dj mangovape and jauwshewuh. Next up: TBA - DIY GREENPOINT, New York City on Thu 7 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ g.io is an electronica and trance artist based in United States of America, with
 
 ARCHANGEL (US), dj mangovape, jauwshewuh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g.io/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g.io/)*

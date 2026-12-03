@@ -1,14 +1,15 @@
 # JAIROSKUN
 
-JAIROSKUN is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EL SÓTANO, Madrid on Sat, 19 Dec 2026.
+JAIROSKUN is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EL SÓTANO, Madrid on Sat, 19 Dec 2026.
 
-JAIROSKUN is a techno and trance artist, with 36 gigs on soundcheck across Alicante and Madrid. Often billed alongside Møstroh, JRG and Tasuik. Next up: EL SÓTANO, Madrid on Sat 19 Dec.
+JAIROSKUN is a techno and trance artist, with 37 gigs on soundcheck across Alicante and Madrid. Often billed alongside JRG, Møstroh and Tasuik. Next up: EL SÓTANO, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | EL SÓTANO | Madrid |
+| Thu, 24 Dec 2026 | The Bassement | Madrid |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ JAIROSKUN is a techno and trance artist, with 36 gigs on soundcheck across Alica
 
 ## Shares bills with
 
-Møstroh, JRG, Tasuik
+JRG, Møstroh, Tasuik
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jairoskun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jairoskun/)*

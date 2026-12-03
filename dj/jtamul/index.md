@@ -1,8 +1,8 @@
 # jtamul
 
-jtamul is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Şahika, Istanbul on Thu, 3 Dec 2026.
+jtamul is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Şahika, Istanbul on Thu, 3 Dec 2026.
 
-jtamul is a techno and bass artist based in Turkey, with 43 gigs on soundcheck across Berlin, Helsinki and Istanbul. Often billed alongside 4-i, Luna Fosepthicc and Mx. Sür. Next up: Şahika, Istanbul on Thu 3 Dec.
+jtamul is a techno and bass artist based in Turkey, with 43 gigs on soundcheck across Berlin, Helsinki and Istanbul. Often billed alongside 4-i, Luna Fosepthicc and birgay. Next up: Şahika, Istanbul on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ jtamul is a techno and bass artist based in Turkey, with 43 gigs on soundcheck a
 
 ## Shares bills with
 
-4-i, Luna Fosepthicc, Mx. Sür
+4-i, Luna Fosepthicc, birgay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jtamul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jtamul/)*

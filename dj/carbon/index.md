@@ -1,6 +1,6 @@
 # Carbon
 
-Carbon is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Kulturkosmos Lärz, Berlin on Fri, 25 Dec 2026.
+Carbon is a Techno and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Kulturkosmos Lärz, Berlin on Fri, 25 Dec 2026.
 
 Carbon is a techno and garage artist based in Germany, with 16 gigs on soundcheck across Berlin, Brighton, Cologne and Frankfurt and 6 more. Often billed alongside Lampé, Liho and Marcus Meinhardt. Next up: TBA - Kulturkosmos Lärz, Berlin on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Carbon is a techno and garage artist based in Germany, with 16 gigs on soundchec
 
 Lampé, Liho, Marcus Meinhardt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carbon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carbon/)*

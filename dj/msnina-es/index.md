@@ -1,6 +1,6 @@
 # Ms Nina (ES)
 
-Ms Nina (ES) is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 50 | 50, Medellin on Fri, 11 Dec 2026.
+Ms Nina (ES) is a Reggaeton and Neo Perreo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 50 | 50, Medellin on Fri, 11 Dec 2026.
 
 Ms Nina (ES) is a reggaeton and neo perreo artist based in Argentina, with 30 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 17 more. Often billed alongside Ana Luisa, Isa GT and Linapary. Next up: 50 | 50, Medellin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Ms Nina (ES) is a reggaeton and neo perreo artist based in Argentina, with 30 gi
 
 Ana Luisa, Isa GT, Linapary
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/msnina-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/msnina-es/)*

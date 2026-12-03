@@ -1,6 +1,6 @@
 # Nadia Bel Air
 
-Nadia Bel Air is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
+Nadia Bel Air is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 11 Dec 2026.
 
 Nadia Bel Air is a techno and trance artist based in France, with 21 gigs on soundcheck across Berlin. Often billed alongside E.T., e.leptic and Ace9. Next up: ÆDEN, Berlin on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Nadia Bel Air is a techno and trance artist based in France, with 21 gigs on sou
 
 E.T., e.leptic, Ace9
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadiabelair/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nadiabelair/)*

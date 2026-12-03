@@ -1,8 +1,8 @@
 # Auditore
 
-Auditore is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flex, Vienna on Fri, 4 Dec 2026.
+Auditore is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Flex, Vienna on Fri, 4 Dec 2026.
 
-Auditore is a hardcore and techno artist, with 6 gigs on soundcheck across Vienna. Often billed alongside DANBERG, AKKI (DE) and Aleta. Next up: Flex, Vienna on Fri 4 Dec.
+Auditore is a hardcore and techno artist, with 6 gigs on soundcheck across Vienna. Often billed alongside DANBERG, adrialin and AKKI (DE). Next up: Flex, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Auditore is a hardcore and techno artist, with 6 gigs on soundcheck across Vienn
 
 ## Shares bills with
 
-DANBERG, AKKI (DE), Aleta
+DANBERG, adrialin, AKKI (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auditore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auditore/)*

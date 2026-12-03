@@ -1,8 +1,8 @@
 # Tief (1)
 
-Tief (1) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Specka, Madrid on Sat, 12 Dec 2026.
+Tief (1) is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Specka, Madrid on Sat, 12 Dec 2026.
 
-Tief is a house and tech house artist based in Spain, with 41 gigs on soundcheck across Frankfurt and Madrid. Often billed alongside Roldan, Chris Figueroa and Hot Since 82. Next up: Specka, Madrid on Sat 12 Dec.
+Tief is a house and tech house artist based in Spain, with 41 gigs on soundcheck across Frankfurt and Madrid. Often billed alongside Roldan, Chris Figueroa and fajardo. Next up: Specka, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tief is a house and tech house artist based in Spain, with 41 gigs on soundcheck
 
 ## Shares bills with
 
-Roldan, Chris Figueroa, Hot Since 82
+Roldan, Chris Figueroa, fajardo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tief-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tief-1/)*

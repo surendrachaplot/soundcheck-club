@@ -1,6 +1,6 @@
 # Sluthouse - the men only kinky techno experience at Bollwerk Cologne
 
-Sluthouse - the men only kinky techno experience at Bollwerk Cologne on Sat 19 Dec, Cologne. 3 artists: Alejandro Alvarez, Ezekiel (DE) and Marvin. Techno. See the line-up on soundcheck.
+Sluthouse - the men only kinky techno experience at Bollwerk Cologne on Sat 19 Dec, Cologne. 3 artists: Alejandro Alvarez, Ezekiel (DE) and Marvin (DE). Techno. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,6 +12,6 @@ Sluthouse - the men only kinky techno experience at Bollwerk Cologne on Sat 19 D
 
 - Alejandro Alvarez
 - Ezekiel (DE)
-- Marvin (4)
+- Marvin (DE)
 
 *Source: [soundcheck](https://soundcheck.club/e/2590526-sluthouse-the-men-only-kinky-techno-experience-at-bollwerk-c/)*

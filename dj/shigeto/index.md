@@ -1,6 +1,6 @@
 # Shigeto
 
-Shigeto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kiesling, Detroit on Sun, 27 Dec 2026.
+Shigeto is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kiesling, Detroit on Sun, 27 Dec 2026.
 
 Shigeto is a house and techno artist based in United States of America, with 244 gigs on soundcheck across Boston, Chicago, Detroit and Los Angeles and 8 more. Often billed alongside Kenjiro, Tammy Lakkis and Charles Trees. Next up: Kiesling, Detroit on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ Shigeto is a house and techno artist based in United States of America, with 244
 
 Kenjiro, Tammy Lakkis, Charles Trees
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shigeto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shigeto/)*

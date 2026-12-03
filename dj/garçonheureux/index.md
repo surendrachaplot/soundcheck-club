@@ -1,6 +1,6 @@
 # Garçon Heureux
 
-Garçon Heureux is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Alcazar Live, Rome on Fri, 4 Dec 2026.
+Garçon Heureux is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Alcazar Live, Rome on Fri, 4 Dec 2026.
 
 Garçon Heureux is a disco and house artist, with 7 gigs on soundcheck across Paris and Rome. Often billed alongside FAUREST, Adam Spielman and Ciancio. Next up: Alcazar Live, Rome on Fri 4 Dec.
 
@@ -23,4 +23,4 @@ Garçon Heureux is a disco and house artist, with 7 gigs on soundcheck across Pa
 
 FAUREST, Adam Spielman, Ciancio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garçonheureux/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garçonheureux/)*

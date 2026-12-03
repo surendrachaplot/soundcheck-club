@@ -1,6 +1,6 @@
 # Dyktando
 
-Dyktando is a Electro and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
+Dyktando is a Electro and EBM artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
 
 Dyktando is an electro and ebm artist based in Poland, with 25 gigs on soundcheck across Krakow and Warsaw. Often billed alongside Galas, dzuma and dd (PL). Next up: K-Bar Powiśle, Warsaw on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Dyktando is an electro and ebm artist based in Poland, with 25 gigs on soundchec
 
 Galas, dzuma, dd (PL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dyktando/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dyktando/)*

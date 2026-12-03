@@ -1,8 +1,8 @@
 # Patrik Cure
 
-Patrik Cure is a Dubstep and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Address sent to ticket holders 7 pm day of show, Vancouver on Sat, 2 Jan 2027.
+Patrik Cure is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Address sent to ticket holders 7 pm day of show, Vancouver on Sat, 2 Jan 2027.
 
-Patrik Cure is a dubstep and bass artist based in Canada, with 6 gigs on soundcheck across Vancouver. Often billed alongside Max Ulis, Daega Sound and Michael Red. Next up: TBA - Address sent to ticket holders 7 pm day of show, Vancouver on Sat 2 Jan.
+Patrik Cure is a bass and drum & bass artist based in Canada, with 6 gigs on soundcheck across Vancouver. Often billed alongside Max Ulis, Daega Sound and Michael Red. Next up: TBA - Address sent to ticket holders 7 pm day of show, Vancouver on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Patrik Cure is a dubstep and bass artist based in Canada, with 6 gigs on soundch
 
 Max Ulis, Daega Sound, Michael Red
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrikcure/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patrikcure/)*

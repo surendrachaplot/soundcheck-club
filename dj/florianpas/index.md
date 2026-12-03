@@ -1,8 +1,8 @@
 # Florian Pas
 
-Florian Pas is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun, 13 Dec 2026.
+Florian Pas is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun, 13 Dec 2026.
 
-Florian Pas is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin and Glasgow. Often billed alongside M A R, CC:NIELOS and Johænsson. Next up: TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun 13 Dec.
+Florian Pas is a house and techno artist based in Germany, with 17 gigs on soundcheck across Berlin and Glasgow. Often billed alongside M A R, babymullet and CC:NIELOS. Next up: TBA - Pücklerstraße 34, 10997 Berlin, Berlin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Florian Pas is a house and techno artist based in Germany, with 17 gigs on sound
 
 ## Shares bills with
 
-M A R, CC:NIELOS, Johænsson
+M A R, babymullet, CC:NIELOS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/florianpas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/florianpas/)*

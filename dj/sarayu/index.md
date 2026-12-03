@@ -1,6 +1,6 @@
 # Sarayu
 
-Sarayu is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Temp., Bangkok on Sat, 26 Dec 2026.
+Sarayu is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Temp., Bangkok on Sat, 26 Dec 2026.
 
 Sarayu is a house and techno artist based in Thailand, with 117 gigs on soundcheck across Bali, Bangkok, Beijing and Berlin and 12 more. Often billed alongside DOTT, Jirus (MELA) and Elaheh. Next up: Bar Temp., Bangkok on Sat 26 Dec.
 
@@ -27,4 +27,4 @@ Sarayu is a house and techno artist based in Thailand, with 117 gigs on soundche
 
 DOTT, Jirus (MELA), Elaheh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarayu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sarayu/)*

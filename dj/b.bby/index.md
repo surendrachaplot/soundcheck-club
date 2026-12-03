@@ -1,8 +1,8 @@
 # B.bby
 
-B.bby is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 19 Dec 2026.
+B.bby is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 19 Dec 2026.
 
-B.bby is a techno and ambient artist based in Italy, with 13 gigs on soundcheck across Barcelona, Berlin, Brussels and Tokyo. Often billed alongside Living Code, Palcon Figeon and vip client. Next up: El Pumarejo Barcelona, Barcelona on Sat 19 Dec.
+B.bby is an ambient and experimental artist based in Italy, with 13 gigs on soundcheck across Barcelona, Berlin, Brussels and Tokyo. Often billed alongside Living Code, Palcon Figeon and vip client. Next up: El Pumarejo Barcelona, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ B.bby is a techno and ambient artist based in Italy, with 13 gigs on soundcheck 
 
 Living Code, Palcon Figeon, vip client
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b.bby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/b.bby/)*

@@ -1,8 +1,8 @@
 # Son Of Sesh
 
-Son Of Sesh is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
+Son Of Sesh is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OT301, Amsterdam on Thu, 10 Dec 2026.
 
-Son Of Sesh is a jungle and drum & bass artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Gimmeamfbreakbeat, Déandrah and Tamen. Next up: OT301, Amsterdam on Thu 10 Dec.
+Son Of Sesh is a drum & bass and jungle artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam. Often billed alongside Gimmeamfbreakbeat, Déandrah and dj Lis. Next up: OT301, Amsterdam on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Son Of Sesh is a jungle and drum & bass artist based in Netherlands, with 8 gigs
 
 ## Shares bills with
 
-Gimmeamfbreakbeat, Déandrah, Tamen
+Gimmeamfbreakbeat, Déandrah, dj Lis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonofsesh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonofsesh/)*

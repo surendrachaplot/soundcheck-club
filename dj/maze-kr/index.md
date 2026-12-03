@@ -1,6 +1,6 @@
 # MAZE (KR)
 
-MAZE (KR) is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
+MAZE (KR) is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cakeshop, Seoul on Fri, 11 Dec 2026.
 
 MAZE (KR) is a club and techno artist based in Iran, with 37 gigs on soundcheck across Seoul. Often billed alongside dayoung, KoiKoi and August. Next up: Cakeshop, Seoul on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ MAZE (KR) is a club and techno artist based in Iran, with 37 gigs on soundcheck 
 
 dayoung, KoiKoi, August (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maze-kr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maze-kr/)*

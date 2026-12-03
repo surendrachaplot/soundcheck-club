@@ -1,8 +1,8 @@
 # Derrick Carter
 
-Derrick Carter is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loco Klub, Bristol on Fri, 4 Dec 2026.
+Derrick Carter is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Loco Klub, Bristol on Fri, 4 Dec 2026.
 
-Derrick Carter is a house and disco artist based in United States of America, with 342 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 32 more. Often billed alongside Michael Serafini, Shaun J. Wright and Garrett David. Next up: The Loco Klub, Bristol on Fri 4 Dec.
+Derrick Carter is a house and disco artist based in United States of America, with 343 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 32 more. Often billed alongside Michael Serafini, Shaun J. Wright and Garrett David. Next up: The Loco Klub, Bristol on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -15,6 +15,7 @@ Derrick Carter is a house and disco artist based in United States of America, wi
 | Sat, 12 Dec 2026 | Marble Bar | Detroit |
 | Sun, 20 Dec 2026 | smartbar | Chicago |
 | Mon, 28 Dec 2026 | Radius | Chicago |
+| Sun, 31 Jan 2027 | smartbar | Chicago |
 
 ## Recently played
 
@@ -31,4 +32,4 @@ Derrick Carter is a house and disco artist based in United States of America, wi
 
 Michael Serafini, Shaun J. Wright, Garrett David
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickcarter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/derrickcarter/)*

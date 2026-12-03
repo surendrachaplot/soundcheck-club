@@ -1,6 +1,6 @@
 # Mothafunk
 
-Mothafunk is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Capers Thornbury, Melbourne on Sun, 20 Dec 2026.
+Mothafunk is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Capers Thornbury, Melbourne on Sun, 20 Dec 2026.
 
 Mothafunk is a house and disco artist based in United States of America, with 77 gigs on soundcheck across Chicago, Los Angeles, Melbourne and New York City and 1 more. Often billed alongside Zjoso, Chris NG and Darcy OB. Next up: Capers Thornbury, Melbourne on Sun 20 Dec.
 
@@ -27,4 +27,4 @@ Mothafunk is a house and disco artist based in United States of America, with 77
 
 Zjoso, Chris NG, Darcy OB
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mothafunk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mothafunk/)*

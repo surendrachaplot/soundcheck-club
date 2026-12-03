@@ -1,6 +1,6 @@
 # Dalga
 
-Dalga is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at YSY, Berlin on Sun, 6 Dec 2026.
+Dalga is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at YSY, Berlin on Sun, 6 Dec 2026.
 
 Dalga is a minimal and electronica artist based in Cyprus, with 23 gigs on soundcheck across Berlin, Copenhagen and Rome. Often billed alongside Martek, Sunday Bath and Carlo. Next up: YSY, Berlin on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Dalga is a minimal and electronica artist based in Cyprus, with 23 gigs on sound
 
 Martek, Sunday Bath, Carlo (6)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dalga/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dalga/)*

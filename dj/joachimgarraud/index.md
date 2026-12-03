@@ -1,8 +1,8 @@
 # Joachim Garraud
 
-Joachim Garraud is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Martigny Expo., Lausanne on Fri, 22 Jan 2027.
+Joachim Garraud is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Martigny Expo., Lausanne on Fri, 22 Jan 2027.
 
-Joachim Garraud is a techno and electro artist based in France, with 7 gigs on soundcheck across Lausanne, Paris, Riga and San Francisco/Oakland. Often billed alongside Franck Martin, A.M.C. and Act of Rage. Next up: Martigny Expo., Lausanne on Fri 22 Jan.
+Joachim Garraud is a techno and electro artist based in France, with 7 gigs on soundcheck across Lausanne, Paris, Riga and San Francisco/Oakland. Often billed alongside Franck Martin, A.M.C. and abs8lute. Next up: Martigny Expo., Lausanne on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Joachim Garraud is a techno and electro artist based in France, with 7 gigs on s
 
 ## Shares bills with
 
-Franck Martin, A.M.C., Act of Rage
+Franck Martin, A.M.C., abs8lute
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joachimgarraud/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joachimgarraud/)*

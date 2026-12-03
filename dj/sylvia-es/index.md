@@ -1,8 +1,8 @@
 # Sylvia (ES)
 
-Sylvia (ES) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+Sylvia (ES) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
-Sylvia (ES) is a techno and electro artist based in Sweden, with 79 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 4 more. Often billed alongside no.masc, Acidnena and Joey Stella. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
+Sylvia (ES) is a techno and acid artist based in Sweden, with 79 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 4 more. Often billed alongside no.masc, Acidnena and Joey Stella. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sylvia (ES) is a techno and electro artist based in Sweden, with 79 gigs on soun
 
 no.masc, Acidnena, Joey Stella
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sylvia-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sylvia-es/)*

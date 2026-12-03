@@ -1,6 +1,6 @@
 # Enzo Siragusa
 
-Enzo Siragusa is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
+Enzo Siragusa is a House and Tech House artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Pickle, Miami on Thu, 3 Dec 2026.
 
 Enzo Siragusa is a house and tech house artist based in United Kingdom, with 213 gigs on soundcheck across Amsterdam, Atlanta, Austin and Bali and 48 more. Often billed alongside Laidlaw, Traumer and Reeshy. Next up: The Pickle, Miami on Thu 3 Dec.
 
@@ -33,4 +33,4 @@ Enzo Siragusa is a house and tech house artist based in United Kingdom, with 213
 
 Laidlaw, Traumer, Reeshy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enzosiragusa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/enzosiragusa/)*

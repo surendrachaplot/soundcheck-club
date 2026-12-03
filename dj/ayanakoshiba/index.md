@@ -1,8 +1,8 @@
 # AYANA KOSHIBA
 
-AYANA KOSHIBA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
+AYANA KOSHIBA is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Sat, 5 Dec 2026.
 
-AYANA KOSHIBA is a techno and industrial artist based in Japan, with 26 gigs on soundcheck across Tokyo. Often billed alongside EMILIO, VÏVÏ and uuu7. Next up: HVEN, Tokyo on Sat 5 Dec.
+AYANA KOSHIBA is a techno and industrial artist based in Japan, with 26 gigs on soundcheck across Tokyo. Often billed alongside EMILIO, uuu7 and VÏVÏ. Next up: HVEN, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ AYANA KOSHIBA is a techno and industrial artist based in Japan, with 26 gigs on 
 
 ## Shares bills with
 
-EMILIO (3), VÏVÏ, uuu7
+EMILIO (3), uuu7, VÏVÏ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayanakoshiba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayanakoshiba/)*

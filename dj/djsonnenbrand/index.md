@@ -1,6 +1,6 @@
 # DJ Sonnenbrand
 
-DJ Sonnenbrand is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Indiego Glocksee, Hannover on Sat, 19 Dec 2026.
+DJ Sonnenbrand is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Indiego Glocksee, Hannover on Sat, 19 Dec 2026.
 
 DJ Sonnenbrand is a trance and techno artist based in Germany, with 113 gigs on soundcheck across Berlin, Cologne, Dresden and Düsseldorf and 13 more. Often billed alongside DJ WASSERFALL, Paraçek and KLING&KLANG. Next up: Indiego Glocksee, Hannover on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ DJ Sonnenbrand is a trance and techno artist based in Germany, with 113 gigs on 
 
 DJ WASSERFALL, Paraçek, KLING&KLANG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsonnenbrand/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsonnenbrand/)*

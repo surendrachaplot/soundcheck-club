@@ -1,6 +1,6 @@
 # Anthony Linell
 
-Anthony Linell is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SALA MUV, Madrid on Sat, 12 Dec 2026.
+Anthony Linell is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SALA MUV, Madrid on Sat, 12 Dec 2026.
 
 Anthony Linell is a techno and house artist based in Sweden, with 110 gigs on soundcheck across Adelaide, Amsterdam, Athens and Barcelona and 30 more. Often billed alongside Evigt Mörker, Jin Mustafa and Neel. Next up: TBA - SALA MUV, Madrid on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Anthony Linell is a techno and house artist based in Sweden, with 110 gigs on so
 
 Evigt Mörker, Jin Mustafa, Neel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonylinell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonylinell/)*

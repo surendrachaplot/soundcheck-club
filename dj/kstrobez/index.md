@@ -1,8 +1,8 @@
 # kstrobez
 
-kstrobez is a Jungle and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Sun, 6 Dec 2026.
+kstrobez is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Sun, 6 Dec 2026.
 
-kstrobez is a jungle and house artist based in United States of America, with 7 gigs on soundcheck across New York City. Often billed alongside 32LVS, AG and BLCKLST. Next up: Mood Ring, New York City on Sun 6 Dec.
+kstrobez is a jungle and drum & bass artist based in United States of America, with 7 gigs on soundcheck across New York City. Often billed alongside 32LVS, AG and BLCKLST. Next up: Mood Ring, New York City on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ kstrobez is a jungle and house artist based in United States of America, with 7 
 
 32LVS, AG (1), BLCKLST
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kstrobez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kstrobez/)*

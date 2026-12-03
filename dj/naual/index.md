@@ -1,6 +1,6 @@
 # NAUAL
 
-NAUAL is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Fri, 11 Dec 2026.
+NAUAL is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Fri, 11 Dec 2026.
 
 NAUAL is a techno and electro artist based in Spain, with 29 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Rabent, Giusseppi and DJ2D2. Next up: Moog Club, Barcelona on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ NAUAL is a techno and electro artist based in Spain, with 29 gigs on soundcheck 
 
 Rabent, Giusseppi, DJ2D2
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naual/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naual/)*

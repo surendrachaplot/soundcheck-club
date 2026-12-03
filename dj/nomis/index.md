@@ -1,8 +1,8 @@
 # Nomis
 
-Nomis is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 8 Jan 2027.
+Nomis is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 8 Jan 2027.
 
-Nomis is a house and afro house artist based in United Kingdom, with 32 gigs on soundcheck across Amsterdam, Ibiza, London and Mannheim and 3 more. Often billed alongside Sasson, Oktave and ARKADYAN. Next up: Das Zimmer, Mannheim on Fri 8 Jan.
+Nomis is a house and afro house artist based in United Kingdom, with 32 gigs on soundcheck across Amsterdam, Ibiza, London and Mannheim and 3 more. Often billed alongside Sasson, Oktave and Amour Propre. Next up: Das Zimmer, Mannheim on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nomis is a house and afro house artist based in United Kingdom, with 32 gigs on 
 
 ## Shares bills with
 
-Sasson, Oktave, ARKADYAN
+Sasson, Oktave, Amour Propre
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nomis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nomis/)*

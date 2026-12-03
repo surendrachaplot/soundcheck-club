@@ -1,8 +1,8 @@
 # Yozza
 
-Yozza is a Funk / Soul and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bricks, London on Fri, 4 Dec 2026.
+Yozza is a Funk / Soul and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bricks, London on Fri, 4 Dec 2026.
 
-Yozza is a funk / soul and house artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Sam Sharp, Crumpler and Listiq. Next up: Bricks, London on Fri 4 Dec.
+Yozza is a funk / soul and disco artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside Sam Sharp, Crumpler and Listiq. Next up: Bricks, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Yozza is a funk / soul and house artist based in United Kingdom, with 14 gigs on
 
 Sam Sharp, Crumpler, Listiq
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yozza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yozza/)*

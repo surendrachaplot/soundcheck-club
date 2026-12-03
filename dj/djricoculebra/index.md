@@ -1,8 +1,8 @@
 # DJ Rico Culebra
 
-DJ Rico Culebra is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Chicago on Fri, 4 Dec 2026.
+DJ Rico Culebra is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Chicago on Fri, 4 Dec 2026.
 
-DJ Rico Culebra is a techno and house artist based in United States of America, with 7 gigs on soundcheck across Chicago and Detroit. Often billed alongside Flores Negras, Inspector and Choirgirl. Next up: TBA, Chicago on Fri 4 Dec.
+DJ Rico Culebra is a techno and house artist based in United States of America, with 8 gigs on soundcheck across Chicago and Detroit. Often billed alongside Flores Negras, Inspector and sweetewth. Next up: TBA, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ DJ Rico Culebra is a techno and house artist based in United States of America, 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | TBA | Chicago |
 | Fri, 11 Dec 2026 | Avondale Music Hall | Chicago |
+| Fri, 18 Dec 2026 | TBA - North Lawndale / Douglas Park  | Chicago |
 
 ## Recently played
 
@@ -21,6 +22,6 @@ DJ Rico Culebra is a techno and house artist based in United States of America, 
 
 ## Shares bills with
 
-Flores Negras, Inspector, Choirgirl
+Flores Negras, Inspector, sweetewth
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djricoculebra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djricoculebra/)*

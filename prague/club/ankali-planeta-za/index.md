@@ -1,8 +1,8 @@
 # Ankali & Planeta Za
 
-Ankali & Planeta Za is a music venue in Prague with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "hereandthere" on Fri, 4 Dec 2026.
+Ankali & Planeta Za is a music venue in Prague with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "hereandthere" on Fri, 4 Dec 2026.
 
-Ankali & Planeta Za is a music venue in Prague listed on soundcheck. 8 upcoming gigs, with line-ups including Adelia, Ana Mi, Arton (CZ) and Atch22 and 2 more. See dates, start times and who's playing. Lopuchová 58/6, Prague, 101 00, Czechia.
+Ankali & Planeta Za is a music venue in Prague listed on soundcheck. 9 upcoming gigs, with line-ups including Adamatron, Adelia, Ana Mi and Arton (CZ) and 2 more. See dates, start times and who's playing. Lopuchová 58/6, Prague, 101 00, Czechia.
 
 ## What's on
 
@@ -14,6 +14,7 @@ Ankali & Planeta Za is a music venue in Prague listed on soundcheck. 8 upcoming 
 | Sat, 12 Dec 2026 | Weltraum | Adelia, Arton (CZ), Axis Alpha, Eva Falt, Grafik (2), Massa |
 | Fri, 18 Dec 2026 | Harmony XMAS | Ayū (1), BB. angel, DINA, Dash (CZ), Georgia Bird, Misha Jaru, Raleigh, Yan (CZ), Zubescu |
 | Sat, 19 Dec 2026 | Open Doors | Ana Mi, Exhausted Modern, uboziakmimo |
+| Wed, 30 Dec 2026 | NYE DICK | Adamatron, Stathis (GR), Surrealita |
 | Thu, 31 Dec 2026 | #nye_extended [24h] | Atch22, Cosmodan, Edits, Epoché, Kasper Marott, Kavkaz Widow, LuLu (CZ), Madeleine, Malachi Constant, Matysku, PAURRO, Pink Concrete, Raleigh, Shurigen, Silhouette, Theo (8), VNNUK, Yan (CZ), patricccio, seuge |
 | Fri, 5 Feb 2027 | ★ BRUXA ★ Honey for your ears and soul.... ★ |  |
 
@@ -21,4 +22,4 @@ Ankali & Planeta Za is a music venue in Prague listed on soundcheck. 8 upcoming 
 
 Lopuchová 58/6, Prague, 101 00, Czechia, Prague
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/ankali-planeta-za/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/prague/club/ankali-planeta-za/)*

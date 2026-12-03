@@ -1,8 +1,8 @@
 # Jeff Mills
 
-Jeff Mills is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
+Jeff Mills is a Techno and House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MFCC Arena, Malta on Fri, 4 Dec 2026.
 
-Jeff Mills is a techno and house artist based in United States of America, with 209 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 71 more. Often billed alongside DVS1, Marcel Dettmann and DJ Nobu. Next up: MFCC Arena, Malta on Fri 4 Dec.
+Jeff Mills is a techno and house artist based in United States of America, with 210 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 71 more. Often billed alongside DVS1, Marcel Dettmann and DJ Nobu. Next up: MFCC Arena, Malta on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Jeff Mills is a techno and house artist based in United States of America, with 
 | Wed, 9 Dec 2026 | Zadužbina Ilije M. Kolarca | Belgrade |
 | Fri, 11 Dec 2026 | Triennale di Milano | Milan |
 | Sat, 12 Dec 2026 | Plaza Monumental de Barcelona | Barcelona |
+| Fri, 5 Feb 2027 | Grand Central – Warehouse | Geneva |
 | Sat, 6 Mar 2027 | The Cause | London |
 | Fri, 16 Apr 2027 | Higashi Izu Cross Country Course | Chubu |
 
@@ -31,4 +32,4 @@ Jeff Mills is a techno and house artist based in United States of America, with 
 
 DVS1, Marcel Dettmann, DJ Nobu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeffmills/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeffmills/)*

@@ -1,6 +1,6 @@
 # Tokidokihoe
 
-Tokidokihoe is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Eyedrum, Atlanta on Fri, 18 Dec 2026.
+Tokidokihoe is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Eyedrum, Atlanta on Fri, 18 Dec 2026.
 
 Tokidokihoe is a club and techno artist based in United States of America, with 26 gigs on soundcheck across Atlanta, Chicago, Jacksonville and New Orleans. Often billed alongside JUPITER, Notscaredtocry and Lord Chilla. Next up: Eyedrum, Atlanta on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Tokidokihoe is a club and techno artist based in United States of America, with 
 
 JUPITER, Notscaredtocry, Lord Chilla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokidokihoe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokidokihoe/)*

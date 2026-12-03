@@ -1,6 +1,6 @@
 # LEVOS
 
-LEVOS is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
+LEVOS is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
 
 LEVOS is a house and breakbeat artist based in Australia, with 18 gigs on soundcheck across Adelaide, Brisbane, London and Melbourne and 1 more. Often billed alongside Bouki, Mimi J and Middle James. Next up: Chinese Laundry, Sydney on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ LEVOS is a house and breakbeat artist based in Australia, with 18 gigs on soundc
 
 Bouki, Mimi J, Middle James
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levos/)*

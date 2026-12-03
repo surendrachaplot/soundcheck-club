@@ -1,8 +1,8 @@
 # Tonaco
 
-Tonaco is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at D-Edge RIO, Rio de Janeiro on Sat, 12 Dec 2026.
+Tonaco is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at D-Edge RIO, Rio de Janeiro on Sat, 12 Dec 2026.
 
-Tonaco is a progressive house and house artist, with 6 gigs on soundcheck across Amsterdam, Milan, Prague and Rio de Janeiro and 1 more. Often billed alongside ASCENDER, Alex O'Rion and Alexisphere. Next up: D-Edge RIO, Rio de Janeiro on Sat 12 Dec.
+Tonaco is a house and progressive house artist, with 6 gigs on soundcheck across Amsterdam, Milan, Prague and Rio de Janeiro and 1 more. Often billed alongside Alex O'Rion, Alexisphere and Aline Rocha. Next up: D-Edge RIO, Rio de Janeiro on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Tonaco is a progressive house and house artist, with 6 gigs on soundcheck across
 
 ## Shares bills with
 
-ASCENDER, Alex O'Rion, Alexisphere
+Alex O'Rion, Alexisphere, Aline Rocha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonaco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tonaco/)*

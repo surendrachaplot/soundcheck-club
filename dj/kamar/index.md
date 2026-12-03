@@ -1,8 +1,8 @@
 # Kamar
 
-Kamar is a Dub and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ballroom at Palais, London on Sat, 5 Dec 2026.
+Kamar is a Dub and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ballroom at Palais, London on Sat, 5 Dec 2026.
 
-Kamar is a dub and house artist based in United Kingdom, with 23 gigs on soundcheck across Bristol, Lisbon and London. Often billed alongside Daniele Mizar, Esa and Sonido Tupinamba. Next up: Ballroom at Palais, London on Sat 5 Dec.
+Kamar is a dub and club artist based in United Kingdom, with 23 gigs on soundcheck across Bristol, Lisbon and London. Often billed alongside Daniele Mizar, Esa and Sonido Tupinamba. Next up: Ballroom at Palais, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kamar is a dub and house artist based in United Kingdom, with 23 gigs on soundch
 
 Daniele Mizar, Esa, Sonido Tupinamba
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kamar/)*

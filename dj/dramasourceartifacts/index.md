@@ -1,8 +1,8 @@
 # DRAMA SOURCE ARTIFACTS
 
-DRAMA SOURCE ARTIFACTS is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
+DRAMA SOURCE ARTIFACTS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
 
-DRAMA SOURCE ARTIFACTS is a techno and house artist based in Germany, with 20 gigs on soundcheck across Berlin, Madrid, Stuttgart and Tbilisi. Often billed alongside Galo, Astral Travel and Eliza. Next up: OXI, Berlin on Thu 31 Dec.
+DRAMA SOURCE ARTIFACTS is a house and techno artist based in Germany, with 20 gigs on soundcheck across Berlin, Madrid, Stuttgart and Tbilisi. Often billed alongside Galo, Astral Travel and Eliza. Next up: OXI, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DRAMA SOURCE ARTIFACTS is a techno and house artist based in Germany, with 20 gi
 
 Galo (2), Astral Travel, Eliza (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dramasourceartifacts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dramasourceartifacts/)*

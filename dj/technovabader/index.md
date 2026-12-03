@@ -1,6 +1,6 @@
 # TechNovaBader
 
-TechNovaBader is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
+TechNovaBader is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 4 Dec 2026.
 
 TechNovaBader is a techno and trance artist based in Germany, with 52 gigs on soundcheck across Berlin. Often billed alongside Emma, Cat Vermillion and Felix Reichelt. Next up: Der Weiße Hase, Berlin on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ TechNovaBader is a techno and trance artist based in Germany, with 52 gigs on so
 
 Emma (8), Cat Vermillion, Felix Reichelt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technovabader/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technovabader/)*

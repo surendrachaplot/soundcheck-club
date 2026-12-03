@@ -1,6 +1,6 @@
 # Willo
 
-Willo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
+Willo is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bonython Park, Adelaide on Sat, 26 Dec 2026.
 
 Willo is a house and techno artist based in Australia, with 39 gigs on soundcheck across Adelaide, Amsterdam, Brisbane and Chicago and 10 more. Often billed alongside 1tbsp, Ayebatonye and Cassian. Next up: Bonython Park, Adelaide on Sat 26 Dec.
 
@@ -27,4 +27,4 @@ Willo is a house and techno artist based in Australia, with 39 gigs on soundchec
 
 1tbsp, Ayebatonye, Cassian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willo/)*

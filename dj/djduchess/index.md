@@ -1,8 +1,8 @@
 # DJ Duchess
 
-DJ Duchess is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flash, Washington DC on Sat, 12 Dec 2026.
+DJ Duchess is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Flash, Washington DC on Sat, 12 Dec 2026.
 
-DJ Duchess is a house and techno artist based in United States of America, with 10 gigs on soundcheck across Washington DC. Often billed alongside Benjy Bradshaw, Micfreak and ANNYA. Next up: Flash, Washington DC on Sat 12 Dec.
+DJ Duchess is a house and club artist based in United States of America, with 10 gigs on soundcheck across Washington DC. Often billed alongside Benjy Bradshaw, Micfreak and ANNYA. Next up: Flash, Washington DC on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ DJ Duchess is a house and techno artist based in United States of America, with 
 
 Benjy Bradshaw, Micfreak, ANNYA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djduchess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djduchess/)*

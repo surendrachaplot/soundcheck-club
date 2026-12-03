@@ -1,8 +1,8 @@
 # SHŪ (1)
 
-SHŪ (1) is a electronic artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 25 Dec 2026.
+SHŪ (1) is a electronic artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempio del Futuro Perduto, Milan on Fri, 25 Dec 2026.
 
-SHŪ is an electronic artist based in Italy, with 12 gigs on soundcheck across Milan. Often billed alongside Morva, ZHAZHA WANG and Zenyee. Next up: Tempio del Futuro Perduto, Milan on Fri 25 Dec.
+SHŪ is an electronic artist based in Italy, with 12 gigs on soundcheck across Milan. Often billed alongside Morva, Zenyee and ZHAZHA WANG. Next up: Tempio del Futuro Perduto, Milan on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ SHŪ is an electronic artist based in Italy, with 12 gigs on soundcheck across M
 
 ## Shares bills with
 
-Morva, ZHAZHA WANG, Zenyee
+Morva, Zenyee, ZHAZHA WANG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shu-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shu-1/)*

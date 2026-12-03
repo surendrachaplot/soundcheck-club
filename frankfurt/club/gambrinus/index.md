@@ -1,6 +1,6 @@
 # Gambrinus
 
-Gambrinus is a music venue in Frankfurt with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "cosmo.komplex" on Fri, 4 Dec 2026.
+Gambrinus is a music venue in Frankfurt with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "cosmo.komplex" on Fri, 4 Dec 2026.
 
 Gambrinus is a music venue in Frankfurt listed on soundcheck. 1 upcoming gig, with line-ups including tom voyage. See dates, start times and who's playing. Am Bahnhof 4; 61352 Bad Homburg; Germany.
 
@@ -14,4 +14,4 @@ Gambrinus is a music venue in Frankfurt listed on soundcheck. 1 upcoming gig, wi
 
 Am Bahnhof 4; 61352 Bad Homburg; Germany, Frankfurt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/gambrinus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/frankfurt/club/gambrinus/)*

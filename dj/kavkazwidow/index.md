@@ -1,6 +1,6 @@
 # Kavkaz Widow
 
-Kavkaz Widow is a Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kolektor, Prague on Fri, 4 Dec 2026.
+Kavkaz Widow is a Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kolektor, Prague on Fri, 4 Dec 2026.
 
 Kavkaz Widow is a techno artist based in Czech Republic, with 26 gigs on soundcheck across Berlin, Poznan and Prague. Often billed alongside Technadze, MLK:M and AVHD. Next up: Kolektor, Prague on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kavkaz Widow is a techno artist based in Czech Republic, with 26 gigs on soundch
 
 Technadze, MLK:M, AVHD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kavkazwidow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kavkazwidow/)*

@@ -1,6 +1,6 @@
 # HOLTZ
 
-HOLTZ is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Poolen, Copenhagen on Sat, 27 Feb 2027.
+HOLTZ is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Poolen, Copenhagen on Sat, 27 Feb 2027.
 
 HOLTZ is a techno and minimal techno artist, with 11 gigs on soundcheck across Copenhagen and Glasgow. Often billed alongside eurokels, Kallax and Kardinal Bertram. Next up: Poolen, Copenhagen on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ HOLTZ is a techno and minimal techno artist, with 11 gigs on soundcheck across C
 
 eurokels, Kallax, Kardinal Bertram
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/holtz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/holtz/)*

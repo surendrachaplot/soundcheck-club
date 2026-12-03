@@ -1,8 +1,8 @@
 # smartbar
 
-smartbar is a music venue in Chicago with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Ø [Phase] - Brenda - Drés" on Fri, 4 Dec 2026.
+smartbar is a music venue in Chicago with 18 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Ø [Phase] - Brenda - Drés" on Fri, 4 Dec 2026.
 
-smartbar is a music venue in Chicago listed on soundcheck. 14 upcoming gigs, with line-ups including ali rq, Ariel Zetina, Batu and Brenda and 2 more. See dates, start times and who's playing. 3730 N. Clark St; Chicago, IL 60613; United States.
+smartbar is a music venue in Chicago listed on soundcheck. 18 upcoming gigs, with line-ups including ali rq, angela baskets, Ariel Zetina and Batu and 2 more. See dates, start times and who's playing. 3730 N. Clark St; Chicago, IL 60613; United States.
 
 ## What's on
 
@@ -23,4 +23,4 @@ smartbar is a music venue in Chicago listed on soundcheck. 14 upcoming gigs, wit
 
 3730 N. Clark St; Chicago, IL 60613; United States, Chicago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smartbar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/chicago/club/smartbar/)*

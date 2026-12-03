@@ -1,6 +1,6 @@
 # TCHRLZ
 
-TCHRLZ is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bily Kun, Montreal on Sat, 12 Dec 2026.
+TCHRLZ is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bily Kun, Montreal on Sat, 12 Dec 2026.
 
 TCHRLZ is a house and techno artist based in Canada, with 9 gigs on soundcheck across Montreal and Quebec City. Often billed alongside Chanelle Pearl. Next up: Bily Kun, Montreal on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ TCHRLZ is a house and techno artist based in Canada, with 9 gigs on soundcheck a
 
 Chanelle Pearl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tchrlz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tchrlz/)*

@@ -1,8 +1,8 @@
 # K Wata
 
-K Wata is a Techno and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EXIT Glasgow, Glasgow on Thu, 3 Dec 2026.
+K Wata is a Techno and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EXIT Glasgow, Glasgow on Thu, 3 Dec 2026.
 
-K Wata is a techno and bass artist based in United States of America, with 73 gigs on soundcheck across Barcelona, Beijing, Central and Chengdu and 23 more. Often billed alongside Enayet, Simisea and rrao. Next up: EXIT Glasgow, Glasgow on Thu 3 Dec.
+K Wata is a techno and bass artist based in United States of America, with 73 gigs on soundcheck across Barcelona, Beijing, Central and Chengdu and 23 more. Often billed alongside Enayet, rrao and Simisea. Next up: EXIT Glasgow, Glasgow on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ K Wata is a techno and bass artist based in United States of America, with 73 gi
 
 ## Shares bills with
 
-Enayet, Simisea, rrao
+Enayet, rrao, Simisea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kwata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kwata/)*

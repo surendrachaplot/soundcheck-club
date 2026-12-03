@@ -1,8 +1,8 @@
 # Vicky Kroon
 
-Vicky Kroon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Banana Beach Club by Sollis 2.0, Phuket on Thu, 14 Jan 2027.
+Vicky Kroon is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Banana Beach Club by Sollis 2.0, Phuket on Thu, 14 Jan 2027.
 
-Vicky Kroon is a techno and house artist based in Spain, with 11 gigs on soundcheck across Berlin, Ho Chi Minh City, Ibiza and Istanbul and 5 more. Often billed alongside Animal Feelings, Bruz and Chaim. Next up: Banana Beach Club by Sollis 2.0, Phuket on Thu 14 Jan.
+Vicky Kroon is a house and techno artist based in Spain, with 11 gigs on soundcheck across Berlin, Ho Chi Minh City, Ibiza and Istanbul and 5 more. Often billed alongside Animal Feelings, Bruz and Chaim. Next up: Banana Beach Club by Sollis 2.0, Phuket on Thu 14 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vicky Kroon is a techno and house artist based in Spain, with 11 gigs on soundch
 
 Animal Feelings, Bruz, Chaim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vickykroon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vickykroon/)*

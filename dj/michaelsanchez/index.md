@@ -1,8 +1,8 @@
 # Michael Sanchez
 
-Michael Sanchez is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lalín Arena, North on Sat, 5 Dec 2026.
+Michael Sanchez is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lalín Arena, North on Sat, 5 Dec 2026.
 
-Michael Sanchez is a house and techno artist based in Spain, with 6 gigs on soundcheck across Barcelona, Ibiza, Madrid and North. Often billed alongside Varoc, Felix Da Funk and Richi Risco. Next up: Lalín Arena, North on Sat 5 Dec.
+Michael Sanchez is a house and tech house artist based in Spain, with 6 gigs on soundcheck across Barcelona, Ibiza, Madrid and North. Often billed alongside Varoc, Felix Da Funk and Richi Risco. Next up: Lalín Arena, North on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Michael Sanchez is a house and techno artist based in Spain, with 6 gigs on soun
 
 Varoc, Felix Da Funk, Richi Risco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelsanchez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelsanchez/)*

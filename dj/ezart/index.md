@@ -1,6 +1,6 @@
 # Ezart
 
-Ezart is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sun, 6 Dec 2026.
+Ezart is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at CGM - Club Giovanile Milano, Milan on Sun, 6 Dec 2026.
 
 Ezart is an electro and house artist based in Italy, with 17 gigs on soundcheck across Milan. Often billed alongside Daniele Umore, Wrng Pattern and Tao. Next up: CGM - Club Giovanile Milano, Milan on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Ezart is an electro and house artist based in Italy, with 17 gigs on soundcheck 
 
 Daniele Umore, Wrng Pattern, Tao (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezart/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezart/)*

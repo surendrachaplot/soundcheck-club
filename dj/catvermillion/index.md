@@ -1,6 +1,6 @@
 # Cat Vermillion
 
-Cat Vermillion is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
+Cat Vermillion is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
 
 Cat Vermillion is a techno and tech house artist, with 72 gigs on soundcheck across Berlin. Often billed alongside Felix Reichelt, Ronny Luft and Kaminka Merel. Next up: Der Weiße Hase, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Cat Vermillion is a techno and tech house artist, with 72 gigs on soundcheck acr
 
 Felix Reichelt, Ronny Luft, Kaminka Merel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catvermillion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/catvermillion/)*

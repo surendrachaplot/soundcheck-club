@@ -1,6 +1,6 @@
 # Theo Parrish
 
-Theo Parrish is a House and Funk / Soul artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Fri, 11 Dec 2026.
+Theo Parrish is a House and Funk / Soul artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Fri, 11 Dec 2026.
 
 Theo Parrish is a house and funk / soul artist based in United States of America, with 136 gigs on soundcheck across Amsterdam, Antwerp, Bali and Baltimore and 35 more. Often billed alongside Avalon Emerson, Moodymann and Batu. Next up: FOLD, London on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Theo Parrish is a house and funk / soul artist based in United States of America
 
 Avalon Emerson, Moodymann, Batu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoparrish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/theoparrish/)*

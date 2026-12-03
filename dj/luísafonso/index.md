@@ -1,14 +1,15 @@
 # Luís Afonso
 
-Luís Afonso is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plano B, Porto on Thu, 3 Dec 2026.
+Luís Afonso is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Plano B, Porto on Thu, 3 Dec 2026.
 
-Luís Afonso is a house and techno artist based in Portugal, with 13 gigs on soundcheck across Porto. Often billed alongside Alfonsvs, Adriana Ruas and Nuno Carneiro. Next up: Plano B, Porto on Thu 3 Dec.
+Luís Afonso is a house and techno artist based in Portugal, with 14 gigs on soundcheck across Porto. Often billed alongside Alfonsvs, Adriana Ruas and frederico.. Next up: Plano B, Porto on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Plano B | Porto |
+| Sat, 12 Dec 2026 | Ramada | Porto |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Luís Afonso is a house and techno artist based in Portugal, with 13 gigs on sou
 
 ## Shares bills with
 
-Alfonsvs, Adriana Ruas, Nuno Carneiro
+Alfonsvs, Adriana Ruas, frederico.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luísafonso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luísafonso/)*

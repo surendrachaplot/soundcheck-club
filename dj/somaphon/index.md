@@ -1,6 +1,6 @@
 # Somaphon
 
-Somaphon is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
+Somaphon is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
 
 Somaphon is a techno and tech house artist based in Germany, with 39 gigs on soundcheck across Berlin, London and Stuttgart. Often billed alongside Milk N Coffee, Rene Oldenburg and Click | Click. Next up: Der Weiße Hase, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Somaphon is a techno and tech house artist based in Germany, with 39 gigs on sou
 
 Milk N Coffee, Rene Oldenburg, Click | Click
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somaphon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somaphon/)*

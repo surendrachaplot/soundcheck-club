@@ -1,6 +1,6 @@
 # Jack Sparrow
 
-Jack Sparrow is a Dub and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Jack Sparrow is a Dub and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Jack Sparrow is a dub and drum & bass artist based in United Kingdom, with 7 gigs on soundcheck across Leeds, London, Manchester and Poznan. Often billed alongside Iration Steppas, Doc Scott and SGT Pokes. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -23,4 +23,4 @@ Jack Sparrow is a dub and drum & bass artist based in United Kingdom, with 7 gig
 
 Iration Steppas, Doc Scott, SGT Pokes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacksparrow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jacksparrow/)*

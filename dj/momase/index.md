@@ -1,8 +1,8 @@
 # Momasé
 
-Momasé is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at LAUT, Barcelona on Sat, 30 Jan 2027.
+Momasé is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at LAUT, Barcelona on Sat, 30 Jan 2027.
 
-Momasé is a techno and house artist based in Colombia, with 36 gigs on soundcheck across Barcelona, Berlin and Bogotá. Often billed alongside REDNBLUE, Intruso and Dr Humedo. Next up: LAUT, Barcelona on Sat 30 Jan.
+Momasé is a house and techno artist based in Colombia, with 36 gigs on soundcheck across Barcelona, Berlin and Bogotá. Often billed alongside REDNBLUE, Intruso and Dr Humedo. Next up: LAUT, Barcelona on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Momasé is a techno and house artist based in Colombia, with 36 gigs on soundche
 
 REDNBLUE, Intruso, Dr Humedo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/momase/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/momase/)*

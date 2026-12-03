@@ -1,8 +1,8 @@
 # ELLIE NOR
 
-ELLIE NOR is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Village Underground Barcelona, Barcelona on Sat, 5 Dec 2026.
+ELLIE NOR is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Village Underground Barcelona, Barcelona on Sat, 5 Dec 2026.
 
-ELLIE NOR is a techno artist based in Norway, with 6 gigs on soundcheck across Barcelona and Oslo. Often billed alongside Avraxas, HEDDA and Karolinski. Next up: Village Underground Barcelona, Barcelona on Sat 5 Dec.
+ELLIE NOR is a techno artist based in Norway, with 6 gigs on soundcheck across Barcelona and Oslo. Often billed alongside Avraxas, ginsengb0y and HEDDA. Next up: Village Underground Barcelona, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ ELLIE NOR is a techno artist based in Norway, with 6 gigs on soundcheck across B
 
 ## Shares bills with
 
-Avraxas, HEDDA, Karolinski
+Avraxas, ginsengb0y, HEDDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellienor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellienor/)*

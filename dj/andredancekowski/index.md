@@ -1,8 +1,8 @@
 # André Dancekowski
 
-André Dancekowski is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
+André Dancekowski is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
 
-André Dancekowski is a house and disco artist based in Germany, with 72 gigs on soundcheck across Berlin, Bologna, Brussels and Cologne and 13 more. Often billed alongside Mikey Gee, karete bu and Black Loops. Next up: Funkhaus Wien, Vienna on Fri 4 Dec.
+André Dancekowski is a house and disco artist based in Germany, with 72 gigs on soundcheck across Berlin, Bologna, Brussels and Cologne and 13 more. Often billed alongside karete bu, Mikey Gee and Black Loops. Next up: Funkhaus Wien, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ André Dancekowski is a house and disco artist based in Germany, with 72 gigs on
 
 ## Shares bills with
 
-Mikey Gee, karete bu, Black Loops
+karete bu, Mikey Gee, Black Loops
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andredancekowski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andredancekowski/)*

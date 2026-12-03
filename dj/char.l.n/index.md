@@ -1,6 +1,6 @@
 # Char.l.n
 
-Char.l.n is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NWHR, Montreal on Sat, 5 Dec 2026.
+Char.l.n is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Sat, 5 Dec 2026.
 
 Char.l.n is a techno and house artist based in Canada, with 26 gigs on soundcheck across Montreal. Often billed alongside ALEX REV, Robinsound and Special K (CA). Next up: NWHR, Montreal on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Char.l.n is a techno and house artist based in Canada, with 26 gigs on soundchec
 
 ALEX REV, Robinsound, Special K (CA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/char.l.n/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/char.l.n/)*

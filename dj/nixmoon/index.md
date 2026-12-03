@@ -1,6 +1,6 @@
 # nixmoon
 
-nixmoon is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
+nixmoon is a Techno and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
 
 nixmoon is a techno and tech house artist based in Germany, with 24 gigs on soundcheck across Beijing, Berlin and Shanghai. Often billed alongside Bee Lincoln, OCD and Bokaric. Next up: TBA - TBA, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ nixmoon is a techno and tech house artist based in Germany, with 24 gigs on soun
 
 Bee Lincoln, OCD, Bokaric
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nixmoon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nixmoon/)*

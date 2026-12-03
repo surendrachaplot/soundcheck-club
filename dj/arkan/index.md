@@ -1,6 +1,6 @@
 # Arkan
 
-Arkan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goethebunker, Dortmund / Essen on Sat, 5 Dec 2026.
+Arkan is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goethebunker, Dortmund / Essen on Sat, 5 Dec 2026.
 
 Arkan is a techno and house artist based in Germany, with 46 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 17 more. Often billed alongside Maris Shilton, Mathys Lenne and slin. Next up: Goethebunker, Dortmund / Essen on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Arkan is a techno and house artist based in Germany, with 46 gigs on soundcheck 
 
 Maris Shilton, Mathys Lenne, slin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arkan/)*

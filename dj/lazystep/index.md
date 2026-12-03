@@ -1,6 +1,6 @@
 # Lazystep
 
-Lazystep is a Deep House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
+Lazystep is a Deep House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
 
 Lazystep is a deep house and tech house artist based in Dominican Republic, with 13 gigs on soundcheck across Amsterdam, Madrid and Valencia. Often billed alongside Tommaso Pizzelli, Varis and AAPAES. Next up: Spook Club, Valencia on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ Lazystep is a deep house and tech house artist based in Dominican Republic, with
 
 Tommaso Pizzelli, Varis, AAPAES
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazystep/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lazystep/)*

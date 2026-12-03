@@ -1,6 +1,6 @@
 # Ayshel
 
-Ayshel is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Samis Bar, Athens on Fri, 4 Dec 2026.
+Ayshel is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Samis Bar, Athens on Fri, 4 Dec 2026.
 
 Ayshel is a techno and club artist based in Greece, with 49 gigs on soundcheck across Athens, Brussels and Thessaloniki. Often billed alongside GRETA (GR), FlökosH and Andreas Palmer. Next up: Samis Bar, Athens on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ayshel is a techno and club artist based in Greece, with 49 gigs on soundcheck a
 
 GRETA (GR), FlökosH, Andreas Palmer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayshel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayshel/)*

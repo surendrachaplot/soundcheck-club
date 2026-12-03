@@ -1,8 +1,8 @@
 # xlucid
 
-xlucid is a Techno and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Philadelphia on Fri, 4 Dec 2026.
+xlucid is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Philadelphia on Fri, 4 Dec 2026.
 
-xlucid is a techno and italo disco artist based in United States of America, with 5 gigs on soundcheck across Philadelphia. Often billed alongside Vicenta, Biproduct and DJ Reezey. Next up: TBA, Philadelphia on Fri 4 Dec.
+xlucid is a techno and club artist based in United States of America, with 5 gigs on soundcheck across Philadelphia. Often billed alongside Vicenta, Biproduct and DJ Reezey. Next up: TBA, Philadelphia on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ xlucid is a techno and italo disco artist based in United States of America, wit
 
 Vicenta, Biproduct, DJ Reezey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xlucid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xlucid/)*

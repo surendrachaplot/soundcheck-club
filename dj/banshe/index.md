@@ -1,8 +1,8 @@
 # BANSHE
 
-BANSHE is a Jungle and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wigwam, Dublin on Thu, 31 Dec 2026.
+BANSHE is a House and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wigwam, Dublin on Thu, 31 Dec 2026.
 
-BANSHE is a jungle and house artist based in Ireland, with 7 gigs on soundcheck across Dublin. Often billed alongside 1tbsp, BetzyNina and Calibre. Next up: Wigwam, Dublin on Thu 31 Dec.
+BANSHE is a house and jungle artist based in Ireland, with 7 gigs on soundcheck across Dublin. Often billed alongside 1tbsp, BetzyNina and Calibre. Next up: Wigwam, Dublin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ BANSHE is a jungle and house artist based in Ireland, with 7 gigs on soundcheck 
 
 1tbsp, BetzyNina, Calibre
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/banshe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/banshe/)*

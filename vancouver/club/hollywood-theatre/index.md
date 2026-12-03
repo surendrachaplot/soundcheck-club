@@ -1,6 +1,6 @@
 # Hollywood Theatre
 
-Hollywood Theatre is a music venue in Vancouver with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PITBULL RAVE" on Sat, 5 Dec 2026.
+Hollywood Theatre is a music venue in Vancouver with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PITBULL RAVE" on Sat, 5 Dec 2026.
 
 Hollywood Theatre is a music venue in Vancouver listed on soundcheck. 6 upcoming gigs, with line-ups including 1tbsp and UNKLE. See dates, start times and who's playing. 3123 W Broadway Vancouver, BC V6K 2H2.
 
@@ -19,4 +19,4 @@ Hollywood Theatre is a music venue in Vancouver listed on soundcheck. 6 upcoming
 
 3123 W Broadway Vancouver, BC V6K 2H2, Vancouver
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/hollywood-theatre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/vancouver/club/hollywood-theatre/)*

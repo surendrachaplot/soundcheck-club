@@ -1,8 +1,8 @@
 # DJ Dragon
 
-DJ Dragon is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
+DJ Dragon is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri, 11 Dec 2026.
 
-DJ Dragon is a techno and bass artist based in Thailand, with 18 gigs on soundcheck across Bangkok. Often billed alongside Gishiyama, DJ Krit Morton and GodDam. Next up: TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri 11 Dec.
+DJ Dragon is a bass and techno artist based in Thailand, with 18 gigs on soundcheck across Bangkok. Often billed alongside Gishiyama, bunnyman.dogs and DJ Krit Morton. Next up: TBA - bamboo.base.camping, Nakhon Nayok, Bangkok on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ DJ Dragon is a techno and bass artist based in Thailand, with 18 gigs on soundch
 
 ## Shares bills with
 
-Gishiyama, DJ Krit Morton, GodDam
+Gishiyama, bunnyman.dogs, DJ Krit Morton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdragon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdragon/)*

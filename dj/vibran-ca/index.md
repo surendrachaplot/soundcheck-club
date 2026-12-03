@@ -1,8 +1,8 @@
 # VIBRAN
 
-VIBRAN is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vino Disco, Montreal on Sat, 19 Dec 2026.
+VIBRAN is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vino Disco, Montreal on Sat, 19 Dec 2026.
 
-VIBRAN is a house and disco artist based in Canada, with 32 gigs on soundcheck across Montreal. Often billed alongside Jino K, Deneb and MilSif. Next up: Vino Disco, Montreal on Sat 19 Dec.
+VIBRAN is a house and deep house artist based in Canada, with 32 gigs on soundcheck across Montreal. Often billed alongside Jino K, Deneb and MilSif. Next up: Vino Disco, Montreal on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ VIBRAN is a house and disco artist based in Canada, with 32 gigs on soundcheck a
 
 Jino K, Deneb, MilSif
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vibran-ca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vibran-ca/)*

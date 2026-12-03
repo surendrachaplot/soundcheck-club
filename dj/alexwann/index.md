@@ -1,6 +1,6 @@
 # Alex Wann
 
-Alex Wann is a Afro House and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
+Alex Wann is a Afro House and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sable Miami, Miami on Thu, 3 Dec 2026.
 
 Alex Wann is an afro house and house artist based in France, with 163 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 48 more. Often billed alongside Notre Dame, Andrea Oliva and Shimza. Next up: Sable Miami, Miami on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ Alex Wann is an afro house and house artist based in France, with 163 gigs on so
 
 Notre Dame, Andrea Oliva, Shimza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexwann/)*

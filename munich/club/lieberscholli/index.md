@@ -1,6 +1,6 @@
 # Lieberscholli
 
-Lieberscholli is a music venue in Munich with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SECCO DAY CLUB – A VERY SECCO CHRISTMAS powered by daenz" on Sat, 5 Dec 2026.
+Lieberscholli is a music venue in Munich with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SECCO DAY CLUB – A VERY SECCO CHRISTMAS powered by daenz" on Sat, 5 Dec 2026.
 
 Lieberscholli is a music venue in Munich listed on soundcheck. 5 upcoming gigs, with line-ups including Andrale, Cottí Larje, Daniel Neuland and DONT BLINK and 2 more. See dates, start times and who's playing. Landsberger Str. 212, 80687 München, Germany.
 
@@ -18,4 +18,4 @@ Lieberscholli is a music venue in Munich listed on soundcheck. 5 upcoming gigs, 
 
 Landsberger Str. 212, 80687 München, Germany, Munich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/lieberscholli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/lieberscholli/)*

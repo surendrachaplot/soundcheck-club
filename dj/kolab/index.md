@@ -1,6 +1,6 @@
 # Kø:lab
 
-Kø:lab is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 4 Dec 2026.
+Kø:lab is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Zimmer, Mannheim on Fri, 4 Dec 2026.
 
 Kø:lab is a techno and trance artist based in Germany, with 127 gigs on soundcheck across Amsterdam, Ankara, Barcelona and Berlin and 26 more. Often billed alongside SEKTOR69, Cara Elizabeth and Dominique Lamee. Next up: Das Zimmer, Mannheim on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Kø:lab is a techno and trance artist based in Germany, with 127 gigs on soundch
 
 SEKTOR69, Cara Elizabeth, Dominique Lamee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kolab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kolab/)*

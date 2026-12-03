@@ -1,6 +1,6 @@
 # Zora Jones
 
-Zora Jones is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 4 Dec 2026.
+Zora Jones is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 4 Dec 2026.
 
 Zora Jones is a bass and club artist based in Spain, with 38 gigs on soundcheck across Amsterdam, Barcelona, Bratislava and Bristol and 15 more. Often billed alongside Sinjin Hawke, Kode9 and Korea Town Acid. Next up: Garage Noord, Amsterdam on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Zora Jones is a bass and club artist based in Spain, with 38 gigs on soundcheck 
 
 Sinjin Hawke, Kode9, Korea Town Acid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zorajones/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zorajones/)*

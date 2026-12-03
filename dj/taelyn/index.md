@@ -1,13 +1,14 @@
 # Taelyn
 
-Taelyn is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nyapi, Seoul on Fri, 25 Dec 2026.
+Taelyn is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Evening, Seoul on Fri, 4 Dec 2026.
 
-Taelyn is a house and techno artist based in South Korea, with 76 gigs on soundcheck across Seoul. Often billed alongside Juncheol, Sunday Lee and Chae. Next up: Nyapi, Seoul on Fri 25 Dec.
+Taelyn is a house and techno artist based in South Korea, with 77 gigs on soundcheck across Seoul. Often billed alongside Juncheol, Sunday Lee and Chae. Next up: Evening, Seoul on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Evening | Seoul |
 | Fri, 25 Dec 2026 | Nyapi | Seoul |
 
 ## Recently played
@@ -25,4 +26,4 @@ Taelyn is a house and techno artist based in South Korea, with 76 gigs on soundc
 
 Juncheol, Sunday Lee, Chae
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taelyn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taelyn/)*

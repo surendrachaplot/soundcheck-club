@@ -1,6 +1,6 @@
 # Hans Bunte Areal
 
-Hans Bunte Areal is a music venue in Freiburg with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Infamous" on Sat, 5 Dec 2026.
+Hans Bunte Areal is a music venue in Freiburg with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Infamous" on Sat, 5 Dec 2026.
 
 Hans Bunte Areal is a music venue in Freiburg listed on soundcheck. 4 upcoming gigs, with line-ups including AMBAM, A.N.I., Anina Owly and BAUGRUPPE90 and 2 more. See dates, start times and who's playing. Hans Bunte Str. 16c, 79098, Freiburg, Germany.
 
@@ -17,4 +17,4 @@ Hans Bunte Areal is a music venue in Freiburg listed on soundcheck. 4 upcoming g
 
 Hans Bunte Str. 16c, 79098, Freiburg, Germany, Freiburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/freiburg/club/hans-bunte-areal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/freiburg/club/hans-bunte-areal/)*

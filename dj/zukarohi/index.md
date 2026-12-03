@@ -1,8 +1,8 @@
 # ZuKaRoHi
 
-ZuKaRoHi is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Knock, Tokyo on Sat, 5 Dec 2026.
+ZuKaRoHi is a Bass and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Knock, Tokyo on Sat, 5 Dec 2026.
 
-ZuKaRoHi is a bass and experimental artist based in Japan, with 21 gigs on soundcheck across Tokyo. Often billed alongside NullDaSensei, Oshi and Sayuri. Next up: Knock, Tokyo on Sat 5 Dec.
+ZuKaRoHi is a bass and broken beat artist based in Japan, with 21 gigs on soundcheck across Tokyo. Often billed alongside NullDaSensei, eurlica and Oshi. Next up: Knock, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ZuKaRoHi is a bass and experimental artist based in Japan, with 21 gigs on sound
 
 ## Shares bills with
 
-NullDaSensei, Oshi, Sayuri (1)
+NullDaSensei, eurlica, Oshi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zukarohi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zukarohi/)*

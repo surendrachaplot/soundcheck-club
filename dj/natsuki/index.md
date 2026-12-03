@@ -1,8 +1,8 @@
 # Natsuki
 
-Natsuki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Osaka, Osaka on Fri, 18 Dec 2026.
+Natsuki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Osaka, Osaka on Fri, 18 Dec 2026.
 
-Natsuki is a house and techno artist based in Japan, with 16 gigs on soundcheck across Kansai, Kyoto and Osaka. Often billed alongside KOTSU, YAMA(JP/OSK) and ALUCA. Next up: Circus Osaka, Osaka on Fri 18 Dec.
+Natsuki is a house and techno artist based in Japan, with 16 gigs on soundcheck across Kansai, Kyoto and Osaka. Often billed alongside KOTSU, YAMA(JP/OSK) and Al Jones. Next up: Circus Osaka, Osaka on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Natsuki is a house and techno artist based in Japan, with 16 gigs on soundcheck 
 
 ## Shares bills with
 
-KOTSU, YAMA(JP/OSK), ALUCA
+KOTSU, YAMA(JP/OSK), Al Jones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsuki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natsuki/)*

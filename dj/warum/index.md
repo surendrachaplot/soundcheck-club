@@ -1,6 +1,6 @@
 # Warum
 
-Warum is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Warum is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 Warum is a techno and electro artist based in France, with 43 gigs on soundcheck across Berlin, Bordeaux, Lyon and Marseille and 5 more. Often billed alongside Tushen Raï, Cornelius Doctor and Patxi. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Warum is a techno and electro artist based in France, with 43 gigs on soundcheck
 
 Tushen Raï, Cornelius Doctor, Patxi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/warum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/warum/)*

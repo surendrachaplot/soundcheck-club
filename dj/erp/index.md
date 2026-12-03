@@ -1,6 +1,6 @@
 # E.R.P.
 
-E.R.P. is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Biltmore Cabaret, Vancouver on Fri, 4 Dec 2026.
+E.R.P. is a Techno and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Biltmore Cabaret, Vancouver on Fri, 4 Dec 2026.
 
 E.R.P. is a techno and electro artist, with 12 gigs on soundcheck across Barcelona, Berlin, Croatia and Detroit and 7 more. Often billed alongside Convextion, Carl Finlow and Free Zing. Next up: Biltmore Cabaret, Vancouver on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ E.R.P. is a techno and electro artist, with 12 gigs on soundcheck across Barcelo
 
 Convextion, Carl Finlow, Free Zing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erp/)*

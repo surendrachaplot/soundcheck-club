@@ -1,8 +1,8 @@
 # Tom Peters
 
-Tom Peters is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Animal, New York City on Thu, 3 Dec 2026.
+Tom Peters is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Animal, New York City on Thu, 3 Dec 2026.
 
-Tom Peters is a techno and house artist based in Germany, with 118 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 19 more. Often billed alongside B-VERS, Bertolt Meyer and Primal State. Next up: Animal, New York City on Thu 3 Dec.
+Tom Peters is a techno and house artist based in Germany, with 118 gigs on soundcheck across Amsterdam, Antwerp, Bangkok and Barcelona and 19 more. Often billed alongside B-VERS, Bertolt Meyer and boyyyish. Next up: Animal, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Tom Peters is a techno and house artist based in Germany, with 118 gigs on sound
 
 ## Shares bills with
 
-B-VERS, Bertolt Meyer, Primal State
+B-VERS, Bertolt Meyer, boyyyish
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tompeters/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tompeters/)*

@@ -1,8 +1,8 @@
 # Fonzo (UK)
 
-Fonzo (UK) is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
+Fonzo (UK) is a Bass and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Wed, 9 Dec 2026.
 
-Fonzo (UK) is a garage and bass artist based in United Kingdom, with 40 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Brisbane and 10 more. Often billed alongside Yemz, Arthi and Notion. Next up: Cu, London on Wed 9 Dec.
+Fonzo (UK) is a bass and garage artist based in United Kingdom, with 40 gigs on soundcheck across Amsterdam, Auckland, Barcelona and Brisbane and 10 more. Often billed alongside Yemz, Arthi and Notion. Next up: Cu, London on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Fonzo (UK) is a garage and bass artist based in United Kingdom, with 40 gigs on 
 
 Yemz, Arthi, Notion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fonzouk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fonzouk/)*

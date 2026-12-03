@@ -1,6 +1,6 @@
 # Claudio PRC
 
-Claudio PRC is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
+Claudio PRC is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 11 Dec 2026.
 
 Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 59 more. Often billed alongside Isabel Soto, Luigi Tozzi and Adriana Lopez. Next up: FVTVR, Paris on Fri 11 Dec.
 
@@ -31,4 +31,4 @@ Claudio PRC is a techno and house artist based in Italy, with 189 gigs on soundc
 
 Isabel Soto, Luigi Tozzi, Adriana Lopez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudioprc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/claudioprc/)*

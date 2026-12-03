@@ -1,6 +1,6 @@
 # slin
 
-slin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 26 Dec 2026.
+slin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RSO.BERLIN, Berlin on Sat, 26 Dec 2026.
 
 slin is a techno and house artist based in Germany, with 188 gigs on soundcheck across Amsterdam, Barcelona, Basel and Bergen and 53 more. Often billed alongside Tarkno, Carmen Electro and lex_shockwerk. Next up: RSO.BERLIN, Berlin on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ slin is a techno and house artist based in Germany, with 188 gigs on soundcheck 
 
 Tarkno, Carmen Electro, lex_shockwerk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slin/)*

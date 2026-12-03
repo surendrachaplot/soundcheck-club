@@ -1,8 +1,8 @@
 # Frank & Tony
 
-Frank & Tony is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
+Frank & Tony is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
 
-Frank & Tony are a deep house and house duo based in United States of America, with 44 gigs on soundcheck across Boston, Detroit, Los Angeles and Miami and 4 more. Often billed alongside DJ Sprinkles, Donis and Ge-ology. Next up: public records, New York City on Sat 12 Dec.
+Frank & Tony are a deep house and house duo based in United States of America, with 44 gigs on soundcheck across Boston, Detroit, Los Angeles and Miami and 4 more. Often billed alongside DJ Sprinkles, Donis and ex-terrestrial. Next up: public records, New York City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Frank & Tony are a deep house and house duo based in United States of America, w
 
 ## Shares bills with
 
-DJ Sprinkles, Donis, Ge-ology
+DJ Sprinkles, Donis, ex-terrestrial
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankandtony/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frankandtony/)*

@@ -1,8 +1,8 @@
 # Groooves
 
-Groooves is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Brick Records, Manchester on Sat, 5 Dec 2026.
+Groooves is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Brick Records, Manchester on Sat, 5 Dec 2026.
 
-Groooves is a house and tech house artist based in United Kingdom, with 8 gigs on soundcheck across Berlin, Leeds, London and Manchester. Often billed alongside Cam Harrop, Redshift and 7ommes. Next up: Red Brick Records, Manchester on Sat 5 Dec.
+Groooves is a house and electro artist based in United Kingdom, with 8 gigs on soundcheck across Berlin, Leeds, London and Manchester. Often billed alongside Cam Harrop, Redshift and 7ommes. Next up: Red Brick Records, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Groooves is a house and tech house artist based in United Kingdom, with 8 gigs o
 
 Cam Harrop, Redshift (2), 7ommes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/groooves/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/groooves/)*

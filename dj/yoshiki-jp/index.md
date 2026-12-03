@@ -1,6 +1,6 @@
 # YØSHIKI
 
-YØSHIKI is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Daphnia, Osaka on Sat, 2 Jan 2027.
+YØSHIKI is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Daphnia, Osaka on Sat, 2 Jan 2027.
 
 YØSHIKI is a psytrance and techno artist based in Japan, with 20 gigs on soundcheck across Osaka and Tokyo. Often billed alongside MARIHO, C!AO and WOLT. Next up: Club Daphnia, Osaka on Sat 2 Jan.
 
@@ -25,4 +25,4 @@ YØSHIKI is a psytrance and techno artist based in Japan, with 20 gigs on soundc
 
 MARIHO, C!AO, WOLT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshiki-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yoshiki-jp/)*

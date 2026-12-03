@@ -1,8 +1,8 @@
 # Bari
 
-Bari is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
+Bari is a Techno and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Matakanarama Festival Site, Auckland on Tue, 29 Dec 2026.
 
-Bari is a techno and tech house artist based in Hungary, with 3 gigs on soundcheck across Auckland, Bratislava and Sydney. Often billed alongside ANABE, AROHA and Anetha. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
+Bari is a techno and garage artist based in Hungary, with 3 gigs on soundcheck across Auckland, Bratislava and Sydney. Often billed alongside ANABE, Anetha and AROHA. Next up: Matakanarama Festival Site, Auckland on Tue 29 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Bari is a techno and tech house artist based in Hungary, with 3 gigs on soundche
 
 ## Shares bills with
 
-ANABE, AROHA, Anetha
+ANABE, Anetha, AROHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bari/)*

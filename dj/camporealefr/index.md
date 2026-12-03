@@ -1,8 +1,8 @@
 # Camporeale (FR)
 
-Camporeale (FR) is a UK Funky and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rex Club, Paris on Wed, 2 Dec 2026.
+Camporeale (FR) is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rex Club, Paris on Wed, 2 Dec 2026.
 
-Camporeale (FR) is an uk funky and garage artist based in France, with 18 gigs on soundcheck across London, Milan and Paris. Often billed alongside Annyrock, Audem and BADSISTA. Next up: Rex Club, Paris on Wed 2 Dec.
+Camporeale (FR) is a garage and house artist based in France, with 18 gigs on soundcheck across London, Milan and Paris. Often billed alongside Annyrock, Audem and BADSISTA. Next up: Rex Club, Paris on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ Camporeale (FR) is an uk funky and garage artist based in France, with 18 gigs o
 
 ## Recently played
 
+- Rex Club, Paris · Wed, 2 Dec 2026
 - The Haggerston, London · Sat, 21 Nov 2026
 - Glazart, Paris · Sat, 7 Nov 2026
 - Pamela Club, Paris · Thu, 24 Sept 2026
@@ -19,10 +20,9 @@ Camporeale (FR) is an uk funky and garage artist based in France, with 18 gigs o
 - Sacré, Paris · Fri, 28 Aug 2026
 - Kilomètre25, Paris · Fri, 17 Jul 2026
 - Silencio, Paris · Sat, 6 Jun 2026
-- Pamela Club, Paris · Wed, 3 Jun 2026
 
 ## Shares bills with
 
 Annyrock, Audem, BADSISTA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camporealefr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camporealefr/)*

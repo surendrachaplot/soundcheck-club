@@ -1,8 +1,8 @@
 # Nick (IT)
 
-Nick (IT) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
+Nick (IT) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
 
-Nick (IT) is a techno and house artist based in Italy, with 40 gigs on soundcheck across Athens, Barcelona, Berlin and Chengdu and 4 more. Often billed alongside Alex Picone, Desyn and Luca Piermattei. Next up: CHICO, Mexico City on Sat 12 Dec.
+Nick (IT) is a house and techno artist based in Italy, with 40 gigs on soundcheck across Athens, Barcelona, Berlin and Chengdu and 4 more. Often billed alongside Alex Picone, Desyn and Luca Piermattei. Next up: CHICO, Mexico City on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nick (IT) is a techno and house artist based in Italy, with 40 gigs on soundchec
 
 Alex Picone, Desyn, Luca Piermattei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nick-it/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nick-it/)*

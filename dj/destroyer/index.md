@@ -1,8 +1,8 @@
 # Destroyer
 
-Destroyer is a Gabber and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+Destroyer is a Gabber and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
-Destroyer is a gabber and hardcore artist, with 8 gigs on soundcheck across Frankfurt, Glasgow, London and Prague and 1 more. Often billed alongside AVI8, AfroNinja and Angerfist. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
+Destroyer is a gabber and hardcore artist, with 8 gigs on soundcheck across Frankfurt, Glasgow, London and Prague and 1 more. Often billed alongside AfroNinja, Angerfist and Anormal. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Destroyer is a gabber and hardcore artist, with 8 gigs on soundcheck across Fran
 
 ## Shares bills with
 
-AVI8, AfroNinja, Angerfist
+AfroNinja, Angerfist, Anormal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/destroyer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/destroyer/)*

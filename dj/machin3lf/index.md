@@ -1,8 +1,8 @@
 # Machin3lf
 
-Machin3lf is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
+Machin3lf is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Secret Location, Baltimore on Sat, 5 Dec 2026.
 
-Machin3lf is a techno and psytrance artist based in United States of America, with 9 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Pogsta, Kae2 and N3urodegenerate. Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
+Machin3lf is a techno and house artist based in United States of America, with 9 gigs on soundcheck across Baltimore and Washington DC. Often billed alongside Pogsta, Kae2 and bu2xg. Next up: TBA - Secret Location, Baltimore on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Machin3lf is a techno and psytrance artist based in United States of America, wi
 
 ## Shares bills with
 
-Pogsta, Kae2, N3urodegenerate
+Pogsta, Kae2, bu2xg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/machin3lf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/machin3lf/)*

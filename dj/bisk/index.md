@@ -1,6 +1,6 @@
 # Bisk
 
-Bisk is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
+Bisk is a Techno and Tech House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 3 Dec 2026.
 
 Bisk is a techno and tech house artist based in Germany, with 128 gigs on soundcheck across Berlin, New York City and Tokyo. Often billed alongside DAV3, Morris Fitch and Maschine. Next up: Der Weiße Hase, Berlin on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Bisk is a techno and tech house artist based in Germany, with 128 gigs on soundc
 
 DAV3, Morris Fitch, Maschine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bisk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bisk/)*

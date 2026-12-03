@@ -1,8 +1,8 @@
 # Tokumoto
 
-Tokumoto is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at rake?raka?, Osaka on Fri, 4 Dec 2026.
+Tokumoto is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at rake?raka?, Osaka on Fri, 4 Dec 2026.
 
-Tokumoto is a house and tech house artist based in Japan, with 47 gigs on soundcheck across Osaka. Often billed alongside fb5, DMITRI ABSINTHE and KENJI MARUI. Next up: rake?raka?, Osaka on Fri 4 Dec.
+Tokumoto is a house and tech house artist based in Japan, with 47 gigs on soundcheck across Osaka. Often billed alongside fb5, beatman and DMITRI ABSINTHE. Next up: rake?raka?, Osaka on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tokumoto is a house and tech house artist based in Japan, with 47 gigs on soundc
 
 ## Shares bills with
 
-fb5 (1), DMITRI ABSINTHE, KENJI MARUI
+fb5 (1), beatman, DMITRI ABSINTHE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokumoto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tokumoto/)*

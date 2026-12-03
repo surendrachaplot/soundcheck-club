@@ -1,6 +1,6 @@
 # Gábor Lázár
 
-Gábor Lázár is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
+Gábor Lázár is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu, 18 Feb 2027.
 
 Gábor Lázár is an experimental and club artist based in Hungary, with 13 gigs on soundcheck across Austin, Barcelona, Berlin and Chicago and 7 more. Often billed alongside John Cleworth, Xuri and Byetone. Next up: TBA - Various Venues (EartH theatre, Cafe OTO, ORMSIDE Projects), London on Thu 18 Feb.
 
@@ -26,4 +26,4 @@ Gábor Lázár is an experimental and club artist based in Hungary, with 13 gigs
 
 John Cleworth, Xuri, Byetone
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaborlazar-hu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaborlazar-hu/)*

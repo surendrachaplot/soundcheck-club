@@ -1,8 +1,8 @@
 # SABALZA
 
-SABALZA is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Thu, 3 Dec 2026.
+SABALZA is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Thu, 3 Dec 2026.
 
-SABALZA is a house and techno artist based in Mexico, with 41 gigs on soundcheck across Barcelona. Often billed alongside Andrea Zarco, Cipy and ATMEN. Next up: Macarena Club, Barcelona on Thu 3 Dec.
+SABALZA is a house and electro artist based in Mexico, with 41 gigs on soundcheck across Barcelona. Often billed alongside Andrea Zarco, Cipy and ATMEN. Next up: Macarena Club, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SABALZA is a house and techno artist based in Mexico, with 41 gigs on soundcheck
 
 Andrea Zarco, Cipy, ATMEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabalza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sabalza/)*

@@ -1,6 +1,6 @@
 # Thom Parris
 
-Thom Parris is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
+Thom Parris is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sat, 5 Dec 2026.
 
 Thom Parris is a house and techno artist based in United Kingdom, with 32 gigs on soundcheck across London. Often billed alongside Son of Paul, Alfie Aukett and Make A Dance. Next up: The Cause, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Thom Parris is a house and techno artist based in United Kingdom, with 32 gigs o
 
 Son of Paul, Alfie Aukett, Make A Dance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomparris/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thomparris/)*

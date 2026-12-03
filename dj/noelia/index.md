@@ -1,8 +1,8 @@
 # no:elia
 
-no:elia is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at JAKI, Cologne on Fri, 11 Dec 2026.
+no:elia is a Dancehall and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at JAKI, Cologne on Fri, 11 Dec 2026.
 
-no:elia is a tech house and house artist, with 24 gigs on soundcheck across Berlin, Cologne, Frankfurt and Wuppertal. Often billed alongside Aino DJ, Gîn Bali and Philo_. Next up: JAKI, Cologne on Fri 11 Dec.
+no:elia is a dancehall and house artist, with 24 gigs on soundcheck across Berlin, Cologne, Frankfurt and Wuppertal. Often billed alongside Aino DJ, Gîn Bali and Philo_. Next up: JAKI, Cologne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ no:elia is a tech house and house artist, with 24 gigs on soundcheck across Berl
 
 Aino DJ, Gîn Bali, Philo_
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noelia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/noelia/)*

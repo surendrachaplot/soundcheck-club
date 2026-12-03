@@ -1,8 +1,8 @@
 # stinia3000
 
-stinia3000 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
+stinia3000 is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Sat, 26 Dec 2026.
 
-stinia3000 is a techno and house artist based in Germany, with 11 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Lena Brecht, Aamir and Ali Rajat. Next up: Renate, Berlin on Sat 26 Dec.
+stinia3000 is a house and techno artist based in Germany, with 11 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Lena Brecht, Aamir and ābnamā. Next up: Renate, Berlin on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ stinia3000 is a techno and house artist based in Germany, with 11 gigs on soundc
 
 ## Shares bills with
 
-Lena Brecht, Aamir, Ali Rajat
+Lena Brecht, Aamir, ābnamā
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stinia3000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stinia3000/)*

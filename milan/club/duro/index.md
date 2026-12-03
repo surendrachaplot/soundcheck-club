@@ -1,6 +1,6 @@
 # DURO
 
-DURO is a music venue in Milan with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "UFeel x DURO with Dan Ghenacia & Giammarco Orsini" on Fri, 4 Dec 2026.
+DURO is a music venue in Milan with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "UFeel x DURO with Dan Ghenacia & Giammarco Orsini" on Fri, 4 Dec 2026.
 
 DURO is a music venue in Milan listed on soundcheck. 9 upcoming gigs, with line-ups including Justine Perry, Automatic Writing, Brioski and Budino and 2 more. See dates, start times and who's playing. Via Perin del Vaga, 8.
 
@@ -22,4 +22,4 @@ DURO is a music venue in Milan listed on soundcheck. 9 upcoming gigs, with line-
 
 Via Perin del Vaga, 8, Milan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/duro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/milan/club/duro/)*

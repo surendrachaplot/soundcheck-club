@@ -1,8 +1,8 @@
 # Ezy Konbini
 
-Ezy Konbini is a Breakcore and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Radio Bar, Melbourne on Fri, 18 Dec 2026.
+Ezy Konbini is a Breakbeat and Breakcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Radio Bar, Melbourne on Fri, 18 Dec 2026.
 
-Ezy Konbini is a breakcore and dubstep artist based in Australia, with 3 gigs on soundcheck across Melbourne. Often billed alongside File Explorer. Next up: Radio Bar, Melbourne on Fri 18 Dec.
+Ezy Konbini is a breakbeat and breakcore artist based in Australia, with 3 gigs on soundcheck across Melbourne. Often billed alongside File Explorer. Next up: Radio Bar, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Ezy Konbini is a breakcore and dubstep artist based in Australia, with 3 gigs on
 
 File Explorer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezykonbini/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ezykonbini/)*

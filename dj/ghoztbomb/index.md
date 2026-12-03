@@ -1,15 +1,17 @@
 # Ghoztbomb
 
-Ghoztbomb is a Industrial and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Elektricity, Detroit on Fri, 11 Dec 2026.
+Ghoztbomb is a Industrial and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Strays, Detroit on Fri, 4 Dec 2026.
 
-Ghoztbomb is an industrial and techno artist based in United States of America, with 5 gigs on soundcheck across Detroit and Ohio. Often billed alongside Shakti and Shakti (US). Next up: Elektricity, Detroit on Fri 11 Dec.
+Ghoztbomb is an industrial and bass artist based in United States of America, with 7 gigs on soundcheck across Detroit and Ohio. Often billed alongside Havok, Kenjiro and Lady Witch. Next up: The Strays, Detroit on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | The Strays | Detroit |
 | Fri, 11 Dec 2026 | Elektricity | Detroit |
 | Fri, 11 Dec 2026 | Elektricity | Detroit |
+| Sat, 12 Dec 2026 | The Strays | Detroit |
 
 ## Recently played
 
@@ -19,6 +21,6 @@ Ghoztbomb is an industrial and techno artist based in United States of America, 
 
 ## Shares bills with
 
-Shakti, Shakti (US)
+Havok, Kenjiro, Lady Witch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztbomb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ghoztbomb/)*

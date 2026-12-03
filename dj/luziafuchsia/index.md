@@ -1,6 +1,6 @@
 # Luzia Fuchsia
 
-Luzia Fuchsia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Black Hart of St. Paul, Minneapolis/St Paul on Sat, 5 Dec 2026.
+Luzia Fuchsia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Black Hart of St. Paul, Minneapolis/St Paul on Sat, 5 Dec 2026.
 
 Luzia Fuchsia is a house and disco artist based in United States of America, with 10 gigs on soundcheck across Minneapolis/St Paul and Minneapolis St Paul. Often billed alongside Dazzle, Matriarch and DJ Blue Funk. Next up: Black Hart of St. Paul, Minneapolis/St Paul on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Luzia Fuchsia is a house and disco artist based in United States of America, wit
 
 Dazzle, Matriarch, DJ Blue Funk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luziafuchsia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luziafuchsia/)*

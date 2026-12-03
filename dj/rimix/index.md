@@ -1,8 +1,8 @@
 # RIMIX
 
-RIMIX is a R&B and UK Funky artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Haggerston, London on Sat, 12 Dec 2026.
+RIMIX is a Baile Funk and R&B artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Haggerston, London on Sat, 12 Dec 2026.
 
-RIMIX is a r&b and uk funky artist based in United Kingdom, with 9 gigs on soundcheck across London. Often billed alongside ABIMBOLA, AfroLicious Mumma and Afroasis. Next up: The Haggerston, London on Sat 12 Dec.
+RIMIX is a baile funk and r&b artist based in United Kingdom, with 9 gigs on soundcheck across London. Often billed alongside ABIMBOLA, abdu1.l and Afroasis. Next up: The Haggerston, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ RIMIX is a r&b and uk funky artist based in United Kingdom, with 9 gigs on sound
 
 ## Shares bills with
 
-ABIMBOLA, AfroLicious Mumma, Afroasis
+ABIMBOLA, abdu1.l, Afroasis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rimix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rimix/)*

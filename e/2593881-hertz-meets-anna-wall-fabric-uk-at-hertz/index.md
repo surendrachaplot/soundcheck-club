@@ -1,6 +1,6 @@
 # Hertz 헤르츠 meets: Anna Wall (Fabric, UK) at Hertz
 
-Hertz 헤르츠 meets: Anna Wall (Fabric, UK) on Sat 5 Dec, Seoul. 3 artists: 2nd Floor, Anna Wall and Soyo. Dub and Acid. See the line-up on soundcheck.
+Hertz 헤르츠 meets: Anna Wall (Fabric, UK) on Sat 5 Dec, Seoul. 3 artists: 2nd Floor, Anna Wall and Soyo. Acid and Dub. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

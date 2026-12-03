@@ -1,6 +1,6 @@
 # Sierra
 
-Sierra is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Muna, Jena on Fri, 25 Dec 2026.
+Sierra is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Muna, Jena on Fri, 25 Dec 2026.
 
 Sierra is a tech house and house artist based in Germany, with 23 gigs on soundcheck across Berlin, Jena, Leipzig and Manchester and 5 more. Often billed alongside Franz!, Carina Posse and Danilo Kupfernagel. Next up: Muna, Jena on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Sierra is a tech house and house artist based in Germany, with 23 gigs on soundc
 
 Franz!, Carina Posse, Danilo Kupfernagel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sierra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sierra/)*

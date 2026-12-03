@@ -1,6 +1,6 @@
 # Doruk Guralp
 
-Doruk Guralp is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Suma Han, Istanbul on Sat, 12 Dec 2026.
+Doruk Guralp is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Suma Han, Istanbul on Sat, 12 Dec 2026.
 
 Doruk Guralp is a house and techno artist based in Turkey, with 8 gigs on soundcheck across Istanbul. Often billed alongside Orkun Bozdemir, Ace Brothers and Ali Kuru. Next up: Suma Han, Istanbul on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ Doruk Guralp is a house and techno artist based in Turkey, with 8 gigs on soundc
 
 Orkun Bozdemir, Ace Brothers, Ali Kuru
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dorukguralp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dorukguralp/)*

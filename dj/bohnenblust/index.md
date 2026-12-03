@@ -1,8 +1,8 @@
 # Bohnenblust
 
-Bohnenblust is a Experimental and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Fri, 25 Dec 2026.
+Bohnenblust is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Fri, 25 Dec 2026.
 
-Bohnenblust is an experimental and minimal techno artist based in Switzerland, with 36 gigs on soundcheck across Zurich. Often billed alongside Zefzeed, Aron (CH) and CEZAR. Next up: Supermarket, Zurich on Fri 25 Dec.
+Bohnenblust is an experimental and ambient artist based in Switzerland, with 36 gigs on soundcheck across Zurich. Often billed alongside Zefzeed, Aron (CH) and CEZAR. Next up: Supermarket, Zurich on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bohnenblust is an experimental and minimal techno artist based in Switzerland, w
 
 Zefzeed, Aron (CH), CEZAR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bohnenblust/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bohnenblust/)*

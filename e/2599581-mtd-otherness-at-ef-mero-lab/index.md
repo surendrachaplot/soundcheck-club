@@ -1,6 +1,6 @@
 # MTD/OTHERNESS at Efímero Lab
 
-MTD/OTHERNESS at Efímero Lab on Sat 5 Dec, Guadalajara. 2 artists: Bostjan and Who is Kiks. See the line-up on soundcheck.
+MTD/OTHERNESS at Efímero Lab on Sat 5 Dec, Guadalajara. 2 artists: Bostjan and Who is Kiks. House and Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

@@ -1,8 +1,8 @@
 # Badgalquirit
 
-Badgalquirit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Sat, 19 Dec 2026.
+Badgalquirit is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Salon Daomé, Montreal on Sat, 19 Dec 2026.
 
-Badgalquirit is a techno and house artist based in Canada, with 56 gigs on soundcheck across Dresden, Montreal, New York City and Quebec City and 1 more. Often billed alongside Frankie Teardrop, Pretty Privilege and nastygloss. Next up: Salon Daomé, Montreal on Sat 19 Dec.
+Badgalquirit is a techno and house artist based in Canada, with 56 gigs on soundcheck across Dresden, Montreal, New York City and Quebec City and 1 more. Often billed alongside Frankie Teardrop, nastygloss and Pretty Privilege. Next up: Salon Daomé, Montreal on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Badgalquirit is a techno and house artist based in Canada, with 56 gigs on sound
 
 ## Shares bills with
 
-Frankie Teardrop, Pretty Privilege, nastygloss
+Frankie Teardrop, nastygloss, Pretty Privilege
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badgalquirit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badgalquirit/)*

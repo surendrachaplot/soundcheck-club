@@ -1,6 +1,6 @@
 # DJ JUANNY
 
-DJ JUANNY is a Club and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Rio, San Francisco/Oakland on Sat, 19 Dec 2026.
+DJ JUANNY is a Club and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Rio, San Francisco/Oakland on Sat, 19 Dec 2026.
 
 DJ JUANNY is a club and latin bass artist based in United States of America, with 127 gigs on soundcheck across Los Angeles, Miami and San Francisco/Oakland. Often billed alongside RITCHRD, Yuca Frita and Discnogirl. Next up: El Rio, San Francisco/Oakland on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ JUANNY is a club and latin bass artist based in United States of America, wit
 
 RITCHRD, Yuca Frita, Discnogirl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/DJJUANNY/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/DJJUANNY/)*

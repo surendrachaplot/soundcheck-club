@@ -1,6 +1,6 @@
 # Sevenum Six
 
-Sevenum Six is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Decadance, Ghent on Fri, 11 Dec 2026.
+Sevenum Six is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Decadance, Ghent on Fri, 11 Dec 2026.
 
 Sevenum Six is a techno and acid artist based in Belgium, with 35 gigs on soundcheck across Antwerp, Brussels, Dresden and Geneva and 7 more. Often billed alongside Lena De Roose, Radze and Brain Impact. Next up: Decadance, Ghent on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Sevenum Six is a techno and acid artist based in Belgium, with 35 gigs on soundc
 
 Lena De Roose, Radze, Brain Impact
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevenumsix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sevenumsix/)*

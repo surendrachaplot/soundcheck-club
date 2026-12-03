@@ -1,6 +1,6 @@
 # T2 Shinjuku
 
-T2 Shinjuku is a music venue in Tokyo with 28 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "T2 THURSDAY" on Thu, 3 Dec 2026.
+T2 Shinjuku is a music venue in Tokyo with 28 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "T2 THURSDAY" on Thu, 3 Dec 2026.
 
 T2 Shinjuku is a music venue in Tokyo listed on soundcheck. 28 upcoming gigs. See dates, start times and who's playing. 7F, 7-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo.
 
@@ -23,4 +23,4 @@ T2 Shinjuku is a music venue in Tokyo listed on soundcheck. 28 upcoming gigs. Se
 
 7F, 7-1-1 Nishi-Shinjuku, Shinjuku-ku, Tokyo, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/t2-shinjuku/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/t2-shinjuku/)*

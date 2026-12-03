@@ -1,13 +1,14 @@
 # Adrian Oblanca
 
-Adrian Oblanca is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 1 Jan 2027.
+Adrian Oblanca is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Sat, 12 Dec 2026.
 
-Adrian Oblanca is a techno and electronica artist based in Spain, with 5 gigs on soundcheck across Barcelona, Madrid and Mallorca. Often billed alongside Crissis, DJ Lukas and Dinamite. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 1 Jan.
+Adrian Oblanca is a techno and electronica artist based in Spain, with 6 gigs on soundcheck across Barcelona, Madrid and Mallorca. Often billed alongside ADRI.G, Crissis and Dinamite. Next up: TBA, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | TBA | Madrid |
 | Fri, 1 Jan 2027 | TBA - Powered by Void Acoustics | Madrid |
 
 ## Recently played
@@ -19,6 +20,6 @@ Adrian Oblanca is a techno and electronica artist based in Spain, with 5 gigs on
 
 ## Shares bills with
 
-Crissis, DJ Lukas, Dinamite
+ADRI.G, Crissis, Dinamite
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianoblanca-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adrianoblanca-es/)*

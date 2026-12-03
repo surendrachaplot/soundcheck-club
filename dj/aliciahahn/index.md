@@ -1,6 +1,6 @@
 # Alicia Hahn
 
-Alicia Hahn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at D! Club, Lausanne on Fri, 4 Dec 2026.
+Alicia Hahn is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at D! Club, Lausanne on Fri, 4 Dec 2026.
 
 Alicia Hahn is a techno and house artist based in Germany, with 54 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 18 more. Often billed alongside Dominik Eulberg, Kölsch and Ede. Next up: D! Club, Lausanne on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Alicia Hahn is a techno and house artist based in Germany, with 54 gigs on sound
 
 Dominik Eulberg, Kölsch, Ede
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aliciahahn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aliciahahn/)*

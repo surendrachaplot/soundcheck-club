@@ -1,8 +1,8 @@
 # Bel Cobain
 
-Bel Cobain is a R&B and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Black Pit Farm Estate, South-east on Fri, 30 Jul 2027.
+Bel Cobain is a House and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Black Pit Farm Estate, South-east on Fri, 30 Jul 2027.
 
-Bel Cobain is a r&b and jazz artist based in United Kingdom, with 16 gigs on soundcheck across Berlin, Leeds, Liverpool and London and 2 more. Often billed alongside 2fox, Coco Maria and Ella Knight. Next up: Black Pit Farm Estate, South East on Fri 30 Jul.
+Bel Cobain is a house and jazz artist based in United Kingdom, with 16 gigs on soundcheck across Berlin, Leeds, Liverpool and London and 2 more. Often billed alongside 2fox, Coco Maria and Ella Knight. Next up: Black Pit Farm Estate, South East on Fri 30 Jul.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bel Cobain is a r&b and jazz artist based in United Kingdom, with 16 gigs on sou
 
 2fox, Coco Maria, Ella Knight
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belcobain/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/belcobain/)*

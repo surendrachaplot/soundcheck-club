@@ -1,6 +1,6 @@
 # Camu
 
-Camu is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Super5, Lyon on Wed, 16 Dec 2026.
+Camu is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Super5, Lyon on Wed, 16 Dec 2026.
 
 Camu is a techno and house artist, with 19 gigs on soundcheck across Barcelona, Lyon, Madrid and Marseille and 2 more. Often billed alongside Zegaz, Baptiste Coppel and Clarence. Next up: Super5, Lyon on Wed 16 Dec.
 
@@ -26,4 +26,4 @@ Camu is a techno and house artist, with 19 gigs on soundcheck across Barcelona, 
 
 Zegaz, Baptiste Coppel, Clarence
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/camu/)*

@@ -1,8 +1,8 @@
 # sbfmRADIO
 
-sbfmRADIO is a Grime and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Four Quarters, London on Thu, 7 Jan 2027.
+sbfmRADIO is a Garage and Grime artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Four Quarters, London on Thu, 7 Jan 2027.
 
-sbfmRADIO is a grime and garage artist based in Canada, with 9 gigs on soundcheck across Leeds and London. Often billed alongside Badly Drawn Banana, Steeziskey and FunkPunk. Next up: Four Quarters, London on Thu 7 Jan.
+sbfmRADIO is a garage and grime artist based in Canada, with 9 gigs on soundcheck across Leeds and London. Often billed alongside Badly Drawn Banana, Steeziskey and FunkPunk. Next up: Four Quarters, London on Thu 7 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ sbfmRADIO is a grime and garage artist based in Canada, with 9 gigs on soundchec
 
 Badly Drawn Banana, Steeziskey, FunkPunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sbfmradio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sbfmradio/)*

@@ -1,6 +1,6 @@
 # Edgar Ramiro
 
-Edgar Ramiro is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Edgar Ramiro is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 Edgar Ramiro is a house and disco artist based in Netherlands, with 28 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Tienson, Berkan V8 and GAYANCE. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Edgar Ramiro is a house and disco artist based in Netherlands, with 28 gigs on s
 
 Tienson, Berkan V8, GAYANCE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgarramiro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edgarramiro/)*

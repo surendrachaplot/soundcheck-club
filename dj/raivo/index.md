@@ -1,8 +1,8 @@
 # Raivo
 
-Raivo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Adata Bar, Vilnius on Fri, 11 Dec 2026.
+Raivo is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Adata Bar, Vilnius on Fri, 11 Dec 2026.
 
-Raivo is a house and techno artist based in Latvia, with 8 gigs on soundcheck across Berlin, Riga and Vilnius. Often billed alongside HENRI LAKIS, ATZENPUNK and Ady Toledano. Next up: Adata Bar, Vilnius on Fri 11 Dec.
+Raivo is a house and acid artist based in Latvia, with 8 gigs on soundcheck across Berlin, Riga and Vilnius. Often billed alongside HENRI LAKIS, Ady Toledano and Aircraft. Next up: Adata Bar, Vilnius on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Raivo is a house and techno artist based in Latvia, with 8 gigs on soundcheck ac
 
 ## Shares bills with
 
-HENRI LAKIS, ATZENPUNK, Ady Toledano
+HENRI LAKIS, Ady Toledano, Aircraft
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raivo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raivo/)*

@@ -1,6 +1,6 @@
 # Yasmine (UK)
 
-Yasmine (UK) is a Breakbeat and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Fri, 15 Jan 2027.
+Yasmine (UK) is a Breakbeat and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Fri, 15 Jan 2027.
 
 Yasmine (UK) is a breakbeat and bass artist based in United Kingdom, with 78 gigs on soundcheck across Brighton, Bristol, London and Manchester and 3 more. Often billed alongside Abby Daze, Uncle G and FROND. Next up: Cu, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Yasmine (UK) is a breakbeat and bass artist based in United Kingdom, with 78 gig
 
 Abby Daze, Uncle G, FROND
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasmine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yasmine/)*

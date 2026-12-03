@@ -1,6 +1,6 @@
 # BAMBI (BE)
 
-BAMBI (BE) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Thu, 24 Dec 2026.
+BAMBI (BE) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Thu, 24 Dec 2026.
 
 BAMBI (BE) is a techno and acid artist based in Spain, with 15 gigs on soundcheck across Barcelona. Often billed alongside MOTA and Rabent. Next up: Moog Club, Barcelona on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ BAMBI (BE) is a techno and acid artist based in Spain, with 15 gigs on soundchec
 
 MOTA, Rabent
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bambibe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bambibe/)*

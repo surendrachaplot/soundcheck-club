@@ -1,6 +1,6 @@
 # Technoslave_69
 
-Technoslave_69 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
+Technoslave_69 is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 11 Dec 2026.
 
 Technoslave_69 is a techno and house artist based in Egypt, with 37 gigs on soundcheck across Amsterdam, Berlin, Budapest and Leipzig and 6 more. Often billed alongside Cybersex, TEKNA and 131bpm. Next up: Lehmann Club, Stuttgart on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Technoslave_69 is a techno and house artist based in Egypt, with 37 gigs on soun
 
 Cybersex, TEKNA, 131bpm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technoslave_69/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technoslave_69/)*

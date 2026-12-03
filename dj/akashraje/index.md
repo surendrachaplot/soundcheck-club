@@ -1,8 +1,8 @@
 # Akash Raje
 
-Akash Raje is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jupiter Disco, New York City on Sun, 13 Dec 2026.
+Akash Raje is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jupiter Disco, New York City on Sun, 13 Dec 2026.
 
-Akash Raje is a house and disco artist based in United States of America, with 4 gigs on soundcheck across Detroit, Miami and New York City. Often billed alongside Meftah, Carozilla and Roll-e. Next up: Jupiter Disco, New York City on Sun 13 Dec.
+Akash Raje is a disco and house artist based in United States of America, with 4 gigs on soundcheck across Detroit, Miami and New York City. Often billed alongside Meftah, Carozilla and Roll-e. Next up: Jupiter Disco, New York City on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -20,4 +20,4 @@ Akash Raje is a house and disco artist based in United States of America, with 4
 
 Meftah, Carozilla, Roll-e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akashraje/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akashraje/)*

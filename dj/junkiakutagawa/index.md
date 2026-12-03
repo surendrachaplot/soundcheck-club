@@ -1,6 +1,6 @@
 # Junki Akutagawa
 
-Junki Akutagawa is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Noon + Cafe, Osaka on Fri, 4 Dec 2026.
+Junki Akutagawa is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noon + Cafe, Osaka on Fri, 4 Dec 2026.
 
 Junki Akutagawa is a deep house and house artist based in Japan, with 55 gigs on soundcheck across Osaka and Tokyo. Often billed alongside KONDO Mitsuo, yu-more and Sonny Vercetti. Next up: Noon + Cafe, Osaka on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Junki Akutagawa is a deep house and house artist based in Japan, with 55 gigs on
 
 KONDO Mitsuo, yu-more, Sonny Vercetti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junkiakutagawa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junkiakutagawa/)*

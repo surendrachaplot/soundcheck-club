@@ -1,8 +1,8 @@
 # Park:ING
 
-Park:ING is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
+Park:ING is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Unmute, Hanoi on Sat, 26 Dec 2026.
 
-Park:ING is a techno and house artist based in Vietnam, with 130 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Hong Kong and 2 more. Often billed alongside BongBongQuayQuay, Anh Vy and Khoi Mai. Next up: Unmute, Hanoi on Sat 26 Dec.
+Park:ING is a house and techno artist based in Vietnam, with 130 gigs on soundcheck across Bangkok, Hanoi, Ho Chi Minh City and Hong Kong and 2 more. Often billed alongside BongBongQuayQuay, Anh Vy and Khoi Mai. Next up: Unmute, Hanoi on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Park:ING is a techno and house artist based in Vietnam, with 130 gigs on soundch
 
 BongBongQuayQuay, Anh Vy, Khoi Mai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parking/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parking/)*

@@ -1,6 +1,6 @@
 # Shakur
 
-Shakur is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
+Shakur is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
 
 Shakur is a tech house and house artist based in Colombia, with 74 gigs on soundcheck across Medellin. Often billed alongside sebaztiano, Spini and Euphoria X. Next up: Sonorama, Medellin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Shakur is a tech house and house artist based in Colombia, with 74 gigs on sound
 
 sebaztiano, Spini, Euphoria X
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shakur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shakur/)*

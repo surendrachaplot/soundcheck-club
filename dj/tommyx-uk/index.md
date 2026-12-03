@@ -1,6 +1,6 @@
 # Tommy X
 
-Tommy X is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Tommy X is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 Tommy X is a minimal and tech house artist, with 5 gigs on soundcheck across Amsterdam, London and Paris. Often billed alongside Berkan V8, Bonne Reijn and CHUBBS. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -21,4 +21,4 @@ Tommy X is a minimal and tech house artist, with 5 gigs on soundcheck across Ams
 
 Berkan V8, Bonne Reijn, CHUBBS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyx-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommyx-uk/)*

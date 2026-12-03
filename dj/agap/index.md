@@ -1,8 +1,8 @@
 # agap
 
-agap is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 5 Dec 2026.
+agap is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aoyama Hachi, Tokyo on Sat, 5 Dec 2026.
 
-agap is a house and garage artist based in Czech Republic, with 6 gigs on soundcheck across Belgrade, Prague, Riga and Tokyo. Often billed alongside C-Motion, tg_paul and Big Lil. Next up: Aoyama Hachi, Tokyo on Sat 5 Dec.
+agap is a garage and house artist based in Czech Republic, with 6 gigs on soundcheck across Belgrade, Prague, Riga and Tokyo. Often billed alongside C-Motion, tg_paul and Big Lil. Next up: Aoyama Hachi, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ agap is a house and garage artist based in Czech Republic, with 6 gigs on soundc
 
 C-Motion, tg_paul, Big Lil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agap/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/agap/)*

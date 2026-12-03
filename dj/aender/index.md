@@ -1,8 +1,8 @@
 # Aender
 
-Aender is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
+Aender is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Sat, 19 Dec 2026.
 
-Aender is a techno and tech house artist based in Germany, with 18 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Aio, Moto Moto and Kaufmann. Next up: Distillery, Leipzig on Sat 19 Dec.
+Aender is a techno and deep house artist based in Germany, with 18 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Aio, Moto Moto and Kaufmann. Next up: Distillery, Leipzig on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Aender is a techno and tech house artist based in Germany, with 18 gigs on sound
 
 Aio, Moto Moto, Kaufmann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aender/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aender/)*

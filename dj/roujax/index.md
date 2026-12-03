@@ -1,8 +1,8 @@
 # roujax
 
-roujax is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Carmo Rooftop, Lisbon on Fri, 4 Dec 2026.
+roujax is a Progressive House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Carmo Rooftop, Lisbon on Fri, 4 Dec 2026.
 
-roujax is a tech house and techno artist based in Portugal, with 6 gigs on soundcheck across Lisbon and Warsaw. Often billed alongside Mayan (PT), 4IN and Bertrand P. Next up: Carmo Rooftop, Lisbon on Fri 4 Dec.
+roujax is a progressive house and tech house artist based in Portugal, with 6 gigs on soundcheck across Lisbon and Warsaw. Often billed alongside Mayan (PT), 4IN and Bertrand P. Next up: Carmo Rooftop, Lisbon on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ roujax is a tech house and techno artist based in Portugal, with 6 gigs on sound
 
 Mayan (PT), 4IN, Bertrand P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roujax/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roujax/)*

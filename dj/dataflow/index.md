@@ -1,6 +1,6 @@
 # Data Flow
 
-Data Flow is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Angel Music Bar, Melbourne on Fri, 18 Dec 2026.
+Data Flow is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Angel Music Bar, Melbourne on Fri, 18 Dec 2026.
 
 Data Flow is a tech house and house artist based in Australia, with 23 gigs on soundcheck across London and Melbourne. Often billed alongside Inner West, Séarlait and Jiminy Watts. Next up: Angel Music Bar, Melbourne on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Data Flow is a tech house and house artist based in Australia, with 23 gigs on s
 
 Inner West, Séarlait, Jiminy Watts
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dataflow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dataflow/)*

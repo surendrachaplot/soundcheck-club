@@ -1,8 +1,8 @@
 # El (1)
 
-El (1) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
+El (1) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
 
-El is a techno and electronica artist based in Russia, with 9 gigs on soundcheck across Bali, Berlin, Brighton and London and 2 more. Often billed alongside Sweetpea, Trimer and 00rt. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
+El is a techno and acid artist based in Russia, with 9 gigs on soundcheck across Bali, Berlin, Brighton and London and 2 more. Often billed alongside Sweetpea, Trimer and 00rt. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ El is a techno and electronica artist based in Russia, with 9 gigs on soundcheck
 
 Sweetpea, Trimer, 00rt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/el-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/el-1/)*

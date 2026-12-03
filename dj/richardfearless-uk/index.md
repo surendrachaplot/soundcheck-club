@@ -1,8 +1,8 @@
 # Richard Fearless
 
-Richard Fearless is a Techno and Experimental artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Sun, 13 Dec 2026.
+Richard Fearless is a Techno and Dub artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Sun, 13 Dec 2026.
 
-Richard Fearless is a techno and experimental artist based in United Kingdom, with 54 gigs on soundcheck across Amsterdam, Belfast, Belgrade and Bristol and 9 more. Often billed alongside Daniel Avery, Tom Dubwise and DJ MELL G. Next up: Cu, London on Sun 13 Dec.
+Richard Fearless is a techno and dub artist based in United Kingdom, with 54 gigs on soundcheck across Amsterdam, Belfast, Belgrade and Bristol and 9 more. Often billed alongside Daniel Avery, Tom Dubwise and Death in Vegas. Next up: Cu, London on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Richard Fearless is a techno and experimental artist based in United Kingdom, wi
 
 ## Shares bills with
 
-Daniel Avery, Tom Dubwise, DJ MELL G
+Daniel Avery, Tom Dubwise, Death in Vegas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardfearless-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/richardfearless-uk/)*

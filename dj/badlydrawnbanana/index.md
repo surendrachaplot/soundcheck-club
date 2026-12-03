@@ -1,6 +1,6 @@
 # Badly Drawn Banana
 
-Badly Drawn Banana is a Garage and Grime artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Four Quarters, London on Thu, 7 Jan 2027.
+Badly Drawn Banana is a Garage and Grime artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Four Quarters, London on Thu, 7 Jan 2027.
 
 Badly Drawn Banana is a garage and grime artist based in United Kingdom, with 14 gigs on soundcheck across London. Often billed alongside sbfmRADIO, Steeziskey and Hickey. Next up: Four Quarters, London on Thu 7 Jan.
 
@@ -25,4 +25,4 @@ Badly Drawn Banana is a garage and grime artist based in United Kingdom, with 14
 
 sbfmRADIO, Steeziskey, Hickey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badlydrawnbanana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/badlydrawnbanana/)*

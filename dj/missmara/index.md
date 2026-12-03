@@ -1,6 +1,6 @@
 # Miss Mara
 
-Miss Mara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Shibuya Oiran, Tokyo on Fri, 18 Dec 2026.
+Miss Mara is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Shibuya Oiran, Tokyo on Fri, 18 Dec 2026.
 
 Miss Mara is a house and techno artist based in Mexico, with 72 gigs on soundcheck across Berlin, Bogotá, Lisbon and Mexico City and 3 more. Often billed alongside Diz Shocka, Alby Esc and Tommy Hart. Next up: Shibuya Oiran, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Miss Mara is a house and techno artist based in Mexico, with 72 gigs on soundche
 
 Diz Shocka, Alby Esc, Tommy Hart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missmara/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missmara/)*

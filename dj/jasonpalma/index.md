@@ -1,6 +1,6 @@
 # Jason Palma
 
-Jason Palma is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Revival, Toronto on Sat, 12 Dec 2026.
+Jason Palma is a House and Funk / Soul artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Revival, Toronto on Sat, 12 Dec 2026.
 
 Jason Palma is a house and funk / soul artist based in Canada, with 86 gigs on soundcheck across Miami and Toronto. Often billed alongside Iced Misto, Yogi and Jay NuFunk. Next up: Revival, Toronto on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Jason Palma is a house and funk / soul artist based in Canada, with 86 gigs on s
 
 Iced Misto, Yogi, Jay NuFunk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasonpalma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasonpalma/)*

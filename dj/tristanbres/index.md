@@ -1,8 +1,8 @@
 # Tristan Bres
 
-Tristan Bres is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Tristan Bres is a electronic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Tristan Bres is an electronic artist based in France, with 2 gigs on soundcheck across Bangalore and Thailand. Often billed alongside Sweely, ANSWER (IN) and Afrodite. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Tristan Bres is an electronic artist based in France, with 2 gigs on soundcheck across Bangalore and Thailand. Often billed alongside Sweely, Afrodite and Alex Albrecht. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Tristan Bres is an electronic artist based in France, with 2 gigs on soundcheck 
 
 ## Shares bills with
 
-Sweely, ANSWER (IN), Afrodite (2)
+Sweely, Afrodite (2), Alex Albrecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tristanbres/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tristanbres/)*

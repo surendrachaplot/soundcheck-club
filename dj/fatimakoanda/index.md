@@ -1,6 +1,6 @@
 # Fatima Koanda
 
-Fatima Koanda is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Fri, 22 Jan 2027.
+Fatima Koanda is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Sucre, Lyon on Fri, 22 Jan 2027.
 
 Fatima Koanda is a house and techno artist based in Italy, with 55 gigs on soundcheck across Berlin, Bologna, Copenhagen and Florence and 11 more. Often billed alongside Kingsizebed, Aaron Blau and Hiroko Hacci. Next up: Le Sucre, Lyon on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Fatima Koanda is a house and techno artist based in Italy, with 55 gigs on sound
 
 Kingsizebed, Aaron Blau, Hiroko Hacci
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatimakoanda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fatimakoanda/)*

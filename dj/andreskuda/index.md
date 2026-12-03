@@ -1,8 +1,8 @@
 # André Skuda
 
-André Skuda is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sensorium, Berlin on Wed, 30 Dec 2026.
+André Skuda is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sensorium, Berlin on Wed, 30 Dec 2026.
 
-André Skuda is a techno and tech house artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Ankit, PETDuo and ALICA RØUGH. Next up: Sensorium, Berlin on Wed 30 Dec.
+André Skuda is a techno and house artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Ankit, PETDuo and ALICA RØUGH. Next up: Sensorium, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ André Skuda is a techno and tech house artist based in Germany, with 6 gigs on 
 
 Ankit, PETDuo, ALICA RØUGH
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreskuda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreskuda/)*

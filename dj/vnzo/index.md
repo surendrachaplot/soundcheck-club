@@ -1,8 +1,8 @@
 # VNZO
 
-VNZO is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 1, Santiago on Thu, 10 Dec 2026.
+VNZO is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 1, Santiago on Thu, 10 Dec 2026.
 
-VNZO is a house and electronica artist, with 7 gigs on soundcheck across Bogotá and Santiago. Often billed alongside Melania Wonder, DJ Gigola and Daniela Fuzz. Next up: Club 1, Santiago on Thu 10 Dec.
+VNZO is an electronica and house artist, with 7 gigs on soundcheck across Bogotá and Santiago. Often billed alongside Melania Wonder, Daniela Fuzz and DJ Gigola. Next up: Club 1, Santiago on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ VNZO is a house and electronica artist, with 7 gigs on soundcheck across Bogotá
 
 ## Shares bills with
 
-Melania Wonder, DJ Gigola, Daniela Fuzz
+Melania Wonder, Daniela Fuzz, DJ Gigola
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vnzo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vnzo/)*

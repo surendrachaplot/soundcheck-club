@@ -1,6 +1,6 @@
 # Layzie
 
-Layzie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 6 Dec 2026.
+Layzie is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 6 Dec 2026.
 
 Layzie is a techno and house artist based in Serbia, with 20 gigs on soundcheck across Belgrade, Budapest, Chongqing and Hanoi and 1 more. Often billed alongside Cosmic G, Nemax and .Paragon. Next up: Para Klub Beograd, Belgrade on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Layzie is a techno and house artist based in Serbia, with 20 gigs on soundcheck 
 
 Cosmic G, Nemax, .Paragon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/layzie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/layzie/)*

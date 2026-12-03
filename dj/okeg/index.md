@@ -1,6 +1,6 @@
 # OK EG
 
-OK EG is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Sun, 20 Dec 2026.
+OK EG is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Sun, 20 Dec 2026.
 
 OK EG is a techno and experimental artist based in Australia, with 63 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bordeaux and 22 more. Often billed alongside Kia (AU), Bambi (FR) and Andy Martin. Next up: Club 77, Sydney on Sun 20 Dec.
 
@@ -26,4 +26,4 @@ OK EG is a techno and experimental artist based in Australia, with 63 gigs on so
 
 Kia (AU), Bambi (FR), Andy Martin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okeg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/okeg/)*

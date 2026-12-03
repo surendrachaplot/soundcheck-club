@@ -1,6 +1,6 @@
 # Vazhmarr
 
-Vazhmarr is a Dancehall and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
+Vazhmarr is a Dancehall and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
 Vazhmarr is a dancehall and electro artist based in Georgia, with 22 gigs on soundcheck across Armenia, Athens and Tbilisi. Often billed alongside Tbili orgia, Anketa and ORBITA. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Vazhmarr is a dancehall and electro artist based in Georgia, with 22 gigs on sou
 
 Tbili orgia, Anketa, ORBITA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vazhmarr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vazhmarr/)*

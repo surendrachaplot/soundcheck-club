@@ -1,6 +1,6 @@
 # fks
 
-fks is a Latin Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 5 Dec 2026.
+fks is a Latin Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Pumarejo Barcelona, Barcelona on Sat, 5 Dec 2026.
 
 fks is a latin bass and techno artist based in Colombia, with 29 gigs on soundcheck across Barcelona, Berlin, Bogotá and Lisbon and 2 more. Often billed alongside RICO RICA, AMANTRA and Tiyumii. Next up: El Pumarejo Barcelona, Barcelona on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ fks is a latin bass and techno artist based in Colombia, with 29 gigs on soundch
 
 RICO RICA, AMANTRA, Tiyumii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fks-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fks-1/)*

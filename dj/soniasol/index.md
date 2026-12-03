@@ -1,8 +1,8 @@
 # Sonia Sol
 
-Sonia Sol is a Club and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Fri, 19 Mar 2027.
+Sonia Sol is a Club and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Fri, 19 Mar 2027.
 
-Sonia Sol is a club and hip-hop artist based in United States of America, with 36 gigs on soundcheck across Berlin, Boston, Copenhagen and London and 9 more. Often billed alongside AceMo, Black Daria and Cquestt. Next up: fabric, London on Fri 19 Mar.
+Sonia Sol is a club and afrobeat artist based in United States of America, with 36 gigs on soundcheck across Berlin, Boston, Copenhagen and London and 9 more. Often billed alongside AceMo, Black Daria and Cquestt. Next up: fabric, London on Fri 19 Mar.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sonia Sol is a club and hip-hop artist based in United States of America, with 3
 
 AceMo, Black Daria, Cquestt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soniasol/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soniasol/)*

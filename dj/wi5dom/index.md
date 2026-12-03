@@ -1,6 +1,6 @@
 # Wi5dom
 
-Wi5dom is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at PKH Warehouse, Berlin on Sat, 19 Dec 2026.
+Wi5dom is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at PKH Warehouse, Berlin on Sat, 19 Dec 2026.
 
 Wi5dom is a techno and tech house artist based in Germany, with 25 gigs on soundcheck across Berlin and Birmingham. Often billed alongside Bäggy, MARIE.MOON and Kriszpy. Next up: PKH Warehouse, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Wi5dom is a techno and tech house artist based in Germany, with 25 gigs on sound
 
 Bäggy, MARIE.MOON, Kriszpy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wi5dom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wi5dom/)*

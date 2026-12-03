@@ -1,8 +1,8 @@
 # Presunta (2)
 
-Presunta (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Fri, 4 Dec 2026.
+Presunta (2) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Fri, 4 Dec 2026.
 
-Presunta is a techno and house artist based in Spain, with 12 gigs on soundcheck across Barcelona and Madrid. Often billed alongside LVL1, Cerescente and Sora Éke. Next up: TBA, Madrid on Fri 4 Dec.
+Presunta is a house and techno artist based in Spain, with 12 gigs on soundcheck across Barcelona and Madrid. Often billed alongside LVL1, Cerescente and Sora Éke. Next up: TBA, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Presunta is a techno and house artist based in Spain, with 12 gigs on soundcheck
 
 LVL1, Cerescente, Sora Éke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/presunta-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/presunta-2/)*

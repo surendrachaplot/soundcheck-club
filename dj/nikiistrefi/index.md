@@ -1,8 +1,8 @@
 # Niki Istrefi
 
-Niki Istrefi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel, Milan on Sat, 5 Dec 2026.
+Niki Istrefi is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tunnel, Milan on Sat, 5 Dec 2026.
 
-Niki Istrefi is a techno and trance artist based in Denmark, with 14 gigs on soundcheck across Barcelona, Berlin, Budapest and Copenhagen and 6 more. Often billed alongside Boston 168, VEL (MA) and WNDRLST. Next up: Tunnel, Milan on Sat 5 Dec.
+Niki Istrefi is a techno and trance artist based in Denmark, with 14 gigs on soundcheck across Barcelona, Berlin, Budapest and Copenhagen and 6 more. Often billed alongside Boston 168, cassandrah and VEL (MA). Next up: Tunnel, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Niki Istrefi is a techno and trance artist based in Denmark, with 14 gigs on sou
 
 ## Shares bills with
 
-Boston 168, VEL (MA), WNDRLST
+Boston 168, cassandrah, VEL (MA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikiistrefi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nikiistrefi/)*

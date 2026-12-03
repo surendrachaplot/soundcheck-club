@@ -1,6 +1,6 @@
 # Jawzy
 
-Jawzy is a Deep House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fire & Lightbox, London on Fri, 15 Jan 2027.
+Jawzy is a Deep House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fire & Lightbox, London on Fri, 15 Jan 2027.
 
 Jawzy is a deep house and afro house artist based in United Kingdom, with 28 gigs on soundcheck across Birmingham and London. Often billed alongside Shenin Amara, Mark Radford and DJ S (UK). Next up: Fire & Lightbox, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Jawzy is a deep house and afro house artist based in United Kingdom, with 28 gig
 
 Shenin Amara, Mark Radford, DJ S (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jawzy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jawzy/)*

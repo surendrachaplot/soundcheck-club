@@ -1,8 +1,8 @@
 # Tetric
 
-Tetric is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bridge 48, Barcelona on Thu, 17 Dec 2026.
+Tetric is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bridge 48, Barcelona on Thu, 17 Dec 2026.
 
-Tetric is a techno and electro artist based in Spain, with 8 gigs on soundcheck across Barcelona. Often billed alongside Ana Alves, Hades PRX and Queixal. Next up: Bridge 48, Barcelona on Thu 17 Dec.
+Tetric is an electro and techno artist based in Spain, with 8 gigs on soundcheck across Barcelona. Often billed alongside Ana Alves, Hades PRX and Queixal. Next up: Bridge 48, Barcelona on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Tetric is a techno and electro artist based in Spain, with 8 gigs on soundcheck 
 
 Ana Alves, Hades PRX, Queixal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tetric/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tetric/)*

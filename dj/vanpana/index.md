@@ -1,8 +1,8 @@
 # vanpana
 
-vanpana is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inferno, Copenhagen on Sat, 12 Dec 2026.
+vanpana is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inferno, Copenhagen on Sat, 12 Dec 2026.
 
-vanpana is a techno and house artist, with 19 gigs on soundcheck across Copenhagen. Often billed alongside AVI.avi, Arvy and Dico Nemus. Next up: Inferno, Copenhagen on Sat 12 Dec.
+vanpana is a techno and house artist, with 19 gigs on soundcheck across Copenhagen. Often billed alongside Arvy, AVI.avi and Dico Nemus. Next up: Inferno, Copenhagen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ vanpana is a techno and house artist, with 19 gigs on soundcheck across Copenhag
 
 ## Shares bills with
 
-AVI.avi, Arvy, Dico Nemus
+Arvy, AVI.avi, Dico Nemus
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanpana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vanpana/)*

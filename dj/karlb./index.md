@@ -1,6 +1,6 @@
 # Karl B.
 
-Karl B. is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Amari Bar, Munich on Sat, 5 Dec 2026.
+Karl B. is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Amari Bar, Munich on Sat, 5 Dec 2026.
 
 Karl B. is a house and downtempo artist based in Germany, with 21 gigs on soundcheck across Munich. Often billed alongside A-DEE, A-Dee and Dasmo and Leon Haller. Next up: Amari Bar, Munich on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Karl B. is a house and downtempo artist based in Germany, with 21 gigs on soundc
 
 A-DEE, A-Dee and Dasmo, Leon Haller
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlb./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/karlb./)*

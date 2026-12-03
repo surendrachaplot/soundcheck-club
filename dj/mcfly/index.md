@@ -1,8 +1,8 @@
 # Mcfly
 
-Mcfly is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bootshaus, Cologne on Sat, 19 Dec 2026.
+Mcfly is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bootshaus, Cologne on Sat, 19 Dec 2026.
 
-Mcfly is a house and tech house artist based in Mexico, with 20 gigs on soundcheck across Amsterdam, Berlin, Cologne and Mallorca and 4 more. Often billed alongside Nicole da Silva, Coss and Brook B. Next up: Bootshaus, Cologne on Sat 19 Dec.
+Mcfly is a house and downtempo artist based in Mexico, with 20 gigs on soundcheck across Amsterdam, Berlin, Cologne and Mallorca and 4 more. Often billed alongside Nicole da Silva, Coss and Brook B. Next up: Bootshaus, Cologne on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mcfly is a house and tech house artist based in Mexico, with 20 gigs on soundche
 
 Nicole da Silva, Coss, Brook B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcfly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mcfly/)*

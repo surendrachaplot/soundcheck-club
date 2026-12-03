@@ -1,6 +1,6 @@
 # Wilba
 
-Wilba is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Banana Beach Club by Sollis 2.0, Phuket on Thu, 7 Jan 2027.
+Wilba is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Banana Beach Club by Sollis 2.0, Phuket on Thu, 7 Jan 2027.
 
 Wilba is a tech house and house artist based in United Kingdom, with 42 gigs on soundcheck across Barcelona, Brighton, Hamburg and Leeds and 8 more. Often billed alongside Calla, Jive Talk and Muster Men. Next up: Banana Beach Club by Sollis 2.0, Phuket on Thu 7 Jan.
 
@@ -26,4 +26,4 @@ Wilba is a tech house and house artist based in United Kingdom, with 42 gigs on 
 
 Calla, Jive Talk, Muster Men
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wilba/)*

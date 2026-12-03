@@ -1,8 +1,8 @@
 # Mtvare
 
-Mtvare is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Fri, 1 Jan 2027.
+Mtvare is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KHIDI, Tbilisi on Fri, 1 Jan 2027.
 
-Mtvare is a trance and techno artist based in Georgia, with 85 gigs on soundcheck across Berlin, Budapest, Lisbon and Madrid and 1 more. Often billed alongside Trotsky, Sevda and Gio Shengelia. Next up: KHIDI, Tbilisi on Fri 1 Jan.
+Mtvare is a techno and trance artist based in Georgia, with 85 gigs on soundcheck across Berlin, Budapest, Lisbon and Madrid and 1 more. Often billed alongside Trotsky, Sevda and Gio Shengelia. Next up: KHIDI, Tbilisi on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mtvare is a trance and techno artist based in Georgia, with 85 gigs on soundchec
 
 Trotsky, Sevda, Gio Shengelia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mtvare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mtvare/)*

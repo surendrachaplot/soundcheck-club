@@ -1,8 +1,8 @@
 # The Notwist
 
-The Notwist is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+The Notwist is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
-The Notwist is an experimental and pop artist based in Germany, with 5 gigs on soundcheck across Bologna, Düsseldorf, Idaho and London and 1 more. Often billed alongside Anushka Chkheidze, BULLY and Balance. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+The Notwist is an experimental and pop artist based in Germany, with 5 gigs on soundcheck across Bologna, Düsseldorf, Idaho and London and 1 more. Often billed alongside Anushka Chkheidze, Balance and Barbara. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ The Notwist is an experimental and pop artist based in Germany, with 5 gigs on s
 
 ## Shares bills with
 
-Anushka Chkheidze, BULLY, Balance
+Anushka Chkheidze, Balance, Barbara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenotwist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thenotwist/)*

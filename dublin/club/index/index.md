@@ -1,6 +1,6 @@
 # Index
 
-Index is a music venue in Dublin with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Index: Paige Tomlinson" on Fri, 4 Dec 2026.
+Index is a music venue in Dublin with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Index: Paige Tomlinson" on Fri, 4 Dec 2026.
 
 Index is a music venue in Dublin listed on soundcheck. 15 upcoming gigs, with line-ups including Adrian Mills, Ben Klock, Cloudy and Cody Wong and 2 more. See dates, start times and who's playing. 57 Middle Abbey St, North City, Dublin 1, D01 W573.
 
@@ -23,4 +23,4 @@ Index is a music venue in Dublin listed on soundcheck. 15 upcoming gigs, with li
 
 57 Middle Abbey St, North City, Dublin 1, D01 W573, Dublin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/index/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/index/)*

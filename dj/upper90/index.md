@@ -1,13 +1,14 @@
 # Upper90
 
-Upper90 is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mojo, Hamburg on Thu, 31 Dec 2026.
+Upper90 is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Second Story Studios, Melbourne on Sat, 12 Dec 2026.
 
-Upper90 is a techno and trance artist based in Australia, with 143 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 40 more. Often billed alongside Janis Zielinski, Bad Boombox and Butschi. Next up: Mojo, Hamburg on Thu 31 Dec.
+Upper90 is a techno and trance artist based in Australia, with 144 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Barcelona and 40 more. Often billed alongside Janis Zielinski, Bad Boombox and Butschi. Next up: Second Story Studios, Melbourne on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 12 Dec 2026 | Second Story Studios | Melbourne |
 | Thu, 31 Dec 2026 | Mojo | Hamburg |
 
 ## Recently played
@@ -25,4 +26,4 @@ Upper90 is a techno and trance artist based in Australia, with 143 gigs on sound
 
 Janis Zielinski, Bad Boombox, Butschi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/upper90/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/upper90/)*

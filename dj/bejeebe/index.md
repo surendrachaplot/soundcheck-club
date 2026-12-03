@@ -1,8 +1,8 @@
 # bejeebe
 
-bejeebe is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
+bejeebe is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Thu, 31 Dec 2026.
 
-bejeebe is a techno and electro artist based in United Kingdom, with 23 gigs on soundcheck across London. Often billed alongside Daunder, classtraitor and Vince Lam. Next up: The Greyhound, London on Thu 31 Dec.
+bejeebe is a techno and electro artist based in United Kingdom, with 23 gigs on soundcheck across London. Often billed alongside classtraitor, Daunder and Vince Lam. Next up: The Greyhound, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ bejeebe is a techno and electro artist based in United Kingdom, with 23 gigs on 
 
 ## Shares bills with
 
-Daunder, classtraitor, Vince Lam
+classtraitor, Daunder, Vince Lam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bejeebe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bejeebe/)*

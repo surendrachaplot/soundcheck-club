@@ -1,6 +1,6 @@
 # Miss UNLEASHED
 
-Miss UNLEASHED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Insomnia, Berlin on Sat, 26 Dec 2026.
+Miss UNLEASHED is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Insomnia, Berlin on Sat, 26 Dec 2026.
 
 Miss UNLEASHED is a techno and trance artist based in Germany, with 20 gigs on soundcheck across Berlin. Often billed alongside BOHO, Jakob Lesch and Nat SuPrise. Next up: Insomnia, Berlin on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Miss UNLEASHED is a techno and trance artist based in Germany, with 20 gigs on s
 
 BOHO, Jakob Lesch, Nat SuPrise
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missunleashed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missunleashed/)*

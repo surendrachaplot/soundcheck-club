@@ -1,8 +1,8 @@
 # SOMNE
 
-SOMNE is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DURO, Milan on Fri, 18 Dec 2026.
+SOMNE is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DURO, Milan on Fri, 18 Dec 2026.
 
-SOMNE is an electronica and techno artist based in Italy, with 10 gigs on soundcheck across Barcelona and Milan. Often billed alongside Creamy, Anthony Rother and Antonio Marrandino. Next up: DURO, Milan on Fri 18 Dec.
+SOMNE is an electronica and techno artist based in Italy, with 10 gigs on soundcheck across Barcelona and Milan. Often billed alongside Creamy, Aïsha Devi and Anthony Rother. Next up: DURO, Milan on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ SOMNE is an electronica and techno artist based in Italy, with 10 gigs on soundc
 
 ## Shares bills with
 
-Creamy, Anthony Rother, Antonio Marrandino
+Creamy, Aïsha Devi, Anthony Rother
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somne/)*

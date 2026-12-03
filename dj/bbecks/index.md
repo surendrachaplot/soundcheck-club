@@ -1,8 +1,8 @@
 # bbecks
 
-bbecks is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ballroom at Palais, London on Fri, 4 Dec 2026.
+bbecks is a Techno and Ambient artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ballroom at Palais, London on Fri, 4 Dec 2026.
 
-bbecks is a techno and house artist based in United Kingdom, with 27 gigs on soundcheck across Amsterdam, Berlin, London and Milan. Often billed alongside Voicedrone, Alba Heidari and Anabel Arroyo. Next up: Ballroom at Palais, London on Fri 4 Dec.
+bbecks is a techno and ambient artist based in United Kingdom, with 27 gigs on soundcheck across Amsterdam, Berlin, London and Milan. Often billed alongside Voicedrone, Alba Heidari and Anabel Arroyo. Next up: Ballroom at Palais, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ bbecks is a techno and house artist based in United Kingdom, with 27 gigs on sou
 
 Voicedrone, Alba Heidari, Anabel Arroyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bbecks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bbecks/)*

@@ -1,8 +1,8 @@
 # Somoine
 
-Somoine is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macadam, Nantes on Fri, 4 Dec 2026.
+Somoine is a Trance and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macadam, Nantes on Fri, 4 Dec 2026.
 
-Somoine is a trance and techno artist based in France, with 18 gigs on soundcheck across Nantes and Paris. Often billed alongside Audrey Danza, Benwal and Binary Digit. Next up: Macadam, Nantes on Fri 4 Dec.
+Somoine is a trance and progressive house artist based in France, with 18 gigs on soundcheck across Nantes and Paris. Often billed alongside Audrey Danza, Benwal and Binary Digit. Next up: Macadam, Nantes on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Somoine is a trance and techno artist based in France, with 18 gigs on soundchec
 
 Audrey Danza, Benwal, Binary Digit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somoine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/somoine/)*

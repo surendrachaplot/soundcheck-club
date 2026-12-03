@@ -1,8 +1,8 @@
 # ĚMǓ (1)
 
-ĚMǓ (1) is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jalousy, Brussels on Fri, 4 Dec 2026.
+ĚMǓ (1) is a Electro and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jalousy, Brussels on Fri, 4 Dec 2026.
 
-ĚMǓ is an electro and techno artist based in Belgium, with 17 gigs on soundcheck across Brussels, Lisbon and Vienna. Often billed alongside Sopar, IP Man and Brieela. Next up: Jalousy, Brussels on Fri 4 Dec.
+ĚMǓ is an electro and ebm artist based in Belgium, with 17 gigs on soundcheck across Brussels, Lisbon and Vienna. Often billed alongside Sopar, IP Man and Brieela. Next up: Jalousy, Brussels on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Sopar, IP Man, Brieela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emu-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emu-1/)*

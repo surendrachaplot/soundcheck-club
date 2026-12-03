@@ -1,14 +1,14 @@
 # Trenzark
 
-Trenzark is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala El Sol, Madrid on Wed, 9 Dec 2026.
+Trenzark is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Inklub Madrid, Madrid on Fri, 11 Dec 2026.
 
-Trenzark is a techno and acid artist, with 98 gigs on soundcheck across Ibiza, Madrid and Nantes. Often billed alongside Pulpix, Nixy and Syperx. Next up: Sala El Sol, Madrid on Wed 9 Dec.
+Trenzark is a techno and acid artist, with 98 gigs on soundcheck across Ibiza, Madrid and Nantes. Often billed alongside Pulpix, Nixy and Syperx. Next up: Inklub Madrid, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 9 Dec 2026 | Sala El Sol | Madrid |
+| Fri, 11 Dec 2026 | Inklub Madrid | Madrid |
 | Wed, 16 Dec 2026 | Sala El Sol | Madrid |
 | Sat, 19 Dec 2026 | Sigma | Ibiza |
 
@@ -27,4 +27,4 @@ Trenzark is a techno and acid artist, with 98 gigs on soundcheck across Ibiza, M
 
 Pulpix, Nixy, Syperx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trenzark/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trenzark/)*

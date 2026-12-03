@@ -1,6 +1,6 @@
 # n4tee
 
-n4tee is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Carpet Shop, London on Fri, 29 Jan 2027.
+n4tee is a Garage and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Carpet Shop, London on Fri, 29 Jan 2027.
 
 n4tee is a garage and house artist based in United Kingdom, with 46 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 16 more. Often billed alongside Auramatic, Skeptic and Soul Mass Transit System. Next up: The Carpet Shop, London on Fri 29 Jan.
 
@@ -26,4 +26,4 @@ n4tee is a garage and house artist based in United Kingdom, with 46 gigs on soun
 
 Auramatic, Skeptic, Soul Mass Transit System
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n4tee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n4tee/)*

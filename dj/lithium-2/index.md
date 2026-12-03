@@ -1,8 +1,8 @@
 # Lithium (2)
 
-Lithium (2) is a Post-Punk and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blue Velvet, Berlin on Fri, 4 Dec 2026.
+Lithium (2) is a Post-Punk and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blue Velvet, Berlin on Fri, 4 Dec 2026.
 
-Lithium is a post-punk and techno artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside K1KO, ALKARLINE and Carl Bergé. Next up: Blue Velvet, Berlin on Fri 4 Dec.
+Lithium is a post-punk and techno artist based in Germany, with 7 gigs on soundcheck across Berlin. Often billed alongside K1KO, alemiko and ALKARLINE. Next up: Blue Velvet, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Lithium is a post-punk and techno artist based in Germany, with 7 gigs on soundc
 
 ## Shares bills with
 
-K1KO, ALKARLINE, Carl Bergé
+K1KO, alemiko, ALKARLINE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lithium-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lithium-2/)*

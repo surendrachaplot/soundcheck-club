@@ -1,6 +1,6 @@
 # YMASA
 
-YMASA is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sun, 27 Dec 2026.
+YMASA is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Sun, 27 Dec 2026.
 
 YMASA is a drum & bass and house artist, with 15 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Velocity, KEiTA and yu-more. Next up: WOMB, Tokyo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ YMASA is a drum & bass and house artist, with 15 gigs on soundcheck across Osaka
 
 Velocity, KEiTA, yu-more
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ymasa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ymasa/)*

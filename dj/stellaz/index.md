@@ -1,8 +1,8 @@
 # Stella Z
 
-Stella Z is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Stella Z is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-Stella Z is a techno and house artist based in China, with 60 gigs on soundcheck across Berlin, Bristol, Lisbon and London and 1 more. Often billed alongside Deejay Nye, Megan Leo and Vince Lam. Next up: Renate, Berlin on Thu 31 Dec.
+Stella Z is a house and techno artist based in China, with 60 gigs on soundcheck across Berlin, Bristol, Lisbon and London and 1 more. Often billed alongside Deejay Nye, Megan Leo and Vince Lam. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Stella Z is a techno and house artist based in China, with 60 gigs on soundcheck
 
 Deejay Nye, Megan Leo, Vince Lam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellaz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stellaz/)*

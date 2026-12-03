@@ -1,8 +1,8 @@
 # Willow J
 
-Willow J is a Trance and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bag Factory, Manchester on Fri, 4 Dec 2026.
+Willow J is a Electro and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bag Factory, Manchester on Fri, 4 Dec 2026.
 
-Willow J is a trance and electro artist based in United Kingdom, with 28 gigs on soundcheck across Brighton, Leeds and Manchester. Often billed alongside Lucky Bunny, Princess Elf Bar and maevie. Next up: The Bag Factory, Manchester on Fri 4 Dec.
+Willow J is an electro and trance artist based in United Kingdom, with 28 gigs on soundcheck across Brighton, Leeds and Manchester. Often billed alongside Lucky Bunny, Princess Elf Bar and maevie. Next up: The Bag Factory, Manchester on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Willow J is a trance and electro artist based in United Kingdom, with 28 gigs on
 
 Lucky Bunny, Princess Elf Bar, maevie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willowj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willowj/)*

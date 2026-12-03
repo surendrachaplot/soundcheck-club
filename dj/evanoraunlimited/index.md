@@ -1,6 +1,6 @@
 # Evanora Unlimited
 
-Evanora Unlimited is a Experimental and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
+Evanora Unlimited is a Experimental and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Sat, 5 Dec 2026.
 
 Evanora Unlimited is an experimental and industrial artist based in United Kingdom, with 42 gigs on soundcheck across Amsterdam, Basel, Belgrade and Berlin and 22 more. Often billed alongside Taraneh, Heartcoregirl and Oatmilkandcodeine. Next up: The White Hotel, Manchester on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Evanora Unlimited is an experimental and industrial artist based in United Kingd
 
 Taraneh, Heartcoregirl, Oatmilkandcodeine
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evanoraunlimited/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/evanoraunlimited/)*

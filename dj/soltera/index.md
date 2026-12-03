@@ -1,14 +1,15 @@
 # SOLTERA
 
-SOLTERA is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
+SOLTERA is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Sat, 12 Dec 2026.
 
-SOLTERA is a house and club artist based in United States of America, with 35 gigs on soundcheck across Atlanta, Barcelona, Brisbane and Denver and 11 more. Often billed alongside 1tbsp, Killian and Bitter Babe. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
+SOLTERA is a club and house artist based in United States of America, with 36 gigs on soundcheck across Atlanta, Barcelona, Brisbane and Denver and 11 more. Often billed alongside 1tbsp, Killian and Bitter Babe. Next up: TBA - DTLA, Los Angeles on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | TBA - DTLA | Los Angeles |
+| Wed, 30 Dec 2026 | H0L0 | New York City |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ SOLTERA is a house and club artist based in United States of America, with 35 gi
 
 1tbsp, Killian, Bitter Babe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soltera/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soltera/)*

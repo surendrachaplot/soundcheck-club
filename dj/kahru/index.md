@@ -1,6 +1,6 @@
 # Kahru
 
-Kahru is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
+Kahru is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Sat, 12 Dec 2026.
 
 Kahru is an electronic artist based in United Kingdom, with 19 gigs on soundcheck across Amsterdam, Basel, Berlin and Brussels and 1 more. Often billed alongside Rozin, Silvester Gelderblom and Blame Anthony. Next up: Golden Gate, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Kahru is an electronic artist based in United Kingdom, with 19 gigs on soundchec
 
 Rozin, Silvester Gelderblom, Blame Anthony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kahru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kahru/)*

@@ -1,6 +1,6 @@
 # Malcolm XL
 
-Malcolm XL is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
+Malcolm XL is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Mon, 7 Dec 2026.
 
 Malcolm XL is a techno and club artist based in United States of America, with 16 gigs on soundcheck across New York City and Philadelphia. Often billed alongside Robyn DaBank, Gagbert and DJ Freedem. Next up: Bossa Nova Civic Club, New York City on Mon 7 Dec.
 
@@ -26,4 +26,4 @@ Malcolm XL is a techno and club artist based in United States of America, with 1
 
 Robyn DaBank, Gagbert, DJ Freedem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malcolmxl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malcolmxl/)*

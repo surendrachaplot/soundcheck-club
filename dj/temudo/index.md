@@ -1,8 +1,8 @@
 # Temudo
 
-Temudo is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Thu, 3 Dec 2026.
+Temudo is a Techno and Dub Techno artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Thu, 3 Dec 2026.
 
-Temudo is a techno and house artist based in Portugal, with 160 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 52 more. Often billed alongside VIL (PT), CRAVO and Nørbak. Next up: Les Enfants Brillants, Barcelona on Thu 3 Dec.
+Temudo is a techno and dub techno artist based in Portugal, with 160 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 52 more. Often billed alongside VIL (PT), CRAVO and Nørbak. Next up: Les Enfants Brillants, Barcelona on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -33,4 +33,4 @@ Temudo is a techno and house artist based in Portugal, with 160 gigs on soundche
 
 VIL (PT), CRAVO, Nørbak
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/temudo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/temudo/)*

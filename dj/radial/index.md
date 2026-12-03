@@ -1,8 +1,8 @@
 # Radial
 
-Radial is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - LFO, Madrid on Mon, 7 Dec 2026.
+Radial is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - LFO, Madrid on Mon, 7 Dec 2026.
 
-Radial is a techno and house artist based in Netherlands, with 14 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 2 more. Often billed alongside Serkin, DARK MOON (ES) and DJ Boss. Next up: TBA - LFO, Madrid on Mon 7 Dec.
+Radial is a techno and house artist based in Netherlands, with 14 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bratislava and 2 more. Often billed alongside Serkin, DARK MOON (ES) and Delta Funktionen. Next up: TBA - LFO, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Radial is a techno and house artist based in Netherlands, with 14 gigs on soundc
 
 ## Shares bills with
 
-Serkin, DARK MOON (ES), DJ Boss
+Serkin, DARK MOON (ES), Delta Funktionen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radial/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/radial/)*

@@ -1,8 +1,8 @@
 # Kade Young
 
-Kade Young is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 1722 Afterhours, Baltimore on Fri, 11 Dec 2026.
+Kade Young is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 1722 Afterhours, Baltimore on Fri, 11 Dec 2026.
 
-Kade Young is a house and club artist based in United States of America, with 111 gigs on soundcheck across Baltimore, Glasgow, London and New York City and 3 more. Often billed alongside JIALING, Jacq Jill and SDOT MUSIC. Next up: Club 1722 Afterhours, Baltimore on Fri 11 Dec.
+Kade Young is a house and club artist based in United States of America, with 111 gigs on soundcheck across Baltimore, Glasgow, London and New York City and 3 more. Often billed alongside Jacq Jill, JIALING and SDOT MUSIC. Next up: Club 1722 Afterhours, Baltimore on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Kade Young is a house and club artist based in United States of America, with 11
 
 ## Shares bills with
 
-JIALING, Jacq Jill, SDOT MUSIC
+Jacq Jill, JIALING, SDOT MUSIC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kadeyoung/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kadeyoung/)*

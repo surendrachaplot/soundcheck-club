@@ -1,6 +1,6 @@
 # Luna (1)
 
-Luna (1) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sound Department, South on Mon, 7 Dec 2026.
+Luna (1) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sound Department, South on Mon, 7 Dec 2026.
 
 Luna is a house and techno artist, with 44 gigs on soundcheck across Amsterdam, Austin, Bangkok and Budapest and 17 more. Often billed alongside Pavo, Alexander Koning and Buzz Fuzz. Next up: Sound Department, South on Mon 7 Dec.
 
@@ -27,4 +27,4 @@ Luna is a house and techno artist, with 44 gigs on soundcheck across Amsterdam, 
 
 Pavo, Alexander Koning, Buzz Fuzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luna-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luna-1/)*

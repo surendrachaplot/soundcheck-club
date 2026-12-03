@@ -1,8 +1,8 @@
 # GUAVA (BK)
 
-GUAVA (BK) is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Wed, 2 Dec 2026.
+GUAVA (BK) is a Breakbeat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Wed, 2 Dec 2026.
 
-GUAVA (BK) is a house and breakbeat artist based in United States of America, with 8 gigs on soundcheck across New York City. Often billed alongside JULESMCKOOLS, ANICHE and Iluvonionz. Next up: Mood Ring, New York City on Wed 2 Dec.
+GUAVA (BK) is a breakbeat and house artist based in United States of America, with 8 gigs on soundcheck across New York City. Often billed alongside JULESMCKOOLS, ANICHE and Iluvonionz. Next up: Mood Ring, New York City on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ GUAVA (BK) is a house and breakbeat artist based in United States of America, wi
 
 ## Recently played
 
+- Mood Ring, New York City · Wed, 2 Dec 2026
 - Alphaville, New York City · Sat, 3 Oct 2026
 - Alphaville, New York City · Sat, 5 Sept 2026
 - Bossa Nova Civic Club, New York City · Wed, 19 Aug 2026
@@ -24,4 +25,4 @@ GUAVA (BK) is a house and breakbeat artist based in United States of America, wi
 
 JULESMCKOOLS, ANICHE, Iluvonionz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guavabk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/guavabk/)*

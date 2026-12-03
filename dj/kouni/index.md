@@ -1,8 +1,8 @@
 # Kouni
 
-Kouni is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Combo Social Club, Florence on Mon, 7 Dec 2026.
+Kouni is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Combo Social Club, Florence on Mon, 7 Dec 2026.
 
-Kouni is a house and electronica artist based in Italy, with 5 gigs on soundcheck across Berlin and Florence. Often billed alongside Teo Naddi, Ricardo Baez and gaiden. Next up: Combo Social Club, Florence on Mon 7 Dec.
+Kouni is a house and electronica artist based in Italy, with 5 gigs on soundcheck across Berlin and Florence. Often billed alongside Teo Naddi, gaiden and Ricardo Baez. Next up: Combo Social Club, Florence on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Kouni is a house and electronica artist based in Italy, with 5 gigs on soundchec
 
 ## Shares bills with
 
-Teo Naddi, Ricardo Baez, gaiden
+Teo Naddi, gaiden, Ricardo Baez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kouni/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kouni/)*

@@ -1,6 +1,6 @@
 # Rosati
 
-Rosati is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
+Rosati is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Fri, 1 Jan 2027.
 
 Rosati is a techno and house artist based in Netherlands, with 93 gigs on soundcheck across Amsterdam, Athens, Berlin and Bologna and 23 more. Often billed alongside Steffi, Comrade Winston and DVS1. Next up: Berghain | Panorama Bar | Säule, Berlin on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Rosati is a techno and house artist based in Netherlands, with 93 gigs on soundc
 
 Steffi, Comrade Winston, DVS1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosati/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rosati/)*

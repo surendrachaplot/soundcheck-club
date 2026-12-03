@@ -1,6 +1,6 @@
 # Kev Obrien
 
-Kev Obrien is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Room Service, Denver on Fri, 11 Dec 2026.
+Kev Obrien is a Minimal and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Room Service, Denver on Fri, 11 Dec 2026.
 
 Kev Obrien is a minimal and tech house artist, with 7 gigs on soundcheck across Denver. Often billed alongside Den Of Snakes, Lidas and Irvn. Next up: Room Service, Denver on Fri 11 Dec.
 
@@ -23,4 +23,4 @@ Kev Obrien is a minimal and tech house artist, with 7 gigs on soundcheck across 
 
 Den Of Snakes, Lidas, Irvn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevobrien/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kevobrien/)*

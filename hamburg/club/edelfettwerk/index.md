@@ -1,6 +1,6 @@
 # Edelfettwerk
 
-Edelfettwerk is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SECTOR with Trancemaster Krause, Part Time Killer, Elotrance B2B Justin Tinderdate & SAIKA" on Sat, 12 Dec 2026.
+Edelfettwerk is a music venue in Hamburg with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SECTOR with Trancemaster Krause, Part Time Killer, Elotrance B2B Justin Tinderdate & SAIKA" on Sat, 12 Dec 2026.
 
 Edelfettwerk is a music venue in Hamburg listed on soundcheck. 5 upcoming gigs, with line-ups including Bizzarro Universe, Elotrance, HATHOR and Justin Tinderdate and 2 more. See dates, start times and who's playing. Schnackenburgsallee 202, 22525 Hamburg.
 
@@ -18,4 +18,4 @@ Edelfettwerk is a music venue in Hamburg listed on soundcheck. 5 upcoming gigs, 
 
 Schnackenburgsallee 202, 22525 Hamburg, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/edelfettwerk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/edelfettwerk/)*

@@ -1,6 +1,6 @@
 # sumi
 
-sumi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Tue, 29 Dec 2026.
+sumi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Tue, 29 Dec 2026.
 
 sumi is a techno and house artist, with 36 gigs on soundcheck across Amsterdam, Berlin, Bristol and Kyoto and 5 more. Often billed alongside AY, vince and Felix Rupprecht. Next up: ZEROTOKYO, Tokyo on Tue 29 Dec.
 
@@ -25,4 +25,4 @@ sumi is a techno and house artist, with 36 gigs on soundcheck across Amsterdam, 
 
 AY (10), vince, Felix Rupprecht
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sumi-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sumi-2/)*

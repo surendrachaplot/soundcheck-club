@@ -1,6 +1,6 @@
 # yungfya
 
-yungfya is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
+yungfya is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 4 Dec 2026.
 
 yungfya is a bass and techno artist based in United Kingdom, with 97 gigs on soundcheck across Barcelona, Berlin, Brighton and Bristol and 12 more. Often billed alongside Dangermami, Punani and Formella. Next up: Tresor / Globus, Berlin on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ yungfya is a bass and techno artist based in United Kingdom, with 97 gigs on sou
 
 Dangermami, Punani, Formella
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungfya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungfya/)*

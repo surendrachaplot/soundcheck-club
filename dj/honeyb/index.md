@@ -1,8 +1,8 @@
 # HONEY B
 
-HONEY B is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 26 Dec 2026.
+HONEY B is a Club and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Sat, 26 Dec 2026.
 
-HONEY B is a techno and club artist based in United States of America, with 92 gigs on soundcheck across Baltimore, Berlin, Boston and Edinburgh and 9 more. Often billed alongside nextdimensional, DJ Shannon and Kandylion. Next up: public records, New York City on Sat 26 Dec.
+HONEY B is a club and techno artist based in United States of America, with 92 gigs on soundcheck across Baltimore, Berlin, Boston and Edinburgh and 9 more. Often billed alongside nextdimensional, DJ Shannon and Kandylion. Next up: public records, New York City on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ HONEY B is a techno and club artist based in United States of America, with 92 g
 
 nextdimensional, DJ Shannon, Kandylion
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honeyb/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/honeyb/)*

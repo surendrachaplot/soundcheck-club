@@ -1,6 +1,6 @@
 # Bien Public
 
-Bien Public is a music venue in Bordeaux with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Pleine Nuit - PEPIITA B2B Nicol all night long" on Fri, 4 Dec 2026.
+Bien Public is a music venue in Bordeaux with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Pleine Nuit - PEPIITA B2B Nicol all night long" on Fri, 4 Dec 2026.
 
 Bien Public is a music venue in Bordeaux listed on soundcheck. 4 upcoming gigs, with line-ups including Bambi (FR), Beatrice M., Cinthie and Nicol and 2 more. See dates, start times and who's playing. 68 quai Deschamps.
 
@@ -17,4 +17,4 @@ Bien Public is a music venue in Bordeaux listed on soundcheck. 4 upcoming gigs, 
 
 68 quai Deschamps, Bordeaux
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bordeaux/club/bien-public/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bordeaux/club/bien-public/)*

@@ -1,8 +1,8 @@
 # Towa Tei
 
-Towa Tei is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Metro, Kyoto on Sun, 17 Jan 2027.
+Towa Tei is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Metro, Kyoto on Sun, 17 Jan 2027.
 
-Towa Tei is a house and club artist based in Japan, with 12 gigs on soundcheck across Kyoto, Seoul and Tokyo. Often billed alongside Neibiss, CH.0 and Caroline. Next up: Club Metro, Kyoto on Sun 17 Jan.
+Towa Tei is a house and club artist based in Japan, with 12 gigs on soundcheck across Kyoto, Seoul and Tokyo. Often billed alongside Neibiss, Caroline and CH.0. Next up: Club Metro, Kyoto on Sun 17 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Towa Tei is a house and club artist based in Japan, with 12 gigs on soundcheck a
 
 ## Shares bills with
 
-Neibiss, CH.0, Caroline
+Neibiss, Caroline, CH.0
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/towatei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/towatei/)*

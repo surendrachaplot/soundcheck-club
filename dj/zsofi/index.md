@@ -1,8 +1,8 @@
 # Zsófi
 
-Zsófi is a Trance and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
+Zsófi is a House and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Thu, 31 Dec 2026.
 
-Zsófi is a trance and house artist, with 16 gigs on soundcheck across Zurich. Often billed alongside MosArt, DJ Equipment and fraumuhlin. Next up: Kauz, Zurich on Thu 31 Dec.
+Zsófi is a house and trance artist, with 16 gigs on soundcheck across Zurich. Often billed alongside MosArt, DJ Equipment and fraumuhlin. Next up: Kauz, Zurich on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Zsófi is a trance and house artist, with 16 gigs on soundcheck across Zurich. O
 
 MosArt, DJ Equipment, fraumuhlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zsofi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zsofi/)*

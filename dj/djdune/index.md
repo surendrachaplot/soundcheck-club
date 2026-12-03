@@ -1,8 +1,8 @@
 # Dj Dune
 
-Dj Dune is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lasociaciøn, Madrid on Fri, 11 Dec 2026.
+Dj Dune is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lasociaciøn, Madrid on Fri, 11 Dec 2026.
 
-Dj Dune is a techno and house artist based in Italy, with 16 gigs on soundcheck across Berlin, Düsseldorf, Madrid and Rome and 1 more. Often billed alongside Astral Travel, DRAMA SOURCE ARTIFACTS and Inner Lakes. Next up: Lasociaciøn, Madrid on Fri 11 Dec.
+Dj Dune is an electronica and house artist based in Italy, with 16 gigs on soundcheck across Berlin, Düsseldorf, Madrid and Rome and 1 more. Often billed alongside Astral Travel, DRAMA SOURCE ARTIFACTS and Inner Lakes. Next up: Lasociaciøn, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dj Dune is a techno and house artist based in Italy, with 16 gigs on soundcheck 
 
 Astral Travel, DRAMA SOURCE ARTIFACTS, Inner Lakes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdune/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdune/)*

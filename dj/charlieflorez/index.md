@@ -1,6 +1,6 @@
 # Charlie Florez
 
-Charlie Florez is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
+Charlie Florez is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Sat, 5 Dec 2026.
 
 Charlie Florez is a house and minimal artist based in Colombia, with 48 gigs on soundcheck across Bogotá and Medellin. Often billed alongside Memek, Julio Garcés and Panthora. Next up: Video Club, Bogotá on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Charlie Florez is a house and minimal artist based in Colombia, with 48 gigs on 
 
 Memek, Julio Garcés, Panthora
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlieflorez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlieflorez/)*

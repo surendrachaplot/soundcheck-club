@@ -1,6 +1,6 @@
 # Calluna
 
-Calluna is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Concord presents: Chico Rose" on Fri, 4 Dec 2026.
+Calluna is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Concord presents: Chico Rose" on Fri, 4 Dec 2026.
 
 Calluna is a music venue in Nottingham listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing. 11 Forman St, Nottingham NG1 4AA.
 
@@ -14,4 +14,4 @@ Calluna is a music venue in Nottingham listed on soundcheck. 1 upcoming gig. See
 
 11 Forman St, Nottingham NG1 4AA, Nottingham
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/calluna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/calluna/)*

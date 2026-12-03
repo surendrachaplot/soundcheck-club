@@ -1,8 +1,8 @@
 # Baggymilziade
 
-Baggymilziade is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spakoina, Athens on Fri, 4 Dec 2026.
+Baggymilziade is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Spakoina, Athens on Fri, 4 Dec 2026.
 
-Baggymilziade is a techno and house artist based in Greece, with 27 gigs on soundcheck across Athens. Often billed alongside Hybokh, 555ivas and Chico Naral. Next up: Spakoina, Athens on Fri 4 Dec.
+Baggymilziade is a techno and club artist based in Greece, with 27 gigs on soundcheck across Athens. Often billed alongside Hybokh, 555ivas and Chico Naral. Next up: Spakoina, Athens on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Baggymilziade is a techno and house artist based in Greece, with 27 gigs on soun
 
 Hybokh, 555ivas, Chico Naral
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baggymilziade/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baggymilziade/)*

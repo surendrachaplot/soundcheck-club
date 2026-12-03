@@ -1,8 +1,8 @@
 # Henry Keller
 
-Henry Keller is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Sat, 19 Dec 2026.
+Henry Keller is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at C12, Brussels on Sat, 19 Dec 2026.
 
-Henry Keller is a techno and house artist based in Georgia, with 16 gigs on soundcheck across Antwerp and Brussels. Often billed alongside Ami, Stanislawa and Tweeman. Next up: C12, Brussels on Sat 19 Dec.
+Henry Keller is a house and techno artist based in Georgia, with 16 gigs on soundcheck across Antwerp and Brussels. Often billed alongside Ami, Stanislawa and Tweeman. Next up: C12, Brussels on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Henry Keller is a techno and house artist based in Georgia, with 16 gigs on soun
 
 Ami (2), Stanislawa, Tweeman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henrykeller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/henrykeller/)*

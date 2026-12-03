@@ -1,8 +1,8 @@
 # Stamina (DE)
 
-Stamina (DE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
+Stamina (DE) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
 
-Stamina (DE) is a techno and house artist based in Germany, with 30 gigs on soundcheck across Berlin, Birmingham, Dresden and Hamburg and 5 more. Often billed alongside IC3, K Motionz and LowQui. Next up: Paloma, Berlin on Fri 4 Dec.
+Stamina (DE) is a house and techno artist based in Germany, with 30 gigs on soundcheck across Berlin, Birmingham, Dresden and Hamburg and 5 more. Often billed alongside IC3, K Motionz and LowQui. Next up: Paloma, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Stamina (DE) is a techno and house artist based in Germany, with 30 gigs on soun
 
 IC3, K Motionz, LowQui
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stamina-DE/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stamina-DE/)*

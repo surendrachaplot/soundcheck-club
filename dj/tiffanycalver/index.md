@@ -1,14 +1,15 @@
 # Tiffany Calver
 
-Tiffany Calver is a Hip-Hop and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sigurd CPH, Copenhagen on Sat, 5 Dec 2026.
+Tiffany Calver is a Hip-Hop and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sigurd CPH, Copenhagen on Sat, 5 Dec 2026.
 
-Tiffany Calver is a hip-hop and electro artist based in United Kingdom, with 32 gigs on soundcheck across Amsterdam, Birmingham, Bristol and Copenhagen and 6 more. Often billed alongside Keyrah, Changing Currents and FS Green. Next up: Sigurd CPH, Copenhagen on Sat 5 Dec.
+Tiffany Calver is a hip-hop and garage artist based in United Kingdom, with 33 gigs on soundcheck across Amsterdam, Birmingham, Bristol and Copenhagen and 6 more. Often billed alongside Keyrah, Changing Currents and FS Green. Next up: Sigurd CPH, Copenhagen on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Sigurd CPH | Copenhagen |
+| Thu, 31 Dec 2026 | The Standard, London | London |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Tiffany Calver is a hip-hop and electro artist based in United Kingdom, with 32 
 
 Keyrah, Changing Currents, FS Green
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiffanycalver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tiffanycalver/)*

@@ -1,8 +1,8 @@
 # Marian
 
-Marian is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Marian is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Marian is a tech house and house artist based in Germany, with 7 gigs on soundcheck across Amsterdam, Boston, Ibiza and Miami and 1 more. Often billed alongside ART NO LOGIA, Abdon and Aca [RO]. Next up: Factory Town, Miami on Thu 3 Dec.
+Marian is a house and tech house artist based in Germany, with 7 gigs on soundcheck across Amsterdam, Boston, Ibiza and Miami and 1 more. Often billed alongside Abdon, Aca [RO] and Adam Ten. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Marian is a tech house and house artist based in Germany, with 7 gigs on soundch
 
 ## Shares bills with
 
-ART NO LOGIA, Abdon, Aca [RO]
+Abdon, Aca [RO], Adam Ten
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marian/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marian/)*

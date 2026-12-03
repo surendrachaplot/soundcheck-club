@@ -1,8 +1,8 @@
 # Onde Anda
 
-Onde Anda is a Funk / Soul and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker Club, London on Fri, 4 Dec 2026.
+Onde Anda is a Funk / Soul and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker Club, London on Fri, 4 Dec 2026.
 
-Onde Anda is a funk / soul and latin bass artist based in Italy, with 35 gigs on soundcheck across London. Often billed alongside Dexter Dooley, Spraytan and Tare. Next up: Bunker Club, London on Fri 4 Dec.
+Onde Anda is a funk / soul and latin bass artist based in Italy, with 35 gigs on soundcheck across London. Often billed alongside betterpetra, Dexter Dooley and Spraytan. Next up: Bunker Club, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Onde Anda is a funk / soul and latin bass artist based in Italy, with 35 gigs on
 
 ## Shares bills with
 
-Dexter Dooley, Spraytan, Tare (2)
+betterpetra, Dexter Dooley, Spraytan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ondeanda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ondeanda/)*

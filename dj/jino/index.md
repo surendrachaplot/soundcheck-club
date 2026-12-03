@@ -1,8 +1,8 @@
 # Jino
 
-Jino is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Faust, Seoul on Sat, 12 Dec 2026.
+Jino is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Faust, Seoul on Sat, 12 Dec 2026.
 
-Jino is a house and techno artist based in South Korea, with 13 gigs on soundcheck across Milan, Montreal, Seoul and Tbilisi. Often billed alongside Jino K, Anna Sué and Atroxx. Next up: Faust, Seoul on Sat 12 Dec.
+Jino is a house and disco artist based in South Korea, with 13 gigs on soundcheck across Milan, Montreal, Seoul and Tbilisi. Often billed alongside Jino K, Anna Sué and Atroxx. Next up: Faust, Seoul on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Jino is a house and techno artist based in South Korea, with 13 gigs on soundche
 
 Jino K, Anna Sué, Atroxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jino/)*

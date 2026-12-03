@@ -1,8 +1,8 @@
 # ADR (UK)
 
-ADR (UK) is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 11 Dec 2026.
+ADR (UK) is a House and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Joshua Brooks, Manchester on Fri, 11 Dec 2026.
 
-ADR (UK) is a house and tech house artist based in United Kingdom, with 28 gigs on soundcheck across Barcelona, Birmingham, Brighton and Dublin and 5 more. Often billed alongside FINKY, OUTTEN and Tino. Next up: Joshua Brooks, Manchester on Fri 11 Dec.
+ADR (UK) is a house and garage artist based in United Kingdom, with 28 gigs on soundcheck across Barcelona, Birmingham, Brighton and Dublin and 5 more. Often billed alongside FINKY, jWave and OUTTEN. Next up: Joshua Brooks, Manchester on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ ADR (UK) is a house and tech house artist based in United Kingdom, with 28 gigs 
 
 ## Shares bills with
 
-FINKY, OUTTEN, Tino
+FINKY, jWave, OUTTEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adr-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adr-uk/)*

@@ -1,8 +1,8 @@
 # Probl3ma
 
-Probl3ma is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elastica, Vilnius on Fri, 18 Dec 2026.
+Probl3ma is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elastica, Vilnius on Fri, 18 Dec 2026.
 
-Probl3ma is a techno and house artist based in Lithuania, with 9 gigs on soundcheck across Vilnius. Often billed alongside JPSC, Luqule and Mario Moretti. Next up: Elastica, Vilnius on Fri 18 Dec.
+Probl3ma is a techno and hardcore artist based in Lithuania, with 9 gigs on soundcheck across Vilnius. Often billed alongside izxrrxx, JPSC and Luqule. Next up: Elastica, Vilnius on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Probl3ma is a techno and house artist based in Lithuania, with 9 gigs on soundch
 
 ## Shares bills with
 
-JPSC, Luqule, Mario Moretti
+izxrrxx, JPSC, Luqule
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/probl3ma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/probl3ma/)*

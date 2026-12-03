@@ -1,6 +1,6 @@
 # Blackship
 
-Blackship is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
+Blackship is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Fri, 18 Dec 2026.
 
 Blackship is a techno and house artist based in Japan, with 31 gigs on soundcheck across Tokyo. Often billed alongside Drunken Kong, U:ICHI and AHREUM. Next up: WOMB, Tokyo on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Blackship is a techno and house artist based in Japan, with 31 gigs on soundchec
 
 Drunken Kong, U:ICHI, AHREUM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackship/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blackship/)*

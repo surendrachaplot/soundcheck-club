@@ -1,8 +1,8 @@
 # Anina
 
-Anina is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Island, Bristol on Sat, 5 Dec 2026.
+Anina is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Island, Bristol on Sat, 5 Dec 2026.
 
-Anina is a techno and bass artist based in United Kingdom, with 34 gigs on soundcheck across Berlin, Bristol, Brussels and London and 4 more. Often billed alongside Clarity, Pessimist and i-sha. Next up: The Island, Bristol on Sat 5 Dec.
+Anina is a techno and bass artist based in United Kingdom, with 34 gigs on soundcheck across Berlin, Bristol, Brussels and London and 4 more. Often billed alongside Clarity, i-sha and Pessimist. Next up: The Island, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Anina is a techno and bass artist based in United Kingdom, with 34 gigs on sound
 
 ## Shares bills with
 
-Clarity, Pessimist, i-sha
+Clarity, i-sha, Pessimist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anina/)*

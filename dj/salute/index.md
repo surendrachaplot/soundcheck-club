@@ -1,8 +1,8 @@
 # salute
 
-salute is a House and Techno artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+salute is a House and Garage artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
-salute is a house and techno artist based in Austria, with 211 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 66 more. Often billed alongside HAAi, DJ BORING and Eliza Rose. Next up: Factory Town, Miami on Wed 2 Dec.
+salute is a house and garage artist based in Austria, with 211 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Auckland and 66 more. Often billed alongside HAAi, DJ BORING and Eliza Rose. Next up: Factory Town, Miami on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,7 @@ salute is a house and techno artist based in Austria, with 211 gigs on soundchec
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Berghain | Panorama Bar | Säule, Berlin · Fri, 13 Nov 2026
 - Gewölbe, Cologne · Sat, 7 Nov 2026
 - Mia Mao, Paris · Fri, 6 Nov 2026
@@ -27,10 +28,9 @@ salute is a house and techno artist based in Austria, with 211 gigs on soundchec
 - Factory Town, Miami · Fri, 30 Oct 2026
 - Refuge, New York City · Thu, 29 Oct 2026
 - Thuishaven, Amsterdam · Fri, 23 Oct 2026
-- The Loft Amsterdam, Amsterdam · Thu, 22 Oct 2026
 
 ## Shares bills with
 
 HAAi, DJ BORING, Eliza Rose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salute/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salute/)*

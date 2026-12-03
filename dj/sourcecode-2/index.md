@@ -1,6 +1,6 @@
 # Source Code (2)
 
-Source Code (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
+Source Code (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat, 12 Dec 2026.
 
 Source Code is a techno and house artist based in Germany, with 26 gigs on soundcheck across Hannover, Karlsruhe, Paris and Stuttgart. Often billed alongside Tamara Wirth, Jannis Maxim and Raphael Dincsoy. Next up: Tempus (auf der Kulturmeile am Haus der Geschichte), Stuttgart on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Source Code is a techno and house artist based in Germany, with 26 gigs on sound
 
 Tamara Wirth, Jannis Maxim, Raphael Dincsoy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sourcecode-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sourcecode-2/)*

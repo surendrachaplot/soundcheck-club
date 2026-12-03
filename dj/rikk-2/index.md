@@ -1,8 +1,8 @@
 # Rikk (2)
 
-Rikk (2) is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
+Rikk (2) is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Fri, 4 Dec 2026.
 
-Rikk is a drum & bass and house artist based in Japan, with 23 gigs on soundcheck across Tokyo. Often billed alongside OPTIMIST, SAKO and Kim (JP). Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
+Rikk is a drum & bass and bass artist based in Japan, with 23 gigs on soundcheck across Tokyo. Often billed alongside OPTIMIST, SAKO and Kim (JP). Next up: ZEROTOKYO, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rikk is a drum & bass and house artist based in Japan, with 23 gigs on soundchec
 
 OPTIMIST, SAKO, Kim (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rikk-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rikk-2/)*

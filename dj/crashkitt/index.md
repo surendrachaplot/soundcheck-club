@@ -1,6 +1,6 @@
 # Crashkitt
 
-Crashkitt is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Wed, 30 Dec 2026.
+Crashkitt is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Wed, 30 Dec 2026.
 
 Crashkitt is a techno and drum & bass artist based in Germany, with 40 gigs on soundcheck across Berlin. Often billed alongside Upzet, Boudi Boudin and edgarwilles. Next up: Void Club, Berlin on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ Crashkitt is a techno and drum & bass artist based in Germany, with 40 gigs on s
 
 Upzet, Boudi Boudin, edgarwilles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crashkitt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crashkitt/)*

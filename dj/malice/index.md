@@ -1,8 +1,8 @@
 # Malice
 
-Malice is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Sat, 23 Jan 2027.
+Malice is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Sat, 23 Jan 2027.
 
-Malice is a techno and electro artist based in Germany, with 28 gigs on soundcheck across Barcelona, Bogotá, Christchurch and Cologne and 8 more. Often billed alongside Bedriñana, Nuclear Digital Transistor and Sound Rush. Next up: Fabrik, Madrid on Sat 23 Jan.
+Malice is a techno and ebm artist based in Germany, with 28 gigs on soundcheck across Barcelona, Bogotá, Christchurch and Cologne and 8 more. Often billed alongside Bedriñana, Nuclear Digital Transistor and Sound Rush. Next up: Fabrik, Madrid on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Malice is a techno and electro artist based in Germany, with 28 gigs on soundche
 
 Bedriñana, Nuclear Digital Transistor, Sound Rush
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malice/)*

@@ -1,6 +1,6 @@
 # DJ Python
 
-DJ Python is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+DJ Python is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 DJ Python is a techno and house artist based in United States of America, with 198 gigs on soundcheck across Amsterdam, Atlanta, Austin and Barcelona and 52 more. Often billed alongside Nick León, Ana Roxanne and VTSS. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -29,4 +29,4 @@ DJ Python is a techno and house artist based in United States of America, with 1
 
 Nick León, Ana Roxanne, VTSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpython/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpython/)*

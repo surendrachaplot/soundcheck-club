@@ -1,6 +1,6 @@
 # cirra
 
-cirra is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
+cirra is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
 
 cirra is a house and techno artist based in Australia, with 23 gigs on soundcheck across Tokyo. Often billed alongside DJ Flexure, Tommy House and FU (JP). Next up: Daikanyama ORD., Tokyo on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ cirra is a house and techno artist based in Australia, with 23 gigs on soundchec
 
 DJ Flexure, Tommy House, FU (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cirra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cirra/)*

@@ -1,8 +1,8 @@
 # Laura Krieg
 
-Laura Krieg is a Post-Punk and New Wave artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klub 20/44, Belgrade on Sat, 6 Feb 2027.
+Laura Krieg is a New Wave and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Klub 20/44, Belgrade on Sat, 6 Feb 2027.
 
-Laura Krieg is a post-punk and new wave artist based in Canada, with 12 gigs on soundcheck across Athens, Belgrade, Berlin and Bogotá and 6 more. Often billed alongside Anarchotech, Aurat and CUERPOS. Next up: Klub 20/44, Belgrade on Sat 6 Feb.
+Laura Krieg is a new wave and post-punk artist based in Canada, with 12 gigs on soundcheck across Athens, Belgrade, Berlin and Bogotá and 6 more. Often billed alongside Anarchotech, Aurat and Caillou (DE). Next up: Klub 20/44, Belgrade on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Laura Krieg is a post-punk and new wave artist based in Canada, with 12 gigs on 
 
 ## Shares bills with
 
-Anarchotech, Aurat, CUERPOS
+Anarchotech, Aurat, Caillou (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurakrieg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laurakrieg/)*

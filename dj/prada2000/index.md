@@ -1,6 +1,6 @@
 # PRADA2000
 
-PRADA2000 is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
+PRADA2000 is a Techno and Trance artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 4 Dec 2026.
 
 PRADA2000 is a techno and trance artist based in Germany, with 216 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 53 more. Often billed alongside Adrian Mills, Mika Heggemann and Cleopard2000. Next up: Lehmann Club, Stuttgart on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ PRADA2000 is a techno and trance artist based in Germany, with 216 gigs on sound
 
 Adrian Mills, Mika Heggemann, Cleopard2000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prada2000/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prada2000/)*

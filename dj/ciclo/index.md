@@ -1,6 +1,6 @@
 # Ciclo
 
-Ciclo is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
+Ciclo is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sonorama, Medellin on Sat, 5 Dec 2026.
 
 Ciclo is a tech house and house artist based in Colombia, with 39 gigs on soundcheck across Amsterdam, Barcelona, Bogotá and Ibiza and 6 more. Often billed alongside Jose M, Matheo Velez and Obando. Next up: Sonorama, Medellin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Ciclo is a tech house and house artist based in Colombia, with 39 gigs on soundc
 
 Jose M, Matheo Velez, Obando
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ciclo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ciclo/)*

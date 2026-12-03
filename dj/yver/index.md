@@ -1,8 +1,8 @@
 # YVER
 
-YVER is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EL SÓTANO, Madrid on Sat, 12 Dec 2026.
+YVER is a Tech House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EL SÓTANO, Madrid on Sat, 12 Dec 2026.
 
-YVER is a tech house and house artist based in Spain, with 15 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Grau, Héctor Pericet and Javier de la Vega. Next up: EL SÓTANO, Madrid on Sat 12 Dec.
+YVER is a tech house and club artist based in Spain, with 15 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Grau, Héctor Pericet and Javier de la Vega. Next up: EL SÓTANO, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ YVER is a tech house and house artist based in Spain, with 15 gigs on soundcheck
 
 Grau, Héctor Pericet, Javier de la Vega
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yver/)*

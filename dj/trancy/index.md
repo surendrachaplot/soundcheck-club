@@ -1,8 +1,8 @@
 # Trancy
 
-Trancy is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bootshaus, Cologne on Fri, 1 Jan 2027.
+Trancy is a Trance and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bootshaus, Cologne on Fri, 1 Jan 2027.
 
-Trancy is a trance and techno artist based in Germany, with 3 gigs on soundcheck across Amsterdam, Cologne and London. Often billed alongside Cleopard2000, LSG and Mika Heggemann. Next up: Bootshaus, Cologne on Fri 1 Jan.
+Trancy is a trance and techno artist based in Germany, with 3 gigs on soundcheck across Amsterdam, Cologne and London. Often billed alongside Cleopard2000, davyboi and LSG. Next up: Bootshaus, Cologne on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -14,6 +14,6 @@ Trancy is a trance and techno artist based in Germany, with 3 gigs on soundcheck
 
 ## Shares bills with
 
-Cleopard2000, LSG, Mika Heggemann
+Cleopard2000, davyboi, LSG
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancy/)*

@@ -1,8 +1,8 @@
 # Newa
 
-Newa is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at RADION, Amsterdam on Sat, 12 Dec 2026.
+Newa is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at RADION, Amsterdam on Sat, 12 Dec 2026.
 
-Newa is a techno and house artist based in Georgia, with 142 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 26 more. Often billed alongside Kancheli, Ndrx and Kvanchi. Next up: RADION, Amsterdam on Sat 12 Dec.
+Newa is a techno and house artist based in Georgia, with 143 gigs on soundcheck across Amsterdam, Athens, Beijing and Berlin and 26 more. Often billed alongside Kancheli, Ndrx and Zitto. Next up: RADION, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Newa is a techno and house artist based in Georgia, with 142 gigs on soundcheck 
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | RADION | Amsterdam |
 | Sat, 19 Dec 2026 | Open Ground | Wuppertal |
+| Sat, 26 Dec 2026 | Bassiani | Tbilisi |
 | Thu, 31 Dec 2026 | Bassiani | Tbilisi |
 
 ## Recently played
@@ -25,6 +26,6 @@ Newa is a techno and house artist based in Georgia, with 142 gigs on soundcheck 
 
 ## Shares bills with
 
-Kancheli, Ndrx, Kvanchi
+Kancheli, Ndrx, Zitto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newa/)*

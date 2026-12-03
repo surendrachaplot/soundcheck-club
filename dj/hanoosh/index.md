@@ -1,8 +1,8 @@
 # Hanoosh
 
-Hanoosh is a Trance and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Badehaus Berlin, Berlin on Sat, 5 Dec 2026.
+Hanoosh is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Badehaus Berlin, Berlin on Sat, 5 Dec 2026.
 
-Hanoosh is a trance and pop artist, with 9 gigs on soundcheck across Berlin and Shanghai. Often billed alongside jivi2mebaby, 3ala bab Allah and AAMIROO. Next up: Badehaus Berlin, Berlin on Sat 5 Dec.
+Hanoosh is an experimental and pop artist based in Egypt, with 9 gigs on soundcheck across Berlin and Shanghai. Often billed alongside jivi2mebaby, 3ala bab Allah and Aalia Iraki. Next up: Badehaus Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hanoosh is a trance and pop artist, with 9 gigs on soundcheck across Berlin and 
 
 ## Shares bills with
 
-jivi2mebaby, 3ala bab Allah, AAMIROO
+jivi2mebaby, 3ala bab Allah, Aalia Iraki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanoosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hanoosh/)*

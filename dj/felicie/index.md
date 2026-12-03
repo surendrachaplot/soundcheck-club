@@ -1,8 +1,8 @@
 # Félicie
 
-Félicie is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Barraca, Valencia on Sat, 5 Dec 2026.
+Félicie is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Barraca, Valencia on Sat, 5 Dec 2026.
 
-Félicie is a techno and industrial artist based in Netherlands, with 118 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 49 more. Often billed alongside Cleric, Daria Kolosova and KlangKuenstler. Next up: Barraca, Valencia on Sat 5 Dec.
+Félicie is a techno and acid artist based in Netherlands, with 118 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 49 more. Often billed alongside Cleric, Daria Kolosova and KlangKuenstler. Next up: Barraca, Valencia on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Félicie is a techno and industrial artist based in Netherlands, with 118 gigs o
 
 Cleric, Daria Kolosova, KlangKuenstler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felicie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felicie/)*

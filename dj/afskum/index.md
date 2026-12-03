@@ -1,8 +1,8 @@
 # Afskum
 
-Afskum is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Loppen Christiania, Copenhagen on Sat, 6 Feb 2027.
+Afskum is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Loppen Christiania, Copenhagen on Sat, 6 Feb 2027.
 
-Afskum is an electronic artist based in Denmark, with 6 gigs on soundcheck across Copenhagen. Often billed alongside Cynnamon, DJ Nah Care and Deb Foam. Next up: Loppen Christiania, Copenhagen on Sat 6 Feb.
+Afskum is an electronic artist based in Denmark, with 6 gigs on soundcheck across Copenhagen. Often billed alongside Cynnamon, dark0wa and Deb Foam. Next up: Loppen Christiania, Copenhagen on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Afskum is an electronic artist based in Denmark, with 6 gigs on soundcheck acros
 
 ## Shares bills with
 
-Cynnamon, DJ Nah Care, Deb Foam
+Cynnamon, dark0wa, Deb Foam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afskum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afskum/)*

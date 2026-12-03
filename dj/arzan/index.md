@@ -1,6 +1,6 @@
 # Arzan
 
-Arzan is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministerium Club, Lisbon on Thu, 17 Dec 2026.
+Arzan is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministerium Club, Lisbon on Thu, 17 Dec 2026.
 
 Arzan is a techno and trance artist based in Portugal, with 12 gigs on soundcheck across Lisbon. Often billed alongside Frik, PAISANA and Pharah. Next up: Ministerium Club, Lisbon on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ Arzan is a techno and trance artist based in Portugal, with 12 gigs on soundchec
 
 Frik, PAISANA, Pharah
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arzan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/arzan/)*

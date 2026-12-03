@@ -1,6 +1,6 @@
 # Danny Parton
 
-Danny Parton is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Sat, 9 Jan 2027.
+Danny Parton is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Sucre, Lyon on Sat, 9 Jan 2027.
 
 Danny Parton is a house and disco artist, with 7 gigs on soundcheck across Lyon and Paris. Often billed alongside Automatic Writing, BIXBITA and Cinthie. Next up: Le Sucre, Lyon on Sat 9 Jan.
 
@@ -23,4 +23,4 @@ Danny Parton is a house and disco artist, with 7 gigs on soundcheck across Lyon 
 
 Automatic Writing, BIXBITA, Cinthie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannyparton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dannyparton/)*

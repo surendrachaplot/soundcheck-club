@@ -1,13 +1,14 @@
 # Collingwood Basement
 
-Collingwood Basement is a music venue in Melbourne with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Waxburners w. Kiti & Aw B" on Fri, 4 Dec 2026.
+Collingwood Basement is a music venue in Melbourne with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Hatch" on Thu, 3 Dec 2026.
 
-Collingwood Basement is a music venue in Melbourne listed on soundcheck. 7 upcoming gigs, with line-ups including Bex, Burnski, Christopher Coe and Dashiell and 2 more. See dates, start times and who's playing. (Zero) 0 Langridge St Collingwood, VIC 3066.
+Collingwood Basement is a music venue in Melbourne listed on soundcheck. 8 upcoming gigs, with line-ups including Acid Safari, Bex, Burnski and Christopher Coe and 2 more. See dates, start times and who's playing. (Zero) 0 Langridge St Collingwood, VIC 3066.
 
 ## What's on
 
 | Date | Gig | Line-up |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | Hatch | Acid Safari, neko.ea |
 | Fri, 4 Dec 2026 | The Waxburners w. Kiti & Aw B | DJ Kiti, The Waxburners |
 | Sat, 5 Dec 2026 | Succulent Funk with Simon Caldwell, Sammy Sanchez & Jasper Miles | Jasper Miles, Sammy Sanchez, Simon Caldwell |
 | Fri, 11 Dec 2026 | Blurred Lines Invite Spincyle Records (4 Hours) | Bex, Terry |
@@ -20,4 +21,4 @@ Collingwood Basement is a music venue in Melbourne listed on soundcheck. 7 upcom
 
 (Zero) 0 Langridge St Collingwood, VIC 3066, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/collingwood-basement/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/collingwood-basement/)*

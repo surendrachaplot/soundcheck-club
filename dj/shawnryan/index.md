@@ -1,6 +1,6 @@
 # Shawn Ryan
 
-Shawn Ryan is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gabriela, New York City on Fri, 11 Dec 2026.
+Shawn Ryan is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gabriela, New York City on Fri, 11 Dec 2026.
 
 Shawn Ryan is a house and disco artist based in United States of America, with 30 gigs on soundcheck across New York City, Philadelphia, Pittsburgh and Washington DC. Often billed alongside Universal Cave, Michael The Lion and G I N A. Next up: Gabriela, New York City on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Shawn Ryan is a house and disco artist based in United States of America, with 3
 
 Universal Cave, Michael The Lion, G I N A
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shawnryan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shawnryan/)*

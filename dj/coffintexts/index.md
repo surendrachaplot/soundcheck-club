@@ -1,6 +1,6 @@
 # Coffintexts
 
-Coffintexts is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+Coffintexts is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 Coffintexts is a techno and house artist based in United States of America, with 146 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 39 more. Often billed alongside Sister System, SATURNSARii and Berrakka. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -14,6 +14,7 @@ Coffintexts is a techno and house artist based in United States of America, with
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - MAD Club Live, Miami · Sat, 21 Nov 2026
 - TBA - Private Location, Vancouver · Sat, 14 Nov 2026
 - Barn Radio, Portland · Fri, 13 Nov 2026
@@ -21,10 +22,9 @@ Coffintexts is a techno and house artist based in United States of America, with
 - TBA, Los Angeles · Fri, 6 Nov 2026
 - Bastet, Philadelphia · Sat, 31 Oct 2026
 - House of Yes, New York City · Fri, 30 Oct 2026
-- Mana Wynwood, Miami · Fri, 16 Oct 2026
 
 ## Shares bills with
 
 Sister System, SATURNSARii, Berrakka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coffintexts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/coffintexts/)*

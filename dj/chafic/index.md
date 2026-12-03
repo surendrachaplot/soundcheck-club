@@ -1,8 +1,8 @@
 # Chafic
 
-Chafic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
+Chafic is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
 
-Chafic is a techno and house artist, with 29 gigs on soundcheck across Amsterdam, Montreal and Toronto. Often billed alongside Negin, DINO and Jad Ad. Next up: TBA, Toronto on Sat 19 Dec.
+Chafic is a techno and house artist, with 29 gigs on soundcheck across Amsterdam, Montreal and Toronto. Often billed alongside Negin, anise and DINO. Next up: TBA, Toronto on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Chafic is a techno and house artist, with 29 gigs on soundcheck across Amsterdam
 
 ## Shares bills with
 
-Negin, DINO (3), Jad Ad
+Negin, anise, DINO (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chafic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chafic/)*

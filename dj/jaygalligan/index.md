@@ -1,8 +1,8 @@
 # Jay Galligan
 
-Jay Galligan is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Island, Bristol on Sat, 5 Dec 2026.
+Jay Galligan is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Island, Bristol on Sat, 5 Dec 2026.
 
-Jay Galligan is a techno and electro artist based in Ireland, with 18 gigs on soundcheck across Berlin, Bristol, Cork and Dublin and 3 more. Often billed alongside Ario, RS Tangent and Lynne. Next up: The Island, Bristol on Sat 5 Dec.
+Jay Galligan is a techno and ambient artist based in Ireland, with 18 gigs on soundcheck across Berlin, Bristol, Cork and Dublin and 3 more. Often billed alongside Ario, RS Tangent and Lynne. Next up: The Island, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Jay Galligan is a techno and electro artist based in Ireland, with 18 gigs on so
 
 Ario, RS Tangent, Lynne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaygalligan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaygalligan/)*

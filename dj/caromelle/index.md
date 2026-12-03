@@ -1,6 +1,6 @@
 # Caromelle
 
-Caromelle is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hive Club, Zurich on Fri, 8 Jan 2027.
+Caromelle is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hive Club, Zurich on Fri, 8 Jan 2027.
 
 Caromelle is a house and techno artist based in Switzerland, with 18 gigs on soundcheck across Berlin and Zurich. Often billed alongside Manuel Moreno, Meraki and ACID FLORA. Next up: Hive Club, Zurich on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Caromelle is a house and techno artist based in Switzerland, with 18 gigs on sou
 
 Manuel Moreno, Meraki (3), ACID FLORA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caromelle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/caromelle/)*

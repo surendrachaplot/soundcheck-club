@@ -1,6 +1,6 @@
 # YAMARCHY
 
-YAMARCHY is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Thu, 3 Dec 2026.
+YAMARCHY is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mitsuki, Tokyo on Thu, 3 Dec 2026.
 
 YAMARCHY is a house and techno artist based in Japan, with 357 gigs on soundcheck across Bali, Bangkok, Berlin and Hanoi and 15 more. Often billed alongside Monkey Timers, CHIDA and FFAN. Next up: Mitsuki, Tokyo on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ YAMARCHY is a house and techno artist based in Japan, with 357 gigs on soundchec
 
 Monkey Timers, CHIDA, FFAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yamarchy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yamarchy/)*

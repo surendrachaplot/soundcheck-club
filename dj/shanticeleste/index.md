@@ -1,6 +1,6 @@
 # Shanti Celeste
 
-Shanti Celeste is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
+Shanti Celeste is a House and Techno artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Sat, 5 Dec 2026.
 
 Shanti Celeste is a house and techno artist based in United Kingdom, with 240 gigs on soundcheck across Amsterdam, Antwerp, Bali and Barcelona and 66 more. Often billed alongside Peach, Saoirse and Ogazón. Next up: Den Anden Side, Copenhagen on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Shanti Celeste is a house and techno artist based in United Kingdom, with 240 gi
 
 Peach, Saoirse, Ogazón
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanticeleste/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanticeleste/)*

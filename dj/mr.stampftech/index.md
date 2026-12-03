@@ -1,8 +1,8 @@
 # Mr. Stampftech
 
-Mr. Stampftech is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Import Export, Munich on Fri, 15 Jan 2027.
+Mr. Stampftech is a Acid and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Import Export, Munich on Fri, 15 Jan 2027.
 
-Mr. Stampftech is a hardcore and techno artist, with 5 gigs on soundcheck across Munich. Often billed alongside aufleguan, midimal and Morph Kollektiv. Next up: Import Export, Munich on Fri 15 Jan.
+Mr. Stampftech is an acid and hardcore artist, with 5 gigs on soundcheck across Munich. Often billed alongside aufleguan, midimal and Morph Kollektiv. Next up: Import Export, Munich on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Mr. Stampftech is a hardcore and techno artist, with 5 gigs on soundcheck across
 
 aufleguan, midimal, Morph Kollektiv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.stampftech/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mr.stampftech/)*

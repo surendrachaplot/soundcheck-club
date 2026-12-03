@@ -1,8 +1,8 @@
 # White Nite
 
-White Nite is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Koue Bokkeveld, Cape-town on Wed, 30 Dec 2026.
+White Nite is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Koue Bokkeveld, Cape-town on Wed, 30 Dec 2026.
 
-White Nite is a house and disco artist based in South Africa, with 15 gigs on soundcheck across Cape Town and Vienna. Often billed alongside Terrence Pearce, Pierre-Estienne and DJ Fett Burger. Next up: TBA - Koue Bokkeveld, Cape Town on Wed 30 Dec.
+White Nite is a house and disco artist based in South Africa, with 15 gigs on soundcheck across Cape Town and Vienna. Often billed alongside Terrence Pearce, Pierre-Estienne and Data Takashi. Next up: TBA - Koue Bokkeveld, Cape Town on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ White Nite is a house and disco artist based in South Africa, with 15 gigs on so
 
 ## Shares bills with
 
-Terrence Pearce, Pierre-Estienne, DJ Fett Burger
+Terrence Pearce, Pierre-Estienne, Data Takashi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whitenite/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whitenite/)*

@@ -1,8 +1,8 @@
 # Memoryman aka Uovo
 
-Memoryman aka Uovo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dumbo, Bologna on Fri, 25 Dec 2026.
+Memoryman aka Uovo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dumbo, Bologna on Fri, 25 Dec 2026.
 
-Memoryman aka Uovo is a house and techno artist based in Italy, with 18 gigs on soundcheck across Bologna, Florence and Milan. Often billed alongside Goodjacobbe, DJ Rou and Dirty Channels. Next up: Dumbo, Bologna on Fri 25 Dec.
+Memoryman aka Uovo is a house and techno artist based in Italy, with 18 gigs on soundcheck across Bologna, Florence and Milan. Often billed alongside Goodjacobbe, Dirty Channels and DJ Rou. Next up: Dumbo, Bologna on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Memoryman aka Uovo is a house and techno artist based in Italy, with 18 gigs on 
 
 ## Shares bills with
 
-Goodjacobbe, DJ Rou, Dirty Channels
+Goodjacobbe, Dirty Channels, DJ Rou
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memorymanakauovo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/memorymanakauovo/)*

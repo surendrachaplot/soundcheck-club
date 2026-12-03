@@ -1,6 +1,6 @@
 # Mely
 
-Mely is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Sucre, Lyon on Sat, 16 Jan 2027.
+Mely is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Sucre, Lyon on Sat, 16 Jan 2027.
 
 Mely is a house and disco artist based in France, with 25 gigs on soundcheck across Amsterdam, Berlin, Lyon and Paris. Often billed alongside Hugo LX, Naajet and Antoine Calvino. Next up: Le Sucre, Lyon on Sat 16 Jan.
 
@@ -25,4 +25,4 @@ Mely is a house and disco artist based in France, with 25 gigs on soundcheck acr
 
 Hugo LX, Naajet (2), Antoine Calvino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mely/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mely/)*

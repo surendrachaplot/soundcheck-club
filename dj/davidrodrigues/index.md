@@ -1,6 +1,6 @@
 # David Rodrigues
 
-David Rodrigues is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 5A, Lisbon on Fri, 18 Dec 2026.
+David Rodrigues is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 5A, Lisbon on Fri, 18 Dec 2026.
 
 David Rodrigues is a techno and acid artist based in Portugal, with 22 gigs on soundcheck across Lisbon and Porto. Often billed alongside Enkō, 2jack4u and Adonis. Next up: 5A, Lisbon on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ David Rodrigues is a techno and acid artist based in Portugal, with 22 gigs on s
 
 Enkō, 2jack4u, Adonis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidrodrigues/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidrodrigues/)*

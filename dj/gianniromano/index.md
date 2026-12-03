@@ -1,6 +1,6 @@
 # Gianni Romano
 
-Gianni Romano is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Noura, Naples on Thu, 3 Dec 2026.
+Gianni Romano is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Noura, Naples on Thu, 3 Dec 2026.
 
 Gianni Romano is a house and afro house artist based in Italy, with 9 gigs on soundcheck across Berlin, Ibiza, Istanbul and Malta and 3 more. Often billed alongside Emanuele Esposito, Aura and Aüra. Next up: Noura, Naples on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Gianni Romano is a house and afro house artist based in Italy, with 9 gigs on so
 
 Emanuele Esposito, Aura, Aüra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gianniromano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gianniromano/)*

@@ -1,6 +1,6 @@
 # Ian Asher
 
-Ian Asher is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
+Ian Asher is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
 
 Ian Asher is a house and tech house artist based in United States of America, with 53 gigs on soundcheck across Amsterdam, Austin, Boston and Brisbane and 24 more. Often billed alongside KREAM, Adventure Club and Alok. Next up: Fair Park, Dallas Fort Worth on Wed 30 Dec.
 
@@ -27,4 +27,4 @@ Ian Asher is a house and tech house artist based in United States of America, wi
 
 KREAM, Adventure Club, Alok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ianasher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ianasher/)*

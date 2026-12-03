@@ -1,8 +1,8 @@
 # Scar XL
 
-Scar XL is a Experimental and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Sat, 23 Jan 2027.
+Scar XL is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Sat, 23 Jan 2027.
 
-Scar XL is an experimental and trance artist based in United Kingdom, with 5 gigs on soundcheck across Brighton and London. Often billed alongside Takenbymarshall, AC (dot robot) and Arexibo. Next up: The Greyhound, London on Sat 23 Jan.
+Scar XL is an electro and experimental artist based in United Kingdom, with 5 gigs on soundcheck across Brighton and London. Often billed alongside Takenbymarshall, AC (dot robot) and Arexibo. Next up: The Greyhound, London on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Scar XL is an experimental and trance artist based in United Kingdom, with 5 gig
 
 Takenbymarshall, AC (dot robot), Arexibo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scarxl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scarxl/)*

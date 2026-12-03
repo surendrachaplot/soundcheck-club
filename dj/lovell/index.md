@@ -1,6 +1,6 @@
 # LOVELL
 
-LOVELL is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cheetah Club, Glasgow on Sun, 13 Dec 2026.
+LOVELL is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cheetah Club, Glasgow on Sun, 13 Dec 2026.
 
 LOVELL is a house and techno artist based in United Kingdom, with 26 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow and 1 more. Often billed alongside Angel Negrin, Acid Boner and Illogical Operator. Next up: La Cheetah Club, Glasgow on Sun 13 Dec.
 
@@ -27,4 +27,4 @@ LOVELL is a house and techno artist based in United Kingdom, with 26 gigs on sou
 
 Angel Negrin, Acid Boner, Illogical Operator
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lovell/)*

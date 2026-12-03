@@ -1,8 +1,8 @@
 # Garnett
 
-Garnett is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 15 Jan 2027.
+Garnett is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Fri, 15 Jan 2027.
 
-Garnett is a house and techno artist based in Netherlands, with 41 gigs on soundcheck across Amsterdam, Berlin, Leeds and London and 2 more. Often billed alongside DJ Westfa, SAIDAH and Margie. Next up: SISSI'S Amsterdam, Amsterdam on Fri 15 Jan.
+Garnett is a house and techno artist based in Netherlands, with 41 gigs on soundcheck across Amsterdam, Berlin, Leeds and London and 2 more. Often billed alongside DJ Westfa, SAIDAH and askmelater. Next up: SISSI'S Amsterdam, Amsterdam on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Garnett is a house and techno artist based in Netherlands, with 41 gigs on sound
 
 ## Shares bills with
 
-DJ Westfa, SAIDAH, Margie
+DJ Westfa, SAIDAH, askmelater
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garnett/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garnett/)*

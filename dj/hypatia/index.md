@@ -1,8 +1,8 @@
 # Hypatia
 
-Hypatia is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nest, Basel on Sat, 12 Dec 2026.
+Hypatia is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nest, Basel on Sat, 12 Dec 2026.
 
-Hypatia is a techno and industrial artist based in Germany, with 12 gigs on soundcheck across Barcelona, Basel, Berlin and Leipzig and 1 more. Often billed alongside Sarah for Sure, Clarisse and Inverse Element. Next up: Nest, Basel on Sat 12 Dec.
+Hypatia is an ebm and industrial artist based in Germany, with 12 gigs on soundcheck across Barcelona, Basel, Berlin and Leipzig and 1 more. Often billed alongside Sarah for Sure, Clarisse and Inverse Element. Next up: Nest, Basel on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Hypatia is a techno and industrial artist based in Germany, with 12 gigs on soun
 
 Sarah for Sure, Clarisse, Inverse Element
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypatia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hypatia/)*

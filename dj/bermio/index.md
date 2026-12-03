@@ -1,6 +1,6 @@
 # Bermio
 
-Bermio is a Techno and Classical artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRAUM, Antwerp on Sat, 2 Jan 2027.
+Bermio is a Techno and Classical artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRAUM, Antwerp on Sat, 2 Jan 2027.
 
 Bermio is a techno and classical artist based in Belgium, with 14 gigs on soundcheck across Amsterdam, Antwerp and Brussels. Often billed alongside Luna Lucci, Joyhauser and Klaps. Next up: TRAUM, Antwerp on Sat 2 Jan.
 
@@ -26,4 +26,4 @@ Bermio is a techno and classical artist based in Belgium, with 14 gigs on soundc
 
 Luna Lucci, Joyhauser, Klaps
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bermio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bermio/)*

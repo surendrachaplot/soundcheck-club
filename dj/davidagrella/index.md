@@ -1,8 +1,8 @@
 # David Agrella
 
-David Agrella is a Deep House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - secret location in Farringdon , London on Sat, 16 Jan 2027.
+David Agrella is a Deep House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - secret location in Farringdon , London on Sat, 16 Jan 2027.
 
-David Agrella is a deep house and techno artist based in United Kingdom, with 24 gigs on soundcheck across Bristol, Lisbon and London. Often billed alongside Cristian Sirica, Najs and Beiger. Next up: TBA - secret location in Farringdon , London on Sat 16 Jan.
+David Agrella is a deep house and techno artist based in United Kingdom, with 24 gigs on soundcheck across Bristol, Lisbon and London. Often billed alongside Cristian Sirica, Najs and bart.. Next up: TBA - secret location in Farringdon , London on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ David Agrella is a deep house and techno artist based in United Kingdom, with 24
 
 ## Shares bills with
 
-Cristian Sirica, Najs, Beiger
+Cristian Sirica, Najs, bart.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidagrella/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidagrella/)*

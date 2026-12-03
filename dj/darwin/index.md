@@ -1,8 +1,8 @@
 # Darwin
 
-Darwin is a Techno and Bass artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at P0rtal, Rhode-island on Fri, 11 Dec 2026.
+Darwin is a Techno and Bass artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at P0rtal, Rhode-island on Fri, 11 Dec 2026.
 
-Darwin is a techno and bass artist based in Germany, with 187 gigs on soundcheck across Amsterdam, Barcelona, Basel and Beijing and 57 more. Often billed alongside Esposito, Carré and EMA. Next up: P0rtal, Rhode Island on Fri 11 Dec.
+Darwin is a techno and bass artist based in Germany, with 188 gigs on soundcheck across Amsterdam, Barcelona, Basel and Beijing and 58 more. Often billed alongside Esposito, Carré and EMA. Next up: P0rtal, Rhode Island on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -11,6 +11,7 @@ Darwin is a techno and bass artist based in Germany, with 187 gigs on soundcheck
 | Fri, 11 Dec 2026 | P0rtal | Rhode-island |
 | Sat, 12 Dec 2026 | Nowadays | New York City |
 | Sat, 19 Dec 2026 | Standard Time | Toronto |
+| Fri, 15 Jan 2027 | West Harlem | Kyoto |
 | Fri, 5 Mar 2027 | Moyston | Melbourne |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 
@@ -29,4 +30,4 @@ Darwin is a techno and bass artist based in Germany, with 187 gigs on soundcheck
 
 Esposito, Carré, EMA (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darwin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darwin/)*

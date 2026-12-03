@@ -1,6 +1,6 @@
 # Kotoe
 
-Kotoe is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+Kotoe is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
 Kotoe is a house and techno artist based in Brazil, with 96 gigs on soundcheck across Amsterdam, Berlin, Cape Town and Cologne and 15 more. Often billed alongside Madmotormiquel, Mira and Oliver Koletzki. Next up: Kater, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Kotoe is a house and techno artist based in Brazil, with 96 gigs on soundcheck a
 
 Madmotormiquel, Mira, Oliver Koletzki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kotoe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kotoe/)*

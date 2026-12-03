@@ -1,8 +1,8 @@
 # Peter Paasch
 
-Peter Paasch is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
+Peter Paasch is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hafenklang, Hamburg on Sat, 5 Dec 2026.
 
-Peter Paasch is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Hamburg. Often billed alongside Antoine Baiser, Barabass and Marco Baskind. Next up: Hafenklang, Hamburg on Sat 5 Dec.
+Peter Paasch is a house and tech house artist based in Germany, with 8 gigs on soundcheck across Hamburg. Often billed alongside Antoine Baiser, Barabass and face*. Next up: Hafenklang, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Peter Paasch is a house and tech house artist based in Germany, with 8 gigs on s
 
 ## Shares bills with
 
-Antoine Baiser, Barabass, Marco Baskind
+Antoine Baiser, Barabass, face*
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peterpaasch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peterpaasch/)*

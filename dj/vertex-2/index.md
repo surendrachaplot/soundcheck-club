@@ -1,8 +1,8 @@
 # VERTEX (2)
 
-VERTEX (2) is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Makossa, London on Fri, 4 Dec 2026.
+VERTEX (2) is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Makossa, London on Fri, 4 Dec 2026.
 
-VERTEX is a bass and techno artist based in United Kingdom, with 29 gigs on soundcheck across London. Often billed alongside EVSKA, Engineer (Live) and DJ LIL-E. Next up: Club Makossa, London on Fri 4 Dec.
+VERTEX is a bass and club artist based in United Kingdom, with 29 gigs on soundcheck across London. Often billed alongside Engineer (Live), EVSKA and DJ LIL-E. Next up: Club Makossa, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ VERTEX is a bass and techno artist based in United Kingdom, with 29 gigs on soun
 
 ## Shares bills with
 
-EVSKA, Engineer (Live), DJ LIL-E
+Engineer (Live), EVSKA, DJ LIL-E
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vertex-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vertex-2/)*

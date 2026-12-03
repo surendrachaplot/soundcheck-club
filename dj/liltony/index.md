@@ -1,6 +1,6 @@
 # Lil Tony
 
-Lil Tony is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Post Bar, Helsinki on Sat, 12 Dec 2026.
+Lil Tony is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Post Bar, Helsinki on Sat, 12 Dec 2026.
 
 Lil Tony is a house and techno artist based in Finland, with 96 gigs on soundcheck across Helsinki, New York City, Rio de Janeiro and Tokyo. Often billed alongside CEB (FI), Katerina and HiToshi. Next up: Post Bar, Helsinki on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Lil Tony is a house and techno artist based in Finland, with 96 gigs on soundche
 
 CEB (FI), Katerina, HiToshi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liltony/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liltony/)*

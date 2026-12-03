@@ -1,14 +1,16 @@
 # Stones Taro
 
-Stones Taro is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BAR Inc, Osaka on Fri, 11 Dec 2026.
+Stones Taro is a House and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BAR Inc, Osaka on Fri, 11 Dec 2026.
 
-Stones Taro is a house and bass artist based in Japan, with 134 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 24 more. Often billed alongside Lomax, KOTSU and FELINE (JP). Next up: BAR Inc, Osaka on Fri 11 Dec.
+Stones Taro is a house and bass artist based in Japan, with 136 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 24 more. Often billed alongside Lomax, KOTSU and FELINE (JP). Next up: BAR Inc, Osaka on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | BAR Inc | Osaka |
+| Fri, 8 Jan 2027 | West Harlem | Kyoto |
+| Fri, 15 Jan 2027 | West Harlem | Kyoto |
 
 ## Recently played
 
@@ -25,4 +27,4 @@ Stones Taro is a house and bass artist based in Japan, with 134 gigs on soundche
 
 Lomax, KOTSU, FELINE (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stonestaro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stonestaro/)*

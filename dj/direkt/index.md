@@ -1,8 +1,8 @@
 # Direkt
 
-Direkt is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Atdge Seoul, Seoul on Fri, 18 Dec 2026.
+Direkt is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Atdge Seoul, Seoul on Fri, 18 Dec 2026.
 
-Direkt is a house and minimal artist based in Romania, with 46 gigs on soundcheck across Atlanta, Barcelona, Berlin and Boston and 23 more. Often billed alongside Enzo Muro, Ray Kash and ALKMST. Next up: Atdge Seoul, Seoul on Fri 18 Dec.
+Direkt is a house and minimal artist based in Romania, with 46 gigs on soundcheck across Atlanta, Barcelona, Berlin and Boston and 23 more. Often billed alongside Enzo Muro, Ray Kash and Adam Rose. Next up: Atdge Seoul, Seoul on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Direkt is a house and minimal artist based in Romania, with 46 gigs on soundchec
 
 ## Shares bills with
 
-Enzo Muro, Ray Kash, ALKMST
+Enzo Muro, Ray Kash, Adam Rose
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/direkt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/direkt/)*

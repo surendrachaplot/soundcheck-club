@@ -1,8 +1,8 @@
 # Giusseppi
 
-Giusseppi is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at INPUT High Fidelity Dance Club, Barcelona on Thu, 31 Dec 2026.
+Giusseppi is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at INPUT High Fidelity Dance Club, Barcelona on Thu, 31 Dec 2026.
 
-Giusseppi is a techno and industrial artist, with 36 gigs on soundcheck across Barcelona. Often billed alongside BRUCE GEE, Ody.ssey and nyxzr. Next up: INPUT High Fidelity Dance Club, Barcelona on Thu 31 Dec.
+Giusseppi is a techno and industrial artist, with 36 gigs on soundcheck across Barcelona. Often billed alongside BRUCE GEE, nyxzr and Ody.ssey. Next up: INPUT High Fidelity Dance Club, Barcelona on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Giusseppi is a techno and industrial artist, with 36 gigs on soundcheck across B
 
 ## Shares bills with
 
-BRUCE GEE, Ody.ssey, nyxzr
+BRUCE GEE, nyxzr, Ody.ssey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giusseppi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/giusseppi/)*

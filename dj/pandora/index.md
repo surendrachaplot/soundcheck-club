@@ -1,8 +1,8 @@
 # Pandora (1)
 
-Pandora (1) is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Zum Böhmischen Dorf, Berlin on Fri, 4 Dec 2026.
+Pandora (1) is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Zum Böhmischen Dorf, Berlin on Fri, 4 Dec 2026.
 
-Pandora is a house and acid artist based in United Kingdom, with 12 gigs on soundcheck across Athens, Berlin, London and Vienna. Often billed alongside Juan Diego Drouet, bad_dubs and Aras. Next up: Zum Böhmischen Dorf, Berlin on Fri 4 Dec.
+Pandora is a house and acid artist based in United Kingdom, with 12 gigs on soundcheck across Athens, Berlin, London and Vienna. Often billed alongside bad_dubs, Juan Diego Drouet and Aras. Next up: Zum Böhmischen Dorf, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Pandora is a house and acid artist based in United Kingdom, with 12 gigs on soun
 
 ## Shares bills with
 
-Juan Diego Drouet, bad_dubs, Aras
+bad_dubs, Juan Diego Drouet, Aras
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pandora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pandora/)*

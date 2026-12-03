@@ -1,8 +1,8 @@
 # Vrodex
 
-Vrodex is a Drum & Bass and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cozmo Athens, Athens on Sat, 12 Dec 2026.
+Vrodex is a Bass and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cozmo Athens, Athens on Sat, 12 Dec 2026.
 
-Vrodex is a drum & bass and bass artist based in Greece, with 14 gigs on soundcheck across Athens. Often billed alongside Bllyz, INFINULL and Jetfu3l. Next up: Cozmo Athens, Athens on Sat 12 Dec.
+Vrodex is a bass and drum & bass artist based in Greece, with 14 gigs on soundcheck across Athens. Often billed alongside Bllyz, INFINULL and Jetfu3l. Next up: Cozmo Athens, Athens on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vrodex is a drum & bass and bass artist based in Greece, with 14 gigs on soundch
 
 Bllyz, INFINULL, Jetfu3l
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vrodex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vrodex/)*

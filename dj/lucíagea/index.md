@@ -1,14 +1,15 @@
 # Lucía Gea
 
-Lucía Gea is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Mon, 7 Dec 2026.
+Lucía Gea is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Mon, 7 Dec 2026.
 
-Lucía Gea is a techno and tech house artist based in Spain, with 76 gigs on soundcheck across Barcelona, Berlin, Hamburg and Ibiza and 3 more. Often billed alongside Dj badtrip, Finalversion3 and Ariezzz. Next up: Spook Club, Valencia on Mon 7 Dec.
+Lucía Gea is a techno and tech house artist based in Spain, with 77 gigs on soundcheck across Barcelona, Berlin, Hamburg and Ibiza and 3 more. Often billed alongside Dj badtrip, Finalversion3 and Ariezzz. Next up: Spook Club, Valencia on Mon 7 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Mon, 7 Dec 2026 | Spook Club | Valencia |
+| Thu, 17 Dec 2026 | Core | Madrid |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Lucía Gea is a techno and tech house artist based in Spain, with 76 gigs on sou
 
 Dj badtrip, Finalversion3, Ariezzz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucíagea/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucíagea/)*

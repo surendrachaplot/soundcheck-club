@@ -1,14 +1,15 @@
 # DJ STRAIGHT GIRL
 
-DJ STRAIGHT GIRL is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
+DJ STRAIGHT GIRL is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Fri, 11 Dec 2026.
 
-DJ STRAIGHT GIRL is a bass and techno artist based in Canada, with 38 gigs on soundcheck across Berlin and Vancouver. Often billed alongside JCow, Otto Vlotto and Pleasure Politics. Next up: Renate, Berlin on Fri 11 Dec.
+DJ STRAIGHT GIRL is a bass and techno artist based in Canada, with 39 gigs on soundcheck across Berlin and Vancouver. Often billed alongside JCow, Otto Vlotto and Pleasure Politics. Next up: Renate, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Renate | Berlin |
+| Sat, 12 Dec 2026 | Panke | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ DJ STRAIGHT GIRL is a bass and techno artist based in Canada, with 38 gigs on so
 
 JCow, Otto Vlotto, Pleasure Politics
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstraightgirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstraightgirl/)*

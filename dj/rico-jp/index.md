@@ -1,8 +1,8 @@
 # Rico (JP)
 
-Rico (JP) is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Bain, New York City on Thu, 3 Dec 2026.
+Rico (JP) is a electronic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Bain, New York City on Thu, 3 Dec 2026.
 
-Rico (JP) is an electronic artist based in Japan, with 2 gigs on soundcheck across New York City. Often billed alongside Jubilee, NIGELTHREETIMES and WADDLE. Next up: Le Bain, New York City on Thu 3 Dec.
+Rico (JP) is an electronic artist based in Japan, with 2 gigs on soundcheck across New York City. Often billed alongside ellie, Jubilee and NIGELTHREETIMES. Next up: Le Bain, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ Rico (JP) is an electronic artist based in Japan, with 2 gigs on soundcheck acro
 
 ## Shares bills with
 
-Jubilee, NIGELTHREETIMES, WADDLE
+ellie, Jubilee, NIGELTHREETIMES
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rico-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rico-jp/)*

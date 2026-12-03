@@ -1,8 +1,8 @@
 # Lotus Reaction
 
-Lotus Reaction is a IDM and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jasna 1, Warsaw on Fri, 18 Dec 2026.
+Lotus Reaction is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jasna 1, Warsaw on Fri, 18 Dec 2026.
 
-Lotus Reaction is an idm and electro artist based in Poland, with 13 gigs on soundcheck across Krakow and Warsaw. Often billed alongside internet destroyer, Richie Beige and KIKIMORA. Next up: Jasna 1, Warsaw on Fri 18 Dec.
+Lotus Reaction is an electro and experimental artist based in Poland, with 13 gigs on soundcheck across Krakow and Warsaw. Often billed alongside internet destroyer, Richie Beige and dzuma. Next up: Jasna 1, Warsaw on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lotus Reaction is an idm and electro artist based in Poland, with 13 gigs on sou
 
 ## Shares bills with
 
-internet destroyer, Richie Beige, KIKIMORA
+internet destroyer, Richie Beige, dzuma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lotusreaction/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lotusreaction/)*

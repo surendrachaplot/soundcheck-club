@@ -1,8 +1,8 @@
 # Baerg
 
-Baerg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+Baerg is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
-Baerg is a house and techno artist based in Switzerland, with 28 gigs on soundcheck across Berlin and Zurich. Often billed alongside Juli Lee, fabulus and Playlove. Next up: Kauz, Zurich on Fri 11 Dec.
+Baerg is a house and techno artist based in Switzerland, with 28 gigs on soundcheck across Berlin and Zurich. Often billed alongside fabulus, Juli Lee and Playlove. Next up: Kauz, Zurich on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Baerg is a house and techno artist based in Switzerland, with 28 gigs on soundch
 
 ## Shares bills with
 
-Juli Lee, fabulus, Playlove
+fabulus, Juli Lee, Playlove
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baerg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/baerg/)*

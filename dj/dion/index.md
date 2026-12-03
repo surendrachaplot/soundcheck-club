@@ -1,6 +1,6 @@
 # DIØN
 
-DIØN is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 19 Dec 2026.
+DIØN is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KABUL à GoGo, Utrecht on Sat, 19 Dec 2026.
 
 DIØN is a techno and house artist based in Netherlands, with 112 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Basel and 37 more. Often billed alongside Cynthia Spiering, Alignment and Shlømo. Next up: KABUL à GoGo, Utrecht on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ DIØN is a techno and house artist based in Netherlands, with 112 gigs on soundc
 
 Cynthia Spiering, Alignment, Shlømo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dion/)*

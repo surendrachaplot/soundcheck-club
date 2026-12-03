@@ -1,6 +1,6 @@
 # Jimin
 
-Jimin is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
+Jimin is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bunker, Turin on Mon, 7 Dec 2026.
 
 Jimin is a house and club artist based in South Korea, with 152 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 6 more. Often billed alongside Jesse You, Acidwork and FOI (SK). Next up: Bunker, Turin on Mon 7 Dec.
 
@@ -25,4 +25,4 @@ Jimin is a house and club artist based in South Korea, with 152 gigs on soundche
 
 Jesse You, Acidwork, FOI (SK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jimin/)*

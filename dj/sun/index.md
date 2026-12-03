@@ -1,8 +1,8 @@
 # DJ Sun
 
-DJ Sun is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
+DJ Sun is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 19 Dec 2026.
 
-DJ Sun is a techno and house artist based in Lithuania, with 5 gigs on soundcheck across Barcelona, Berlin, Geneva and Paris. Often billed alongside Miss Manu, ALI3N and Aaryon. Next up: Les Enfants Brillants, Barcelona on Sat 19 Dec.
+DJ Sun is a techno and house artist based in Lithuania, with 5 gigs on soundcheck across Barcelona, Berlin, Geneva and Paris. Often billed alongside Miss Manu, Aaryon and ALI3N. Next up: Les Enfants Brillants, Barcelona on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ DJ Sun is a techno and house artist based in Lithuania, with 5 gigs on soundchec
 
 ## Shares bills with
 
-Miss Manu, ALI3N, Aaryon
+Miss Manu, Aaryon, ALI3N
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sun/)*

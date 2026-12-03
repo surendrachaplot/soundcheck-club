@@ -1,13 +1,14 @@
 # Mimmo Errico
 
-Mimmo Errico is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Chorus Club, Rome on Sat, 5 Dec 2026.
+Mimmo Errico is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Akira Back Club , Rome on Fri, 4 Dec 2026.
 
-Mimmo Errico is a house and afro house artist based in Italy, with 51 gigs on soundcheck across Barcelona, Hannover, Ibiza and Los Angeles and 2 more. Often billed alongside Viktor Martini, Frank Master and Dexter. Next up: TBA - Chorus Club, Rome on Sat 5 Dec.
+Mimmo Errico is a house and afro house artist based in Italy, with 52 gigs on soundcheck across Barcelona, Hannover, Ibiza and Los Angeles and 2 more. Often billed alongside Viktor Martini, Frank Master and Dexter. Next up: TBA - Akira Back Club , Rome on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | TBA - Akira Back Club  | Rome |
 | Sat, 5 Dec 2026 | TBA - Chorus Club | Rome |
 
 ## Recently played
@@ -25,4 +26,4 @@ Mimmo Errico is a house and afro house artist based in Italy, with 51 gigs on so
 
 Viktor Martini, Frank Master, Dexter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimmoerrico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mimmoerrico/)*

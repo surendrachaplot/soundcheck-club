@@ -1,6 +1,6 @@
 # Sixth June
 
-Sixth June is a Post-Punk and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plan B, Malmo on Sat, 12 Dec 2026.
+Sixth June is a Post-Punk and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Plan B, Malmo on Sat, 12 Dec 2026.
 
 Sixth June is a post-punk and ebm artist based in Germany, with 8 gigs on soundcheck across Barcelona, Berlin, Bologna and Malmo and 2 more. Often billed alongside Helena Hauff, I-F and KOMPROMAT. Next up: Plan B, Malmo on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ Sixth June is a post-punk and ebm artist based in Germany, with 8 gigs on soundc
 
 Helena Hauff, I-F, KOMPROMAT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sixthjune/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sixthjune/)*

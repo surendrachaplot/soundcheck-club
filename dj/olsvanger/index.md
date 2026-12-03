@@ -1,14 +1,15 @@
 # Olsvangèr
 
-Olsvangèr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bogen 43, Berlin on Sun, 6 Dec 2026.
+Olsvangèr is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bogen 43, Berlin on Sun, 6 Dec 2026.
 
-Olsvangèr is a house and techno artist based in Germany, with 82 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 26 more. Often billed alongside MYKI, Niklas Wandt and Bijon. Next up: Bogen 43, Berlin on Sun 6 Dec.
+Olsvangèr is a house and techno artist based in Germany, with 83 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 27 more. Often billed alongside MYKI, Niklas Wandt and Bijon. Next up: Bogen 43, Berlin on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Bogen 43 | Berlin |
+| Fri, 18 Dec 2026 | Tokonoma Club | Frankfurt |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Olsvangèr is a house and techno artist based in Germany, with 82 gigs on soundc
 
 MYKI, Niklas Wandt, Bijon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olsvanger/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/olsvanger/)*

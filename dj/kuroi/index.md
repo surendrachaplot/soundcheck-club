@@ -1,6 +1,6 @@
 # Kuroi
 
-Kuroi is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
+Kuroi is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skin Club, Madrid on Sat, 5 Dec 2026.
 
 Kuroi is a techno and industrial artist based in Spain, with 23 gigs on soundcheck across Madrid. Often billed alongside MVPDJ, Dexphase and Reitze. Next up: Skin Club, Madrid on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Kuroi is a techno and industrial artist based in Spain, with 23 gigs on soundche
 
 MVPDJ, Dexphase, Reitze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuroi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kuroi/)*

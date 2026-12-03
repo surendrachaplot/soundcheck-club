@@ -1,8 +1,8 @@
 # Cotumo
 
-Cotumo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Wed, 16 Dec 2026.
+Cotumo is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Wed, 16 Dec 2026.
 
-Cotumo is a house and techno artist based in Germany, with 45 gigs on soundcheck across Berlin, Hamburg, Leipzig and Stuttgart. Often billed alongside Slurm McKenzie, Annina and BUTTCHIN. Next up: Zur Klappe, Berlin on Wed 16 Dec.
+Cotumo is a house and techno artist based in Germany, with 45 gigs on soundcheck across Berlin, Hamburg, Leipzig and Stuttgart. Often billed alongside Slurm McKenzie, Annina and Blank Vision. Next up: Zur Klappe, Berlin on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Cotumo is a house and techno artist based in Germany, with 45 gigs on soundcheck
 
 ## Shares bills with
 
-Slurm McKenzie, Annina, BUTTCHIN
+Slurm McKenzie, Annina, Blank Vision
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cotumo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cotumo/)*

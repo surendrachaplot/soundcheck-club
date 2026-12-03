@@ -1,6 +1,6 @@
 # WATARU
 
-WATARU is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Fri, 11 Dec 2026.
+WATARU is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Fri, 11 Dec 2026.
 
 WATARU is a techno and trance artist based in Japan, with 67 gigs on soundcheck across Lisbon, Osaka, Shanghai and Tokyo. Often billed alongside PONTA, HK. and Lemi. Next up: WOMB, Tokyo on Fri 11 Dec.
 
@@ -14,6 +14,7 @@ WATARU is a techno and trance artist based in Japan, with 67 gigs on soundcheck 
 
 ## Recently played
 
+- SEL OCTAGON TOKYO, Tokyo · Wed, 2 Dec 2026
 - SEL OCTAGON TOKYO, Tokyo · Mon, 30 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Sat, 28 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Sat, 21 Nov 2026
@@ -21,10 +22,9 @@ WATARU is a techno and trance artist based in Japan, with 67 gigs on soundcheck 
 - R Lounge, Tokyo · Sat, 7 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Sat, 7 Nov 2026
 - SEL OCTAGON TOKYO, Tokyo · Mon, 2 Nov 2026
-- SEL OCTAGON TOKYO, Tokyo · Mon, 26 Oct 2026
 
 ## Shares bills with
 
 PONTA, HK. (1), Lemi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wataru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wataru/)*

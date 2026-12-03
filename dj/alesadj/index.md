@@ -1,8 +1,8 @@
 # AlesaDJ
 
-AlesaDJ is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 33/45 Club, Valencia on Sat, 19 Dec 2026.
+AlesaDJ is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 33/45 Club, Valencia on Sat, 19 Dec 2026.
 
-AlesaDJ is an electronica and electro artist based in Spain, with 20 gigs on soundcheck across Barcelona, London, Madrid and Valencia. Often billed alongside OCKTIVE, Mundo D and Blue Hour. Next up: 33/45 Club, Valencia on Sat 19 Dec.
+AlesaDJ is an electro and electronica artist based in Spain, with 20 gigs on soundcheck across Barcelona, London, Madrid and Valencia. Often billed alongside OCKTIVE, Mundo D and Blue Hour. Next up: 33/45 Club, Valencia on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ AlesaDJ is an electronica and electro artist based in Spain, with 20 gigs on sou
 
 OCKTIVE, Mundo D, Blue Hour
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alesadj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alesadj/)*

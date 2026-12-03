@@ -1,6 +1,6 @@
 # YAMAREN
 
-YAMAREN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
+YAMAREN is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
 
 YAMAREN is a house and techno artist based in Japan, with 19 gigs on soundcheck across Milan and Tokyo. Often billed alongside Rei7801, Kurea and tnseei. Next up: Bonobo, Tokyo on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ YAMAREN is a house and techno artist based in Japan, with 19 gigs on soundcheck 
 
 Rei7801, Kurea, tnseei
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yamaren/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yamaren/)*

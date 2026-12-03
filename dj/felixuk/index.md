@@ -1,6 +1,6 @@
 # Félix (UK)
 
-Félix (UK) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Egg London, London on Fri, 18 Dec 2026.
+Félix (UK) is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Egg London, London on Fri, 18 Dec 2026.
 
 Félix (UK) is a tech house and house artist based in United Kingdom, with 21 gigs on soundcheck across Amsterdam, Bali, Barcelona and Ibiza and 1 more. Often billed alongside ACA (YU), Reelow and Dani Corberó. Next up: Egg London, London on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Félix (UK) is a tech house and house artist based in United Kingdom, with 21 gi
 
 ACA (YU), Reelow, Dani Corberó
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixuk/)*

@@ -1,8 +1,8 @@
 # Copes
 
-Copes is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at All My Friends, London on Sat, 19 Dec 2026.
+Copes is a House and Minimal artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at All My Friends, London on Sat, 19 Dec 2026.
 
-Copes is a house and tech house artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Darush, Edward and Free Zing. Next up: All My Friends, London on Sat 19 Dec.
+Copes is a house and minimal artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Darush, Edward and Free Zing. Next up: All My Friends, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -16,4 +16,4 @@ Copes is a house and tech house artist based in United Kingdom, with 3 gigs on s
 
 Darush, Edward, Free Zing
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/copes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/copes/)*

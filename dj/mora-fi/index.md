@@ -1,6 +1,6 @@
 # MORA (FI)
 
-MORA (FI) is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paramour, Brussels on Sat, 6 Feb 2027.
+MORA (FI) is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paramour, Brussels on Sat, 6 Feb 2027.
 
 MORA (FI) is a bass and baile funk artist based in Finland, with 59 gigs on soundcheck across Berlin, Brussels, Helsinki and Melbourne and 3 more. Often billed alongside KOFU, Max Jaarte and Katerina. Next up: Paramour, Brussels on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ MORA (FI) is a bass and baile funk artist based in Finland, with 59 gigs on soun
 
 KOFU, Max Jaarte, Katerina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mora-fi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mora-fi/)*

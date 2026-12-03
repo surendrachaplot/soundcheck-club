@@ -1,6 +1,6 @@
 # Sopar
 
-Sopar is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NQ JPN, London on Fri, 4 Dec 2026.
+Sopar is a House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NQ JPN, London on Fri, 4 Dec 2026.
 
 Sopar is a house and minimal techno artist based in France, with 19 gigs on soundcheck across Brussels, London, Valencia and Vienna. Often billed alongside ĚMǓ, IP Man and NAD!NE. Next up: NQ JPN, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Sopar is a house and minimal techno artist based in France, with 19 gigs on soun
 
 ĚMǓ (1), IP Man, NAD!NE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sopar/)*

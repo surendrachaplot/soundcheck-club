@@ -1,6 +1,6 @@
 # CESAR ALMENA
 
-CESAR ALMENA is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
+CESAR ALMENA is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
 
 CESAR ALMENA is a techno and tech house artist based in Spain, with 77 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and Lisbon and 4 more. Often billed alongside Nuke, Parsa Jafari and Raul Ortiz. Next up: Fabrik, Madrid on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ CESAR ALMENA is a techno and tech house artist based in Spain, with 77 gigs on s
 
 Nuke, Parsa Jafari, Raul Ortiz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesaralmena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesaralmena/)*

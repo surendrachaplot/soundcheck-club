@@ -1,8 +1,8 @@
 # Lucas Depta
 
-Lucas Depta is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Fri, 11 Dec 2026.
+Lucas Depta is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Fri, 11 Dec 2026.
 
-Lucas Depta is a house and electro artist based in Germany, with 16 gigs on soundcheck across Berlin, Cologne and Stuttgart. Often billed alongside Violetta (DE), Rødhåd and bb:fm. Next up: Paloma, Berlin on Fri 11 Dec.
+Lucas Depta is a house and electro artist based in Germany, with 16 gigs on soundcheck across Berlin, Cologne and Stuttgart. Often billed alongside Violetta (DE), bb:fm and Rødhåd. Next up: Paloma, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lucas Depta is a house and electro artist based in Germany, with 16 gigs on soun
 
 ## Shares bills with
 
-Violetta (DE), Rødhåd, bb:fm
+Violetta (DE), bb:fm, Rødhåd
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucasdepta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucasdepta/)*

@@ -1,6 +1,6 @@
 # Sonicare
 
-Sonicare is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
+Sonicare is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 工gong, Chengdu on Sat, 5 Dec 2026.
 
 Sonicare is a bass and techno artist based in China, with 48 gigs on soundcheck across Beijing, Chengdu, Shanghai and Shenzhen. Often billed alongside SeventyMaos, Sanyo and DJ Pex. Next up: 工gong, Chengdu on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sonicare is a bass and techno artist based in China, with 48 gigs on soundcheck 
 
 SeventyMaos, Sanyo, DJ Pex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonicare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sonicare/)*

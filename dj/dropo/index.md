@@ -1,6 +1,6 @@
 # DROPO
 
-DROPO is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Sun, 6 Dec 2026.
+DROPO is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Sun, 6 Dec 2026.
 
 DROPO is a house and disco artist based in United States of America, with 49 gigs on soundcheck across Mexico City, New York City and Washington DC. Often billed alongside DJ Dawson, Mitch Ferrino and Boomer Banks. Next up: Club Rawhide, New York City on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ DROPO is a house and disco artist based in United States of America, with 49 gig
 
 DJ Dawson, Mitch Ferrino, Boomer Banks
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dropo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dropo/)*

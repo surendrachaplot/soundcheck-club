@@ -1,6 +1,6 @@
 # Zjoso
 
-Zjoso is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
+Zjoso is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at New Guernica, Melbourne on Fri, 11 Dec 2026.
 
 Zjoso is a house and deep house artist based in Australia, with 106 gigs on soundcheck across Amsterdam, Bangkok, Berlin and Brisbane and 9 more. Often billed alongside Zepherin Saint, DJ JNETT and Adriana. Next up: New Guernica, Melbourne on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Zjoso is a house and deep house artist based in Australia, with 106 gigs on soun
 
 Zepherin Saint, DJ JNETT, Adriana (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zjoso/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zjoso/)*

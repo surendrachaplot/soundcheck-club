@@ -1,13 +1,14 @@
 # NEGRACONDA
 
-NEGRACONDA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CHICO, Mexico City on Sat, 26 Dec 2026.
+NEGRACONDA is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Levu VIP, Mexico City on Fri, 25 Dec 2026.
 
-NEGRACONDA is a techno and house artist based in Mexico, with 89 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Magnolia Coronado, Bruja Prieta and Enya Botello. Next up: CHICO, Mexico City on Sat 26 Dec.
+NEGRACONDA is a techno and club artist based in Mexico, with 90 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 10 more. Often billed alongside Magnolia Coronado, Bruja Prieta and Enya Botello. Next up: Levu VIP, Mexico City on Fri 25 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 25 Dec 2026 | Levu VIP | Mexico City |
 | Sat, 26 Dec 2026 | CHICO | Mexico City |
 
 ## Recently played
@@ -25,4 +26,4 @@ NEGRACONDA is a techno and house artist based in Mexico, with 89 gigs on soundch
 
 Magnolia Coronado, Bruja Prieta, Enya Botello
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negraconda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/negraconda/)*

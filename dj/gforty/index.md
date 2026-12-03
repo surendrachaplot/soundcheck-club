@@ -1,6 +1,6 @@
 # Gforty
 
-Gforty is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
+Gforty is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Sat, 12 Dec 2026.
 
 Gforty is a techno and house artist based in Germany, with 23 gigs on soundcheck across Berlin and Hannover. Often billed alongside Guido Iacovitti, Bconscious and Jezero. Next up: Crack Bellmer, Berlin on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Gforty is a techno and house artist based in Germany, with 23 gigs on soundcheck
 
 Guido Iacovitti, Bconscious, Jezero
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gforty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gforty/)*

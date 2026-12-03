@@ -1,6 +1,6 @@
 # JAXX TMS
 
-JAXX TMS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rosegarden, Berlin on Sat, 5 Dec 2026.
+JAXX TMS is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rosegarden, Berlin on Sat, 5 Dec 2026.
 
 JAXX TMS is a house and techno artist based in Germany, with 105 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 12 more. Often billed alongside yung_womb, SLIC Unit and DJ Westfa. Next up: Rosegarden, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ JAXX TMS is a house and techno artist based in Germany, with 105 gigs on soundch
 
 yung_womb, SLIC Unit, DJ Westfa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaxxtms/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaxxtms/)*

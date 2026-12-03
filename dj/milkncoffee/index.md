@@ -1,6 +1,6 @@
 # Milk N Coffee
 
-Milk N Coffee is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
+Milk N Coffee is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Thu, 31 Dec 2026.
 
 Milk N Coffee is a techno and tech house artist based in Germany, with 45 gigs on soundcheck across Berlin. Often billed alongside Somaphon, Rene Oldenburg and Somaphon Frequenzfreunde Berlin. Next up: Der Weiße Hase, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Milk N Coffee is a techno and tech house artist based in Germany, with 45 gigs o
 
 Somaphon, Rene Oldenburg, Somaphon Frequenzfreunde Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milkncoffee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milkncoffee/)*

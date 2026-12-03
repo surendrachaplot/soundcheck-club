@@ -1,8 +1,8 @@
 # Ricky Kelsey
 
-Ricky Kelsey is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 93 Feet East, London on Sat, 19 Dec 2026.
+Ricky Kelsey is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 93 Feet East, London on Sat, 19 Dec 2026.
 
-Ricky Kelsey is a techno and tech house artist based in United Kingdom, with 5 gigs on soundcheck across London and South East. Often billed alongside William James, @cookie and Because of Art. Next up: 93 Feet East, London on Sat 19 Dec.
+Ricky Kelsey is a techno and acid artist based in United Kingdom, with 5 gigs on soundcheck across London and South East. Often billed alongside William James, @cookie and Because of Art. Next up: 93 Feet East, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Ricky Kelsey is a techno and tech house artist based in United Kingdom, with 5 g
 
 William James, @cookie, Because of Art
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickykelsey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rickykelsey/)*

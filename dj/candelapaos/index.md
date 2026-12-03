@@ -1,8 +1,8 @@
 # Candela Paos
 
-Candela Paos is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
+Candela Paos is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inklub Madrid, Madrid on Mon, 7 Dec 2026.
 
-Candela Paos is a techno and ebm artist, with 13 gigs on soundcheck across Madrid. Often billed alongside Kamboya, OXNA and Null Pointer. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
+Candela Paos is a techno and acid artist, with 13 gigs on soundcheck across Madrid. Often billed alongside Kamboya, OXNA and Null Pointer. Next up: Inklub Madrid, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Candela Paos is a techno and ebm artist, with 13 gigs on soundcheck across Madri
 
 Kamboya, OXNA, Null Pointer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/candelapaos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/candelapaos/)*

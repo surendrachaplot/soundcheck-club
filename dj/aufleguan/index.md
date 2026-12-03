@@ -1,8 +1,8 @@
 # aufleguan
 
-aufleguan is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Import Export, Munich on Fri, 15 Jan 2027.
+aufleguan is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Import Export, Munich on Fri, 15 Jan 2027.
 
-aufleguan is a techno and progressive house artist based in Germany, with 6 gigs on soundcheck across Munich. Often billed alongside Mr. Stampftech, midimal and Morph Kollektiv. Next up: Import Export, Munich on Fri 15 Jan.
+aufleguan is a techno and acid artist based in Germany, with 6 gigs on soundcheck across Munich. Often billed alongside midimal, Mr. Stampftech and Morph Kollektiv. Next up: Import Export, Munich on Fri 15 Jan.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ aufleguan is a techno and progressive house artist based in Germany, with 6 gigs
 
 ## Shares bills with
 
-Mr. Stampftech, midimal, Morph Kollektiv
+midimal, Mr. Stampftech, Morph Kollektiv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aufleguan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aufleguan/)*

@@ -1,6 +1,6 @@
 # 7833 Soundlab
 
-7833 Soundlab is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "PÜR Society presents: THE SOUND OF Ü" on Fri, 11 Dec 2026.
+7833 Soundlab is a music venue in Barcelona with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "PÜR Society presents: THE SOUND OF Ü" on Fri, 11 Dec 2026.
 
 7833 Soundlab is a music venue in Barcelona listed on soundcheck. 4 upcoming gigs, with line-ups including BRU ON, Dictent Vroom, Elwei and KARI (Ø) and 2 more. See dates, start times and who's playing. Carrer Ferlandina 29, Barcelona, 08001, Espanya.
 
@@ -17,4 +17,4 @@
 
 Carrer Ferlandina 29, Barcelona, 08001, Espanya, Barcelona
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/7833-soundlab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/barcelona/club/7833-soundlab/)*

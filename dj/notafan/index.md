@@ -1,6 +1,6 @@
 # Not A Fan
 
-Not A Fan is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Not A Fan is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 Not A Fan is a house artist based in Netherlands, with 19 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Bonne Reijn, Doppelgang and Slimfit. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Not A Fan is a house artist based in Netherlands, with 19 gigs on soundcheck acr
 
 Bonne Reijn, Doppelgang, Slimfit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notafan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notafan/)*

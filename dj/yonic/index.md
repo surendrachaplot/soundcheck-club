@@ -1,8 +1,8 @@
 # Yonic
 
-Yonic is a Jungle and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at PIP Den Haag, The Hague on Sat, 5 Dec 2026.
+Yonic is a Afro House and Balearic artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at PIP Den Haag, The Hague on Sat, 5 Dec 2026.
 
-Yonic is a jungle and electronica artist based in Netherlands, with 5 gigs on soundcheck across Athens, Manchester, Manila and Medellin and 1 more. Often billed alongside Amir, CHEX and Daccach. Next up: PIP Den Haag, The Hague on Sat 5 Dec.
+Yonic is an afro house and balearic artist based in Netherlands, with 6 gigs on soundcheck across Athens, Edinburgh, Manchester and Manila and 2 more. Often billed alongside Amir, Buckfast Barbie and CHEX. Next up: PIP Den Haag, The Hague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Yonic is a jungle and electronica artist based in Netherlands, with 5 gigs on so
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | PIP Den Haag | The Hague |
 | Sat, 19 Dec 2026 | Athens Conservatoire - Ωδείον Αθηνών | Athens |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 
 ## Recently played
 
@@ -19,6 +20,6 @@ Yonic is a jungle and electronica artist based in Netherlands, with 5 gigs on so
 
 ## Shares bills with
 
-Amir, CHEX, Daccach
+Amir, Buckfast Barbie, CHEX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yonic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yonic/)*

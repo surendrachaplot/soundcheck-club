@@ -1,13 +1,14 @@
 # The Bradley Way
 
-The Bradley Way is a Afrobeat and Hip-Hop artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hotel Downtown Mexico, Mexico City on Thu, 31 Dec 2026.
+The Bradley Way is a Hip-Hop and Afrobeat artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Eje Central Lázaro Cárdenas 85 CDMX, Mexico City on Fri, 18 Dec 2026.
 
-The Bradley Way is an afrobeat and hip-hop artist based in United States of America, with 8 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, Jilli P and Black Daria. Next up: Hotel Downtown Mexico, Mexico City on Thu 31 Dec.
+The Bradley Way is a hip-hop and afrobeat artist based in United States of America, with 9 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, Jilli P and Black Daria. Next up: TBA - Eje Central Lázaro Cárdenas 85 CDMX, Mexico City on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 18 Dec 2026 | TBA - Eje Central Lázaro Cárdenas 85 CDMX | Mexico City |
 | Thu, 31 Dec 2026 | Hotel Downtown Mexico | Mexico City |
 | Sat, 2 Jan 2027 | Revo Rooftop | Mexico City |
 
@@ -24,4 +25,4 @@ The Bradley Way is an afrobeat and hip-hop artist based in United States of Amer
 
 Dj Dizam, Jilli P, Black Daria
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebradleyway/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thebradleyway/)*

@@ -1,6 +1,6 @@
 # Cabaret Voltaire
 
-Cabaret Voltaire is a music venue in Edinburgh with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "All My Friends Day Disco" on Sat, 5 Dec 2026.
+Cabaret Voltaire is a music venue in Edinburgh with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "All My Friends Day Disco" on Sat, 5 Dec 2026.
 
 Cabaret Voltaire is a music venue in Edinburgh listed on soundcheck. 8 upcoming gigs, with line-ups including Jansons, Kitty Hall, Owen Mandale and sim0ne and 1 more. See dates, start times and who's playing. 36-38 Blair St; Edinburgh, EH1 1QR; Scotland; United Kingdom.
 
@@ -21,4 +21,4 @@ Cabaret Voltaire is a music venue in Edinburgh listed on soundcheck. 8 upcoming 
 
 36-38 Blair St; Edinburgh, EH1 1QR; Scotland; United Kingdom, Edinburgh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/cabaret-voltaire/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/edinburgh/club/cabaret-voltaire/)*

@@ -1,8 +1,8 @@
 # Cherry Distress
 
-Cherry Distress is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Red Jasper Cabaret Theatre, Athens on Sat, 5 Dec 2026.
+Cherry Distress is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Red Jasper Cabaret Theatre, Athens on Sat, 5 Dec 2026.
 
-Cherry Distress is a house and club artist based in Greece, with 33 gigs on soundcheck across Athens, Berlin and Hamburg. Often billed alongside ClubKid, Miss Trouli and ZANNT. Next up: Red Jasper Cabaret Theatre, Athens on Sat 5 Dec.
+Cherry Distress is a house and acid artist based in Greece, with 33 gigs on soundcheck across Athens, Berlin and Hamburg. Often billed alongside ClubKid, Miss Trouli and ZANNT. Next up: Red Jasper Cabaret Theatre, Athens on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Cherry Distress is a house and club artist based in Greece, with 33 gigs on soun
 
 ClubKid, Miss Trouli, ZANNT
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherrydistress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cherrydistress/)*

@@ -1,8 +1,8 @@
 # JULESMCKOOLS
 
-JULESMCKOOLS is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mood Ring, New York City on Wed, 2 Dec 2026.
+JULESMCKOOLS is a Breakbeat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mood Ring, New York City on Wed, 2 Dec 2026.
 
-JULESMCKOOLS is a house and breakbeat artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside GUAVA (BK), Ah Dek and Lilflower. Next up: Mood Ring, New York City on Wed 2 Dec.
+JULESMCKOOLS is a breakbeat and house artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside GUAVA (BK), Ah Dek and Lilflower. Next up: Mood Ring, New York City on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -12,6 +12,7 @@ JULESMCKOOLS is a house and breakbeat artist based in United States of America, 
 
 ## Recently played
 
+- Mood Ring, New York City · Wed, 2 Dec 2026
 - Alphaville, New York City · Sat, 3 Oct 2026
 - Alphaville, New York City · Sat, 5 Sept 2026
 - Alphaville, New York City · Sat, 8 Aug 2026
@@ -22,4 +23,4 @@ JULESMCKOOLS is a house and breakbeat artist based in United States of America, 
 
 GUAVA (BK), Ah Dek, Lilflower
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julesmckools/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julesmckools/)*

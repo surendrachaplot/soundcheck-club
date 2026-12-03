@@ -1,8 +1,8 @@
 # Purrdition
 
-Purrdition is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 11 Dec 2026.
+Purrdition is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Grelle Forelle, Vienna on Fri, 11 Dec 2026.
 
-Purrdition is a techno and minimal techno artist based in Austria, with 37 gigs on soundcheck across Berlin, Prague and Vienna. Often billed alongside Alecid, Anni Herzer and NESS T. Next up: Grelle Forelle, Vienna on Fri 11 Dec.
+Purrdition is a techno and drum & bass artist based in Austria, with 37 gigs on soundcheck across Berlin, Prague and Vienna. Often billed alongside Alecid, Anni Herzer and NESS T. Next up: Grelle Forelle, Vienna on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Purrdition is a techno and minimal techno artist based in Austria, with 37 gigs 
 
 Alecid, Anni Herzer, NESS T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purrdition/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/purrdition/)*

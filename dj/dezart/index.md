@@ -1,8 +1,8 @@
 # Dezart
 
-Dezart is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Grand Sud, Lille on Fri, 18 Dec 2026.
+Dezart is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Grand Sud, Lille on Fri, 18 Dec 2026.
 
-Dezart is a techno and house artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Lille and Utrecht. Often billed alongside Abr., Afem Syko and Britney Speed (FR). Next up: Le Grand Sud, Lille on Fri 18 Dec.
+Dezart is a techno and house artist based in Netherlands, with 5 gigs on soundcheck across Amsterdam, Lille and Utrecht. Often billed alongside a51d_with_f, Abr. and Afem Syko. Next up: Le Grand Sud, Lille on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Dezart is a techno and house artist based in Netherlands, with 5 gigs on soundch
 
 ## Shares bills with
 
-Abr., Afem Syko, Britney Speed (FR)
+a51d_with_f, Abr., Afem Syko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dezart/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dezart/)*

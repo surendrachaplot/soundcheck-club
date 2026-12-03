@@ -1,6 +1,6 @@
 # VSSL
 
-VSSL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Fri, 18 Dec 2026.
+VSSL is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Fri, 18 Dec 2026.
 
 VSSL is a techno and house artist based in Germany, with 54 gigs on soundcheck across Berlin, Dortmund / Essen, Munich and Stuttgart and 2 more. Often billed alongside Arcann, Reduks and Alicea. Next up: Rote Sonne, Munich on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ VSSL is a techno and house artist based in Germany, with 54 gigs on soundcheck a
 
 Arcann, Reduks, Alicea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vssl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vssl/)*

@@ -1,6 +1,6 @@
 # Bours?
 
-Bours? is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Tue, 8 Dec 2026.
+Bours? is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Tue, 8 Dec 2026.
 
 Bours? is a techno and trance artist based in France, with 124 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Barcelona and 46 more. Often billed alongside The Chronics, ØTTA and Alex Nantaya. Next up: OXI, Berlin on Tue 8 Dec.
 
@@ -25,4 +25,4 @@ Bours? is a techno and trance artist based in France, with 124 gigs on soundchec
 
 The Chronics, ØTTA, Alex Nantaya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bours/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bours/)*

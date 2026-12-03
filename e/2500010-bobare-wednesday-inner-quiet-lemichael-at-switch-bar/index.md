@@ -1,6 +1,6 @@
 # Bobare Wednesday: inner quiet / LeMichael at Switch Bar
 
-Bobare Wednesday: inner quiet / LeMichael at Switch Bar on Wed 3 Mar, Barcelona. 2 artists: inner quiet and LeMichael. See the line-up on soundcheck.
+Bobare Wednesday: inner quiet / LeMichael at Switch Bar on Wed 3 Mar, Barcelona. 2 artists: inner quiet and LeMichael. Electronica. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |

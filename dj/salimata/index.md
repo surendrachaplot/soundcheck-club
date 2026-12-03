@@ -1,6 +1,6 @@
 # SALIMATA
 
-SALIMATA is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Schlegel Kultur Club, Bochum on Sat, 19 Dec 2026.
+SALIMATA is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Schlegel Kultur Club, Bochum on Sat, 19 Dec 2026.
 
 SALIMATA is a house and afro house artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Berlin, Bochum and Cologne and 8 more. Often billed alongside JANE RYSE, KimPalm and Carl Bergé. Next up: Schlegel Kultur Club, Bochum on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ SALIMATA is a house and afro house artist based in Germany, with 62 gigs on soun
 
 JANE RYSE, KimPalm, Carl Bergé
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salimata/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/salimata/)*

@@ -1,6 +1,6 @@
 # Elijah Minnelli
 
-Elijah Minnelli is a Dub and Experimental artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lubber Fiend, Newcastle on Sat, 12 Dec 2026.
+Elijah Minnelli is a Dub and Experimental artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lubber Fiend, Newcastle on Sat, 12 Dec 2026.
 
 Elijah Minnelli is a dub and experimental artist based in United Kingdom, with 30 gigs on soundcheck across Amsterdam, Bristol, Brussels and Edinburgh and 8 more. Often billed alongside i-sha, Hermeneia and Al Wootton. Next up: The Lubber Fiend, Newcastle on Sat 12 Dec.
 
@@ -30,4 +30,4 @@ Elijah Minnelli is a dub and experimental artist based in United Kingdom, with 3
 
 i-sha, Hermeneia, Al Wootton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elijahminnelli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elijahminnelli/)*

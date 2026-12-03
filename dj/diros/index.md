@@ -1,6 +1,6 @@
 # DIROS
 
-DIROS is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skyfall Cocktail Club, Barcelona on Thu, 31 Dec 2026.
+DIROS is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skyfall Cocktail Club, Barcelona on Thu, 31 Dec 2026.
 
 DIROS is a tech house and house artist based in Spain, with 67 gigs on soundcheck across Amsterdam and Barcelona. Often billed alongside Rubenus, Jon Peña and Pau Guilera. Next up: Skyfall Cocktail Club, Barcelona on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ DIROS is a tech house and house artist based in Spain, with 67 gigs on soundchec
 
 Rubenus, Jon Peña, Pau Guilera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diros/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diros/)*

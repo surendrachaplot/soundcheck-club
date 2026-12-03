@@ -1,8 +1,8 @@
 # mymy
 
-mymy is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
+mymy is a Club and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
 
-mymy is a club and baile funk artist based in United States of America, with 33 gigs on soundcheck across Mexico City and San Francisco/Oakland. Often billed alongside QUEENIE (US), Sánlo and Zan. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
+mymy is a club and baile funk artist based in United States of America, with 33 gigs on soundcheck across Mexico City and San Francisco/Oakland. Often billed alongside QUEENIE (US), Sánlo and felipe d. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ mymy is a club and baile funk artist based in United States of America, with 33 
 
 ## Shares bills with
 
-QUEENIE (US), Sánlo, Zan (1)
+QUEENIE (US), Sánlo, felipe d
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mymy-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mymy-us/)*

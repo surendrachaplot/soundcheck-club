@@ -1,8 +1,8 @@
 # SOFIYA V
 
-SOFIYA V is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Greenpoint, New York City on Sat, 5 Dec 2026.
+SOFIYA V is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Greenpoint, New York City on Sat, 5 Dec 2026.
 
-SOFIYA V is a techno and house artist based in United States of America, with 13 gigs on soundcheck across New York City. Often billed alongside Iggy Nuclear, Preacher's Daughter and Conduit. Next up: TBA - Greenpoint, New York City on Sat 5 Dec.
+SOFIYA V is a techno and ambient artist based in United States of America, with 13 gigs on soundcheck across New York City. Often billed alongside Iggy Nuclear, Preacher's Daughter and Conduit. Next up: TBA - Greenpoint, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SOFIYA V is a techno and house artist based in United States of America, with 13
 
 Iggy Nuclear, Preacher's Daughter, Conduit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiyav/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sofiyav/)*

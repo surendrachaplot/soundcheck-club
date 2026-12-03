@@ -1,8 +1,8 @@
 # EÒNAN
 
-EÒNAN is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
+EÒNAN is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
-EÒNAN is a techno and electronica artist based in Germany, with 15 gigs on soundcheck across Berlin, New York City and Thessaloniki. Often billed alongside Young Male, Bokaric and Kangding Ray. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
+EÒNAN is a techno and ambient artist based in Germany, with 15 gigs on soundcheck across Berlin, New York City and Thessaloniki. Often billed alongside Young Male, Bokaric and Kangding Ray. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ EÒNAN is a techno and electronica artist based in Germany, with 15 gigs on soun
 
 Young Male, Bokaric, Kangding Ray
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eonan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eonan/)*

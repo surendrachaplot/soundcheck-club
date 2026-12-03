@@ -1,6 +1,6 @@
 # Phillie P
 
-Phillie P is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lift Beograd, Belgrade on Fri, 11 Dec 2026.
+Phillie P is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lift Beograd, Belgrade on Fri, 11 Dec 2026.
 
 Phillie P is a house and bass artist based in Serbia, with 33 gigs on soundcheck across Amsterdam, Belgrade, Croatia and Tokyo and 1 more. Often billed alongside Feloneezy, Stevie Whisper and SAUD. Next up: Lift Beograd, Belgrade on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Phillie P is a house and bass artist based in Serbia, with 33 gigs on soundcheck
 
 Feloneezy, Stevie Whisper, SAUD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philliep/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/philliep/)*

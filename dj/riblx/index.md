@@ -1,8 +1,8 @@
 # RIBLX
 
-RIBLX is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Department 184, Milan on Sat, 5 Dec 2026.
+RIBLX is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Department 184, Milan on Sat, 5 Dec 2026.
 
-RIBLX is a techno and house artist based in Italy, with 13 gigs on soundcheck across Milan and Tirana. Often billed alongside MISERIA, FRANCESCO GUZZO and Münich. Next up: Department 184, Milan on Sat 5 Dec.
+RIBLX is a techno and electronica artist based in Italy, with 13 gigs on soundcheck across Milan and Tirana. Often billed alongside MISERIA, FRANCESCO GUZZO and Münich. Next up: Department 184, Milan on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ RIBLX is a techno and house artist based in Italy, with 13 gigs on soundcheck ac
 
 MISERIA, FRANCESCO GUZZO, Münich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riblx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/riblx/)*

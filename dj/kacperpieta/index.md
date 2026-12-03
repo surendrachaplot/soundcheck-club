@@ -1,6 +1,6 @@
 # Kacper Pieta
 
-Kacper Pieta is a Disco and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at New Wave Ramen, Manchester on Fri, 4 Dec 2026.
+Kacper Pieta is a Disco and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at New Wave Ramen, Manchester on Fri, 4 Dec 2026.
 
 Kacper Pieta is a disco and balearic artist based in United Kingdom, with 32 gigs on soundcheck across Edinburgh, Glasgow, London and Madrid and 4 more. Often billed alongside Andrea Montalto, Dazzle Drums and Shelle.y. Next up: New Wave Ramen, Manchester on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Kacper Pieta is a disco and balearic artist based in United Kingdom, with 32 gig
 
 Andrea Montalto, Dazzle Drums, Shelle.y
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kacperpieta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kacperpieta/)*

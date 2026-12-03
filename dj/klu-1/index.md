@@ -1,6 +1,6 @@
 # klu (1)
 
-klu (1) is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Sat, 5 Dec 2026.
+klu (1) is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawnshop, Taipei on Sat, 5 Dec 2026.
 
 klu is a disco and house artist based in United States of America, with 29 gigs on soundcheck across Bangkok, Berlin and Taipei. Often billed alongside Pocari Sweaty, LYM and Diskonnected. Next up: Pawnshop, Taipei on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ klu is a disco and house artist based in United States of America, with 29 gigs 
 
 Pocari Sweaty, LYM (2), Diskonnected
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klu-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/klu-1/)*

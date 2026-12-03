@@ -1,8 +1,8 @@
 # ALEX GOODCAT
 
-ALEX GOODCAT is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+ALEX GOODCAT is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-ALEX GOODCAT is a house and tech house artist based in United States of America, with 13 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Mode Leeloo, HIDRA and Papa Lu. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+ALEX GOODCAT is a house and afro house artist based in United States of America, with 13 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Mode Leeloo, HIDRA and Papa Lu. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ALEX GOODCAT is a house and tech house artist based in United States of America,
 
 Mode Leeloo, HIDRA, Papa Lu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexgoodcat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alexgoodcat/)*

@@ -1,8 +1,8 @@
 # Takenbymarshall
 
-Takenbymarshall is a Hardcore and Breakcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vauxhall Arches, London on Fri, 11 Dec 2026.
+Takenbymarshall is a Hardcore and Breakcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vauxhall Arches, London on Fri, 11 Dec 2026.
 
-Takenbymarshall is a hardcore and breakcore artist based in United Kingdom, with 50 gigs on soundcheck across Bangkok, Glasgow, London and Manchester. Often billed alongside Compulsive Leia, alterum and it_dont_Matt.er. Next up: Vauxhall Arches, London on Fri 11 Dec.
+Takenbymarshall is a hardcore and breakcore artist based in United Kingdom, with 50 gigs on soundcheck across Bangkok, Glasgow, London and Manchester. Often billed alongside alterum, Compulsive Leia and it_dont_Matt.er. Next up: Vauxhall Arches, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Takenbymarshall is a hardcore and breakcore artist based in United Kingdom, with
 
 ## Shares bills with
 
-Compulsive Leia, alterum, it_dont_Matt.er
+alterum, Compulsive Leia, it_dont_Matt.er
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takenbymarshall/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takenbymarshall/)*

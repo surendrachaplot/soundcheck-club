@@ -1,6 +1,6 @@
 # Smudge
 
-Smudge is a Balearic and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Munster Munch, London on Sat, 5 Dec 2026.
+Smudge is a Balearic and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Munster Munch, London on Sat, 5 Dec 2026.
 
 Smudge is a balearic and funk / soul artist based in United Kingdom, with 23 gigs on soundcheck across Bangkok, Edinburgh, Hanoi and Ho Chi Minh City and 2 more. Often billed alongside ADHDj (UK), Bernie Connor and Blackromeo. Next up: Munster Munch, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Smudge is a balearic and funk / soul artist based in United Kingdom, with 23 gig
 
 ADHDj (UK), Bernie Connor, Blackromeo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smudgemci/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smudgemci/)*

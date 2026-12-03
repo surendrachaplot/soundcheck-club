@@ -1,6 +1,6 @@
 # Zerø
 
-Zerø is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
+Zerø is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cieloterra, Rome on Fri, 25 Dec 2026.
 
 Zerø is a techno and house artist based in Italy, with 82 gigs on soundcheck across London, Naples, Rome and Tokyo and 1 more. Often billed alongside Fabrizio Sala, Giorgio Gigli and 000vda. Next up: Cieloterra, Rome on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Zerø is a techno and house artist based in Italy, with 82 gigs on soundcheck ac
 
 Fabrizio Sala, Giorgio Gigli, 000vda
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zer0/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zer0/)*

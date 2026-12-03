@@ -1,8 +1,8 @@
 # ICX (DE)
 
-ICX (DE) is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Fri, 4 Dec 2026.
+ICX (DE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garagen, Cologne on Fri, 4 Dec 2026.
 
-ICX (DE) is a trance and techno artist based in Germany, with 5 gigs on soundcheck across Berlin, Cologne and Leipzig. Often billed alongside HOTBOI2300, PANACOTTA and Anuuk. Next up: Garagen, Cologne on Fri 4 Dec.
+ICX (DE) is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Berlin, Cologne and Leipzig. Often billed alongside HOTBOI2300, PANACOTTA and Anuuk. Next up: Garagen, Cologne on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ ICX (DE) is a trance and techno artist based in Germany, with 5 gigs on soundche
 
 HOTBOI2300, PANACOTTA, Anuuk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/icx-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/icx-de/)*

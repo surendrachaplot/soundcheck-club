@@ -1,6 +1,6 @@
 # Martin Balladares
 
-Martin Balladares is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
+Martin Balladares is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Florida Park, Madrid on Sun, 13 Dec 2026.
 
 Martin Balladares is a house and electronica artist based in Spain, with 18 gigs on soundcheck across Madrid and New York City. Often billed alongside Foie Gras, Tania Vulcano and AGELESS. Next up: Florida Park, Madrid on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Martin Balladares is a house and electronica artist based in Spain, with 18 gigs
 
 Foie Gras, Tania Vulcano, AGELESS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinballadares/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martinballadares/)*

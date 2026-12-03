@@ -1,8 +1,8 @@
 # Sci-Fi Noemi
 
-Sci-Fi Noemi is a Jungle and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Sun, 20 Dec 2026.
+Sci-Fi Noemi is a Jungle and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Triangle, Osaka on Sun, 20 Dec 2026.
 
-Sci-Fi Noemi is a jungle and techno artist based in Japan, with 15 gigs on soundcheck across Dublin, Osaka and Tokyo. Often billed alongside ATM, MileZ and Aliceyuki. Next up: Triangle, Osaka on Sun 20 Dec.
+Sci-Fi Noemi is a jungle and hardcore artist based in Japan, with 15 gigs on soundcheck across Dublin, Osaka and Tokyo. Often billed alongside ATM, MileZ and Aliceyuki. Next up: Triangle, Osaka on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ Sci-Fi Noemi is a jungle and techno artist based in Japan, with 15 gigs on sound
 
 ATM, MileZ, Aliceyuki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scifinoemi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/scifinoemi/)*

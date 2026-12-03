@@ -1,6 +1,6 @@
 # UNCL Mike
 
-UNCL Mike is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Harmony Cafe, Toronto on Thu, 31 Dec 2026.
+UNCL Mike is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Harmony Cafe, Toronto on Thu, 31 Dec 2026.
 
 UNCL Mike is a techno and tech house artist based in Canada, with 10 gigs on soundcheck across Montreal and Toronto. Often billed alongside 'PAVV', Kaylub and Naturalhigh. Next up: The Harmony Cafe, Toronto on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ UNCL Mike is a techno and tech house artist based in Canada, with 10 gigs on sou
 
 'PAVV', Kaylub, Naturalhigh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unclmike/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unclmike/)*

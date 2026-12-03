@@ -1,6 +1,6 @@
 # Melkweg
 
-Melkweg is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Romare (live)" on Thu, 3 Dec 2026.
+Melkweg is a music venue in Amsterdam with 21 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Romare (live)" on Thu, 3 Dec 2026.
 
 Melkweg is a music venue in Amsterdam listed on soundcheck. 21 upcoming gigs, with line-ups including A.R.T., Badlokk, Devereaux 85 and Dexon and 2 more. See dates, start times and who's playing. Lijnbaansgracht 234/a, 1017 Binnenstad, Amsterdam.
 
@@ -23,4 +23,4 @@ Melkweg is a music venue in Amsterdam listed on soundcheck. 21 upcoming gigs, wi
 
 Lijnbaansgracht 234/a, 1017 Binnenstad, Amsterdam, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/melkweg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/melkweg/)*

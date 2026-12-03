@@ -1,6 +1,6 @@
 # Culture Cafe
 
-Culture Cafe is a music venue in Bangkok with 59 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "THURSDAY TECH on Wax Mayhem' Pres; Numlabs & Co" on Thu, 3 Dec 2026.
+Culture Cafe is a music venue in Bangkok with 59 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "THURSDAY TECH on Wax Mayhem' Pres; Numlabs & Co" on Thu, 3 Dec 2026.
 
 Culture Cafe is a music venue in Bangkok listed on soundcheck. 59 upcoming gigs, with line-ups including Aleksy Hulewicz, Damon Rider, DJ Mandol and djmoca and 2 more. See dates, start times and who's playing. 249 Thanon Samsen, Wat Sam Phraya, Phra Nakorn, Bangkok, Thailand, Bangkok.
 
@@ -23,4 +23,4 @@ Culture Cafe is a music venue in Bangkok listed on soundcheck. 59 upcoming gigs,
 
 249 Thanon Samsen, Wat Sam Phraya, Phra Nakorn, Bangkok, Thailand, Bangkok, Bangkok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/culture-cafe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bangkok/club/culture-cafe/)*

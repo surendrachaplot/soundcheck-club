@@ -1,6 +1,6 @@
 # MAURO
 
-MAURO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+MAURO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 MAURO is a techno and trance artist based in Germany, with 32 gigs on soundcheck across Amsterdam, Berlin, Brussels and Cologne and 4 more. Often billed alongside LSG, Th.is Fake and OXOPOHA. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ MAURO is a techno and trance artist based in Germany, with 32 gigs on soundcheck
 
 LSG, Th.is Fake, OXOPOHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mauro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mauro/)*

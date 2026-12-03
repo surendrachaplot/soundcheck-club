@@ -1,6 +1,6 @@
 # F-on
 
-F-on is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at vurt., Seoul on Fri, 11 Dec 2026.
+F-on is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at vurt., Seoul on Fri, 11 Dec 2026.
 
 F-on is a techno and ambient artist based in Spain, with 22 gigs on soundcheck across Amsterdam, Barcelona, Belfast and Berlin and 9 more. Often billed alongside Ario, Amulador and Cobahn. Next up: vurt., Seoul on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ F-on is a techno and ambient artist based in Spain, with 22 gigs on soundcheck a
 
 Ario, Amulador, Cobahn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/f-on/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/f-on/)*

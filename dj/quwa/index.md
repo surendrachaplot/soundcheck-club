@@ -1,8 +1,8 @@
 # Q'uwa
 
-Q'uwa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
+Q'uwa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
 
-Q'uwa is a house and techno artist based in Germany, with 6 gigs on soundcheck across Berlin, Frankfurt and Madrid. Often billed alongside David Delgado, AUHAM and Agafy. Next up: Tokonoma Club, Frankfurt on Fri 11 Dec.
+Q'uwa is a house and techno artist based in Germany, with 6 gigs on soundcheck across Berlin, Frankfurt and Madrid. Often billed alongside David Delgado, Agafy and Altinbas. Next up: Tokonoma Club, Frankfurt on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Q'uwa is a house and techno artist based in Germany, with 6 gigs on soundcheck a
 
 ## Shares bills with
 
-David Delgado, AUHAM, Agafy
+David Delgado, Agafy, Altinbas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quwa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quwa/)*

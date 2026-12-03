@@ -1,6 +1,6 @@
 # Funk Cartel
 
-Funk Cartel is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Studios, Sheffield on Fri, 11 Dec 2026.
+Funk Cartel is a Tech House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Studios, Sheffield on Fri, 11 Dec 2026.
 
 Funk Cartel is a tech house and house artist based in United Kingdom, with 38 gigs on soundcheck across Brighton, Edinburgh, Ibiza and Leeds and 8 more. Often billed alongside Darius Syrossian, HARRIE SUMMERS and James Cooper (UK). Next up: Electric Studios, Sheffield on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Funk Cartel is a tech house and house artist based in United Kingdom, with 38 gi
 
 Darius Syrossian, HARRIE SUMMERS, James Cooper (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funkcartel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/funkcartel/)*

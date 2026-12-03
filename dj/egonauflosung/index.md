@@ -1,6 +1,6 @@
 # ego|n auflösung
 
-ego|n auflösung is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
+ego|n auflösung is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - TBA, Berlin on Sat, 5 Dec 2026.
 
 ego|n auflösung is a house and techno artist based in Germany, with 13 gigs on soundcheck across Berlin. Often billed alongside Cocktail Twinks, Maze DK and Pixelflowers. Next up: TBA - TBA, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ ego|n auflösung is a house and techno artist based in Germany, with 13 gigs on 
 
 Cocktail Twinks, Maze DK, Pixelflowers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/egonauflosung/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/egonauflosung/)*

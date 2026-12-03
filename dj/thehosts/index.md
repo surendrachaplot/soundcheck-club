@@ -1,8 +1,8 @@
 # The Hosts
 
-The Hosts is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 4 Dec 2026.
+The Hosts is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 4 Dec 2026.
 
-The Hosts is a techno and house artist based in Bulgaria, with 8 gigs on soundcheck across Sofia. Often billed alongside Ventsislav Gendov, velibor and Deyan Dimitrov. Next up: Mesmeric Sofia, Sofia on Fri 4 Dec.
+The Hosts is a techno and electro artist based in Bulgaria, with 8 gigs on soundcheck across Sofia. Often billed alongside velibor, Ventsislav Gendov and Deyan Dimitrov. Next up: Mesmeric Sofia, Sofia on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ The Hosts is a techno and house artist based in Bulgaria, with 8 gigs on soundch
 
 ## Shares bills with
 
-Ventsislav Gendov, velibor, Deyan Dimitrov
+velibor, Ventsislav Gendov, Deyan Dimitrov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thehosts/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thehosts/)*

@@ -1,8 +1,8 @@
 # Eyesdice
 
-Eyesdice is a Techno and Electro artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goethe Institute. Shanghai, Shanghai on Thu, 3 Dec 2026.
+Eyesdice is a Techno and Electro artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goethe Institute. Shanghai, Shanghai on Thu, 3 Dec 2026.
 
-Eyesdice is a techno and electro artist based in Poland, with 74 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 13 more. Often billed alongside Berlin Bunny, Paty Vapor and Franz Scala. Next up: Goethe Institute. Shanghai, Shanghai on Thu 3 Dec.
+Eyesdice is a techno and electro artist based in Poland, with 75 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 13 more. Often billed alongside Berlin Bunny, Franz Scala and Paty Vapor. Next up: Goethe Institute. Shanghai, Shanghai on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Eyesdice is a techno and electro artist based in Poland, with 74 gigs on soundch
 | Sat, 12 Dec 2026 | Modeci | Seoul |
 | Thu, 31 Dec 2026 | Tempio del Futuro Perduto | Milan |
 | Fri, 1 Jan 2027 | Tempio del Futuro Perduto | Milan |
+| Fri, 15 Jan 2027 | RSO.BERLIN | Berlin |
 
 ## Recently played
 
@@ -27,6 +28,6 @@ Eyesdice is a techno and electro artist based in Poland, with 74 gigs on soundch
 
 ## Shares bills with
 
-Berlin Bunny, Paty Vapor, Franz Scala
+Berlin Bunny, Franz Scala, Paty Vapor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eyesdice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eyesdice/)*

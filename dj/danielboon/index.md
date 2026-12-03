@@ -1,6 +1,6 @@
 # Daniel Boon
 
-Daniel Boon is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Sat, 5 Dec 2026.
+Daniel Boon is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M-BIA, Berlin on Sat, 5 Dec 2026.
 
 Daniel Boon is a techno and tech house artist based in Germany, with 77 gigs on soundcheck across Berlin. Often billed alongside Basstronauten, LORD of Psychedelics and Diana May. Next up: M-BIA, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Daniel Boon is a techno and tech house artist based in Germany, with 77 gigs on 
 
 Basstronauten, LORD of Psychedelics (2), Diana May
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielboon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielboon/)*

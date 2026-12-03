@@ -1,6 +1,6 @@
 # DJ Zugzwang
 
-DJ Zugzwang is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at halle02, Heidelberg on Sat, 19 Dec 2026.
+DJ Zugzwang is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at halle02, Heidelberg on Sat, 19 Dec 2026.
 
 DJ Zugzwang is a trance and techno artist based in Germany, with 52 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 8 more. Often billed alongside KLING&KLANG, DJ Henk and SPEEDBOYS. Next up: halle02, Heidelberg on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ DJ Zugzwang is a trance and techno artist based in Germany, with 52 gigs on soun
 
 KLING&KLANG, DJ Henk, SPEEDBOYS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djzugzwang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djzugzwang/)*

@@ -1,8 +1,8 @@
 # Eric Ross
 
-Eric Ross is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA -   HEY HEY SOCIAL , San-antonio on Fri, 11 Dec 2026.
+Eric Ross is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA -   HEY HEY SOCIAL , San-antonio on Fri, 11 Dec 2026.
 
-Eric Ross is a techno and house artist based in United States of America, with 15 gigs on soundcheck across Amsterdam, Dallas/Fort Worth, Detroit and New York City and 1 more. Often billed alongside Curtis Bledsoe, DJ Roach and De León. Next up: TBA -   HEY HEY SOCIAL , San Antonio on Fri 11 Dec.
+Eric Ross is a techno and house artist based in United States of America, with 15 gigs on soundcheck across Amsterdam, Dallas/Fort Worth, Detroit and New York City and 1 more. Often billed alongside Curtis Bledsoe, De León and Detune. Next up: TBA -   HEY HEY SOCIAL , San Antonio on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Eric Ross is a techno and house artist based in United States of America, with 1
 
 ## Shares bills with
 
-Curtis Bledsoe, DJ Roach, De León
+Curtis Bledsoe, De León, Detune
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericross/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ericross/)*

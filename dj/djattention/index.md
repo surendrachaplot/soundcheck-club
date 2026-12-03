@@ -1,6 +1,6 @@
 # DJ ATTENTION
 
-DJ ATTENTION is a Techno and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Danger Danger, New-york-city on Sat, 5 Dec 2026.
+DJ ATTENTION is a Techno and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Danger Danger, New-york-city on Sat, 5 Dec 2026.
 
 DJ ATTENTION is a techno and pop artist based in United States of America, with 13 gigs on soundcheck across New York City. Often billed alongside grunge mum, elle xxo and Crush Club. Next up: Danger Danger, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ ATTENTION is a techno and pop artist based in United States of America, with 
 
 grunge mum, elle xxo, Crush Club
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djattention/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djattention/)*

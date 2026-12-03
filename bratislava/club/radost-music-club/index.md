@@ -1,6 +1,6 @@
 # Radost Music Club
 
-Radost Music Club is a music venue in Bratislava with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "EXPLICIT w. Matthew + Hugo Spritz + Noctura" on Fri, 4 Dec 2026.
+Radost Music Club is a music venue in Bratislava with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "EXPLICIT w. Matthew + Hugo Spritz + Noctura" on Fri, 4 Dec 2026.
 
 Radost Music Club is a music venue in Bratislava listed on soundcheck. 6 upcoming gigs, with line-ups including Gretka B, Hasky (SK), Keporkak and Konik and 2 more. See dates, start times and who's playing. Obchodna 48; 84108 Bratislava; Slovakia.
 
@@ -19,4 +19,4 @@ Radost Music Club is a music venue in Bratislava listed on soundcheck. 6 upcomin
 
 Obchodna 48; 84108 Bratislava; Slovakia, Bratislava
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/bratislava/club/radost-music-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/bratislava/club/radost-music-club/)*

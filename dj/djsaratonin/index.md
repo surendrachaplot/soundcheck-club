@@ -1,6 +1,6 @@
 # DJ Saratonin
 
-DJ Saratonin is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - 99 6th St, Santa Rosa, San Francisco/Oakland on Sat, 5 Dec 2026.
+DJ Saratonin is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - 99 6th St, Santa Rosa, San Francisco/Oakland on Sat, 5 Dec 2026.
 
 DJ Saratonin is a techno and club artist based in United States of America, with 67 gigs on soundcheck across Bogotá, Los Angeles, Philadelphia and San Francisco/Oakland and 1 more. Often billed alongside Profesito, rainsdeaf and 40split. Next up: TBA - 99 6th St, Santa Rosa, San Francisco/Oakland on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ Saratonin is a techno and club artist based in United States of America, with
 
 Profesito, rainsdeaf, 40split
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsaratonin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsaratonin/)*

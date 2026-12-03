@@ -1,8 +1,8 @@
 # Dove
 
-Dove is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at West Harlem, Kyoto on Fri, 11 Dec 2026.
+Dove is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at West Harlem, Kyoto on Fri, 11 Dec 2026.
 
-Dove is an electronica and experimental artist based in Japan, with 21 gigs on soundcheck across Berlin, Brussels, Kyoto and London and 3 more. Often billed alongside Kazumichi Komatsu, kotakunisaki and sudden star. Next up: West Harlem, Kyoto on Fri 11 Dec.
+Dove is an electronica and experimental artist based in Japan, with 21 gigs on soundcheck across Berlin, Brussels, Kyoto and London and 3 more. Often billed alongside ¥ØU$UK€ ¥UK1MAT$U, Kazumichi Komatsu and kotakunisaki. Next up: West Harlem, Kyoto on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dove is an electronica and experimental artist based in Japan, with 21 gigs on s
 
 ## Shares bills with
 
-Kazumichi Komatsu, kotakunisaki, sudden star
+¥ØU$UK€ ¥UK1MAT$U, Kazumichi Komatsu, kotakunisaki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dove-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dove-jp/)*

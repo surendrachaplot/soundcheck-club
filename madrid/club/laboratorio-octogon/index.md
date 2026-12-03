@@ -1,8 +1,8 @@
 # Laboratorio Octogon
 
-Laboratorio Octogon is a music venue in Madrid with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "AMSTERDOOM Schranz Night - RATSEL + INTROZPEKTOR + Wa:da + TABU VIVAR + FIRE ITSELF" on Fri, 4 Dec 2026.
+Laboratorio Octogon is a music venue in Madrid with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "AMSTERDOOM Schranz Night - RATSEL + INTROZPEKTOR + Wa:da + TABU VIVAR + FIRE ITSELF" on Fri, 4 Dec 2026.
 
-Laboratorio Octogon is a music venue in Madrid listed on soundcheck. 7 upcoming gigs, with line-ups including ABAD MANNERS, Abraxas, Atrâm and Gale and 2 more. See dates, start times and who's playing. Calle Cerámica, 16, 28038 Madrid.
+Laboratorio Octogon is a music venue in Madrid listed on soundcheck. 8 upcoming gigs, with line-ups including ABAD MANNERS, Abraxas, Atrâm and Gale and 2 more. See dates, start times and who's playing. Calle Cerámica, 16, 28038 Madrid.
 
 ## What's on
 
@@ -15,9 +15,10 @@ Laboratorio Octogon is a music venue in Madrid listed on soundcheck. 7 upcoming 
 | Fri, 11 Dec 2026 | SAC707: Spin The Decks | Abraxas, Gale (3), KITAE, Kinki, Undergarden |
 | Sat, 19 Dec 2026 | HOT SPOT 001 - WIERGO + VIVECK B2B GUINCHUU + CAPITÁN PUMPUM + NNCHLNT | WIERGO |
 | Sat, 26 Dec 2026 | Nébula 005 by LCV |  |
+| Fri, 15 Jan 2027 | PIRANHA: EXPOSURE 001 |  |
 
 ## Address
 
 Calle Cerámica, 16, 28038 Madrid, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/laboratorio-octogon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/laboratorio-octogon/)*

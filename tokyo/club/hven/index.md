@@ -1,6 +1,6 @@
 # HVEN
 
-HVEN is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HVEN Presents: Soichi Terada" on Fri, 4 Dec 2026.
+HVEN is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HVEN Presents: Soichi Terada" on Fri, 4 Dec 2026.
 
 HVEN is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-ups including AMG SAIMURA (TECHVANE), AMIDAdrive, AYANA KOSHIBA and Berlin Bunny and 2 more. See dates, start times and who's playing. 1-6-10 , Kamimeguro, Meguro-ku, Tokyo, 153-0051, Japan.
 
@@ -20,4 +20,4 @@ HVEN is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-
 
 1-6-10 , Kamimeguro, Meguro-ku, Tokyo, 153-0051, Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/hven/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/hven/)*

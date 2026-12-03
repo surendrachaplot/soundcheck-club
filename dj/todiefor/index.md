@@ -1,8 +1,8 @@
 # Todiefor
 
-Todiefor is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
+Todiefor is a Techno and Electro artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phantom, Paris, Paris on Fri, 4 Dec 2026.
 
-Todiefor is a techno and hardcore artist based in Belgium, with 20 gigs on soundcheck across Brussels, Geneva, Ho Chi Minh City and Lausanne and 5 more. Often billed alongside Vladimir Cauchemar, Dj Schnake and LESSSS. Next up: Phantom, Paris, Paris on Fri 4 Dec.
+Todiefor is a techno and electro artist based in Belgium, with 20 gigs on soundcheck across Brussels, Geneva, Ho Chi Minh City and Lausanne and 5 more. Often billed alongside Vladimir Cauchemar, Dj Schnake and LESSSS. Next up: Phantom, Paris, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Todiefor is a techno and hardcore artist based in Belgium, with 20 gigs on sound
 
 Vladimir Cauchemar, Dj Schnake, LESSSS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/todiefor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/todiefor/)*

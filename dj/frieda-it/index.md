@@ -1,8 +1,8 @@
 # frieda (IT)
 
-frieda (IT) is a Electro and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electronic Music Division Rome, Rome on Sat, 26 Dec 2026.
+frieda (IT) is a Electro and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electronic Music Division Rome, Rome on Sat, 26 Dec 2026.
 
-frieda (IT) is an electro and techno artist based in Italy, with 9 gigs on soundcheck across London, Milan and Rome. Often billed alongside Uabos, Anthea and CEM3340. Next up: Electronic Music Division Rome, Rome on Sat 26 Dec.
+frieda (IT) is an electro and electronica artist based in Italy, with 9 gigs on soundcheck across London, Milan and Rome. Often billed alongside Uabos, Anthea and CEM3340. Next up: Electronic Music Division Rome, Rome on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ frieda (IT) is an electro and techno artist based in Italy, with 9 gigs on sound
 
 Uabos, Anthea, CEM3340
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frieda-it/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frieda-it/)*

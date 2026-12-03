@@ -1,6 +1,6 @@
 # Dialouge presents: Alci, Anthea, Halo Varga & Hazy at TBA - Private Location
 
-Dialouge presents: Alci, Anthea, Halo Varga & Hazy at TBA - Private Location on Sat 19 Dec, Los Angeles. 4 artists: Alci, Anthea, HALO and Hazy. House. See the line-up on soundcheck.
+Dialouge presents: Alci, Anthea, Halo Varga & Hazy at TBA - Private Location on Sat 19 Dec, Los Angeles. 4 artists: Alci, Anthea, Halo Varga and Hazy. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -12,7 +12,7 @@ Dialouge presents: Alci, Anthea, Halo Varga & Hazy at TBA - Private Location on 
 
 - Alci
 - Anthea
-- HALO
+- Halo Varga
 - Hazy
 
 *Source: [soundcheck](https://soundcheck.club/e/2594364-dialouge-presents-alci-anthea-halo-varga-hazy-at-tba-private/)*

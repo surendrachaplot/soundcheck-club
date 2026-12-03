@@ -1,14 +1,15 @@
 # Greta Perola
 
-Greta Perola is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gewölbe, Cologne on Sat, 26 Dec 2026.
+Greta Perola is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gewölbe, Cologne on Sat, 26 Dec 2026.
 
-Greta Perola is a house and techno artist based in Germany, with 13 gigs on soundcheck across Cologne, Dortmund / Essen and Münster. Often billed alongside Krackk, Medea and Poetter. Next up: Gewölbe, Cologne on Sat 26 Dec.
+Greta Perola is a house and techno artist based in Germany, with 14 gigs on soundcheck across Cologne, Dortmund / Essen and Münster. Often billed alongside Annemalie, djehrenlos and Krackk. Next up: Gewölbe, Cologne on Sat 26 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 26 Dec 2026 | Gewölbe | Cologne |
+| Mon, 8 Feb 2027 | Gewölbe | Cologne |
 
 ## Recently played
 
@@ -23,6 +24,6 @@ Greta Perola is a house and techno artist based in Germany, with 13 gigs on soun
 
 ## Shares bills with
 
-Krackk, Medea, Poetter
+Annemalie, djehrenlos, Krackk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretaperola/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretaperola/)*

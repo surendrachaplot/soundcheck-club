@@ -1,14 +1,13 @@
 # Grace Thompson
 
-Grace Thompson is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Wed, 2 Dec 2026.
+Grace Thompson is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Elysia, Basel on Sat, 12 Dec 2026.
 
-Grace Thompson is a techno and trance artist based in Germany, with 95 gigs on soundcheck across Baden W Rttemberg, Basel, Berlin and Dresden and 2 more. Often billed alongside DJ Jordan, Stuckeyrella and LeoSkiDj. Next up: KitKatClub, Berlin on Wed 2 Dec.
+Grace Thompson is a techno and house artist based in Germany, with 95 gigs on soundcheck across Baden W Rttemberg, Basel, Berlin and Dresden and 2 more. Often billed alongside DJ Jordan, Stuckeyrella and LeoSkiDj. Next up: Elysia, Basel on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 2 Dec 2026 | KitKatClub | Berlin |
 | Sat, 12 Dec 2026 | Elysia | Basel |
 | Sat, 12 Dec 2026 | Elysia | Basel |
 | Sat, 19 Dec 2026 | Tropi | Baden-w-rttemberg |
@@ -16,6 +15,7 @@ Grace Thompson is a techno and trance artist based in Germany, with 95 gigs on s
 
 ## Recently played
 
+- KitKatClub, Berlin · Wed, 2 Dec 2026
 - TBA - Alte Fabrik, Greifswalder Str. 23A 10407, Berlin · Sat, 21 Nov 2026
 - AMT, Berlin · Sat, 14 Nov 2026
 - KitKatClub, Berlin · Wed, 28 Oct 2026
@@ -23,10 +23,9 @@ Grace Thompson is a techno and trance artist based in Germany, with 95 gigs on s
 - KitKatClub, Berlin · Wed, 19 Aug 2026
 - KitKatClub, Berlin · Wed, 15 Jul 2026
 - KitKatClub, Berlin · Wed, 10 Jun 2026
-- Delgalleria - Espa, Helsinki · Sat, 6 Jun 2026
 
 ## Shares bills with
 
 DJ Jordan, Stuckeyrella, LeoSkiDj
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gracethompson/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gracethompson/)*

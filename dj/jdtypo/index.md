@@ -1,8 +1,8 @@
 # JD Typo
 
-JD Typo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+JD Typo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-JD Typo is a house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside Lyo., eric.a and xupid. Next up: Renate, Berlin on Thu 31 Dec.
+JD Typo is a house and techno artist based in Germany, with 18 gigs on soundcheck across Berlin. Often billed alongside eric.a, Lyo. and xupid. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ JD Typo is a house and techno artist based in Germany, with 18 gigs on soundchec
 
 ## Shares bills with
 
-Lyo., eric.a, xupid
+eric.a, Lyo., xupid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jdtypo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jdtypo/)*

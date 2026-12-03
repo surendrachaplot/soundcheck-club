@@ -1,8 +1,8 @@
 # Shadysnack
 
-Shadysnack is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OST, Berlin on Thu, 31 Dec 2026.
+Shadysnack is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OST, Berlin on Thu, 31 Dec 2026.
 
-Shadysnack is a house and progressive house artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 4 more. Often billed alongside BOYCA, Dirty Daddy Don and Khloe. Next up: OST, Berlin on Thu 31 Dec.
+Shadysnack is a house and club artist based in Germany, with 35 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dresden and 4 more. Often billed alongside BOYCA, Dirty Daddy Don and Khloe. Next up: OST, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Shadysnack is a house and progressive house artist based in Germany, with 35 gig
 
 BOYCA, Dirty Daddy Don, Khloe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shadysnack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shadysnack/)*

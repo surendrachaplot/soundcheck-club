@@ -1,8 +1,8 @@
 # Anthony Godfather (2)
 
-Anthony Godfather (2) is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
+Anthony Godfather (2) is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Fri, 1 Jan 2027.
 
-Anthony Godfather is a tech house and techno artist based in Spain, with 17 gigs on soundcheck across Amsterdam, Barcelona, London and Madrid and 3 more. Often billed alongside Abdon, CESAR ALMENA and Darius Syrossian. Next up: Fabrik, Madrid on Fri 1 Jan.
+Anthony Godfather is a tech house and house artist based in Spain, with 17 gigs on soundcheck across Amsterdam, Barcelona, London and Madrid and 3 more. Often billed alongside Abdon, CESAR ALMENA and Darius Syrossian. Next up: Fabrik, Madrid on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Anthony Godfather is a tech house and techno artist based in Spain, with 17 gigs
 
 Abdon, CESAR ALMENA, Darius Syrossian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonygodfather-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anthonygodfather-2/)*

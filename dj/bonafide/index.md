@@ -1,8 +1,8 @@
 # Bona Fide
 
-Bona Fide is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 19 Dec 2026.
+Bona Fide is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Muziekcentrum Kinky Star, Ghent on Sat, 19 Dec 2026.
 
-Bona Fide is a techno and electronica artist based in Serbia, with 7 gigs on soundcheck across Antwerp, Buenos Aires, Dubai and Ghent and 1 more. Often billed alongside AVALON, Castor W. and Facundo Mohrr. Next up: Muziekcentrum Kinky Star, Ghent on Sat 19 Dec.
+Bona Fide is a techno and deep house artist based in Serbia, with 7 gigs on soundcheck across Antwerp, Buenos Aires, Dubai and Ghent and 1 more. Often billed alongside AVALON, Castor W. and Facundo Mohrr. Next up: Muziekcentrum Kinky Star, Ghent on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Bona Fide is a techno and electronica artist based in Serbia, with 7 gigs on sou
 
 AVALON, Castor W., Facundo Mohrr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonafide/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonafide/)*

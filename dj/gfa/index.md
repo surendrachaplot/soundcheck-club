@@ -1,8 +1,8 @@
 # GFA
 
-GFA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
+GFA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
 
-GFA is a techno and trance artist based in United Kingdom, with 45 gigs on soundcheck across Belfast, Glasgow, Leeds and Liverpool and 3 more. Often billed alongside Cersy, Lyonsy and Model Citizen. Next up: TBA - SECRET LOCATION, Belfast on Thu 31 Dec.
+GFA is a techno and bass artist based in United Kingdom, with 45 gigs on soundcheck across Belfast, Glasgow, Leeds and Liverpool and 3 more. Often billed alongside Cersy, Lyonsy and Model Citizen. Next up: TBA - SECRET LOCATION, Belfast on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ GFA is a techno and trance artist based in United Kingdom, with 45 gigs on sound
 
 Cersy, Lyonsy, Model Citizen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gfa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gfa/)*

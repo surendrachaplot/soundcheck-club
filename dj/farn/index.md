@@ -1,8 +1,8 @@
 # Farn
 
-Farn is a Downtempo and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Sun, 20 Dec 2026.
+Farn is a Downtempo and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Sun, 20 Dec 2026.
 
-Farn is a downtempo and deep house artist based in France, with 21 gigs on soundcheck across Berlin, Paris and Zurich. Often billed alongside Temple Tears, luçïd and Horst Haller. Next up: Beate Uwe, Berlin on Sun 20 Dec.
+Farn is a downtempo and deep house artist based in France, with 21 gigs on soundcheck across Berlin, Paris and Zurich. Often billed alongside luçïd, Temple Tears and bīsu. Next up: Beate Uwe, Berlin on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Farn is a downtempo and deep house artist based in France, with 21 gigs on sound
 
 ## Shares bills with
 
-Temple Tears, luçïd, Horst Haller
+luçïd, Temple Tears, bīsu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/farn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/farn/)*

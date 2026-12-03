@@ -1,8 +1,8 @@
 # Femme Jatale
 
-Femme Jatale is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
+Femme Jatale is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at F8 1192 Folsom, San Francisco/Oakland on Fri, 4 Dec 2026.
 
-Femme Jatale is a techno and club artist based in United States of America, with 36 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Profesito, Louie El Ser and Moonpie. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 4 Dec.
+Femme Jatale is a techno and club artist based in United States of America, with 37 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Profesito, erika (SF) and Louie El Ser. Next up: F8 1192 Folsom, San Francisco/Oakland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Femme Jatale is a techno and club artist based in United States of America, with
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | F8 1192 Folsom | San Francisco/Oakland |
 | Fri, 18 Dec 2026 | Monarch | San Francisco/Oakland |
+| Fri, 8 Jan 2027 | El Rio | San Francisco/Oakland |
 
 ## Recently played
 
@@ -24,6 +25,6 @@ Femme Jatale is a techno and club artist based in United States of America, with
 
 ## Shares bills with
 
-Profesito, Louie El Ser, Moonpie
+Profesito, erika (SF), Louie El Ser
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femmejatale/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/femmejatale/)*

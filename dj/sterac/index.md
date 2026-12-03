@@ -1,8 +1,8 @@
 # STERAC
 
-STERAC is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at fabric, London on Sat, 5 Dec 2026.
+STERAC is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at fabric, London on Sat, 5 Dec 2026.
 
-STERAC is a techno and house artist based in Netherlands, with 103 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 36 more. Often billed alongside Lady Starlight, Ben Klock and Steve Rachmad. Next up: fabric, London on Sat 5 Dec.
+STERAC is a techno and house artist based in Netherlands, with 104 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 36 more. Often billed alongside Lady Starlight, Ben Klock and Steve Rachmad. Next up: fabric, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ STERAC is a techno and house artist based in Netherlands, with 103 gigs on sound
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | fabric | London |
 | Sat, 19 Dec 2026 | Berghain / Panorama Bar / Säule | Berlin |
+| Sat, 19 Dec 2026 | RADION | Amsterdam |
 | Sat, 26 Dec 2026 | Under Bron | Stockholm |
 | Wed, 30 Dec 2026 | Leighton's Farm | Auckland |
 
@@ -28,4 +29,4 @@ STERAC is a techno and house artist based in Netherlands, with 103 gigs on sound
 
 Lady Starlight, Ben Klock, Steve Rachmad
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sterac/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sterac/)*

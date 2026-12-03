@@ -1,6 +1,6 @@
 # Disgrays
 
-Disgrays is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Fri, 8 Jan 2027.
+Disgrays is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Fri, 8 Jan 2027.
 
 Disgrays is a techno and trance artist based in Australia, with 13 gigs on soundcheck across Berlin, Melbourne and Sydney. Often billed alongside Faeryn, Greer and Hasvat Informant. Next up: TBA, Sydney on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Disgrays is a techno and trance artist based in Australia, with 13 gigs on sound
 
 Faeryn, Greer, Hasvat Informant
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disgrays/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disgrays/)*

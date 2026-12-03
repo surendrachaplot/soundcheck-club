@@ -1,6 +1,6 @@
 # Mary Jane
 
-Mary Jane is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Brooklyn Pacha, New York City on Sat, 5 Dec 2026.
+Mary Jane is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Brooklyn Pacha, New York City on Sat, 5 Dec 2026.
 
 Mary Jane is a house and deep house artist based in Germany, with 10 gigs on soundcheck across Birmingham, Manchester, Miami and New York City. Often billed alongside Kike Roldan, Nico Moon and A.M. Project. Next up: Brooklyn Pacha, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Mary Jane is a house and deep house artist based in Germany, with 10 gigs on sou
 
 Kike Roldan, Nico Moon, A.M. Project
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryjane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maryjane/)*

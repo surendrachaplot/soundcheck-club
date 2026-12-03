@@ -1,6 +1,6 @@
 # Soluna
 
-Soluna is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SILO, New York City on Fri, 4 Dec 2026.
+Soluna is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SILO, New York City on Fri, 4 Dec 2026.
 
 Soluna is a techno and industrial artist based in United States of America, with 29 gigs on soundcheck across New York City, Paris and Tokyo. Often billed alongside DALJAE, Calavera and EMILIO. Next up: SILO, New York City on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Soluna is a techno and industrial artist based in United States of America, with
 
 DALJAE, Calavera, EMILIO (3)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soluna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soluna/)*

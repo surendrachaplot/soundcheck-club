@@ -1,6 +1,6 @@
 # Lance Morgan
 
-Lance Morgan is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fire & Lightbox, London on Fri, 15 Jan 2027.
+Lance Morgan is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fire & Lightbox, London on Fri, 15 Jan 2027.
 
 Lance Morgan is a deep house and house artist based in United Kingdom, with 58 gigs on soundcheck across Birmingham, Leeds and London. Often billed alongside Mark Radford, B3 and Dominique Danielle. Next up: Fire & Lightbox, London on Fri 15 Jan.
 
@@ -25,4 +25,4 @@ Lance Morgan is a deep house and house artist based in United Kingdom, with 58 g
 
 Mark Radford, B3, Dominique Danielle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lancemorgan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lancemorgan/)*

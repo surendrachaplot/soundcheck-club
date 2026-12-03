@@ -1,8 +1,8 @@
 # Jesse Sandwich
 
-Jesse Sandwich is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Podlasie Club, Chicago on Sat, 5 Dec 2026.
+Jesse Sandwich is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Podlasie Club, Chicago on Sat, 5 Dec 2026.
 
-Jesse Sandwich is a house and italo disco artist based in United States of America, with 20 gigs on soundcheck across Chicago and Los Angeles. Often billed alongside Ross Kelly, BLACKCLUB and BLESSTONIO. Next up: Podlasie Club, Chicago on Sat 5 Dec.
+Jesse Sandwich is a house and italo disco artist based in United States of America, with 20 gigs on soundcheck across Chicago and Los Angeles. Often billed alongside Ross Kelly, Beau Wanzer and BLACKCLUB. Next up: Podlasie Club, Chicago on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jesse Sandwich is a house and italo disco artist based in United States of Ameri
 
 ## Shares bills with
 
-Ross Kelly, BLACKCLUB, BLESSTONIO
+Ross Kelly, Beau Wanzer, BLACKCLUB
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessesandwich/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessesandwich/)*

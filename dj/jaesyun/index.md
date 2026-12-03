@@ -1,6 +1,6 @@
 # Jaesyun
 
-Jaesyun is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Thu, 31 Dec 2026.
+Jaesyun is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Versalles 64, Mexico City on Thu, 31 Dec 2026.
 
 Jaesyun is a tech house and house artist based in United States of America, with 21 gigs on soundcheck across Austin, Mexico City, New York City and San Diego. Often billed alongside Edward Frame, Joe Ross and Matt Denton. Next up: Versalles 64, Mexico City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Jaesyun is a tech house and house artist based in United States of America, with
 
 Edward Frame, Joe Ross, Matt Denton
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaesyun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jaesyun/)*

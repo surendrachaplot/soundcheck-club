@@ -1,6 +1,6 @@
 # Luka
 
-Luka is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BCCO AFTER PARTY (Luka)" on Fri, 4 Dec 2026.
+Luka is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BCCO AFTER PARTY (Luka)" on Fri, 4 Dec 2026.
 
 Luka is a music venue in Seoul listed on soundcheck. 2 upcoming gigs, with line-ups including Casepeat, Kago Pengchi, Kataploks and Scalar. See dates, start times and who's playing. B1, 46 152Gil, Gangnamdaero, Seoul.
 
@@ -15,4 +15,4 @@ Luka is a music venue in Seoul listed on soundcheck. 2 upcoming gigs, with line-
 
 B1, 46 152Gil, Gangnamdaero, Seoul, Seoul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/luka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/luka/)*

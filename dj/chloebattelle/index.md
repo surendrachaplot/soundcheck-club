@@ -1,6 +1,6 @@
 # Chloe Battelle
 
-Chloe Battelle is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
+Chloe Battelle is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar  Milagro, New York City on Sat, 12 Dec 2026.
 
 Chloe Battelle is a house and techno artist based in United States of America, with 56 gigs on soundcheck across Amsterdam, New York City, San Francisco/Oakland and Tbilisi and 1 more. Often billed alongside gabby cocco, 98dots and Kurilo. Next up: Bar  Milagro, New York City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Chloe Battelle is a house and techno artist based in United States of America, w
 
 gabby cocco, 98dots, Kurilo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloebattelle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chloebattelle/)*

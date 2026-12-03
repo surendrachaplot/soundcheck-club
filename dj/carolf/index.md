@@ -1,8 +1,8 @@
 # Carolf
 
-Carolf is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
+Carolf is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Capitão, Lisbon on Sat, 12 Dec 2026.
 
-Carolf is an experimental and techno artist based in Portugal, with 31 gigs on soundcheck across Cork and Lisbon. Often billed alongside USOF, Asio Otus and Van Der (PT). Next up: Casa Capitão, Lisbon on Sat 12 Dec.
+Carolf is an experimental and ambient artist based in Portugal, with 31 gigs on soundcheck across Cork and Lisbon. Often billed alongside USOF, Asio Otus and Van Der (PT). Next up: Casa Capitão, Lisbon on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Carolf is an experimental and techno artist based in Portugal, with 31 gigs on s
 
 USOF, Asio Otus (2), Van Der (PT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carolf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carolf/)*

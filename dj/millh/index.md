@@ -1,8 +1,8 @@
 # Mill.H
 
-Mill.H is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Hong Kong on Fri, 11 Dec 2026.
+Mill.H is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Hong Kong on Fri, 11 Dec 2026.
 
-Mill.H is a techno and house artist based in China, with 40 gigs on soundcheck across Beijing, Hanoi, Hong Kong and Seoul and 3 more. Often billed alongside ADRIANNA.C, DJ Gordon and Dan-neo. Next up: TBA, Hong Kong on Fri 11 Dec.
+Mill.H is a techno and house artist based in China, with 40 gigs on soundcheck across Beijing, Hanoi, Hong Kong and Seoul and 3 more. Often billed alongside ADRIANNA.C, Dan-neo and DJ Gordon. Next up: TBA, Hong Kong on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Mill.H is a techno and house artist based in China, with 40 gigs on soundcheck a
 
 ## Shares bills with
 
-ADRIANNA.C, DJ Gordon, Dan-neo
+ADRIANNA.C, Dan-neo, DJ Gordon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/millh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/millh/)*

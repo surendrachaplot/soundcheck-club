@@ -1,6 +1,6 @@
 # SEL OCTAGON TOKYO
 
-SEL OCTAGON TOKYO is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "OCTAGON SUNDAY" on Sun, 6 Dec 2026.
+SEL OCTAGON TOKYO is a music venue in Tokyo with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "OCTAGON SUNDAY" on Sun, 6 Dec 2026.
 
 SEL OCTAGON TOKYO is a music venue in Tokyo listed on soundcheck. 12 upcoming gigs, with line-ups including ayaka, ERI YAMAGUCHI, Flex (Italy) and Ken and 2 more. See dates, start times and who's playing. Axall Roppongi B1F, 7-8-6 Roppongi, Minato-ku, Tokyo, 106-0032 Japan.
 
@@ -23,4 +23,4 @@ SEL OCTAGON TOKYO is a music venue in Tokyo listed on soundcheck. 12 upcoming gi
 
 Axall Roppongi B1F, 7-8-6 Roppongi, Minato-ku, Tokyo, 106-0032 Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/sel-octagon-tokyo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/sel-octagon-tokyo/)*

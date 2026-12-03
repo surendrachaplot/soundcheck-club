@@ -1,8 +1,8 @@
 # Daniel Kaarill
 
-Daniel Kaarill is a Funk / Soul and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Sun, 6 Dec 2026.
+Daniel Kaarill is a Funk / Soul and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at H15 Scene & Studio, Copenhagen on Sun, 6 Dec 2026.
 
-Daniel Kaarill is a funk / soul and jazz artist based in Denmark, with 35 gigs on soundcheck across Copenhagen and Turin. Often billed alongside Fergus Murphy, Katrine Ring and 2000F. Next up: H15 Scene & Studio, Copenhagen on Sun 6 Dec.
+Daniel Kaarill is a funk / soul and disco artist based in Denmark, with 35 gigs on soundcheck across Copenhagen and Turin. Often billed alongside Fergus Murphy, Katrine Ring and 2000F. Next up: H15 Scene & Studio, Copenhagen on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Daniel Kaarill is a funk / soul and jazz artist based in Denmark, with 35 gigs o
 
 Fergus Murphy, Katrine Ring, 2000F
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielkaarill/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danielkaarill/)*

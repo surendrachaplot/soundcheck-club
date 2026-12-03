@@ -1,8 +1,8 @@
 # Katerina
 
-Katerina is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaiku, Helsinki on Fri, 4 Dec 2026.
+Katerina is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kaiku, Helsinki on Fri, 4 Dec 2026.
 
-Katerina is a techno and house artist based in Finland, with 95 gigs on soundcheck across Berlin, Copenhagen, Helsinki and Nantes and 3 more. Often billed alongside DJ JVS, Ozan and Justus Valtanen. Next up: Kaiku, Helsinki on Fri 4 Dec.
+Katerina is a house and techno artist based in Finland, with 95 gigs on soundcheck across Berlin, Copenhagen, Helsinki and Nantes and 3 more. Often billed alongside DJ JVS, Ozan and Justus Valtanen. Next up: Kaiku, Helsinki on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Katerina is a techno and house artist based in Finland, with 95 gigs on soundche
 
 DJ JVS, Ozan, Justus Valtanen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katerina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katerina/)*

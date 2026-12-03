@@ -1,6 +1,6 @@
 # Paranoid London
 
-Paranoid London is a Techno and Acid artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Standard Time, Toronto on Fri, 4 Dec 2026.
+Paranoid London is a Techno and Acid artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Standard Time, Toronto on Fri, 4 Dec 2026.
 
 Paranoid London is a techno and acid artist based in United Kingdom, with 139 gigs on soundcheck across Amsterdam, Antwerp, Athens and Baltimore and 50 more. Often billed alongside Palms Trax, Call Super and Soul Clap. Next up: Standard Time, Toronto on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Paranoid London is a techno and acid artist based in United Kingdom, with 139 gi
 
 Palms Trax, Call Super, Soul Clap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paranoidlondon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paranoidlondon/)*

@@ -1,8 +1,8 @@
 # Faithless
 
-Faithless is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renginiu Arena, Vilnius on Sat, 20 Mar 2027.
+Faithless is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renginiu Arena, Vilnius on Sat, 20 Mar 2027.
 
-Faithless is a house and trance artist based in United Kingdom, with 29 gigs on soundcheck across Adelaide, Amsterdam, Bali and Berlin and 18 more. Often billed alongside Kölsch, Anfisa Letyago and Charlotte de Witte. Next up: Renginiu Arena, Vilnius on Sat 20 Mar.
+Faithless is a house and trance artist based in United Kingdom, with 29 gigs on soundcheck across Adelaide, Amsterdam, Bali and Berlin and 18 more. Often billed alongside Kölsch, Âme and Anfisa Letyago. Next up: Renginiu Arena, Vilnius on Sat 20 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Faithless is a house and trance artist based in United Kingdom, with 29 gigs on 
 
 ## Shares bills with
 
-Kölsch, Anfisa Letyago, Charlotte de Witte
+Kölsch, Âme, Anfisa Letyago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faithless/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/faithless/)*

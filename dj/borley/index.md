@@ -1,6 +1,6 @@
 # BORLEY
 
-BORLEY is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Thu, 3 Dec 2026.
+BORLEY is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Thu, 3 Dec 2026.
 
 BORLEY is a house and techno artist based in United Kingdom, with 31 gigs on soundcheck across Edinburgh and Leeds. Often billed alongside PASO, Mixfits and ARWEN. Next up: People's Leisure Club, Edinburgh on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ BORLEY is a house and techno artist based in United Kingdom, with 31 gigs on sou
 
 PASO, Mixfits (2), ARWEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/borley/)*

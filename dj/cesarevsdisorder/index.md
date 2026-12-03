@@ -1,6 +1,6 @@
 # Cesare vs Disorder
 
-Cesare vs Disorder is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Matiz, Sao Paulo on Fri, 4 Dec 2026.
+Cesare vs Disorder is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Matiz, Sao Paulo on Fri, 4 Dec 2026.
 
 Cesare vs Disorder are a house and minimal duo based in Italy, with 63 gigs on soundcheck across Barcelona, Beijing, Berlin and Bogotá and 10 more. Often billed alongside Weg (DE), Rhom Omit and Ocean Lam. Next up: Matiz, Sao Paulo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Cesare vs Disorder are a house and minimal duo based in Italy, with 63 gigs on s
 
 Weg (DE), Rhom Omit, Ocean Lam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesarevsdisorder/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cesarevsdisorder/)*

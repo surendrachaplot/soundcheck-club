@@ -1,8 +1,8 @@
 # SUDO
 
-SUDO is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 25 Dec 2026.
+SUDO is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 25 Dec 2026.
 
-SUDO is a techno and trance artist based in Japan, with 28 gigs on soundcheck across Berlin, Cologne, Frankfurt and Nürnberg and 3 more. Often billed alongside Marko Nastic, Pauli Pocket and Drunken Kong. Next up: Der Weiße Hase, Berlin on Fri 25 Dec.
+SUDO is a techno and minimal techno artist based in Japan, with 28 gigs on soundcheck across Berlin, Cologne, Frankfurt and Nürnberg and 3 more. Often billed alongside Marko Nastic, Pauli Pocket and Drunken Kong. Next up: Der Weiße Hase, Berlin on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SUDO is a techno and trance artist based in Japan, with 28 gigs on soundcheck ac
 
 Marko Nastic, Pauli Pocket, Drunken Kong
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sudo-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sudo-2/)*

@@ -1,8 +1,8 @@
 # Ponygirl
 
-Ponygirl is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 18 Dec 2026.
+Ponygirl is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Den Anden Side, Copenhagen on Fri, 18 Dec 2026.
 
-Ponygirl is a techno and trance artist based in Germany, with 88 gigs on soundcheck across Berlin, Brussels, Cologne and Copenhagen and 9 more. Often billed alongside Sylvie Maziarz, Kim Valmount and alemiko. Next up: Den Anden Side, Copenhagen on Fri 18 Dec.
+Ponygirl is a techno and trance artist based in Germany, with 88 gigs on soundcheck across Berlin, Brussels, Cologne and Copenhagen and 9 more. Often billed alongside Sylvie Maziarz, alemiko and Kim Valmount. Next up: Den Anden Side, Copenhagen on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Ponygirl is a techno and trance artist based in Germany, with 88 gigs on soundch
 
 ## Shares bills with
 
-Sylvie Maziarz, Kim Valmount, alemiko
+Sylvie Maziarz, alemiko, Kim Valmount
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ponygirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ponygirl/)*

@@ -1,8 +1,8 @@
 # PUTAS VAMPIRAS
 
-PUTAS VAMPIRAS is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Tue, 15 Dec 2026.
+PUTAS VAMPIRAS is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at AMT, Berlin on Tue, 15 Dec 2026.
 
-PUTAS VAMPIRAS is a techno and trance artist based in Brazil, with 26 gigs on soundcheck across Berlin, London, Nantes and New York City and 6 more. Often billed alongside Silenzo, Acierate and Rebeka Warrior. Next up: AMT, Berlin on Tue 15 Dec.
+PUTAS VAMPIRAS is a techno and hardcore artist based in Brazil, with 26 gigs on soundcheck across Berlin, London, Nantes and New York City and 6 more. Often billed alongside Silenzo, Acierate and Rebeka Warrior. Next up: AMT, Berlin on Tue 15 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ PUTAS VAMPIRAS is a techno and trance artist based in Brazil, with 26 gigs on so
 
 Silenzo, Acierate, Rebeka Warrior
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/putasvampiras/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/putasvampiras/)*

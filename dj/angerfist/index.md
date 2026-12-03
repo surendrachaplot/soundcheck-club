@@ -1,6 +1,6 @@
 # Angerfist
 
-Angerfist is a Techno and Hardcore artist with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
+Angerfist is a Techno and Hardcore artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zenith - Die Kulturhalle, Munich on Fri, 4 Dec 2026.
 
 Angerfist is a techno and hardcore artist based in Germany, with 93 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgium and 44 more. Often billed alongside Alignment, Mad Dog and Trym. Next up: Zenith - Die Kulturhalle, Munich on Fri 4 Dec.
 
@@ -34,4 +34,4 @@ Angerfist is a techno and hardcore artist based in Germany, with 93 gigs on soun
 
 Alignment, Mad Dog, Trym
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angerfist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/angerfist/)*

@@ -1,6 +1,6 @@
 # Ivan Iacobucci
 
-Ivan Iacobucci is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hoppetosse, Berlin on Sat, 6 Feb 2027.
+Ivan Iacobucci is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hoppetosse, Berlin on Sat, 6 Feb 2027.
 
 Ivan Iacobucci is a house and techno artist based in Germany, with 41 gigs on soundcheck across Athens, Barcelona, Berlin and Bogotá and 17 more. Often billed alongside Stella Fiore, Dino and Francesco Farfa. Next up: Hoppetosse, Berlin on Sat 6 Feb.
 
@@ -25,4 +25,4 @@ Ivan Iacobucci is a house and techno artist based in Germany, with 41 gigs on so
 
 Stella Fiore, Dino (2), Francesco Farfa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivaniacobucci/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ivaniacobucci/)*

@@ -1,8 +1,8 @@
 # Osman Merter
 
-Osman Merter is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kassa Boat, Budapest on Fri, 11 Dec 2026.
+Osman Merter is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kassa Boat, Budapest on Fri, 11 Dec 2026.
 
-Osman Merter is a techno and industrial artist based in Cyprus, with 5 gigs on soundcheck across Budapest, Prague and Wroclaw. Often billed alongside Tapage Noir, Flakka and CRY.NN. Next up: Kassa Boat, Budapest on Fri 11 Dec.
+Osman Merter is a techno and hardcore artist based in Cyprus, with 5 gigs on soundcheck across Budapest, Prague and Wroclaw. Often billed alongside Tapage Noir, Flakka and CRY.NN. Next up: Kassa Boat, Budapest on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Osman Merter is a techno and industrial artist based in Cyprus, with 5 gigs on s
 
 Tapage Noir, Flakka, CRY.NN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osmanmerter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/osmanmerter/)*

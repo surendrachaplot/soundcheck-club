@@ -1,8 +1,8 @@
 # Ekany
 
-Ekany is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
+Ekany is a House and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
 
-Ekany is a house and baile funk artist based in Belgium, with 6 gigs on soundcheck across Antwerp, Berlin, London and Seoul and 1 more. Often billed alongside S!RENE, Ana Isabela and DJ Jeyon. Next up: Bolero, Seoul on Sun 6 Dec.
+Ekany is a house and afrobeats artist based in Belgium, with 6 gigs on soundcheck across Antwerp, Berlin, London and Seoul and 1 more. Often billed alongside S!RENE, Ana Isabela and Dibs. Next up: Bolero, Seoul on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Ekany is a house and baile funk artist based in Belgium, with 6 gigs on soundche
 
 ## Shares bills with
 
-S!RENE, Ana Isabela, DJ Jeyon
+S!RENE, Ana Isabela, Dibs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekany/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ekany/)*

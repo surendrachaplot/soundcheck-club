@@ -1,8 +1,8 @@
 # Clouds
 
-Clouds is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
+Clouds is a Techno and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
 
-Clouds is a techno and trance artist based in United Kingdom, with 107 gigs on soundcheck across Aberdeen, Amsterdam, Basel and Belfast and 30 more. Often billed alongside Tommy Holohan, Faster Horses and X CLUB.. Next up: DRUMSHEDS, London on Sat 19 Dec.
+Clouds is a techno and house artist based in United Kingdom, with 107 gigs on soundcheck across Aberdeen, Amsterdam, Basel and Belfast and 30 more. Often billed alongside Tommy Holohan, Faster Horses and X CLUB.. Next up: DRUMSHEDS, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -30,4 +30,4 @@ Clouds is a techno and trance artist based in United Kingdom, with 107 gigs on s
 
 Tommy Holohan, Faster Horses, X CLUB.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clouds/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clouds/)*

@@ -1,6 +1,6 @@
 # vivi
 
-vivi is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Débris, Tokyo on Sat, 5 Dec 2026.
+vivi is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Débris, Tokyo on Sat, 5 Dec 2026.
 
 vivi is a house and disco artist based in Australia, with 46 gigs on soundcheck across Berlin, Cologne, Hamburg and London and 2 more. Often billed alongside Justice, MikAH and SIGNAL (JP). Next up: Débris, Tokyo on Sat 5 Dec.
 
@@ -12,6 +12,7 @@ vivi is a house and disco artist based in Australia, with 46 gigs on soundcheck 
 
 ## Recently played
 
+- UTOPIA / DYSTOPIA, Tokyo · Wed, 2 Dec 2026
 - Heaps Normal Health Club, Sydney · Sun, 22 Nov 2026
 - Dogenzaka Church, Tokyo · Tue, 10 Nov 2026
 - Fundbureau, Hamburg · Sat, 17 Oct 2026
@@ -19,10 +20,9 @@ vivi is a house and disco artist based in Australia, with 46 gigs on soundcheck 
 - Odonien, Cologne · Sat, 29 Aug 2026
 - DeTour, Tokyo · Sat, 29 Aug 2026
 - Aoyama Hachi, Tokyo · Sun, 16 Aug 2026
-- Square Studio Lab, London · Sat, 15 Aug 2026
 
 ## Shares bills with
 
 Justice, MikAH, SIGNAL (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vivi/)*

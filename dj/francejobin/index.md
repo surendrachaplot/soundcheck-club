@@ -1,8 +1,8 @@
 # France Jobin
 
-France Jobin is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Thila Ground, Seoul on Fri, 11 Dec 2026.
+France Jobin is a Electro and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Thila Ground, Seoul on Fri, 11 Dec 2026.
 
-France Jobin is an experimental and electro artist based in Canada, with 10 gigs on soundcheck across Glasgow, Montreal and Seoul. Often billed alongside Honeydrip, Alan Harman and Aurora Halal. Next up: Thila Ground, Seoul on Fri 11 Dec.
+France Jobin is an electro and experimental artist based in Canada, with 10 gigs on soundcheck across Glasgow, Montreal and Seoul. Often billed alongside Honeydrip, Alan Harman and Aurora Halal. Next up: Thila Ground, Seoul on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ France Jobin is an experimental and electro artist based in Canada, with 10 gigs
 
 Honeydrip, Alan Harman, Aurora Halal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francejobin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/francejobin/)*

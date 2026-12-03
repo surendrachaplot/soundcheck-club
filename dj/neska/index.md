@@ -1,8 +1,8 @@
 # neska
 
-neska is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
+neska is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sat, 5 Dec 2026.
 
-neska is a techno and house artist based in Spain, with 85 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Central and 9 more. Often billed alongside Naone, dirtydms and BERTON. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
+neska is a techno and house artist based in Spain, with 85 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Central and 9 more. Often billed alongside dirtydms, Naone and BERTON. Next up: Thuishaven, Amsterdam on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ neska is a techno and house artist based in Spain, with 85 gigs on soundcheck ac
 
 ## Shares bills with
 
-Naone, dirtydms, BERTON
+dirtydms, Naone, BERTON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neska/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neska/)*

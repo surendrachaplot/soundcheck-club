@@ -1,8 +1,8 @@
 # Martyna Basta
 
-Martyna Basta is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kino Siska, Ljubljana on Wed, 17 Feb 2027.
+Martyna Basta is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kino Siska, Ljubljana on Wed, 17 Feb 2027.
 
-Martyna Basta is an experimental and ambient artist based in Poland, with 22 gigs on soundcheck across Barcelona, Berlin, Brussels and Frankfurt and 8 more. Often billed alongside Heinali, 2K88 and Deena Abdelwahed. Next up: Kino Siska, Ljubljana on Wed 17 Feb.
+Martyna Basta is an experimental and ambient artist based in Poland, with 22 gigs on soundcheck across Barcelona, Berlin, Brussels and Frankfurt and 8 more. Often billed alongside Heinali, 2K88 and claire rousay. Next up: Kino Siska, Ljubljana on Wed 17 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Martyna Basta is an experimental and ambient artist based in Poland, with 22 gig
 
 ## Shares bills with
 
-Heinali, 2K88, Deena Abdelwahed
+Heinali, 2K88, claire rousay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martynabasta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martynabasta/)*

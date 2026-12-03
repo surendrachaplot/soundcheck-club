@@ -1,6 +1,6 @@
 # AUHAM
 
-AUHAM is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
+AUHAM is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 11 Dec 2026.
 
 AUHAM is a techno and house artist based in Germany, with 14 gigs on soundcheck across Frankfurt. Often billed alongside Harmann, GERKE and POIZN. Next up: Tokonoma Club, Frankfurt on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ AUHAM is a techno and house artist based in Germany, with 14 gigs on soundcheck 
 
 Harmann, GERKE, POIZN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auham/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auham/)*

@@ -1,8 +1,8 @@
 # VILAIN
 
-VILAIN is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kodz, Lille on Sat, 22 May 2027.
+VILAIN is a Techno and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kodz, Lille on Sat, 22 May 2027.
 
-VILAIN is a techno and gabber artist based in France, with 14 gigs on soundcheck across Berlin, Brussels, Lille and Lyon and 6 more. Often billed alongside Lolalita, Dagobird and Der Schaffner. Next up: Kodz, Lille on Sat 22 May.
+VILAIN is a techno and gabber artist based in France, with 14 gigs on soundcheck across Berlin, Brussels, Lille and Lyon and 6 more. Often billed alongside Lolalita, Dagobird and daschka. Next up: Kodz, Lille on Sat 22 May.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ VILAIN is a techno and gabber artist based in France, with 14 gigs on soundcheck
 
 ## Shares bills with
 
-Lolalita, Dagobird, Der Schaffner
+Lolalita, Dagobird, daschka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilain/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilain/)*

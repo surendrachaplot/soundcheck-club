@@ -1,6 +1,6 @@
 # MostWanted
 
-MostWanted is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
+MostWanted is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 19 Dec 2026.
 
 MostWanted is a house and electro artist based in Peru, with 20 gigs on soundcheck across Barcelona, Madrid and North. Often billed alongside Santacreu, JJ Beteta and Alex (ES). Next up: Seaseaclub Barcelona, Barcelona on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ MostWanted is a house and electro artist based in Peru, with 20 gigs on soundche
 
 Santacreu, JJ Beteta, Alex (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mostwanted/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mostwanted/)*

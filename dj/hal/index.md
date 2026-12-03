@@ -1,8 +1,8 @@
 # HAL
 
-HAL is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hakkabar 院吧, Chengdu on Sat, 5 Dec 2026.
+HAL is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hakkabar 院吧, Chengdu on Sat, 5 Dec 2026.
 
-HAL is a techno and house artist based in Germany, with 29 gigs on soundcheck across Amsterdam, Berlin, Chengdu and Hannover and 5 more. Often billed alongside Perm, Neele and Sevensol. Next up: Hakkabar 院吧, Chengdu on Sat 5 Dec.
+HAL is a house and techno artist based in Germany, with 29 gigs on soundcheck across Amsterdam, Berlin, Chengdu and Hannover and 5 more. Often billed alongside Perm, Neele and Sevensol. Next up: Hakkabar 院吧, Chengdu on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ HAL is a techno and house artist based in Germany, with 29 gigs on soundcheck ac
 
 Perm, Neele, Sevensol
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hal/)*

@@ -1,6 +1,6 @@
 # S.P.Y.
 
-S.P.Y. is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Runnymede Hall, Toronto on Fri, 11 Dec 2026.
+S.P.Y. is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Runnymede Hall, Toronto on Fri, 11 Dec 2026.
 
 S.P.Y. is a drum & bass and jungle artist based in Brazil, with 20 gigs on soundcheck across Adelaide, Bratislava, Bristol and Canberra and 11 more. Often billed alongside LowQui, Alcemist and Anaïs. Next up: Runnymede Hall, Toronto on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ S.P.Y. is a drum & bass and jungle artist based in Brazil, with 20 gigs on sound
 
 LowQui, Alcemist, Anaïs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.p.y./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.p.y./)*

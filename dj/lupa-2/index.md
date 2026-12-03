@@ -1,8 +1,8 @@
 # LUPA (2)
 
-LUPA (2) is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
+LUPA (2) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 19 Dec 2026.
 
-LUPA is a trance and techno artist based in Germany, with 8 gigs on soundcheck across Berlin and Munich. Often billed alongside Limoncello, Charleen Herzig and alemiko. Next up: ://about blank, Berlin on Sat 19 Dec.
+LUPA is a techno and trance artist based in Germany, with 8 gigs on soundcheck across Berlin and Munich. Often billed alongside Limoncello, alemiko and Charleen Herzig. Next up: ://about blank, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ LUPA is a trance and techno artist based in Germany, with 8 gigs on soundcheck a
 
 ## Shares bills with
 
-Limoncello, Charleen Herzig, alemiko
+Limoncello, alemiko, Charleen Herzig
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lupa-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lupa-2/)*

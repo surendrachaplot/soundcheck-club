@@ -1,6 +1,6 @@
 # Charlieowo
 
-Charlieowo is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 9 Jan 2027.
+Charlieowo is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 宀 Club, Hong Kong on Sat, 9 Jan 2027.
 
 Charlieowo is a techno and bass artist based in China, with 41 gigs on soundcheck across Chengdu, Hong Kong, Seoul and Tokyo. Often billed alongside Faxtory, ADRIANNA.C and Dan-neo. Next up: 宀 Club, Hong Kong on Sat 9 Jan.
 
@@ -26,4 +26,4 @@ Charlieowo is a techno and bass artist based in China, with 41 gigs on soundchec
 
 Faxtory, ADRIANNA.C, Dan-neo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlieowo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/charlieowo/)*

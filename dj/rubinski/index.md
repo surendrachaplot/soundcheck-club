@@ -1,8 +1,8 @@
 # Rubinski
 
-Rubinski is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
+Rubinski is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
 
-Rubinski is a techno and trance artist, with 31 gigs on soundcheck across Basel, Paris, Sydney and Zurich. Often billed alongside dasstudach, CAVEN and Doma. Next up: Elysia, Basel on Thu 31 Dec.
+Rubinski is a techno and industrial artist, with 31 gigs on soundcheck across Basel, Paris, Sydney and Zurich. Often billed alongside dasstudach, CAVEN and Doma. Next up: Elysia, Basel on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rubinski is a techno and trance artist, with 31 gigs on soundcheck across Basel,
 
 dasstudach, CAVEN, Doma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubinski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubinski/)*

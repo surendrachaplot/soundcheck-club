@@ -1,8 +1,8 @@
 # Clemency
 
-Clemency is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loft, Manchester on Sat, 30 Jan 2027.
+Clemency is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Loft, Manchester on Sat, 30 Jan 2027.
 
-Clemency is an experimental and techno artist based in United Kingdom, with 32 gigs on soundcheck across Bristol, Edinburgh, Glasgow and London and 2 more. Often billed alongside BFTT, Iceboy Violet and Henzo. Next up: The Loft, Manchester on Sat 30 Jan.
+Clemency is an experimental and techno artist based in United Kingdom, with 32 gigs on soundcheck across Bristol, Edinburgh, Glasgow and London and 2 more. Often billed alongside BFTT, Iceboy Violet and aya. Next up: The Loft, Manchester on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Clemency is an experimental and techno artist based in United Kingdom, with 32 g
 
 ## Shares bills with
 
-BFTT, Iceboy Violet, Henzo
+BFTT, Iceboy Violet, aya
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clemency/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clemency/)*

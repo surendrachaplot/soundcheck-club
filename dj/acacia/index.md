@@ -1,8 +1,8 @@
 # Acacia
 
-Acacia is a Trance and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
+Acacia is a Bass and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Loom Lounge, Sydney on Thu, 3 Dec 2026.
 
-Acacia is a trance and bass artist based in Australia, with 3 gigs on soundcheck across Sydney. Often billed alongside Lily FM, TIISHA and mi.key. Next up: Loom Lounge, Sydney on Thu 3 Dec.
+Acacia is a bass and progressive house artist based in Australia, with 3 gigs on soundcheck across Sydney. Often billed alongside Lily FM, mi.key and TIISHA. Next up: Loom Lounge, Sydney on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Acacia is a trance and bass artist based in Australia, with 3 gigs on soundcheck
 
 ## Shares bills with
 
-Lily FM, TIISHA, mi.key
+Lily FM, mi.key, TIISHA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/acacia/)*

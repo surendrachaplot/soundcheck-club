@@ -1,8 +1,8 @@
 # Peeve
 
-Peeve is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cheetah Club, Glasgow on Sat, 12 Dec 2026.
+Peeve is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cheetah Club, Glasgow on Sat, 12 Dec 2026.
 
-Peeve is a house and techno artist based in United Kingdom, with 30 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow and 1 more. Often billed alongside BAYNE, Sonho and Is Kill. Next up: La Cheetah Club, Glasgow on Sat 12 Dec.
+Peeve is a house and techno artist based in United Kingdom, with 30 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow and 1 more. Often billed alongside BAYNE, Sonho and eosap. Next up: La Cheetah Club, Glasgow on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Peeve is a house and techno artist based in United Kingdom, with 30 gigs on soun
 
 ## Shares bills with
 
-BAYNE, Sonho, Is Kill
+BAYNE, Sonho, eosap
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peeve/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peeve/)*

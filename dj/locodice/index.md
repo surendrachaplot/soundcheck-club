@@ -1,6 +1,6 @@
 # Loco Dice
 
-Loco Dice is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 3 Apr 2027.
+Loco Dice is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Maimarkthalle, Mannheim on Sat, 3 Apr 2027.
 
 Loco Dice is a tech house and house artist based in Tunisia, with 231 gigs on soundcheck across Amsterdam, Austin, Bali and Bangkok and 52 more. Often billed alongside Jamie Jones, Marco Carola and Seth Troxler. Next up: Maimarkthalle, Mannheim on Sat 3 Apr.
 
@@ -25,4 +25,4 @@ Loco Dice is a tech house and house artist based in Tunisia, with 231 gigs on so
 
 Jamie Jones, Marco Carola, Seth Troxler
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/locodice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/locodice/)*

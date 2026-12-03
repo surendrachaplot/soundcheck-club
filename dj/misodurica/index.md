@@ -1,8 +1,8 @@
 # misodurica
 
-misodurica is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 12 Dec 2026.
+misodurica is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 12 Dec 2026.
 
-misodurica is a techno and house artist based in Slovakia, with 6 gigs on soundcheck across Bratislava and Copenhagen. Often billed alongside MIKLEI, charlii and jamadam. Next up: Radost Music Club, Bratislava on Sat 12 Dec.
+misodurica is a techno and house artist based in Slovakia, with 6 gigs on soundcheck across Bratislava and Copenhagen. Often billed alongside charlii, jamadam and MIKLEI. Next up: Radost Music Club, Bratislava on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ misodurica is a techno and house artist based in Slovakia, with 6 gigs on soundc
 
 ## Shares bills with
 
-MIKLEI, charlii, jamadam
+charlii, jamadam, MIKLEI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misodurica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/misodurica/)*

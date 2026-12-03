@@ -1,8 +1,8 @@
 # Worldpeace DMT
 
-Worldpeace DMT is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+Worldpeace DMT is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
-Worldpeace DMT is an experimental and pop artist based in United Kingdom, with 16 gigs on soundcheck across Berlin, Brussels, Glasgow and Idaho and 7 more. Often billed alongside DJ Plead, DJ Python and JASSS. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+Worldpeace DMT is an experimental and pop artist based in United Kingdom, with 16 gigs on soundcheck across Berlin, Brussels, Glasgow and Idaho and 7 more. Often billed alongside DJ Plead, DJ Python and feeo. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Worldpeace DMT is an experimental and pop artist based in United Kingdom, with 1
 
 ## Shares bills with
 
-DJ Plead, DJ Python, JASSS
+DJ Plead, DJ Python, feeo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/worldpeacedmt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/worldpeacedmt/)*

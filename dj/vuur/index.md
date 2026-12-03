@@ -1,6 +1,6 @@
 # Vuur
 
-Vuur is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
+Vuur is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
 
 Vuur is a house and techno artist based in Netherlands, with 123 gigs on soundcheck across Amsterdam, Berlin, Brussels and Dresden and 8 more. Often billed alongside Bastienne, Carlos Valdes and TITIA. Next up: BRET, Amsterdam on Sun 13 Dec.
 
@@ -28,4 +28,4 @@ Vuur is a house and techno artist based in Netherlands, with 123 gigs on soundch
 
 Bastienne, Carlos Valdes, TITIA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vuur/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vuur/)*

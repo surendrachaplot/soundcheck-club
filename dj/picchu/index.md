@@ -1,8 +1,8 @@
 # picchu
 
-picchu is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
+picchu is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
 
-picchu is a techno and trance artist based in Switzerland, with 18 gigs on soundcheck across Geneva, Lausanne, Paris and Zurich. Often billed alongside Braises de Velours, AIEAIEAIE and Eva May. Next up: Canal 54, Geneva on Fri 11 Dec.
+picchu is a techno and house artist based in Switzerland, with 18 gigs on soundcheck across Geneva, Lausanne, Paris and Zurich. Often billed alongside Braises de Velours, AIEAIEAIE and Eva May. Next up: Canal 54, Geneva on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ picchu is a techno and trance artist based in Switzerland, with 18 gigs on sound
 
 Braises de Velours, AIEAIEAIE, Eva May
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picchu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picchu/)*

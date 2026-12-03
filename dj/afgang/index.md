@@ -1,8 +1,8 @@
 # Afgang
 
-Afgang is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Fri, 4 Dec 2026.
+Afgang is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 119, Berlin on Fri, 4 Dec 2026.
 
-Afgang is a trance and techno artist based in Denmark, with 14 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside FILTH.y, maurinstarr and Ellen Allien. Next up: 119, Berlin on Fri 4 Dec.
+Afgang is a techno and trance artist based in Denmark, with 14 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside FILTH.y, maurinstarr and Ellen Allien. Next up: 119, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Afgang is a trance and techno artist based in Denmark, with 14 gigs on soundchec
 
 FILTH.y, maurinstarr, Ellen Allien
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afgang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afgang/)*

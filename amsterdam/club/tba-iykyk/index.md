@@ -1,6 +1,6 @@
 # TBA - IYKYK 
 
-TBA - IYKYK  is a music venue in Amsterdam with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Stupid Session 22 - Back with a Bang" on Sat, 12 Dec 2026.
+TBA - IYKYK  is a music venue in Amsterdam with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Stupid Session 22 - Back with a Bang" on Sat, 12 Dec 2026.
 
 TBA - IYKYK  is a music venue in Amsterdam listed on soundcheck. 2 upcoming gigs, with line-ups including Alex Pastor, Connor Mikami, Nicolas Lutz and Stupid Crew. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ TBA - IYKYK  is a music venue in Amsterdam listed on soundcheck. 2 upcoming gigs
 | Sat, 12 Dec 2026 | Stupid Session 22 - Back with a Bang | Stupid Crew |
 | Thu, 31 Dec 2026 | If You Know You Know presents New Year Countdown to 2027 with Nicolas Lutz | Alex Pastor, Connor Mikami, Nicolas Lutz |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/tba-iykyk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/tba-iykyk/)*

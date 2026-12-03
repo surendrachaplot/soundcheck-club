@@ -1,8 +1,8 @@
 # Cvrdwell
 
-Cvrdwell is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
+Cvrdwell is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kassa Boat, Budapest on Fri, 4 Dec 2026.
 
-Cvrdwell is a techno and trance artist based in Hungary, with 55 gigs on soundcheck across Budapest. Often billed alongside AGA2L, Indirect Movement and isu. Next up: Kassa Boat, Budapest on Fri 4 Dec.
+Cvrdwell is a techno and house artist based in Hungary, with 55 gigs on soundcheck across Budapest. Often billed alongside AGA2L, Indirect Movement and isu. Next up: Kassa Boat, Budapest on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Cvrdwell is a techno and trance artist based in Hungary, with 55 gigs on soundch
 
 AGA2L, Indirect Movement, isu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cvrdwell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cvrdwell/)*

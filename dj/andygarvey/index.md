@@ -1,14 +1,15 @@
 # Andy Garvey
 
-Andy Garvey is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ancient World, Adelaide on Fri, 4 Dec 2026.
+Andy Garvey is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ancient World, Adelaide on Fri, 4 Dec 2026.
 
-Andy Garvey is a techno and trance artist based in Australia, with 111 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 28 more. Often billed alongside DJ Scorpion, Konduku and Hasvat Informant. Next up: Ancient World, Adelaide on Fri 4 Dec.
+Andy Garvey is a techno and trance artist based in Australia, with 112 gigs on soundcheck across Adelaide, Amsterdam, Barcelona and Berlin and 28 more. Often billed alongside DJ Scorpion, Konduku and Hasvat Informant. Next up: Ancient World, Adelaide on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Ancient World | Adelaide |
+| Fri, 11 Dec 2026 | Carousel Bar & Ballroom | Sydney |
 | Fri, 11 Dec 2026 | Carousel Bar & Ballroom | Sydney |
 
 ## Recently played
@@ -26,4 +27,4 @@ Andy Garvey is a techno and trance artist based in Australia, with 111 gigs on s
 
 DJ Scorpion, Konduku, Hasvat Informant
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andygarvey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andygarvey/)*

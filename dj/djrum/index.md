@@ -1,6 +1,6 @@
 # DjRUM
 
-DjRUM is a Techno and Bass artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Fri, 4 Dec 2026.
+DjRUM is a Techno and Bass artist with 9 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Fri, 4 Dec 2026.
 
 DjRUM is a techno and bass artist based in United Kingdom, with 155 gigs on soundcheck across Amsterdam, Austria, Barcelona and Berlin and 53 more. Often billed alongside Skee Mask, Mia Koden and Kia (AU). Next up: Ciało, Wroclaw on Fri 4 Dec.
 
@@ -33,4 +33,4 @@ DjRUM is a techno and bass artist based in United Kingdom, with 155 gigs on soun
 
 Skee Mask, Mia Koden, Kia (AU)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djrum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djrum/)*

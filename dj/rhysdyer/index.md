@@ -1,6 +1,6 @@
 # Rhys Dyer
 
-Rhys Dyer is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grub Records, Sheffield on Fri, 18 Dec 2026.
+Rhys Dyer is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Grub Records, Sheffield on Fri, 18 Dec 2026.
 
 Rhys Dyer is an electro and tech house artist based in United Kingdom, with 20 gigs on soundcheck across London and Sheffield. Often billed alongside Myles Apps, The Doobskins and Aaron Burr. Next up: Grub Records, Sheffield on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Rhys Dyer is an electro and tech house artist based in United Kingdom, with 20 g
 
 Myles Apps, The Doobskins, Aaron Burr (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhysdyer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rhysdyer/)*

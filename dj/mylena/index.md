@@ -1,6 +1,6 @@
 # Mylena
 
-Mylena is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
+Mylena is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garagen, Cologne on Thu, 31 Dec 2026.
 
 Mylena is a techno and trance artist based in Tunisia, with 9 gigs on soundcheck across Cologne and Lisbon. Often billed alongside Atzendent, Bass Toast and Diego Knows. Next up: Garagen, Cologne on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Mylena is a techno and trance artist based in Tunisia, with 9 gigs on soundcheck
 
 Atzendent, Bass Toast, Diego Knows
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mylena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mylena/)*

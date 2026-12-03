@@ -1,6 +1,6 @@
 # Héctor Pericet
 
-Héctor Pericet is a Tech House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at EL SÓTANO, Madrid on Sun, 6 Dec 2026.
+Héctor Pericet is a Tech House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at EL SÓTANO, Madrid on Sun, 6 Dec 2026.
 
 Héctor Pericet is a tech house and minimal artist based in Spain, with 32 gigs on soundcheck across Madrid. Often billed alongside Julio Machicado, Grau and Grau (ES). Next up: EL SÓTANO, Madrid on Sun 6 Dec.
 
@@ -28,4 +28,4 @@ Héctor Pericet is a tech house and minimal artist based in Spain, with 32 gigs 
 
 Julio Machicado, Grau, Grau (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hectorpericet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hectorpericet/)*

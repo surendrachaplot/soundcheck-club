@@ -1,8 +1,8 @@
 # Geneva_
 
-Geneva_ is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Marbrerie, Paris on Fri, 4 Dec 2026.
+Geneva_ is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Marbrerie, Paris on Fri, 4 Dec 2026.
 
-Geneva_ is a house and techno artist based in France, with 13 gigs on soundcheck across Berlin, Edinburgh, Munich and Nantes and 1 more. Often billed alongside MVHY, Adrien Calvet and Aidan. Next up: La Marbrerie, Paris on Fri 4 Dec.
+Geneva_ is a house and techno artist based in France, with 13 gigs on soundcheck across Berlin, Edinburgh, Munich and Nantes and 1 more. Often billed alongside MVHY, ābnamā and Adrien Calvet. Next up: La Marbrerie, Paris on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Geneva_ is a house and techno artist based in France, with 13 gigs on soundcheck
 
 ## Shares bills with
 
-MVHY, Adrien Calvet, Aidan
+MVHY, ābnamā, Adrien Calvet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/geneva_/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/geneva_/)*

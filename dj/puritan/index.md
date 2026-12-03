@@ -1,6 +1,6 @@
 # Puritan
 
-Puritan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KHIDI, Tbilisi on Fri, 1 Jan 2027.
+Puritan is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KHIDI, Tbilisi on Fri, 1 Jan 2027.
 
 Puritan is a techno and house artist based in Georgia, with 66 gigs on soundcheck across Athens, Berlin, London and Strasbourg and 1 more. Often billed alongside Boyd Schidt, Frequency Shifter and Liza Rivs. Next up: KHIDI, Tbilisi on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Puritan is a techno and house artist based in Georgia, with 66 gigs on soundchec
 
 Boyd Schidt, Frequency Shifter, Liza Rivs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puritan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/puritan/)*

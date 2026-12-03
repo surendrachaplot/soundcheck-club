@@ -1,8 +1,8 @@
 # Le Le
 
-Le Le is a Psytrance and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Le Le is a House and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Le Le is a psytrance and house artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Copenhagen and 1 more. Often billed alongside DJ Rino, Not A Fan and Ogazón. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
+Le Le is a house and psytrance artist based in Netherlands, with 8 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Copenhagen and 1 more. Often billed alongside DJ Rino, Not A Fan and Ogazón. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Le Le is a psytrance and house artist based in Netherlands, with 8 gigs on sound
 
 DJ Rino, Not A Fan, Ogazón
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lele/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lele/)*

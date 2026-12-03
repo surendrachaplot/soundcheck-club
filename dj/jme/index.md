@@ -1,8 +1,8 @@
 # j:me
 
-j:me is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Stage and Radio, Manchester on Sat, 19 Dec 2026.
+j:me is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Stage and Radio, Manchester on Sat, 19 Dec 2026.
 
-j:me is a tech house and house artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and Leeds and 2 more. Often billed alongside Jude Lenihan, Benji King and Phill de Janeiro. Next up: Stage and Radio, Manchester on Sat 19 Dec.
+j:me is a house and tech house artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Barcelona, Ibiza and Leeds and 2 more. Often billed alongside Jude Lenihan, Benji King and Phill de Janeiro. Next up: Stage and Radio, Manchester on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ j:me is a tech house and house artist based in United Kingdom, with 39 gigs on s
 
 Jude Lenihan, Benji King, Phill de Janeiro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jme/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jme/)*

@@ -1,6 +1,6 @@
 # stefan mueller
 
-stefan mueller is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pracht, Frankfurt on Sat, 5 Dec 2026.
+stefan mueller is a Progressive House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pracht, Frankfurt on Sat, 5 Dec 2026.
 
 stefan mueller is a progressive house and deep house artist based in Germany, with 20 gigs on soundcheck across Berlin and Frankfurt. Often billed alongside Claudius (DE), Calypsis and Pauli Pocket. Next up: Pracht, Frankfurt on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ stefan mueller is a progressive house and deep house artist based in Germany, wi
 
 Claudius (DE), Calypsis, Pauli Pocket
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefanmueller/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefanmueller/)*

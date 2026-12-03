@@ -1,6 +1,6 @@
 # Picep
 
-Picep is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
+Picep is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Union Club, Vauxhall, London on Fri, 4 Dec 2026.
 
 Picep is a tech house and techno artist based in United Kingdom, with 33 gigs on soundcheck across London. Often billed alongside MEERA (UK), Enrico Chirchiello and Dimanté. Next up: Union Club, Vauxhall, London on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Picep is a tech house and techno artist based in United Kingdom, with 33 gigs on
 
 MEERA (UK), Enrico Chirchiello, Dimanté
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picep/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/picep/)*

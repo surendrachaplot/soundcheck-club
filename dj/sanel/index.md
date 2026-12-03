@@ -1,13 +1,14 @@
 # Sanel
 
-Sanel is a Tech House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Proton the Club, Stuttgart on Thu, 31 Dec 2026.
+Sanel is a Tech House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Climax-Institutes, Stuttgart on Sat, 19 Dec 2026.
 
-Sanel is a tech house and minimal artist based in Germany, with 59 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 5 more. Often billed alongside Philip Bogdan, Jiggy and Biagio Sibilla. Next up: Proton the Club, Stuttgart on Thu 31 Dec.
+Sanel is a tech house and minimal artist based in Germany, with 60 gigs on soundcheck across Amsterdam, Barcelona, Basel and Berlin and 5 more. Often billed alongside Philip Bogdan, Jiggy and Biagio Sibilla. Next up: Climax-Institutes, Stuttgart on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Climax-Institutes | Stuttgart |
 | Thu, 31 Dec 2026 | Proton the Club | Stuttgart |
 
 ## Recently played
@@ -25,4 +26,4 @@ Sanel is a tech house and minimal artist based in Germany, with 59 gigs on sound
 
 Philip Bogdan, Jiggy, Biagio Sibilla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sanel/)*

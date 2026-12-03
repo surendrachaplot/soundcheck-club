@@ -1,14 +1,15 @@
 # Spook
 
-Spook is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prohibition Brisbane, Brisbane on Sat, 19 Dec 2026.
+Spook is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Prohibition Brisbane, Brisbane on Sat, 19 Dec 2026.
 
-Spook is a techno and house artist based in United Kingdom, with 8 gigs on soundcheck across Brisbane, Paris and Valencia. Often billed alongside Cubo, 24sex-b and 400 Coups, Minuit. Next up: Prohibition Brisbane, Brisbane on Sat 19 Dec.
+Spook is a techno and ebm artist based in United Kingdom, with 9 gigs on soundcheck across Brisbane, Madrid, Paris and Valencia. Often billed alongside Cubo, 24sex-b and 400 Coups, Minuit. Next up: Prohibition Brisbane, Brisbane on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Prohibition Brisbane | Brisbane |
+| Tue, 5 Jan 2027 | Core | Madrid |
 
 ## Recently played
 
@@ -24,4 +25,4 @@ Spook is a techno and house artist based in United Kingdom, with 8 gigs on sound
 
 Cubo, 24sex-b, 400 Coups, Minuit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spook/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spook/)*

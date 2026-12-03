@@ -1,8 +1,8 @@
 # 1ycia
 
-1ycia is a Electronica and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Sat, 12 Dec 2026.
+1ycia is a Electronica and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Sat, 12 Dec 2026.
 
-1ycia is an electronica and pop artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Beverly Chills, Denimontaro and IOANNINA. Next up: Monarch, San Francisco/Oakland on Sat 12 Dec.
+1ycia is an electronica and bass artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Beverly Chills, Denimontaro and felipe d. Next up: Monarch, San Francisco/Oakland on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@
 
 ## Shares bills with
 
-Beverly Chills, Denimontaro, IOANNINA
+Beverly Chills, Denimontaro, felipe d
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1ycia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/1ycia/)*

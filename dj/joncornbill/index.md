@@ -1,8 +1,8 @@
 # Jon Cornbill
 
-Jon Cornbill is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Lubber Fiend, Newcastle on Thu, 31 Dec 2026.
+Jon Cornbill is a Acid and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Lubber Fiend, Newcastle on Thu, 31 Dec 2026.
 
-Jon Cornbill is an acid and techno artist based in United Kingdom, with 22 gigs on soundcheck across London and Newcastle. Often billed alongside REES, Abby Harris and Carrier. Next up: The Lubber Fiend, Newcastle on Thu 31 Dec.
+Jon Cornbill is an acid and ambient artist based in United Kingdom, with 22 gigs on soundcheck across London and Newcastle. Often billed alongside REES, Abby Harris and babyschön. Next up: The Lubber Fiend, Newcastle on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jon Cornbill is an acid and techno artist based in United Kingdom, with 22 gigs 
 
 ## Shares bills with
 
-REES, Abby Harris, Carrier
+REES, Abby Harris, babyschön
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joncornbill/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joncornbill/)*

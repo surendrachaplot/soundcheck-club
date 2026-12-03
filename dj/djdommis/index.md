@@ -1,6 +1,6 @@
 # DJ Dommis
 
-DJ Dommis is a House and Funk / Soul artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Philadelphia Museum of Art, Philadelphia on Sun, 6 Dec 2026.
+DJ Dommis is a House and Funk / Soul artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Philadelphia Museum of Art, Philadelphia on Sun, 6 Dec 2026.
 
 DJ Dommis is a house and funk / soul artist based in United States of America, with 51 gigs on soundcheck across New York City and Philadelphia. Often billed alongside DJ Delish, DJ lil'dave and Matthew Law. Next up: Philadelphia Museum of Art, Philadelphia on Sun 6 Dec.
 
@@ -27,4 +27,4 @@ DJ Dommis is a house and funk / soul artist based in United States of America, w
 
 DJ Delish, DJ lil'dave, Matthew Law
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdommis/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdommis/)*

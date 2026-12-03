@@ -1,6 +1,6 @@
 # THIRZA
 
-THIRZA is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Fri, 22 Jan 2027.
+THIRZA is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Fri, 22 Jan 2027.
 
 THIRZA is a garage and house artist based in New Zealand, with 14 gigs on soundcheck across London and Manchester. Often billed alongside Hyan, Sam Deeley and Flamingo Pier. Next up: Ministry Of Sound, London on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ THIRZA is a garage and house artist based in New Zealand, with 14 gigs on soundc
 
 Hyan (2), Sam Deeley, Flamingo Pier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thirza/)*

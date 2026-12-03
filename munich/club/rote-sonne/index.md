@@ -1,6 +1,6 @@
 # Rote Sonne
 
-Rote Sonne is a music venue in Munich with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "RAUM Records x BeHaerd" on Fri, 4 Dec 2026.
+Rote Sonne is a music venue in Munich with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "RAUM Records x BeHaerd" on Fri, 4 Dec 2026.
 
 Rote Sonne is a music venue in Munich listed on soundcheck. 7 upcoming gigs, with line-ups including CARGO, DJ Yugo, GEISTFREI and GEST (UK) and 2 more. See dates, start times and who's playing. Maximiliansplatz 5; 80333 Munich; Germany.
 
@@ -20,4 +20,4 @@ Rote Sonne is a music venue in Munich listed on soundcheck. 7 upcoming gigs, wit
 
 Maximiliansplatz 5; 80333 Munich; Germany, Munich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/rote-sonne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/munich/club/rote-sonne/)*

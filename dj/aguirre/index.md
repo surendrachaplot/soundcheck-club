@@ -1,6 +1,6 @@
 # Aguirre
 
-Aguirre is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 50 | 50, Medellin on Sat, 5 Dec 2026.
+Aguirre is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 50 | 50, Medellin on Sat, 5 Dec 2026.
 
 Aguirre is a techno and house artist based in Colombia, with 54 gigs on soundcheck across Bogotá, Medellin and Valencia. Often billed alongside Brenda (COL), Tomás Nada and Indogma. Next up: 50 | 50, Medellin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Aguirre is a techno and house artist based in Colombia, with 54 gigs on soundche
 
 Brenda (COL), Tomás Nada, Indogma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aguirre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aguirre/)*

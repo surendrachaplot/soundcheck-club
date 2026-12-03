@@ -1,8 +1,8 @@
 # Mëtro
 
-Mëtro is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
+Mëtro is a Techno and Industrial artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 4 Dec 2026.
 
-Mëtro is a techno and trance artist based in Denmark, with 18 gigs on soundcheck across Barcelona, Copenhagen and Hamburg. Often billed alongside KAMIKAZEM, Kardinal Bertram and Thiim. Next up: MODULE, Copenhagen on Fri 4 Dec.
+Mëtro is a techno and industrial artist based in Denmark, with 18 gigs on soundcheck across Barcelona, Copenhagen and Hamburg. Often billed alongside KAMIKAZEM, Kardinal Bertram and Thiim. Next up: MODULE, Copenhagen on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Mëtro is a techno and trance artist based in Denmark, with 18 gigs on soundchec
 
 KAMIKAZEM, Kardinal Bertram, Thiim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metro-dk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metro-dk/)*

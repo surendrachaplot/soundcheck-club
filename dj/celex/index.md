@@ -1,6 +1,6 @@
 # Celex
 
-Celex is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Celex is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
 Celex is a house and techno artist based in South Korea, with 9 gigs on soundcheck across Berlin and Seoul. Often billed alongside elliephunk, Organza and DJ CHICHI. Next up: Renate, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Celex is a house and techno artist based in South Korea, with 9 gigs on soundche
 
 elliephunk, Organza, DJ CHICHI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/celex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/celex/)*

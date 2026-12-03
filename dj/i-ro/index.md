@@ -1,8 +1,8 @@
 # I-RO
 
-I-RO is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Fri, 4 Dec 2026.
+I-RO is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Fri, 4 Dec 2026.
 
-I-RO is a techno and house artist based in Netherlands, with 83 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Düsseldorf and 13 more. Often billed alongside Beste Hira, Hitam and Thoms Traxx. Next up: Rote Sonne, Munich on Fri 4 Dec.
+I-RO is a techno and house artist based in Netherlands, with 84 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Düsseldorf and 13 more. Often billed alongside Beste Hira, Hitam and Thoms Traxx. Next up: Rote Sonne, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ I-RO is a techno and house artist based in Netherlands, with 83 gigs on soundche
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Rote Sonne | Munich |
 | Fri, 11 Dec 2026 | Parallel | Amsterdam |
+| Sat, 19 Dec 2026 | RADION | Amsterdam |
 | Sat, 16 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
@@ -27,4 +28,4 @@ I-RO is a techno and house artist based in Netherlands, with 83 gigs on soundche
 
 Beste Hira, Hitam, Thoms Traxx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/i-ro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/i-ro/)*

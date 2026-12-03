@@ -1,8 +1,8 @@
 # Darush
 
-Darush is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Sat, 19 Dec 2026.
+Darush is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Starlane Pizza Bar, London on Sat, 19 Dec 2026.
 
-Darush is a house and techno artist based in Iran, with 44 gigs on soundcheck across Barcelona, Glasgow, Lisbon and London. Often billed alongside Jos, KT and De La Reef. Next up: Starlane Pizza Bar, London on Sat 19 Dec.
+Darush is a house and techno artist based in Iran, with 44 gigs on soundcheck across Barcelona, Glasgow, Lisbon and London. Often billed alongside Jos, KT and bart.. Next up: Starlane Pizza Bar, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Darush is a house and techno artist based in Iran, with 44 gigs on soundcheck ac
 
 ## Shares bills with
 
-Jos, KT, De La Reef
+Jos, KT, bart.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darush/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/darush/)*

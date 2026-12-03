@@ -1,6 +1,6 @@
 # Alfredo92
 
-Alfredo92 is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
+Alfredo92 is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Basement Vesterbro, Copenhagen on Fri, 11 Dec 2026.
 
 Alfredo92 is a techno and experimental artist based in Denmark, with 35 gigs on soundcheck across Copenhagen and Düsseldorf. Often billed alongside Kasper Marott, Popmix and Søren Kinch. Next up: Basement Vesterbro, Copenhagen on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Alfredo92 is a techno and experimental artist based in Denmark, with 35 gigs on 
 
 Kasper Marott, Popmix, Søren Kinch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alfredo92/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alfredo92/)*

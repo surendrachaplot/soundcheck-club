@@ -1,6 +1,6 @@
 # Uabos
 
-Uabos is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Left Bank, Tbilisi on Sat, 5 Dec 2026.
+Uabos is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Left Bank, Tbilisi on Sat, 5 Dec 2026.
 
 Uabos is a house and electronica artist based in Italy, with 55 gigs on soundcheck across Florence, London, Milan and Rome and 3 more. Often billed alongside Giamma Soren, Vannelli Bros and San Pedro. Next up: Left Bank, Tbilisi on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Uabos is a house and electronica artist based in Italy, with 55 gigs on soundche
 
 Giamma Soren, Vannelli Bros, San Pedro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uabos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/uabos/)*

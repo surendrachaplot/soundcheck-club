@@ -1,8 +1,8 @@
 # Flint (UK)
 
-Flint (UK) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Honey Street Studio, Manchester on Sat, 5 Dec 2026.
+Flint (UK) is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Honey Street Studio, Manchester on Sat, 5 Dec 2026.
 
-Flint (UK) is a techno and house artist based in United Kingdom, with 10 gigs on soundcheck across Berlin, Brighton, Manchester and Sheffield and 1 more. Often billed alongside colecta, Hames and Omari. Next up: Honey Street Studio, Manchester on Sat 5 Dec.
+Flint (UK) is a house and techno artist based in United Kingdom, with 10 gigs on soundcheck across Berlin, Brighton, Manchester and Sheffield and 1 more. Often billed alongside colecta, Hames and Omari. Next up: Honey Street Studio, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Flint (UK) is a techno and house artist based in United Kingdom, with 10 gigs on
 
 colecta, Hames, Omari (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flint-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flint-uk/)*

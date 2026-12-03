@@ -1,6 +1,6 @@
 # Eegor
 
-Eegor is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-Arts Precinct Murwillumbah, Byron Bay on Sat, 19 Dec 2026.
+Eegor is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M-Arts Precinct Murwillumbah, Byron Bay on Sat, 19 Dec 2026.
 
 Eegor is a techno and psytrance artist based in Australia, with 7 gigs on soundcheck across Belgrade, Byron Bay and Sydney. Often billed alongside Andy Garvey, Butane and Cousin. Next up: M-Arts Precinct Murwillumbah, Byron Bay on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Eegor is a techno and psytrance artist based in Australia, with 7 gigs on soundc
 
 Andy Garvey, Butane, Cousin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eegor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eegor/)*

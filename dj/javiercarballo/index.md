@@ -1,6 +1,6 @@
 # Javier Carballo
 
-Javier Carballo is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+Javier Carballo is a House and Electro artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
 Javier Carballo is a house and electro artist based in Spain, with 101 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Beijing and 14 more. Often billed alongside ildec, Berna and Hitch. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Javier Carballo is a house and electro artist based in Spain, with 101 gigs on s
 
 ildec, Berna, Hitch
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/javiercarballo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/javiercarballo/)*

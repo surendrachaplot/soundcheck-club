@@ -1,6 +1,6 @@
 # Shoal
 
-Shoal is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
+Shoal is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 22 Jan 2027.
 
 Shoal is a techno and dub techno artist, with 61 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 19 more. Often billed alongside Vand, Laura BCR and GiGi FM. Next up: Tresor / Globus, Berlin on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Shoal is a techno and dub techno artist, with 61 gigs on soundcheck across Amste
 
 Vand, Laura BCR, GiGi FM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shoal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shoal/)*

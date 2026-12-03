@@ -1,6 +1,6 @@
 # UNDERCITY
 
-UNDERCITY is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MIND SHOCK #002: CHAOS ENERGY" on Fri, 18 Dec 2026.
+UNDERCITY is a music venue in Seoul with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MIND SHOCK #002: CHAOS ENERGY" on Fri, 18 Dec 2026.
 
 UNDERCITY is a music venue in Seoul listed on soundcheck. 2 upcoming gigs, with line-ups including ANNĒ, C!AO, JAMIEST and K4NCIIO and 2 more. See dates, start times and who's playing. Basement, 61 Seongsui-ro 22-gil, Seongdong-gu, Seoul.
 
@@ -15,4 +15,4 @@ UNDERCITY is a music venue in Seoul listed on soundcheck. 2 upcoming gigs, with 
 
 Basement, 61 Seongsui-ro 22-gil, Seongdong-gu, Seoul, Seoul
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/undercity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/seoul/club/undercity/)*

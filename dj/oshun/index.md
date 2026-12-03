@@ -1,8 +1,8 @@
 # ØSHUN
 
-ØSHUN is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
+ØSHUN is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Stockholm on Thu, 31 Dec 2026.
 
-ØSHUN is a techno and house artist based in France, with 7 gigs on soundcheck across Berlin and Stockholm. Often billed alongside Andemon, Harami and Dog on Acid. Next up: TBA, Stockholm on Thu 31 Dec.
+ØSHUN is a techno and dub techno artist based in France, with 7 gigs on soundcheck across Berlin and Stockholm. Often billed alongside Andemon, Harami and Dog on Acid. Next up: TBA, Stockholm on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@
 
 Andemon, Harami, Dog on Acid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oshun/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oshun/)*

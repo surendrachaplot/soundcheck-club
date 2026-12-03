@@ -1,6 +1,6 @@
 # The Comfort Zone
 
-The Comfort Zone is a music venue in Toronto with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "404: franck" on Fri, 4 Dec 2026.
+The Comfort Zone is a music venue in Toronto with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "404: franck" on Fri, 4 Dec 2026.
 
 The Comfort Zone is a music venue in Toronto listed on soundcheck. 5 upcoming gigs, with line-ups including Asli, Crusy, Farouki and Flipside and 2 more. See dates, start times and who's playing. 1369 Queen St. West.
 
@@ -18,4 +18,4 @@ The Comfort Zone is a music venue in Toronto listed on soundcheck. 5 upcoming gi
 
 1369 Queen St. West, Toronto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/the-comfort-zone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/toronto/club/the-comfort-zone/)*

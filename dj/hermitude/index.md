@@ -1,8 +1,8 @@
 # Hermitude
 
-Hermitude is a Electronica and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Heide Museum of Modern Art Sculpture Park, Melbourne on Sat, 27 Mar 2027.
+Hermitude is a Electronica and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Heide Museum of Modern Art Sculpture Park, Melbourne on Sat, 27 Mar 2027.
 
-Hermitude is an electronica and hip-hop artist based in Australia, with 14 gigs on soundcheck across Auckland, Chicago, Dallas/Fort Worth and Denver and 10 more. Often billed alongside Big Ang, DJ Cosworth and Danny P. Next up: Heide Museum of Modern Art Sculpture Park, Melbourne on Sat 27 Mar.
+Hermitude is an electronica and bass artist based in Australia, with 14 gigs on soundcheck across Auckland, Chicago, Dallas/Fort Worth and Denver and 10 more. Often billed alongside Big Ang, Danny P and Dismantle. Next up: Heide Museum of Modern Art Sculpture Park, Melbourne on Sat 27 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Hermitude is an electronica and hip-hop artist based in Australia, with 14 gigs 
 
 ## Shares bills with
 
-Big Ang, DJ Cosworth, Danny P
+Big Ang, Danny P, Dismantle
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hermitude/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hermitude/)*

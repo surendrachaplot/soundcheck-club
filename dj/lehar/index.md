@@ -1,6 +1,6 @@
 # Lehar
 
-Lehar is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Society, Brussels on Sat, 5 Dec 2026.
+Lehar is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Society, Brussels on Sat, 5 Dec 2026.
 
 Lehar is a house and techno artist based in Italy, with 79 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 30 more. Often billed alongside Musumeci, Denis Horvat and After Affair. Next up: Society, Brussels on Sat 5 Dec.
 
@@ -28,4 +28,4 @@ Lehar is a house and techno artist based in Italy, with 79 gigs on soundcheck ac
 
 Musumeci, Denis Horvat, After Affair
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lehar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lehar/)*

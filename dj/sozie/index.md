@@ -1,8 +1,8 @@
 # Sozie
 
-Sozie is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Athens Conservatoire - Ωδείον Αθηνών, Athens on Sat, 19 Dec 2026.
+Sozie is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Athens Conservatoire - Ωδείον Αθηνών, Athens on Sat, 19 Dec 2026.
 
-Sozie is a techno and electronica artist based in Greece, with 12 gigs on soundcheck across Athens and London. Often billed alongside Tammy Tsanaka, PJ MUGIWARA and 555ivas. Next up: Athens Conservatoire - Ωδείον Αθηνών, Athens on Sat 19 Dec.
+Sozie is a techno and club artist based in Greece, with 12 gigs on soundcheck across Athens and London. Often billed alongside Tammy Tsanaka, PJ MUGIWARA and 555ivas. Next up: Athens Conservatoire - Ωδείον Αθηνών, Athens on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Sozie is a techno and electronica artist based in Greece, with 12 gigs on soundc
 
 Tammy Tsanaka, PJ MUGIWARA, 555ivas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sozie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sozie/)*

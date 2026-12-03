@@ -1,8 +1,8 @@
 # Eden Aurelius
 
-Eden Aurelius is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mansions, New York City on Thu, 3 Dec 2026.
+Eden Aurelius is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mansions, New York City on Thu, 3 Dec 2026.
 
-Eden Aurelius is a techno and ambient artist based in United States of America, with 46 gigs on soundcheck across Chicago, Lisbon, New York City and Philadelphia. Often billed alongside Marihito, 320 and Kfeelz. Next up: Mansions, New York City on Thu 3 Dec.
+Eden Aurelius is a techno and ambient artist based in United States of America, with 46 gigs on soundcheck across Chicago, Lisbon, New York City and Philadelphia. Often billed alongside Marihito, 320 and deep creep. Next up: Mansions, New York City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Eden Aurelius is a techno and ambient artist based in United States of America, 
 
 ## Shares bills with
 
-Marihito, 320 (1), Kfeelz
+Marihito, 320 (1), deep creep
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edenaurelius/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edenaurelius/)*

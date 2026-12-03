@@ -1,8 +1,8 @@
 # 0akley
 
-0akley is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 22 Jan 2027.
+0akley is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 22 Jan 2027.
 
-0akley is a trance and techno artist based in United Kingdom, with 5 gigs on soundcheck across London and Manchester. Often billed alongside M Eleven, s0lais and Pholo. Next up: M.O.T, London on Fri 22 Jan.
+0akley is a techno and trance artist based in United Kingdom, with 5 gigs on soundcheck across London and Manchester. Often billed alongside M Eleven, s0lais and bodydouble. Next up: M.O.T, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@
 
 ## Shares bills with
 
-M Eleven, s0lais, Pholo
+M Eleven, s0lais, bodydouble
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/0akley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/0akley/)*

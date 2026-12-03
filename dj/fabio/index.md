@@ -1,8 +1,8 @@
 # Fabio
 
-Fabio is a Drum & Bass and Jungle artist with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FORGE, Sheffield on Fri, 4 Dec 2026.
+Fabio is a Drum & Bass and Jungle artist with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FORGE, Sheffield on Fri, 4 Dec 2026.
 
-Fabio is a drum & bass and jungle artist based in United Kingdom, with 122 gigs on soundcheck across Antwerp, Bali, Barcelona and Berlin and 20 more. Often billed alongside Grooverider, MC GQ and Mantra. Next up: FORGE, Sheffield on Fri 4 Dec.
+Fabio is a drum & bass and jungle artist based in United Kingdom, with 122 gigs on soundcheck across Antwerp, Bali, Barcelona and Berlin and 20 more. Often billed alongside Grooverider, Mantra and MC GQ. Next up: FORGE, Sheffield on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -34,6 +34,6 @@ Fabio is a drum & bass and jungle artist based in United Kingdom, with 122 gigs 
 
 ## Shares bills with
 
-Grooverider, MC GQ, Mantra
+Grooverider, Mantra, MC GQ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fabio/)*

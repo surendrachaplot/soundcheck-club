@@ -1,6 +1,6 @@
 # Kieran Landwehr
 
-Kieran Landwehr is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 16 Jan 2027.
+Kieran Landwehr is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 16 Jan 2027.
 
 Kieran Landwehr is a house and techno artist based in Germany, with 21 gigs on soundcheck across Athens, Berlin and Tanzania. Often billed alongside Carmen Electro, Dreimal T and Handmade. Next up: Tresor / Globus, Berlin on Sat 16 Jan.
 
@@ -26,4 +26,4 @@ Kieran Landwehr is a house and techno artist based in Germany, with 21 gigs on s
 
 Carmen Electro, Dreimal T, Handmade
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kieranlandwehr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kieranlandwehr/)*

@@ -1,8 +1,8 @@
 # lex_shockwerk
 
-lex_shockwerk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 18 Dec 2026.
+lex_shockwerk is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lehmann Club, Stuttgart on Fri, 18 Dec 2026.
 
-lex_shockwerk is a techno and house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 11 more. Often billed alongside slin, Tino Machauer and MATRIX3K. Next up: Lehmann Club, Stuttgart on Fri 18 Dec.
+lex_shockwerk is a techno and house artist based in Germany, with 43 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 11 more. Often billed alongside slin, Tino Machauer and kyly. Next up: Lehmann Club, Stuttgart on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ lex_shockwerk is a techno and house artist based in Germany, with 43 gigs on sou
 
 ## Shares bills with
 
-slin, Tino Machauer, MATRIX3K
+slin, Tino Machauer, kyly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lex_shockwerk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lex_shockwerk/)*

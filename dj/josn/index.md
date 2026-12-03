@@ -1,8 +1,8 @@
 # JOSN.
 
-JOSN. is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
+JOSN. is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Legal, Munich on Fri, 4 Dec 2026.
 
-JOSN. is a house artist based in Germany, with 10 gigs on soundcheck across Munich. Often billed alongside Barbara Preisinger, Bonjour Ben and Children of Valis. Next up: Legal, Munich on Fri 4 Dec.
+JOSN. is a house artist based in Germany, with 10 gigs on soundcheck across Munich. Often billed alongside aemy, Barbara Preisinger and Bonjour Ben. Next up: Legal, Munich on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ JOSN. is a house artist based in Germany, with 10 gigs on soundcheck across Muni
 
 ## Shares bills with
 
-Barbara Preisinger, Bonjour Ben, Children of Valis
+aemy, Barbara Preisinger, Bonjour Ben
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/josn/)*

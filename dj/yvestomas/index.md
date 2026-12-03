@@ -1,8 +1,8 @@
 # Yves Tomas
 
-Yves Tomas is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Thu, 31 Dec 2026.
+Yves Tomas is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Thu, 31 Dec 2026.
 
-Yves Tomas is a house and garage artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Just Jane, ASHOJU and ASHTREY. Next up: E1, London on Thu 31 Dec.
+Yves Tomas is a house and bass artist based in United Kingdom, with 8 gigs on soundcheck across London. Often billed alongside Just Jane, Archie Hamilton and ASHOJU. Next up: E1, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Yves Tomas is a house and garage artist based in United Kingdom, with 8 gigs on 
 
 ## Shares bills with
 
-Just Jane, ASHOJU, ASHTREY
+Just Jane, Archie Hamilton, ASHOJU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvestomas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yvestomas/)*

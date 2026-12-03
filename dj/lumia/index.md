@@ -1,8 +1,8 @@
 # Lumia
 
-Lumia is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 4 Dec 2026.
+Lumia is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Do Not Sit On The Furniture, Miami on Fri, 4 Dec 2026.
 
-Lumia is a house and deep house artist based in United States of America, with 27 gigs on soundcheck across London, Miami, New York City and Paris and 3 more. Often billed alongside Adrian Escobar (US), Bedouin and Layton Giordani. Next up: Do Not Sit On The Furniture, Miami on Fri 4 Dec.
+Lumia is a deep house and house artist based in United States of America, with 27 gigs on soundcheck across London, Miami, New York City and Paris and 3 more. Often billed alongside Adrian Escobar (US), Bedouin and Layton Giordani. Next up: Do Not Sit On The Furniture, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lumia is a house and deep house artist based in United States of America, with 2
 
 Adrian Escobar (US), Bedouin, Layton Giordani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lumia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lumia/)*

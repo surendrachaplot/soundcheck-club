@@ -1,6 +1,6 @@
 # RUST
 
-RUST is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Biga Ranx (FR) + support: Mbizo // RUST" on Sun, 6 Dec 2026.
+RUST is a music venue in Copenhagen with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Biga Ranx (FR) + support: Mbizo // RUST" on Sun, 6 Dec 2026.
 
 RUST is a music venue in Copenhagen listed on soundcheck. 6 upcoming gigs, with line-ups including Absalon Rieper, Anton Goltermann, Mbizo and Tiffi M and 1 more. See dates, start times and who's playing. Guldbergsgade 8, 2200 København N.
 
@@ -19,4 +19,4 @@ RUST is a music venue in Copenhagen listed on soundcheck. 6 upcoming gigs, with 
 
 Guldbergsgade 8, 2200 København N, Copenhagen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/rust/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/rust/)*

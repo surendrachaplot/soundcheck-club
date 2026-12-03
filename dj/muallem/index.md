@@ -1,6 +1,6 @@
 # Muallem
 
-Muallem is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funkhaus Wien, Vienna on Sat, 19 Dec 2026.
+Muallem is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funkhaus Wien, Vienna on Sat, 19 Dec 2026.
 
 Muallem is a house and techno artist based in Germany, with 80 gigs on soundcheck across Amsterdam, Bali, Berlin and Cologne and 7 more. Often billed alongside BASHKKA, vince and Jorkes. Next up: Funkhaus Wien, Vienna on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Muallem is a house and techno artist based in Germany, with 80 gigs on soundchec
 
 BASHKKA, vince, Jorkes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muallem/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muallem/)*

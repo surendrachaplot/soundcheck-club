@@ -1,8 +1,8 @@
 # CaMi
 
-CaMi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
+CaMi is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 12 Dec 2026.
 
-CaMi is a techno and house artist based in Italy, with 6 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Munich and 1 more. Often billed alongside loufo, 36framez and ATM. Next up: SISSI'S Amsterdam, Amsterdam on Sat 12 Dec.
+CaMi is a house and techno artist based in Italy, with 6 gigs on soundcheck across Amsterdam, Berlin, Hamburg and Munich and 1 more. Often billed alongside loufo, 36framez and Allynx. Next up: SISSI'S Amsterdam, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ CaMi is a techno and house artist based in Italy, with 6 gigs on soundcheck acro
 
 ## Shares bills with
 
-loufo, 36framez, ATM
+loufo, 36framez, Allynx
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cami/)*

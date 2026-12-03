@@ -1,6 +1,6 @@
 # Zoe Gitter
 
-Zoe Gitter is a Club and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
+Zoe Gitter is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Miami Beach Edition, Miami on Thu, 3 Dec 2026.
 
 Zoe Gitter is a club and house artist based in United States of America, with 30 gigs on soundcheck across Arizona, Chicago, Ibiza and London and 6 more. Often billed alongside Alex Chapman, Ben Sterling and Mita Gami. Next up: The Miami Beach Edition, Miami on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Zoe Gitter is a club and house artist based in United States of America, with 30
 
 Alex Chapman, Ben Sterling, Mita Gami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zoegitter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zoegitter/)*

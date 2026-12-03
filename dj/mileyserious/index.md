@@ -1,6 +1,6 @@
 # Miley Serious
 
-Miley Serious is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NAR, Utrecht on Fri, 11 Dec 2026.
+Miley Serious is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NAR, Utrecht on Fri, 11 Dec 2026.
 
 Miley Serious is a techno and house artist based in France, with 190 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Austin and 62 more. Often billed alongside Lu2k, Dr Dubplate and Interplanetary Criminal. Next up: NAR, Utrecht on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Miley Serious is a techno and house artist based in France, with 190 gigs on sou
 
 Lu2k, Dr Dubplate, Interplanetary Criminal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mileyserious/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mileyserious/)*

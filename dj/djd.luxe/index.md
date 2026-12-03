@@ -1,8 +1,8 @@
 # DJ D.Luxe
 
-DJ D.Luxe is a Funk / Soul and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1-800-Lucky, Miami on Sat, 5 Dec 2026.
+DJ D.Luxe is a Club and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 1-800-Lucky, Miami on Sat, 5 Dec 2026.
 
-DJ D.Luxe is a funk / soul and hip-hop artist based in United States of America, with 7 gigs on soundcheck across Miami. Often billed alongside Duality (US), DJ Ray and SATURNSARii. Next up: 1-800-Lucky, Miami on Sat 5 Dec.
+DJ D.Luxe is a club and deep house artist based in United States of America, with 7 gigs on soundcheck across Miami. Often billed alongside Duality (US), DJ Ray and SATURNSARii. Next up: 1-800-Lucky, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ DJ D.Luxe is a funk / soul and hip-hop artist based in United States of America,
 
 Duality (US), DJ Ray (2), SATURNSARii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djd.luxe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djd.luxe/)*

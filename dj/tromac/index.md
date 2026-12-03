@@ -1,6 +1,6 @@
 # Tromac
 
-Tromac is a Club and Ghetto Tech artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Platform9, Vancouver on Fri, 4 Dec 2026.
+Tromac is a Club and Ghetto Tech artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Platform9, Vancouver on Fri, 4 Dec 2026.
 
 Tromac is a club and ghetto tech artist based in United States of America, with 175 gigs on soundcheck across Atlanta, Austin, Baltimore and Boston and 14 more. Often billed alongside DJ-SUN, flotussin and DJ Dolla. Next up: Platform9, Vancouver on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Tromac is a club and ghetto tech artist based in United States of America, with 
 
 DJ-SUN, flotussin, DJ Dolla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tromac/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tromac/)*

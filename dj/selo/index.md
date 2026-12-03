@@ -1,8 +1,8 @@
 # selo
 
-selo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
+selo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - instagram | telegram: @klangsubstanz, Berlin on Sat, 12 Dec 2026.
 
-selo is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside Calcium Channel, Aslan Venom and Einfach Taffo. Next up: TBA - instagram | telegram: @klangsubstanz, Berlin on Sat 12 Dec.
+selo is a techno and house artist based in Germany, with 14 gigs on soundcheck across Berlin. Often billed alongside Calcium Channel, agls and Aslan Venom. Next up: TBA - instagram | telegram: @klangsubstanz, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ selo is a techno and house artist based in Germany, with 14 gigs on soundcheck a
 
 ## Shares bills with
 
-Calcium Channel, Aslan Venom, Einfach Taffo
+Calcium Channel, agls, Aslan Venom
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/selo/)*

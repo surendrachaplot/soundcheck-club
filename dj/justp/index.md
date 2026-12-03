@@ -1,8 +1,8 @@
 # Just P
 
-Just P is a Hip-Hop and Amapiano artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Antro Brixton, London on Thu, 3 Dec 2026.
+Just P is a Afro House and Afrobeats artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Antro Brixton, London on Thu, 3 Dec 2026.
 
-Just P is a hip-hop and amapiano artist based in United Kingdom, with 20 gigs on soundcheck across London. Often billed alongside Wezaari, DJ KO and Latec0mer. Next up: Antro Brixton, London on Thu 3 Dec.
+Just P is an afro house and afrobeats artist based in United Kingdom, with 20 gigs on soundcheck across London. Often billed alongside Wezaari, DJ KO and Latec0mer. Next up: Antro Brixton, London on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Just P is a hip-hop and amapiano artist based in United Kingdom, with 20 gigs on
 
 Wezaari, DJ KO, Latec0mer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/justp/)*

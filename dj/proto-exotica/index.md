@@ -1,6 +1,6 @@
 # Proto-Exotica
 
-Proto-Exotica is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dr Morse, Melbourne on Fri, 1 Jan 2027.
+Proto-Exotica is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dr Morse, Melbourne on Fri, 1 Jan 2027.
 
 Proto-Exotica is a house and disco artist based in Australia, with 38 gigs on soundcheck across Bangkok, Kuala Lumpur, Melbourne and Singapore and 2 more. Often billed alongside Princey, Freddy Gardens and Porcelain Prince. Next up: Dr Morse, Melbourne on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Proto-Exotica is a house and disco artist based in Australia, with 38 gigs on so
 
 Princey, Freddy Gardens, Porcelain Prince
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/proto-exotica/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/proto-exotica/)*

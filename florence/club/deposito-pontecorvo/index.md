@@ -1,6 +1,6 @@
 # Deposito Pontecorvo
 
-Deposito Pontecorvo is a music venue in Florence with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SEQTORS X SIAH - Deposito Pontecorvo - PISA" on Sat, 5 Dec 2026.
+Deposito Pontecorvo is a music venue in Florence with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SEQTORS X SIAH - Deposito Pontecorvo - PISA" on Sat, 5 Dec 2026.
 
 Deposito Pontecorvo is a music venue in Florence listed on soundcheck. 2 upcoming gigs, with line-ups including A.D.A.G., Bassik, Bonnot and Lee Van Cliff. See dates, start times and who's playing.
 
@@ -11,4 +11,4 @@ Deposito Pontecorvo is a music venue in Florence listed on soundcheck. 2 upcomin
 | Sat, 5 Dec 2026 | SEQTORS X SIAH - Deposito Pontecorvo - PISA | A.D.A.G., Bassik, Lee Van Cliff |
 | Sat, 12 Dec 2026 | Massive Night // Special Guest Bonnot + Mc Nyko Ascia | Bonnot |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/florence/club/deposito-pontecorvo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/florence/club/deposito-pontecorvo/)*

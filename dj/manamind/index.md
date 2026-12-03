@@ -1,8 +1,8 @@
 # Mana Mind
 
-Mana Mind is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at essaim, Paris on Fri, 18 Dec 2026.
+Mana Mind is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at essaim, Paris on Fri, 18 Dec 2026.
 
-Mana Mind is a techno and trance artist based in France, with 5 gigs on soundcheck across Madrid and Paris. Often billed alongside Electric Rescue, Audrey Danza and DVS1. Next up: essaim, Paris on Fri 18 Dec.
+Mana Mind is a techno and trance artist based in France, with 5 gigs on soundcheck across Madrid and Paris. Often billed alongside Electric Rescue, Audrey Danza and DaniM. Next up: essaim, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Mana Mind is a techno and trance artist based in France, with 5 gigs on soundche
 
 ## Shares bills with
 
-Electric Rescue, Audrey Danza, DVS1
+Electric Rescue, Audrey Danza, DaniM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manamind/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/manamind/)*

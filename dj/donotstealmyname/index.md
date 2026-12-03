@@ -1,13 +1,14 @@
 # Donotstealmyname
 
-Donotstealmyname is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Salon Daomé, Montreal on Sat, 19 Dec 2026.
+Donotstealmyname is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Fri, 11 Dec 2026.
 
-Donotstealmyname is a techno and house artist based in Canada, with 33 gigs on soundcheck across Montreal. Often billed alongside Badgalquirit, Lex Ferenda and Skesa (CA). Next up: Salon Daomé, Montreal on Sat 19 Dec.
+Donotstealmyname is a techno and house artist based in Canada, with 34 gigs on soundcheck across Montreal. Often billed alongside Badgalquirit, Lex Ferenda and Skesa (CA). Next up: NWHR, Montreal on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | NWHR | Montreal |
 | Sat, 19 Dec 2026 | Salon Daomé | Montreal |
 
 ## Recently played
@@ -25,4 +26,4 @@ Donotstealmyname is a techno and house artist based in Canada, with 33 gigs on s
 
 Badgalquirit, Lex Ferenda, Skesa (CA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donotstealmyname/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/donotstealmyname/)*

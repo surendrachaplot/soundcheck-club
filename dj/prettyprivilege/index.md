@@ -1,6 +1,6 @@
 # Pretty Privilege
 
-Pretty Privilege is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at St Anne's Parish Hall, Toronto on Sat, 5 Dec 2026.
+Pretty Privilege is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at St Anne's Parish Hall, Toronto on Sat, 5 Dec 2026.
 
 Pretty Privilege is a techno and house artist based in Canada, with 88 gigs on soundcheck across Berlin, Boston, Chicago and Dresden and 11 more. Often billed alongside CrisseMarqueur, mayalabae and Tom Marsi. Next up: St Anne's Parish Hall, Toronto on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Pretty Privilege is a techno and house artist based in Canada, with 88 gigs on s
 
 CrisseMarqueur, mayalabae, Tom Marsi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prettyprivilege/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/prettyprivilege/)*

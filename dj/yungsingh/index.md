@@ -1,8 +1,8 @@
 # Yung Singh
 
-Yung Singh is a Garage and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sun, 20 Dec 2026.
+Yung Singh is a Garage and Bass artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DRUMSHEDS, London on Sun, 20 Dec 2026.
 
-Yung Singh is a garage and house artist based in United Kingdom, with 195 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 67 more. Often billed alongside Bakey, Overmono and salute. Next up: DRUMSHEDS, London on Sun 20 Dec.
+Yung Singh is a garage and bass artist based in United Kingdom, with 195 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 67 more. Often billed alongside Bakey, Overmono and salute. Next up: DRUMSHEDS, London on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -29,4 +29,4 @@ Yung Singh is a garage and house artist based in United Kingdom, with 195 gigs o
 
 Bakey, Overmono, salute
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungsingh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yungsingh/)*

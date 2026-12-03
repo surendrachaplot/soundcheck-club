@@ -1,6 +1,6 @@
 # Toman
 
-Toman is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lurín live / Lima, Perú., Peru on Sat, 12 Dec 2026.
+Toman is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lurín live / Lima, Perú., Peru on Sat, 12 Dec 2026.
 
 Toman is a house and tech house artist based in Netherlands, with 174 gigs on soundcheck across Amsterdam, Austin, Barcelona and Basel and 44 more. Often billed alongside ANOTR, Ben Sterling and CHRIS STASSY. Next up: TBA - Lurín live / Lima, Perú., Peru on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Toman is a house and tech house artist based in Netherlands, with 174 gigs on so
 
 ANOTR, Ben Sterling, CHRIS STASSY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toman/)*

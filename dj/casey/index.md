@@ -1,8 +1,8 @@
 # Casey
 
-Casey is a Techno and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
+Casey is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
 
-Casey is a techno and dubstep artist based in United Kingdom, with 8 gigs on soundcheck across Detroit, Lyon, Melbourne and Sydney. Often billed alongside Kvrt, Setwun and 2LUX. Next up: The Flinders, Sydney on Sat 5 Dec.
+Casey is a techno and drum & bass artist based in United Kingdom, with 8 gigs on soundcheck across Detroit, Lyon, Melbourne and Sydney. Often billed alongside Kvrt, Setwun and <777>. Next up: The Flinders, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Casey is a techno and dubstep artist based in United Kingdom, with 8 gigs on sou
 
 ## Shares bills with
 
-Kvrt, Setwun, 2LUX
+Kvrt, Setwun, <777>
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casey/)*

@@ -1,8 +1,8 @@
 # Joe Rosh
 
-Joe Rosh is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Off Topic, Turin on Fri, 4 Dec 2026.
+Joe Rosh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Off Topic, Turin on Fri, 4 Dec 2026.
 
-Joe Rosh is a techno and house artist based in Italy, with 37 gigs on soundcheck across Berlin, Bologna, London and Milan and 4 more. Often billed alongside Kodacci, San Nicola and Mehmet Alpdogan. Next up: Off Topic, Turin on Fri 4 Dec.
+Joe Rosh is a house and techno artist based in Italy, with 37 gigs on soundcheck across Berlin, Bologna, London and Milan and 4 more. Often billed alongside Kodacci, San Nicola and Mehmet Alpdogan. Next up: Off Topic, Turin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Joe Rosh is a techno and house artist based in Italy, with 37 gigs on soundcheck
 
 Kodacci, San Nicola, Mehmet Alpdogan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joerosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joerosh/)*

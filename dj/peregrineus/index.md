@@ -1,6 +1,6 @@
 # Peregrine (US)
 
-Peregrine (US) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mansions, New York City on Thu, 3 Dec 2026.
+Peregrine (US) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mansions, New York City on Thu, 3 Dec 2026.
 
 Peregrine (US) is a techno and club artist based in United States of America, with 19 gigs on soundcheck across New York City and Seattle. Often billed alongside BUNZ, DJ Ant (US) and Boydell. Next up: Mansions, New York City on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Peregrine (US) is a techno and club artist based in United States of America, wi
 
 BUNZ, DJ Ant (US), Boydell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peregrineus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peregrineus/)*

@@ -1,6 +1,6 @@
 # Sina XX
 
-Sina XX is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
+Sina XX is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Off-Club, Belgium on Sat, 5 Dec 2026.
 
 Sina XX is a techno and house artist based in France, with 92 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Belgium and 26 more. Often billed alongside Nesa Azadikhah, Egna and A.mo. Next up: Off-Club, Belgium on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Sina XX is a techno and house artist based in France, with 92 gigs on soundcheck
 
 Nesa Azadikhah, Egna, A.mo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinaxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sinaxx/)*

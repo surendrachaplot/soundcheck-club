@@ -1,8 +1,8 @@
 # Biorc
 
-Biorc is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Madrid on Fri, 25 Dec 2026.
+Biorc is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Madrid on Fri, 25 Dec 2026.
 
-Biorc is a techno and house artist based in Spain, with 15 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Angelo Stasi, ADRI.G and Ali-Az. Next up: TBA, Madrid on Fri 25 Dec.
+Biorc is a techno and dub techno artist based in Spain, with 15 gigs on soundcheck across Barcelona and Madrid. Often billed alongside Angelo Stasi, ADRI.G and Ali-Az. Next up: TBA, Madrid on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Biorc is a techno and house artist based in Spain, with 15 gigs on soundcheck ac
 
 Angelo Stasi, ADRI.G, Ali-Az
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biorc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/biorc/)*

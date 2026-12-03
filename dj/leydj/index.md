@@ -1,6 +1,6 @@
 # Ley DJ
 
-Ley DJ is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Sat, 12 Dec 2026.
+Ley DJ is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Sat, 12 Dec 2026.
 
 Ley DJ is a house and tech house artist based in Spain, with 9 gigs on soundcheck across Barcelona and Valencia. Often billed alongside AFFKT, Bojak and Budino. Next up: Macarena Club, Barcelona on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Ley DJ is a house and tech house artist based in Spain, with 9 gigs on soundchec
 
 AFFKT, Bojak, Budino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leydj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leydj/)*

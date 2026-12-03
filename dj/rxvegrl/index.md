@@ -1,8 +1,8 @@
 # RXVEGRL
 
-RXVEGRL is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Old Toll Bar, Glasgow on Sat, 12 Dec 2026.
+RXVEGRL is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Old Toll Bar, Glasgow on Sat, 12 Dec 2026.
 
-RXVEGRL is a house and techno artist based in United Kingdom, with 8 gigs on soundcheck across Glasgow. Often billed alongside 4KitSake, Angel Cake and FROSKI. Next up: The Old Toll Bar, Glasgow on Sat 12 Dec.
+RXVEGRL is a house and disco artist based in United Kingdom, with 8 gigs on soundcheck across Glasgow. Often billed alongside 4KitSake, Angel Cake and eurokels. Next up: The Old Toll Bar, Glasgow on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ RXVEGRL is a house and techno artist based in United Kingdom, with 8 gigs on sou
 
 ## Shares bills with
 
-4KitSake, Angel Cake, FROSKI
+4KitSake, Angel Cake, eurokels
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rxvegrl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rxvegrl/)*

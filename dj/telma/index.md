@@ -1,6 +1,6 @@
 # Telma
 
-Telma is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
+Telma is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Collect LX Factory, Lisbon on Fri, 11 Dec 2026.
 
 Telma is a house and techno artist based in Portugal, with 69 gigs on soundcheck across Lisbon, London and Porto. Often billed alongside Rui Vargas, Luisa and Varela. Next up: Collect LX Factory, Lisbon on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Telma is a house and techno artist based in Portugal, with 69 gigs on soundcheck
 
 Rui Vargas, Luisa, Varela
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/telma/)*

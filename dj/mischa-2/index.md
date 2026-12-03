@@ -1,6 +1,6 @@
 # Mischa (2)
 
-Mischa (2) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 9 Jan 2027.
+Mischa (2) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Sat, 9 Jan 2027.
 
 Mischa is a house and disco artist based in Germany, with 8 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Navid Asadi (DE), Rafa Paella and Bailey Brown. Next up: Tresor / Globus, Berlin on Sat 9 Jan.
 
@@ -24,4 +24,4 @@ Mischa is a house and disco artist based in Germany, with 8 gigs on soundcheck a
 
 Navid Asadi (DE), Rafa Paella, Bailey Brown
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mischa-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mischa-2/)*

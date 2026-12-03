@@ -1,6 +1,6 @@
 # Masalo
 
-Masalo is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
+Masalo is a House and Disco artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 4 Dec 2026.
 
 Masalo is a house and disco artist based in Netherlands, with 147 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 42 more. Often billed alongside Kamma, Antal and DJ Tennis. Next up: FVTVR, Paris on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Masalo is a house and disco artist based in Netherlands, with 147 gigs on soundc
 
 Kamma, Antal, DJ Tennis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masalo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/masalo/)*

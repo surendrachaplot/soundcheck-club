@@ -1,6 +1,6 @@
 # Andy Stott
 
-Andy Stott is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Institute of Contemporary Arts London, London on Sat, 12 Dec 2026.
+Andy Stott is a Experimental and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Institute of Contemporary Arts London, London on Sat, 12 Dec 2026.
 
 Andy Stott is an experimental and techno artist based in United Kingdom, with 32 gigs on soundcheck across Athens, Austin, Barcelona and Berlin and 20 more. Often billed alongside Debit, Demdike Stare and The Bug. Next up: The Institute of Contemporary Arts London, London on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Andy Stott is an experimental and techno artist based in United Kingdom, with 32
 
 Debit, Demdike Stare, The Bug
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andystott/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andystott/)*

@@ -1,6 +1,6 @@
 # Lunchbox
 
-Lunchbox is a music venue in Atlanta with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SUB·TLE presents: METODI (USA Debut), SAM WOLFE with BEICO (USA Debut)" on Fri, 4 Dec 2026.
+Lunchbox is a music venue in Atlanta with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SUB·TLE presents: METODI (USA Debut), SAM WOLFE with BEICO (USA Debut)" on Fri, 4 Dec 2026.
 
 Lunchbox is a music venue in Atlanta listed on soundcheck. 6 upcoming gigs, with line-ups including AIRGLO, Alexion, Aries and Audio and 2 more. See dates, start times and who's playing. 50 Lower Alabama Street, Atlanta, GA 30303.
 
@@ -19,4 +19,4 @@ Lunchbox is a music venue in Atlanta listed on soundcheck. 6 upcoming gigs, with
 
 50 Lower Alabama Street, Atlanta, GA 30303, Atlanta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/atlanta/club/lunchbox/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/atlanta/club/lunchbox/)*

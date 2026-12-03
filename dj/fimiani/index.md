@@ -1,6 +1,6 @@
 # FIMIANI
 
-FIMIANI is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at La Paloma, Barcelona on Fri, 18 Dec 2026.
+FIMIANI is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at La Paloma, Barcelona on Fri, 18 Dec 2026.
 
 FIMIANI is a house and disco artist based in Italy, with 44 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 10 more. Often billed alongside Kapote, Sam Ruffillo and Stump Valley. Next up: La Paloma, Barcelona on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ FIMIANI is a house and disco artist based in Italy, with 44 gigs on soundcheck a
 
 Kapote, Sam Ruffillo, Stump Valley
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fimiani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fimiani/)*

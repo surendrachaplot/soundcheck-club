@@ -1,8 +1,8 @@
 # Lopro
 
-Lopro is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
+Lopro is a Psytrance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Wed, 30 Dec 2026.
 
-Lopro is a techno and psytrance artist based in Australia, with 5 gigs on soundcheck across Sydney. Often billed alongside Quakes, I.C.Y and Autogenesis. Next up: TBA, Sydney on Wed 30 Dec.
+Lopro is a psytrance and techno artist based in Australia, with 5 gigs on soundcheck across Sydney. Often billed alongside Quakes, I.C.Y and Autogenesis. Next up: TBA, Sydney on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Lopro is a techno and psytrance artist based in Australia, with 5 gigs on soundc
 
 Quakes, I.C.Y, Autogenesis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lopro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lopro/)*

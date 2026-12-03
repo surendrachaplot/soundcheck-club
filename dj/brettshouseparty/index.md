@@ -1,8 +1,8 @@
 # Brett's House Party
 
-Brett's House Party is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Goodfoot, Portland on Sat, 2 Jan 2027.
+Brett's House Party is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Goodfoot, Portland on Sat, 2 Jan 2027.
 
-Brett's House Party is a house and techno artist based in United States of America, with 14 gigs on soundcheck across Portland. Often billed alongside Sol Elicio and leeonn. Next up: The Goodfoot, Portland on Sat 2 Jan.
+Brett's House Party is a house and techno artist based in United States of America, with 14 gigs on soundcheck across Portland. Often billed alongside leeonn and Sol Elicio. Next up: The Goodfoot, Portland on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Brett's House Party is a house and techno artist based in United States of Ameri
 
 ## Shares bills with
 
-Sol Elicio, leeonn
+leeonn, Sol Elicio
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brettshouseparty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brettshouseparty/)*

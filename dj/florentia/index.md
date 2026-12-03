@@ -1,6 +1,6 @@
 # FLORENTIA
 
-FLORENTIA is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
+FLORENTIA is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Quarters, Brighton on Thu, 31 Dec 2026.
 
 FLORENTIA is a house and tech house artist based in United Kingdom, with 45 gigs on soundcheck across Amsterdam, Barcelona, Brighton and Central and 8 more. Often billed alongside Arielle Free, GW Harrison and Jamie Jones. Next up: Quarters, Brighton on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ FLORENTIA is a house and tech house artist based in United Kingdom, with 45 gigs
 
 Arielle Free, GW Harrison, Jamie Jones
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/florentia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/florentia/)*

@@ -1,8 +1,8 @@
 # Midirama
 
-Midirama is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Fri, 18 Dec 2026.
+Midirama is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Fri, 18 Dec 2026.
 
-Midirama is a techno and electro artist based in Czech Republic, with 77 gigs on soundcheck across Berlin, Bratislava, Dresden and Prague and 1 more. Often billed alongside Raphael Kosmos, SJ yellow and Zuzana Hakl. Next up: Fuchs2, Prague on Fri 18 Dec.
+Midirama is a techno and acid artist based in Czech Republic, with 77 gigs on soundcheck across Berlin, Bratislava, Dresden and Prague and 1 more. Often billed alongside Raphael Kosmos, SJ yellow and Zuzana Hakl. Next up: Fuchs2, Prague on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Midirama is a techno and electro artist based in Czech Republic, with 77 gigs on
 
 Raphael Kosmos, SJ yellow, Zuzana Hakl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midirama/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/midirama/)*

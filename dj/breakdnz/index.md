@@ -1,8 +1,8 @@
 # breakdnz
 
-breakdnz is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
+breakdnz is a Bass and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
 
-breakdnz is a house and funk / soul artist based in Germany, with 16 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Shari Who, JADA MORAES and Alissa Zaddi. Next up: Mojo, Hamburg on Sat 12 Dec.
+breakdnz is a bass and funk / soul artist based in Germany, with 16 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Shari Who, JADA MORAES and Alissa Zaddi. Next up: Mojo, Hamburg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ breakdnz is a house and funk / soul artist based in Germany, with 16 gigs on sou
 
 Shari Who, JADA MORAES, Alissa Zaddi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breakdnz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/breakdnz/)*

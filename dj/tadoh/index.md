@@ -1,8 +1,8 @@
 # tadoh
 
-tadoh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+tadoh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
-tadoh is a house and techno artist based in Denmark, with 53 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Malmo and 1 more. Often billed alongside Eski, ANNÆLIX and Aja Gulris. Next up: Kater, Berlin on Sat 12 Dec.
+tadoh is a house and techno artist based in Denmark, with 53 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Malmo and 1 more. Often billed alongside Eski, Aja Gulris and ANNÆLIX. Next up: Kater, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ tadoh is a house and techno artist based in Denmark, with 53 gigs on soundcheck 
 
 ## Shares bills with
 
-Eski, ANNÆLIX, Aja Gulris
+Eski, Aja Gulris, ANNÆLIX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tadoh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tadoh/)*

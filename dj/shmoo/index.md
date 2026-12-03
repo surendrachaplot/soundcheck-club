@@ -1,6 +1,6 @@
 # Shmoo
 
-Shmoo is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Decibel, Chicago on Tue, 15 Dec 2026.
+Shmoo is a House and Deep House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Decibel, Chicago on Tue, 15 Dec 2026.
 
 Shmoo is a house and deep house artist based in United States of America, with 17 gigs on soundcheck across Chicago. Often billed alongside Wyser, Ilana Ariella and DJ Heather. Next up: Decibel, Chicago on Tue 15 Dec.
 
@@ -27,4 +27,4 @@ Shmoo is a house and deep house artist based in United States of America, with 1
 
 Wyser, Ilana Ariella, DJ Heather
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shmoo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shmoo/)*

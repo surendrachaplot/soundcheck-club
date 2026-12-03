@@ -1,8 +1,8 @@
 # Atom Crash
 
-Atom Crash is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
+Atom Crash is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Humboldthain Club, Berlin on Sat, 12 Dec 2026.
 
-Atom Crash is a trance and techno artist, with 4 gigs on soundcheck across Berlin. Often billed alongside 2 Girls 1 Club, Aimé You and DJ ritalino. Next up: Humboldthain Club, Berlin on Sat 12 Dec.
+Atom Crash is a techno and trance artist, with 4 gigs on soundcheck across Berlin. Often billed alongside 2 Girls 1 Club, Aimé You and daschka. Next up: Humboldthain Club, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@ Atom Crash is a trance and techno artist, with 4 gigs on soundcheck across Berli
 
 ## Shares bills with
 
-2 Girls 1 Club, Aimé You, DJ ritalino
+2 Girls 1 Club, Aimé You, daschka
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atomcrash/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/atomcrash/)*

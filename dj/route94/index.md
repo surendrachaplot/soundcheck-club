@@ -1,6 +1,6 @@
 # Route 94
 
-Route 94 is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Index, Dublin on Mon, 28 Dec 2026.
+Route 94 is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Index, Dublin on Mon, 28 Dec 2026.
 
 Route 94 is a house and tech house artist based in United Kingdom, with 55 gigs on soundcheck across Barcelona, Bogotá, Brighton and Bristol and 10 more. Often billed alongside Secondcity, Alex Mills and Enzo is Burning. Next up: Index, Dublin on Mon 28 Dec.
 
@@ -26,4 +26,4 @@ Route 94 is a house and tech house artist based in United Kingdom, with 55 gigs 
 
 Secondcity, Alex Mills, Enzo is Burning
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/route94/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/route94/)*

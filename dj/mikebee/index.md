@@ -1,6 +1,6 @@
 # Mike Bee
 
-Mike Bee is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arcana, San Francisco/Oakland on Sat, 19 Dec 2026.
+Mike Bee is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arcana, San Francisco/Oakland on Sat, 19 Dec 2026.
 
 Mike Bee is a drum & bass and jungle artist based in United States of America, with 20 gigs on soundcheck across San Francisco/Oakland and Sydney. Often billed alongside Royalston, Azzawi and Kai Alce. Next up: Arcana, San Francisco/Oakland on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Mike Bee is a drum & bass and jungle artist based in United States of America, w
 
 Royalston, Azzawi, Kai Alce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikebee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikebee/)*

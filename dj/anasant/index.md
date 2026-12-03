@@ -1,8 +1,8 @@
 # Ana Sant
 
-Ana Sant is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
+Ana Sant is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Powered by Void Acoustics, Madrid on Fri, 4 Dec 2026.
 
-Ana Sant is a techno and trance artist based in Spain, with 12 gigs on soundcheck across Madrid. Often billed alongside KSAL, Vandiaz and ANJELIKA SAHAKIAN. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
+Ana Sant is a techno and trance artist based in Spain, with 12 gigs on soundcheck across Madrid. Often billed alongside KSAL, Vandiaz and Allisson Nunes. Next up: TBA - Powered by Void Acoustics, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ana Sant is a techno and trance artist based in Spain, with 12 gigs on soundchec
 
 ## Shares bills with
 
-KSAL, Vandiaz, ANJELIKA SAHAKIAN
+KSAL, Vandiaz, Allisson Nunes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anasant/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anasant/)*

@@ -1,8 +1,8 @@
 # Luca Lozano
 
-Luca Lozano is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bastet, Philadelphia on Fri, 11 Dec 2026.
+Luca Lozano is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bastet, Philadelphia on Fri, 11 Dec 2026.
 
-Luca Lozano is a house and techno artist based in Germany, with 113 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 47 more. Often billed alongside Mr. Ho, Mogwaa and Omega III. Next up: Bastet, Philadelphia on Fri 11 Dec.
+Luca Lozano is a house and techno artist based in Germany, with 113 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Auckland and 47 more. Often billed alongside Mr. Ho, mad miran and Mogwaa. Next up: Bastet, Philadelphia on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Luca Lozano is a house and techno artist based in Germany, with 113 gigs on soun
 
 ## Shares bills with
 
-Mr. Ho, Mogwaa, Omega III
+Mr. Ho, mad miran, Mogwaa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucalozano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucalozano/)*

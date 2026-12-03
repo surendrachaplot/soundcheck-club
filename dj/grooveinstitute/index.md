@@ -1,6 +1,6 @@
 # Groove Institute
 
-Groove Institute is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Harmony Lounge, Toronto on Sat, 9 Jan 2027.
+Groove Institute is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Harmony Lounge, Toronto on Sat, 9 Jan 2027.
 
 Groove Institute is a house and club artist, with 11 gigs on soundcheck across Toronto. Often billed alongside Yogi, Kenny Glasgow and Dino and Terry. Next up: Harmony Lounge, Toronto on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Groove Institute is a house and club artist, with 11 gigs on soundcheck across T
 
 Yogi, Kenny Glasgow, Dino and Terry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveinstitute/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grooveinstitute/)*

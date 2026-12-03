@@ -1,6 +1,6 @@
 # Mira Ghazal
 
-Mira Ghazal is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
+Mira Ghazal is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mesmeric Sofia, Sofia on Fri, 18 Dec 2026.
 
 Mira Ghazal is a techno and electro artist based in Bulgaria, with 22 gigs on soundcheck across Belgrade and Sofia. Often billed alongside TEDKA, CONCEPTUAL and MODERN. Next up: Mesmeric Sofia, Sofia on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Mira Ghazal is a techno and electro artist based in Bulgaria, with 22 gigs on so
 
 TEDKA, CONCEPTUAL, MODERN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miraghazal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/miraghazal/)*

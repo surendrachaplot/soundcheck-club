@@ -1,8 +1,8 @@
 # Fourtwenty Sound
 
-Fourtwenty Sound is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
+Fourtwenty Sound is a Afro House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at El Rio Hostel, Colombia on Wed, 3 Mar 2027.
 
-Fourtwenty Sound is a house and afro house artist based in Colombia, with 5 gigs on soundcheck across Bogotá and Colombia. Often billed alongside Adi (CO), Alejandro Bernal and Andrea Arias. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
+Fourtwenty Sound is an afro house and bass artist based in Colombia, with 5 gigs on soundcheck across Bogotá and Colombia. Often billed alongside Adi (CO), Alejandro Bernal and Andrea Arias. Next up: El Rio Hostel, Colombia on Wed 3 Mar.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Fourtwenty Sound is a house and afro house artist based in Colombia, with 5 gigs
 
 Adi (CO), Alejandro Bernal, Andrea Arias
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fourtwentysound/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fourtwentysound/)*

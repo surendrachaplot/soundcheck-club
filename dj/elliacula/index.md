@@ -1,8 +1,8 @@
 # Elli Acula
 
-Elli Acula is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Domicile, Miami on Thu, 3 Dec 2026.
+Elli Acula is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Domicile, Miami on Thu, 3 Dec 2026.
 
-Elli Acula is a techno and house artist based in Germany, with 258 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 78 more. Often billed alongside FJAAK, DAX J and 999999999. Next up: Domicile, Miami on Thu 3 Dec.
+Elli Acula is a techno and house artist based in Germany, with 259 gigs on soundcheck across Amsterdam, Athens, Barcelona and Basel and 78 more. Often billed alongside FJAAK, DAX J and 999999999. Next up: Domicile, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Elli Acula is a techno and house artist based in Germany, with 258 gigs on sound
 | Sat, 5 Dec 2026 | TBA - | Philadelphia |
 | Fri, 18 Dec 2026 | The Bongo Club | Edinburgh |
 | Sat, 19 Dec 2026 | Tresor.West | Dortmund / Essen |
+| Sat, 19 Dec 2026 | RADION | Amsterdam |
 | Thu, 31 Dec 2026 | RSO.BERLIN | Berlin |
 | Thu, 31 Dec 2026 | Dojo de Paris | Paris |
 | Fri, 12 Feb 2027 | Sub Club | Glasgow |
@@ -33,4 +34,4 @@ Elli Acula is a techno and house artist based in Germany, with 258 gigs on sound
 
 FJAAK, DAX J, 999999999
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elliacula/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elliacula/)*

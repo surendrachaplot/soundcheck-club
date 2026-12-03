@@ -1,6 +1,6 @@
 # Katatonic Silentio
 
-Katatonic Silentio is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmen Camina, Strasbourg on Thu, 31 Dec 2026.
+Katatonic Silentio is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmen Camina, Strasbourg on Thu, 31 Dec 2026.
 
 Katatonic Silentio is a techno and bass artist based in Italy, with 91 gigs on soundcheck across Amsterdam, Barcelona, Beijing and Berlin and 22 more. Often billed alongside Stenny, Odd Shy Guy and Skee Mask. Next up: Karmen Camina, Strasbourg on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Katatonic Silentio is a techno and bass artist based in Italy, with 91 gigs on s
 
 Stenny, Odd Shy Guy, Skee Mask
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katatonicsilentio-it/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katatonicsilentio-it/)*

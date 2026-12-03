@@ -1,8 +1,8 @@
 # N3BULA
 
-N3BULA is a Techno and Dubstep artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Fri, 11 Dec 2026.
+N3BULA is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Fri, 11 Dec 2026.
 
-N3BULA is a techno and dubstep artist based in Australia, with 11 gigs on soundcheck across Sydney. Often billed alongside Shepz, Jun Wan and Mozz. Next up: TBA, Sydney on Fri 11 Dec.
+N3BULA is a techno and bass artist based in Australia, with 11 gigs on soundcheck across Sydney. Often billed alongside Shepz, Jun Wan and jyc.. Next up: TBA, Sydney on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ N3BULA is a techno and dubstep artist based in Australia, with 11 gigs on soundc
 
 ## Shares bills with
 
-Shepz, Jun Wan, Mozz
+Shepz, Jun Wan, jyc.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n3bula/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/n3bula/)*

@@ -1,8 +1,8 @@
 # Eamon Harkin
 
-Eamon Harkin is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
+Eamon Harkin is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nowadays, New York City on Sat, 5 Dec 2026.
 
-Eamon Harkin is a techno and house artist based in United States of America, with 100 gigs on soundcheck across Krakow and New York City. Often billed alongside Justin Carter, Aurora Halal and Avalon Emerson. Next up: Nowadays, New York City on Sat 5 Dec.
+Eamon Harkin is a house and techno artist based in United States of America, with 100 gigs on soundcheck across Krakow and New York City. Often billed alongside Justin Carter, Aurora Halal and Avalon Emerson. Next up: Nowadays, New York City on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Eamon Harkin is a techno and house artist based in United States of America, wit
 
 Justin Carter, Aurora Halal, Avalon Emerson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eamonharkin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eamonharkin/)*

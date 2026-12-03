@@ -1,8 +1,8 @@
 # Carl OG
 
-Carl OG is a Experimental and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 11 Dec 2026.
+Carl OG is a Ambient and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Fri, 11 Dec 2026.
 
-Carl OG is an experimental and ambient artist based in Germany, with 10 gigs on soundcheck across Berlin. Often billed alongside Charlie Caves, Alessandro Cheli and Retter (DE). Next up: Crack Bellmer, Berlin on Fri 11 Dec.
+Carl OG is an ambient and bass artist based in Germany, with 10 gigs on soundcheck across Berlin. Often billed alongside Charlie Caves, Alessandro Cheli and Retter (DE). Next up: Crack Bellmer, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Carl OG is an experimental and ambient artist based in Germany, with 10 gigs on 
 
 Charlie Caves, Alessandro Cheli, Retter (DE)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlog-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlog-de/)*

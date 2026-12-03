@@ -1,8 +1,8 @@
 # Motion
 
-Motion is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Private Love Yacht , Dubai on Sat, 5 Dec 2026.
+Motion is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Private Love Yacht , Dubai on Sat, 5 Dec 2026.
 
-Motion is a bass and techno artist based in Egypt, with 13 gigs on soundcheck across Bristol, Dubai, Seoul and Stuttgart. Often billed alongside Cyrill Reaidy, Omar Fayyad and ATMOS. Next up: TBA - Private Love Yacht , Dubai on Sat 5 Dec.
+Motion is a bass and techno artist based in Egypt, with 13 gigs on soundcheck across Bristol, Dubai, Seoul and Stuttgart. Often billed alongside Cyrill Reaidy, Omar Fayyad and Annix. Next up: TBA - Private Love Yacht , Dubai on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Motion is a bass and techno artist based in Egypt, with 13 gigs on soundcheck ac
 
 ## Shares bills with
 
-Cyrill Reaidy, Omar Fayyad, ATMOS
+Cyrill Reaidy, Omar Fayyad, Annix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motion/)*

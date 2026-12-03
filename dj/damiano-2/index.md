@@ -1,8 +1,8 @@
 # Damiano (2)
 
-Damiano (2) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Vittoria Wharf Studio, London on Sun, 13 Dec 2026.
+Damiano (2) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Vittoria Wharf Studio, London on Sun, 13 Dec 2026.
 
-Damiano is a techno and electro artist based in United Kingdom, with 21 gigs on soundcheck across London and Milan. Often billed alongside CRL, Jos and Vass. Next up: Vittoria Wharf Studio, London on Sun 13 Dec.
+Damiano is a techno and electro artist based in United Kingdom, with 21 gigs on soundcheck across London and Milan. Often billed alongside CRL, Jos and sohrab.. Next up: Vittoria Wharf Studio, London on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Damiano is a techno and electro artist based in United Kingdom, with 21 gigs on 
 
 ## Shares bills with
 
-CRL (1), Jos, Vass
+CRL (1), Jos, sohrab.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damiano-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/damiano-2/)*

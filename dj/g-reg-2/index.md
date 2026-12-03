@@ -1,8 +1,8 @@
 # G-REG (2)
 
-G-REG (2) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 5 Dec 2026.
+G-REG (2) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Safari Lounge, Edinburgh on Sat, 5 Dec 2026.
 
-G-REG is a techno and bass artist based in United Kingdom, with 5 gigs on soundcheck across Aberdeen, Dundee and Edinburgh. Often billed alongside Whos Fault, Céleste and LSG. Next up: The Safari Lounge, Edinburgh on Sat 5 Dec.
+G-REG is a techno and bass artist based in United Kingdom, with 5 gigs on soundcheck across Aberdeen, Dundee and Edinburgh. Often billed alongside Whos Fault, Céleste and gau7t. Next up: The Safari Lounge, Edinburgh on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ G-REG is a techno and bass artist based in United Kingdom, with 5 gigs on soundc
 
 ## Shares bills with
 
-Whos Fault, Céleste, LSG
+Whos Fault, Céleste, gau7t
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g-reg-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g-reg-2/)*

@@ -1,8 +1,8 @@
 # Gaz Rowland
 
-Gaz Rowland is a Progressive House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Jubilee & Yacht Club, London on Sat, 10 Apr 2027.
+Gaz Rowland is a Progressive House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Jubilee & Yacht Club, London on Sat, 10 Apr 2027.
 
-Gaz Rowland is a progressive house and trance artist based in United Kingdom, with 6 gigs on soundcheck across Leeds and London. Often billed alongside Lainey, Adela and B-HIND. Next up: Golden Jubilee & Yacht Club, London on Sat 10 Apr.
+Gaz Rowland is a progressive house and garage artist based in United Kingdom, with 6 gigs on soundcheck across Leeds and London. Often billed alongside Lainey, Adela and B-HIND. Next up: Golden Jubilee & Yacht Club, London on Sat 10 Apr.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Gaz Rowland is a progressive house and trance artist based in United Kingdom, wi
 
 Lainey, Adela, B-HIND
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gazrowland/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gazrowland/)*

@@ -1,6 +1,6 @@
 # Mitsuki
 
-Mitsuki is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "David Fogarty/levolant/YAMARCHY" on Thu, 3 Dec 2026.
+Mitsuki is a music venue in Tokyo with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "David Fogarty/levolant/YAMARCHY" on Thu, 3 Dec 2026.
 
 Mitsuki is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with line-ups including comm, Connor, David Fogarty and DJ Life and 2 more. See dates, start times and who's playing. 1-22-12, Dogenzaka, Shibuya-Ku, Tokyo, 150-0043, Japan.
 
@@ -20,4 +20,4 @@ Mitsuki is a music venue in Tokyo listed on soundcheck. 7 upcoming gigs, with li
 
 1-22-12, Dogenzaka, Shibuya-Ku, Tokyo, 150-0043, Japan, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/mitsuki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/mitsuki/)*

@@ -1,6 +1,6 @@
 # Kikiorix
 
-Kikiorix is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Fri, 4 Dec 2026.
+Kikiorix is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Fri, 4 Dec 2026.
 
 Kikiorix is a house and techno artist based in Japan, with 82 gigs on soundcheck across Amsterdam, Bali, Bangkok and Berlin and 13 more. Often billed alongside Sisi, Kenji Takimi and Satoshi Otsuki. Next up: HVEN, Tokyo on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Kikiorix is a house and techno artist based in Japan, with 82 gigs on soundcheck
 
 Sisi, Kenji Takimi, Satoshi Otsuki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kikiorix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kikiorix/)*

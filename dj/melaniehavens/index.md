@@ -1,6 +1,6 @@
 # Melanie Havens
 
-Melanie Havens is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at boomroom, Perth on Fri, 18 Dec 2026.
+Melanie Havens is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at boomroom, Perth on Fri, 18 Dec 2026.
 
 Melanie Havens is a techno and ebm artist based in Brazil, with 83 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 20 more. Often billed alongside The Brvtalist, Paty Vapor and Inverse Element. Next up: boomroom, Perth on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Melanie Havens is a techno and ebm artist based in Brazil, with 83 gigs on sound
 
 The Brvtalist, Paty Vapor, Inverse Element
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melaniehavens/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melaniehavens/)*

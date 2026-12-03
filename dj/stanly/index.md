@@ -1,6 +1,6 @@
 # Stanly
 
-Stanly is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dolu (Δoλv), Sofia on Fri, 18 Dec 2026.
+Stanly is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dolu (Δoλv), Sofia on Fri, 18 Dec 2026.
 
 Stanly is an electronica and electro artist, with 18 gigs on soundcheck across Berlin, Sofia and Warsaw. Often billed alongside Garo, Davy and cccvvv. Next up: Dolu (Δoλv), Sofia on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Stanly is an electronica and electro artist, with 18 gigs on soundcheck across B
 
 Garo, Davy, cccvvv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stanly/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stanly/)*

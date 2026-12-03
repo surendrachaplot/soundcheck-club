@@ -1,8 +1,8 @@
 # André Baum
 
-André Baum is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fooq's, Miami on Sun, 6 Dec 2026.
+André Baum is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fooq's, Miami on Sun, 6 Dec 2026.
 
-André Baum is a house and techno artist based in United States of America, with 16 gigs on soundcheck across Berlin, Miami, New York City and Paris. Often billed alongside Gulp, Arno aka Einzelkind and AGELESS. Next up: Fooq's, Miami on Sun 6 Dec.
+André Baum is a house and techno artist based in United States of America, with 16 gigs on soundcheck across Berlin, Miami, New York City and Paris. Often billed alongside Gulp, Arno aka Einzelkind and Adam Collins. Next up: Fooq's, Miami on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ André Baum is a house and techno artist based in United States of America, with
 
 ## Shares bills with
 
-Gulp, Arno aka Einzelkind, AGELESS
+Gulp, Arno aka Einzelkind, Adam Collins
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrebaum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andrebaum/)*

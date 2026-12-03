@@ -1,6 +1,6 @@
 # Lo Ds
 
-Lo Ds is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Onder Hans, Amsterdam on Thu, 3 Dec 2026.
+Lo Ds is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Onder Hans, Amsterdam on Thu, 3 Dec 2026.
 
 Lo Ds is a house and deep house artist based in Netherlands, with 20 gigs on soundcheck across Amsterdam, Mexico City and The Hague. Often billed alongside Noach, Reiss and Byron Yeates. Next up: Onder Hans, Amsterdam on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ Lo Ds is a house and deep house artist based in Netherlands, with 20 gigs on sou
 
 Noach, Reiss, Byron Yeates
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lods/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lods/)*

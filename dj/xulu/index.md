@@ -1,6 +1,6 @@
 # XuLü
 
-XuLü is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Wed, 16 Dec 2026.
+XuLü is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at nachbar, Amsterdam on Wed, 16 Dec 2026.
 
 XuLü is a techno and electro artist based in China, with 43 gigs on soundcheck across Amsterdam, Beijing, Chengdu and Hong Kong and 4 more. Often billed alongside Grumpy Monkey, Kirilski and Ean Mack. Next up: nachbar, Amsterdam on Wed 16 Dec.
 
@@ -25,4 +25,4 @@ XuLü is a techno and electro artist based in China, with 43 gigs on soundcheck 
 
 Grumpy Monkey, Kirilski, Ean Mack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xulu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xulu/)*

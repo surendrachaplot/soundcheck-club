@@ -1,8 +1,8 @@
 # KE-YEN
 
-KE-YEN is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 12 Dec 2026.
+KE-YEN is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sub Club Melbourne, Melbourne on Sat, 12 Dec 2026.
 
-KE-YEN is a house and garage artist based in Australia, with 33 gigs on soundcheck across Adelaide, Bali, Bangkok and Barcelona and 15 more. Often billed alongside Maruwa, Benga and Friend of a Friend. Next up: Sub Club Melbourne, Melbourne on Sat 12 Dec.
+KE-YEN is a garage and house artist based in Australia, with 33 gigs on soundcheck across Adelaide, Bali, Bangkok and Barcelona and 15 more. Often billed alongside Maruwa, Benga and franck. Next up: Sub Club Melbourne, Melbourne on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KE-YEN is a house and garage artist based in Australia, with 33 gigs on soundche
 
 ## Shares bills with
 
-Maruwa, Benga, Friend of a Friend
+Maruwa, Benga, franck
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ke-yen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ke-yen/)*

@@ -1,8 +1,8 @@
 # DJ SHOUT
 
-DJ SHOUT is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
+DJ SHOUT is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SCHRON, Poznan on Fri, 4 Dec 2026.
 
-DJ SHOUT is a bass and techno artist based in Poland, with 21 gigs on soundcheck across Poznan, Warsaw and Wroclaw. Often billed alongside TBH, szczupakola and Mariola. Next up: SCHRON, Poznan on Fri 4 Dec.
+DJ SHOUT is a bass and techno artist based in Poland, with 21 gigs on soundcheck across Poznan, Warsaw and Wroclaw. Often billed alongside szczupakola, TBH and Mariola. Next up: SCHRON, Poznan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ DJ SHOUT is a bass and techno artist based in Poland, with 21 gigs on soundcheck
 
 ## Shares bills with
 
-TBH, szczupakola, Mariola
+szczupakola, TBH, Mariola
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshout/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshout/)*

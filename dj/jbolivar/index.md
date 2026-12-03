@@ -1,8 +1,8 @@
 # J BOLIVAR
 
-J BOLIVAR is a Latin Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
+J BOLIVAR is a Latin Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
 
-J BOLIVAR is a latin bass and techno artist based in United States of America, with 17 gigs on soundcheck across Boston, Denver and Detroit. Often billed alongside DJ PurRpLeXeD, MIRLO and DOSIS. Next up: TBA, Denver on Fri 18 Dec.
+J BOLIVAR is a latin bass and techno artist based in United States of America, with 17 gigs on soundcheck across Boston, Denver and Detroit. Often billed alongside DJ PurRpLeXeD, MIRLO and Disc Jockey George. Next up: TBA, Denver on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ J BOLIVAR is a latin bass and techno artist based in United States of America, w
 
 ## Shares bills with
 
-DJ PurRpLeXeD, MIRLO, DOSIS
+DJ PurRpLeXeD, MIRLO, Disc Jockey George
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jbolivar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jbolivar/)*

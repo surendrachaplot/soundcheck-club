@@ -1,8 +1,8 @@
 # Herrrouine
 
-Herrrouine is a Techno and Ghetto Tech artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
+Herrrouine is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Nordstern, Basel on Fri, 4 Dec 2026.
 
-Herrrouine is a techno and ghetto tech artist based in Switzerland, with 26 gigs on soundcheck across Basel, Stuttgart and Zurich. Often billed alongside Gomorra, Cepheì and kso12. Next up: Nordstern, Basel on Fri 4 Dec.
+Herrrouine is a techno and ambient artist based in Switzerland, with 26 gigs on soundcheck across Basel, Stuttgart and Zurich. Often billed alongside Gomorra, Cepheì and kso12. Next up: Nordstern, Basel on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Herrrouine is a techno and ghetto tech artist based in Switzerland, with 26 gigs
 
 Gomorra, Cepheì, kso12
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herrrouine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/herrrouine/)*

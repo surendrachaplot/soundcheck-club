@@ -1,8 +1,8 @@
 # Kidflo
 
-Kidflo is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 77, London on Fri, 11 Dec 2026.
+Kidflo is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 77, London on Fri, 11 Dec 2026.
 
-Kidflo is an afro house and house artist based in United Kingdom, with 18 gigs on soundcheck across London. Often billed alongside DUO (UK), Deb FA and Major League Djz. Next up: 77, London on Fri 11 Dec.
+Kidflo is an afro house and house artist based in United Kingdom, with 18 gigs on soundcheck across London. Often billed alongside Deb FA, DUO (UK) and Major League Djz. Next up: 77, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kidflo is an afro house and house artist based in United Kingdom, with 18 gigs o
 
 ## Shares bills with
 
-DUO (UK), Deb FA, Major League Djz
+Deb FA, DUO (UK), Major League Djz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidflo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kidflo/)*

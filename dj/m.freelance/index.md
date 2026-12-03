@@ -1,8 +1,8 @@
 # M. Freelance
 
-M. Freelance is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Sat, 20 Feb 2027.
+M. Freelance is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Powered by: Void Acoustics, Madrid on Sat, 20 Feb 2027.
 
-M. Freelance is a techno and electronica artist based in Spain, with 14 gigs on soundcheck across Madrid. Often billed alongside Brody, OCKTIVE and enjundia94. Next up: TBA - Powered by: Void Acoustics, Madrid on Sat 20 Feb.
+M. Freelance is a techno and electronica artist based in Spain, with 14 gigs on soundcheck across Madrid. Often billed alongside Brody, enjundia94 and OCKTIVE. Next up: TBA - Powered by: Void Acoustics, Madrid on Sat 20 Feb.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ M. Freelance is a techno and electronica artist based in Spain, with 14 gigs on 
 
 ## Shares bills with
 
-Brody (2), OCKTIVE, enjundia94
+Brody (2), enjundia94, OCKTIVE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m.freelance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m.freelance/)*

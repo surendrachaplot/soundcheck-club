@@ -1,8 +1,8 @@
 # Jamal
 
-Jamal is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Public Works, San Francisco/Oakland on Sat, 12 Dec 2026.
+Jamal is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Public Works, San Francisco/Oakland on Sat, 12 Dec 2026.
 
-Jamal is a drum & bass and jungle artist based in Canada, with 11 gigs on soundcheck across Hamburg, Los Angeles, San Francisco/Oakland and Vancouver. Often billed alongside Goldie, Method One and khariszma. Next up: Public Works, San Francisco/Oakland on Sat 12 Dec.
+Jamal is a drum & bass and jungle artist based in Canada, with 11 gigs on soundcheck across Hamburg, Los Angeles, San Francisco/Oakland and Vancouver. Often billed alongside Goldie, khariszma and Method One. Next up: Public Works, San Francisco/Oakland on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jamal is a drum & bass and jungle artist based in Canada, with 11 gigs on soundc
 
 ## Shares bills with
 
-Goldie, Method One, khariszma
+Goldie, khariszma, Method One
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jamal/)*

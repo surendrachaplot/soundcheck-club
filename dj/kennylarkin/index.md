@@ -1,6 +1,6 @@
 # Kenny Larkin
 
-Kenny Larkin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FVTVR, Paris on Fri, 5 Mar 2027.
+Kenny Larkin is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FVTVR, Paris on Fri, 5 Mar 2027.
 
 Kenny Larkin is a techno and house artist based in United States of America, with 55 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Bogotá and 29 more. Often billed alongside Octave One, Carl Craig and Kevin Saunderson. Next up: FVTVR, Paris on Fri 5 Mar.
 
@@ -25,4 +25,4 @@ Kenny Larkin is a techno and house artist based in United States of America, wit
 
 Octave One, Carl Craig, Kevin Saunderson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kennylarkin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kennylarkin/)*

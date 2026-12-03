@@ -1,8 +1,8 @@
 # daveh00d
 
-daveh00d is a House and Pop artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Brutal Mx, Mexico City on Sat, 19 Dec 2026.
+daveh00d is a House and Pop artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Brutal Mx, Mexico City on Sat, 19 Dec 2026.
 
-daveh00d is a house and pop artist based in Mexico, with 50 gigs on soundcheck across Guadalajara, Mexico City, Oaxaca and Pittsburgh. Often billed alongside OMFDAN, Alby Esc and Lamati. Next up: Brutal Mx, Mexico City on Sat 19 Dec.
+daveh00d is a house and pop artist based in Mexico, with 52 gigs on soundcheck across Guadalajara, Mexico City, Oaxaca and Pittsburgh. Often billed alongside OMFDAN, Alby Esc and Lamati. Next up: Brutal Mx, Mexico City on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,8 @@ daveh00d is a house and pop artist based in Mexico, with 50 gigs on soundcheck a
 | --- | --- | --- |
 | Sat, 19 Dec 2026 | Brutal Mx | Mexico City |
 | Sat, 19 Dec 2026 | Versalles 64 | Mexico City |
+| Sat, 19 Dec 2026 | Brutal Mx | Mexico City |
+| Fri, 25 Dec 2026 | Levu VIP | Mexico City |
 | Thu, 31 Dec 2026 | Sebastian de los Milagros Zipolite | Oaxaca |
 
 ## Recently played
@@ -27,4 +29,4 @@ daveh00d is a house and pop artist based in Mexico, with 50 gigs on soundcheck a
 
 OMFDAN, Alby Esc, Lamati
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daveh00d/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/daveh00d/)*

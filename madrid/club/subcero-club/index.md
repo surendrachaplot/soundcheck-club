@@ -1,6 +1,6 @@
 # Subcero Club
 
-Subcero Club is a music venue in Madrid with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Subcero x NotRave" on Thu, 3 Dec 2026.
+Subcero Club is a music venue in Madrid with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Subcero x NotRave" on Thu, 3 Dec 2026.
 
 Subcero Club is a music venue in Madrid listed on soundcheck. 12 upcoming gigs, with line-ups including Argia, Caiano, Chris Gorrie and DHERMIDA and 2 more. See dates, start times and who's playing. Calle Ayala, 27, Madrid, Spain.
 
@@ -14,7 +14,7 @@ Subcero Club is a music venue in Madrid listed on soundcheck. 12 upcoming gigs, 
 | Sun, 6 Dec 2026 | Subcero x Stellium | Caiano |
 | Mon, 7 Dec 2026 | Subcero x Ayra | Argia, Foie Gras |
 | Thu, 10 Dec 2026 | Subcero x Isla Bonita Records | PABLOANYWAY |
-| Fri, 11 Dec 2026 | Subcero x Kunst | PAULA ZAPY, Poomba |
+| Fri, 11 Dec 2026 | Subcero x Kunst | PAULA ZAPY, TEEMON&POOMBA |
 | Sat, 12 Dec 2026 | Subcero x Yuki's & Naranja |  |
 | Thu, 17 Dec 2026 | Subcero x Therapy | Chris Gorrie |
 | Fri, 18 Dec 2026 | Subcero x Closer |  |
@@ -23,4 +23,4 @@ Subcero Club is a music venue in Madrid listed on soundcheck. 12 upcoming gigs, 
 
 Calle Ayala, 27, Madrid, Spain, Madrid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/subcero-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/madrid/club/subcero-club/)*

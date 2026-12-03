@@ -1,8 +1,8 @@
 # Morstaq
 
-Morstaq is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gehør, Oslo on Thu, 3 Dec 2026.
+Morstaq is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gehør, Oslo on Thu, 3 Dec 2026.
 
-Morstaq is a house and hip-hop artist, with 18 gigs on soundcheck across Oslo. Often billed alongside Tia Taro, Posner and RAUAND I.. Next up: Gehør, Oslo on Thu 3 Dec.
+Morstaq is a house and garage artist, with 18 gigs on soundcheck across Oslo. Often billed alongside Tia Taro, Posner and RAUAND I.. Next up: Gehør, Oslo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Morstaq is a house and hip-hop artist, with 18 gigs on soundcheck across Oslo. O
 
 Tia Taro, Posner, RAUAND I.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morstaq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morstaq/)*

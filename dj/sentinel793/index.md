@@ -1,6 +1,6 @@
 # Sentinel 793
 
-Sentinel 793 is a Broken Beat and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jam Jar, Bristol on Fri, 4 Dec 2026.
+Sentinel 793 is a Broken Beat and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jam Jar, Bristol on Fri, 4 Dec 2026.
 
 Sentinel 793 is a broken beat and jazz artist based in United Kingdom, with 8 gigs on soundcheck across Bristol. Often billed alongside Katie Novo, Rosie from the Block and Sean McCabe. Next up: The Jam Jar, Bristol on Fri 4 Dec.
 
@@ -24,4 +24,4 @@ Sentinel 793 is a broken beat and jazz artist based in United Kingdom, with 8 gi
 
 Katie Novo, Rosie from the Block, Sean McCabe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sentinel793/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sentinel793/)*

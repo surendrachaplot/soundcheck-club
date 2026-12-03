@@ -1,6 +1,6 @@
 # Nea2k
 
-Nea2k is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaiku, Helsinki on Sat, 5 Dec 2026.
+Nea2k is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kaiku, Helsinki on Sat, 5 Dec 2026.
 
 Nea2k is a house and bass artist based in Finland, with 50 gigs on soundcheck across Helsinki. Often billed alongside Joni DJ, Daniel Kayrouz and KOFU. Next up: Kaiku, Helsinki on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Nea2k is a house and bass artist based in Finland, with 50 gigs on soundcheck ac
 
 Joni DJ, Daniel Kayrouz, KOFU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nea2k/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nea2k/)*

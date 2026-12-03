@@ -1,13 +1,14 @@
 # Elless & Benn
 
-Elless & Benn is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Collect LX Factory, Lisbon on Thu, 31 Dec 2026.
+Elless & Benn is a Electronica and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Collect LX Factory, Lisbon on Sat, 19 Dec 2026.
 
-Elless & Benn are an electronica and techno duo based in Portugal, with 56 gigs on soundcheck across Lisbon and Stockholm. Often billed alongside Mary B, Solid-Funk and Guigas. Next up: Collect LX Factory, Lisbon on Thu 31 Dec.
+Elless & Benn are an electronica and techno duo based in Portugal, with 57 gigs on soundcheck across Lisbon and Stockholm. Often billed alongside Mary B, Solid-Funk and Guigas. Next up: Collect LX Factory, Lisbon on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Collect LX Factory | Lisbon |
 | Thu, 31 Dec 2026 | Collect LX Factory | Lisbon |
 
 ## Recently played
@@ -25,4 +26,4 @@ Elless & Benn are an electronica and techno duo based in Portugal, with 56 gigs 
 
 Mary B (2), Solid-Funk, Guigas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellessbenn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ellessbenn/)*

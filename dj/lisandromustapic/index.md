@@ -1,8 +1,8 @@
 # Lisandro Mustapic
 
-Lisandro Mustapic is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sun, 20 Dec 2026.
+Lisandro Mustapic is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 303 Audiophile Bar, Barcelona on Sun, 20 Dec 2026.
 
-Lisandro Mustapic is a house and minimal artist based in Spain, with 49 gigs on soundcheck across Barcelona and Madrid. Often billed alongside IVAN POSEIDON, MARYO and Derk. Next up: 303 Audiophile Bar, Barcelona on Sun 20 Dec.
+Lisandro Mustapic is a house and electro artist based in Spain, with 49 gigs on soundcheck across Barcelona and Madrid. Often billed alongside IVAN POSEIDON, MARYO and Derk. Next up: 303 Audiophile Bar, Barcelona on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lisandro Mustapic is a house and minimal artist based in Spain, with 49 gigs on 
 
 IVAN POSEIDON, MARYO, Derk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisandromustapic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lisandromustapic/)*

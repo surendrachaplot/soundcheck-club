@@ -1,6 +1,6 @@
 # Nienein
 
-Nienein is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
+Nienein is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
 
 Nienein is a techno and trance artist based in Germany, with 35 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside Lars Goldammer, Siggi Petrol and DJ STIMULA. Next up: elipamanoke, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Nienein is a techno and trance artist based in Germany, with 35 gigs on soundche
 
 Lars Goldammer, Siggi Petrol, DJ STIMULA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nienein/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nienein/)*

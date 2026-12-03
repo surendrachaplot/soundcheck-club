@@ -1,8 +1,8 @@
 # TvMnstr
 
-TvMnstr is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 26 Dec 2026.
+TvMnstr is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nitsa Club, Barcelona on Sat, 26 Dec 2026.
 
-TvMnstr is a techno and house artist based in Spain, with 25 gigs on soundcheck across Barcelona, Byron Bay, Ibiza and Madrid. Often billed alongside Cendales, Lola Kay and AARON BLEEK. Next up: Nitsa Club, Barcelona on Sat 26 Dec.
+TvMnstr is a house and techno artist based in Spain, with 25 gigs on soundcheck across Barcelona, Byron Bay, Ibiza and Madrid. Often billed alongside Cendales, Lola Kay and AARON BLEEK. Next up: Nitsa Club, Barcelona on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TvMnstr is a techno and house artist based in Spain, with 25 gigs on soundcheck 
 
 Cendales, Lola Kay, AARON BLEEK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tvmnstr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tvmnstr/)*

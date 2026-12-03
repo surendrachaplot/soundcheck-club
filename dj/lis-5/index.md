@@ -1,8 +1,8 @@
 # lis (5)
 
-lis (5) is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
+lis (5) is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Sun, 13 Dec 2026.
 
-lis is a techno and bass artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam. Often billed alongside BIANKA, DIORA and Thoms Traxx. Next up: Garage Noord, Amsterdam on Sun 13 Dec.
+lis is a bass and techno artist based in Netherlands, with 12 gigs on soundcheck across Amsterdam. Often billed alongside baby ganoush, BIANKA and DIORA. Next up: Garage Noord, Amsterdam on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ lis is a techno and bass artist based in Netherlands, with 12 gigs on soundcheck
 
 ## Shares bills with
 
-BIANKA, DIORA, Thoms Traxx
+baby ganoush, BIANKA, DIORA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lis-5/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lis-5/)*

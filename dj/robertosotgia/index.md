@@ -1,6 +1,6 @@
 # Roberto Sotgia
 
-Roberto Sotgia is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pimpernel, Munich on Fri, 18 Dec 2026.
+Roberto Sotgia is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pimpernel, Munich on Fri, 18 Dec 2026.
 
 Roberto Sotgia is a house and electro artist based in Germany, with 64 gigs on soundcheck across Munich. Often billed alongside Phil Kamp, Thomas Herb and DJ Hell. Next up: Pimpernel, Munich on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Roberto Sotgia is a house and electro artist based in Germany, with 64 gigs on s
 
 Phil Kamp, Thomas Herb, DJ Hell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertosotgia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/robertosotgia/)*

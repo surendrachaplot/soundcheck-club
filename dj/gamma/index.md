@@ -1,8 +1,8 @@
 # Gamma
 
-Gamma is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Central Florida Fairgrounds, Florida on Fri, 23 Apr 2027.
+Gamma is a Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Central Florida Fairgrounds, Florida on Fri, 23 Apr 2027.
 
-Gamma is a hardcore and techno artist based in United Kingdom, with 8 gigs on soundcheck across Florida, London, Mexico City and Perth and 1 more. Often billed alongside A Hundred Drums, A.N.T and AG (NYC). Next up: Central Florida Fairgrounds, Florida on Fri 23 Apr.
+Gamma is a bass and dubstep artist based in United Kingdom, with 8 gigs on soundcheck across Florida, London, Mexico City and Perth and 1 more. Often billed alongside A Hundred Drums, A.N.T and Abby Daze. Next up: Central Florida Fairgrounds, Florida on Fri 23 Apr.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Gamma is a hardcore and techno artist based in United Kingdom, with 8 gigs on so
 
 ## Shares bills with
 
-A Hundred Drums, A.N.T, AG (NYC)
+A Hundred Drums, A.N.T, Abby Daze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gamma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gamma/)*

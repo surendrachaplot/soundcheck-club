@@ -1,6 +1,6 @@
 # maxedvisa
 
-maxedvisa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
+maxedvisa is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Toronto on Sat, 19 Dec 2026.
 
 maxedvisa is a house and techno artist, with 36 gigs on soundcheck across Toronto. Often billed alongside Program Sam, florasystem and Wavy Oasis. Next up: TBA, Toronto on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ maxedvisa is a house and techno artist, with 36 gigs on soundcheck across Toront
 
 Program Sam, florasystem, Wavy Oasis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxedvisa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxedvisa/)*

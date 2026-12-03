@@ -1,13 +1,14 @@
 # Audi Étoffe
 
-Audi Étoffe is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Ontario on Sun, 5 Sept 2027.
+Audi Étoffe is a Hardcore and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jama, Toronto on Sat, 13 Feb 2027.
 
-Audi Étoffe is a techno and hardcore artist based in Canada, with 23 gigs on soundcheck across Ontario and Toronto. Often billed alongside Pauliexoxoxo, MOTH SHANNON and Midnight Snack (TO). Next up: TBA, Ontario on Sun 5 Sept.
+Audi Étoffe is a hardcore and techno artist based in Canada, with 24 gigs on soundcheck across Ontario and Toronto. Often billed alongside Pauliexoxoxo, Midnight Snack (TO) and MOTH SHANNON. Next up: The Jama, Toronto on Sat 13 Feb.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 13 Feb 2027 | The Jama | Toronto |
 | Sun, 5 Sept 2027 | TBA | Ontario |
 
 ## Recently played
@@ -23,6 +24,6 @@ Audi Étoffe is a techno and hardcore artist based in Canada, with 23 gigs on so
 
 ## Shares bills with
 
-Pauliexoxoxo, MOTH SHANNON, Midnight Snack (TO)
+Pauliexoxoxo, Midnight Snack (TO), MOTH SHANNON
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audietoffe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/audietoffe/)*

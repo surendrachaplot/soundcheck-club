@@ -1,6 +1,6 @@
 # KEiTA
 
-KEiTA is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sun, 27 Dec 2026.
+KEiTA is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Sun, 27 Dec 2026.
 
 KEiTA is a drum & bass and techno artist based in Japan, with 92 gigs on soundcheck across Kyoto, Okinawa, Osaka and Seoul and 1 more. Often billed alongside DJ AKi, Velocity and ReFuCafé. Next up: WOMB, Tokyo on Sun 27 Dec.
 
@@ -25,4 +25,4 @@ KEiTA is a drum & bass and techno artist based in Japan, with 92 gigs on soundch
 
 DJ AKi, Velocity, ReFuCafé
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keita/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keita/)*

@@ -1,8 +1,8 @@
 # Luke Alexander
 
-Luke Alexander is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 4 Dec 2026.
+Luke Alexander is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Starlane Pizza Bar, London on Fri, 4 Dec 2026.
 
-Luke Alexander is a house and tech house artist based in United Kingdom, with 20 gigs on soundcheck across Boston, Chicago, Detroit and Houston and 5 more. Often billed alongside Eli Brown, AMPRS&ND and Adam Beyer. Next up: Starlane Pizza Bar, London on Fri 4 Dec.
+Luke Alexander is a house and tech house artist based in United Kingdom, with 20 gigs on soundcheck across Boston, Chicago, Detroit and Houston and 5 more. Often billed alongside Eli Brown, Adam Beyer and Alley Kay. Next up: Starlane Pizza Bar, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Luke Alexander is a house and tech house artist based in United Kingdom, with 20
 
 ## Shares bills with
 
-Eli Brown, AMPRS&ND, Adam Beyer
+Eli Brown, Adam Beyer, Alley Kay
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukealexander/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukealexander/)*

@@ -1,6 +1,6 @@
 # Chinese Laundry
 
-Chinese Laundry is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Chinese Laundry Invites HOUSE PLANT FT. Bibi Seck [BE] + DINA [DE] + Auramatic [UK]" on Fri, 4 Dec 2026.
+Chinese Laundry is a music venue in Sydney with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Chinese Laundry Invites HOUSE PLANT FT. Bibi Seck [BE] + DINA [DE] + Auramatic [UK]" on Fri, 4 Dec 2026.
 
 Chinese Laundry is a music venue in Sydney listed on soundcheck. 3 upcoming gigs, with line-ups including Auramatic, Bibi Seck, DINA and Inafekt and 2 more. See dates, start times and who's playing. 111 Sussex St; Sydney, NSW 2000; Australia.
 
@@ -16,4 +16,4 @@ Chinese Laundry is a music venue in Sydney listed on soundcheck. 3 upcoming gigs
 
 111 Sussex St; Sydney, NSW 2000; Australia, Sydney
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/chinese-laundry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sydney/club/chinese-laundry/)*

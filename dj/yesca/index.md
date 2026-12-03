@@ -1,6 +1,6 @@
 # Yesca
 
-Yesca is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kaskada, Warsaw on Fri, 4 Dec 2026.
+Yesca is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kaskada, Warsaw on Fri, 4 Dec 2026.
 
 Yesca is a techno and house artist based in United Kingdom, with 25 gigs on soundcheck across Brighton, Copenhagen, Glasgow and London and 2 more. Often billed alongside Dan be, McCart and FROSKI. Next up: Kaskada, Warsaw on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Yesca is a techno and house artist based in United Kingdom, with 25 gigs on soun
 
 Dan be, McCart, FROSKI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yesca/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yesca/)*

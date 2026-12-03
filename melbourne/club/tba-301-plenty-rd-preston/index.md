@@ -1,6 +1,6 @@
 # TBA - 301 Plenty Rd, Preston
 
-TBA - 301 Plenty Rd, Preston is a music venue in Melbourne with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "The Preston Protestival" on Sat, 5 Dec 2026.
+TBA - 301 Plenty Rd, Preston is a music venue in Melbourne with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "The Preston Protestival" on Sat, 5 Dec 2026.
 
 TBA - 301 Plenty Rd, Preston is a music venue in Melbourne listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ TBA - 301 Plenty Rd, Preston is a music venue in Melbourne listed on soundcheck.
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | The Preston Protestival |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/tba-301-plenty-rd-preston/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/tba-301-plenty-rd-preston/)*

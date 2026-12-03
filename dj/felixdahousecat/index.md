@@ -1,8 +1,8 @@
 # Felix Da Housecat
 
-Felix Da Housecat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 104 CENTQUATRE, Paris on Fri, 18 Dec 2026.
+Felix Da Housecat is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 104 CENTQUATRE, Paris on Fri, 18 Dec 2026.
 
-Felix Da Housecat is a house and techno artist based in United States of America, with 81 gigs on soundcheck across Adelaide, Antwerp, Atlanta and Auckland and 28 more. Often billed alongside Roger Sanchez, DJ Paulette and Derrick Carter. Next up: 104 CENTQUATRE, Paris on Fri 18 Dec.
+Felix Da Housecat is a house and techno artist based in United States of America, with 81 gigs on soundcheck across Adelaide, Antwerp, Atlanta and Auckland and 28 more. Often billed alongside Roger Sanchez, Derrick Carter and DJ Paulette. Next up: 104 CENTQUATRE, Paris on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Felix Da Housecat is a house and techno artist based in United States of America
 
 ## Shares bills with
 
-Roger Sanchez, DJ Paulette, Derrick Carter
+Roger Sanchez, Derrick Carter, DJ Paulette
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixdahousecat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/felixdahousecat/)*

@@ -1,6 +1,6 @@
 # nima (2)
 
-nima (2) is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at rake?raka?, Osaka on Fri, 11 Dec 2026.
+nima (2) is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at rake?raka?, Osaka on Fri, 11 Dec 2026.
 
 nima is a techno and deep house artist based in Japan, with 16 gigs on soundcheck across Brighton and Osaka. Often billed alongside Phekam, SIROH and Sonny Vercetti. Next up: rake?raka?, Osaka on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ nima is a techno and deep house artist based in Japan, with 16 gigs on soundchec
 
 Phekam, SIROH, Sonny Vercetti
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nima-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nima-2/)*

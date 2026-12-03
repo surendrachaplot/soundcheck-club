@@ -1,6 +1,6 @@
 # maikoo
 
-maikoo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ZEROTOKYO, Tokyo on Tue, 29 Dec 2026.
+maikoo is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ZEROTOKYO, Tokyo on Tue, 29 Dec 2026.
 
 maikoo is a techno and house artist based in Japan, with 21 gigs on soundcheck across Tokyo. Often billed alongside guzenji, sayapan and Krankent. Next up: ZEROTOKYO, Tokyo on Tue 29 Dec.
 
@@ -26,4 +26,4 @@ maikoo is a techno and house artist based in Japan, with 21 gigs on soundcheck a
 
 guzenji, sayapan, Krankent
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maikoo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maikoo/)*

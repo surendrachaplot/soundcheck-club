@@ -1,8 +1,8 @@
 # Hoppetosse
 
-Hoppetosse is a music venue in Berlin with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Focal Point x Bizarre Trax" on Fri, 4 Dec 2026.
+Hoppetosse is a music venue in Berlin with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Focal Point x Bizarre Trax" on Fri, 4 Dec 2026.
 
-Hoppetosse is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, with line-ups including KT, Ace Vision, Adi (CO) and Alex Neri and 2 more. See dates, start times and who's playing. Eichenstrasse 4; Treptow; 12435 Berlin; Germany.
+Hoppetosse is a music venue in Berlin listed on soundcheck. 14 upcoming gigs, with line-ups including KT, Ace Vision, Adi (CO) and Alex Neri and 2 more. See dates, start times and who's playing. Eichenstrasse 4; Treptow; 12435 Berlin; Germany.
 
 ## What's on
 
@@ -23,4 +23,4 @@ Hoppetosse is a music venue in Berlin listed on soundcheck. 12 upcoming gigs, wi
 
 Eichenstrasse 4; Treptow; 12435 Berlin; Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/hoppetosse/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/hoppetosse/)*

@@ -1,6 +1,6 @@
 # Itaho
 
-Itaho is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmen Camina, Strasbourg on Sun, 13 Dec 2026.
+Itaho is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmen Camina, Strasbourg on Sun, 13 Dec 2026.
 
 Itaho is a techno and bass artist based in France, with 26 gigs on soundcheck across Brussels, Marseille, Nantes and Paris and 1 more. Often billed alongside Pacôme Orzi, Vod Kasat and Bjr Alex. Next up: Karmen Camina, Strasbourg on Sun 13 Dec.
 
@@ -26,4 +26,4 @@ Itaho is a techno and bass artist based in France, with 26 gigs on soundcheck ac
 
 Pacôme Orzi, Vod Kasat, Bjr Alex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itaho/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itaho/)*

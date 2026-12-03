@@ -1,8 +1,8 @@
 # RANNA
 
-RANNA is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+RANNA is a Bass and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-RANNA is a bass and techno artist based in Japan, with 21 gigs on soundcheck across San Francisco/Oakland, Seoul and Tokyo. Often billed alongside MUNÉO, M.I.O and akii. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+RANNA is a bass and electronica artist based in Japan, with 21 gigs on soundcheck across San Francisco/Oakland, Seoul and Tokyo. Often billed alongside MUNÉO, M.I.O and akii. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ RANNA is a bass and techno artist based in Japan, with 21 gigs on soundcheck acr
 
 MUNÉO, M.I.O, akii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ranna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ranna/)*

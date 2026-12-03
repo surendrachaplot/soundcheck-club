@@ -1,8 +1,8 @@
 # Shallum
 
-Shallum is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Plug Radio, Bologna on Sat, 9 Jan 2027.
+Shallum is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Plug Radio, Bologna on Sat, 9 Jan 2027.
 
-Shallum is a techno and house artist based in United Kingdom, with 5 gigs on soundcheck across Bologna and London. Often billed alongside mayflowduo, Any Koh and Azire. Next up: Plug Radio, Bologna on Sat 9 Jan.
+Shallum is a house and techno artist based in United Kingdom, with 5 gigs on soundcheck across Bologna and London. Often billed alongside mayflowduo, Any Koh and Azire. Next up: Plug Radio, Bologna on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Shallum is a techno and house artist based in United Kingdom, with 5 gigs on sou
 
 mayflowduo, Any Koh, Azire
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shallum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shallum/)*

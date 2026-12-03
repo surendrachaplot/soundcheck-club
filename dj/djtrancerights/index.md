@@ -1,6 +1,6 @@
 # DJ TRANCERIGHTS
 
-DJ TRANCERIGHTS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - downtown, Vancouver on Sat, 5 Dec 2026.
+DJ TRANCERIGHTS is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - downtown, Vancouver on Sat, 5 Dec 2026.
 
 DJ TRANCERIGHTS is a techno and trance artist based in Zimbabwe, with 19 gigs on soundcheck across Vancouver. Often billed alongside EtOH, Bÿständer and EXPORT2MP3. Next up: TBA - downtown, Vancouver on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ DJ TRANCERIGHTS is a techno and trance artist based in Zimbabwe, with 19 gigs on
 
 EtOH, Bÿständer, EXPORT2MP3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtrancerights/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djtrancerights/)*

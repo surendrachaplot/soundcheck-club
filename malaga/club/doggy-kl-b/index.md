@@ -1,6 +1,6 @@
 # Doggy Klœb
 
-Doggy Klœb is a music venue in Malaga with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "UDE Anniversary: 1st Day" on Fri, 4 Dec 2026.
+Doggy Klœb is a music venue in Malaga with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "UDE Anniversary: 1st Day" on Fri, 4 Dec 2026.
 
 Doggy Klœb is a music venue in Malaga listed on soundcheck. 14 upcoming gigs, with line-ups including Andrés Sancho, Annina, aRDe and Arval and 2 more. See dates, start times and who's playing. C. Casablanca, 13, 29620 Torremolinos, Málaga, Spain.
 
@@ -23,4 +23,4 @@ Doggy Klœb is a music venue in Malaga listed on soundcheck. 14 upcoming gigs, w
 
 C. Casablanca, 13, 29620 Torremolinos, Málaga, Spain, Malaga
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/doggy-kl-b/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/malaga/club/doggy-kl-b/)*

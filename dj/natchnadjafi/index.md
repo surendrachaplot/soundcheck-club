@@ -1,6 +1,6 @@
 # Natch Nadjafi
 
-Natch Nadjafi is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at XuXa, Austin on Thu, 31 Dec 2026.
+Natch Nadjafi is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at XuXa, Austin on Thu, 31 Dec 2026.
 
 Natch Nadjafi is a techno and acid artist based in United States of America, with 29 gigs on soundcheck across Austin, Dallas/Fort Worth and Houston. Often billed alongside Hana Sabri, RAMGON and GODEMPEROR. Next up: XuXa, Austin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Natch Nadjafi is a techno and acid artist based in United States of America, wit
 
 Hana Sabri, RAMGON, GODEMPEROR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natchnadjafi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natchnadjafi/)*

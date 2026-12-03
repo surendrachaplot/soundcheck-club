@@ -1,8 +1,8 @@
 # estoc
 
-estoc is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sun, 10 Jan 2027.
+estoc is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Sun, 10 Jan 2027.
 
-estoc is a club and techno artist based in United States of America, with 84 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 35 more. Often billed alongside WTCHCRFT, Tom Marsi and bastiengoat. Next up: Bossa Nova Civic Club, New York City on Sun 10 Jan.
+estoc is a club and techno artist based in United States of America, with 84 gigs on soundcheck across Amsterdam, Atlanta, Auckland and Austin and 35 more. Often billed alongside WTCHCRFT, bastiengoat and Tom Marsi. Next up: Bossa Nova Civic Club, New York City on Sun 10 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ estoc is a club and techno artist based in United States of America, with 84 gig
 
 ## Shares bills with
 
-WTCHCRFT, Tom Marsi, bastiengoat
+WTCHCRFT, bastiengoat, Tom Marsi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estoc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/estoc/)*

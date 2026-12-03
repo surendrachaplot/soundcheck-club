@@ -1,8 +1,8 @@
 # rubbio
 
-rubbio is a Electronica and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
+rubbio is a Electronica and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Doggy Klœb, Malaga on Sat, 19 Dec 2026.
 
-rubbio is an electronica and progressive house artist based in Spain, with 23 gigs on soundcheck across Brighton and Malaga. Often billed alongside Unreal Vibes, Andrés Sancho and Jorgge Decar. Next up: Doggy Klœb, Malaga on Sat 19 Dec.
+rubbio is an electronica and club artist based in Spain, with 23 gigs on soundcheck across Brighton and Malaga. Often billed alongside Unreal Vibes, Andrés Sancho and Jorgge Decar. Next up: Doggy Klœb, Malaga on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ rubbio is an electronica and progressive house artist based in Spain, with 23 gi
 
 Unreal Vibes, Andrés Sancho, Jorgge Decar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubbio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rubbio/)*

@@ -1,8 +1,8 @@
 # Viktoria Spielmann
 
-Viktoria Spielmann is a Techno and Electronica artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
+Viktoria Spielmann is a Techno and Ambient artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Sat, 12 Dec 2026.
 
-Viktoria Spielmann is a techno and electronica artist based in Germany, with 26 gigs on soundcheck across Berlin, Cologne, Hannover and Kassel and 7 more. Often billed alongside FILTRACK, future.666 and AEREA. Next up: OIL Club, Shenzhen on Sat 12 Dec.
+Viktoria Spielmann is a techno and ambient artist based in Germany, with 26 gigs on soundcheck across Berlin, Cologne, Hannover and Kassel and 7 more. Often billed alongside FILTRACK, future.666 and AEREA. Next up: OIL Club, Shenzhen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ Viktoria Spielmann is a techno and electronica artist based in Germany, with 26 
 
 FILTRACK, future.666, AEREA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viktoriaspielmann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viktoriaspielmann/)*

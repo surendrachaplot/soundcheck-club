@@ -1,13 +1,14 @@
 # Maus
 
-Maus is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Duin en Strand, Rotterdam on Fri, 19 May 2028.
+Maus is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Loft 14, Montreal on Thu, 31 Dec 2026.
 
-Maus is a house and deep house artist based in Canada, with 15 gigs on soundcheck across Amsterdam, Athens, Frankfurt and Montreal and 1 more. Often billed alongside Cristobal Urbina, Drag & Drop and Ostrich. Next up: Duin en Strand, Rotterdam on Fri 19 May.
+Maus is a house and deep house artist based in Canada, with 16 gigs on soundcheck across Amsterdam, Athens, Frankfurt and Montreal and 1 more. Often billed alongside Cristobal Urbina, Drag & Drop and Ostrich. Next up: Loft 14, Montreal on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 31 Dec 2026 | Loft 14 | Montreal |
 | Fri, 19 May 2028 | Duin en Strand | Rotterdam |
 
 ## Recently played
@@ -25,4 +26,4 @@ Maus is a house and deep house artist based in Canada, with 15 gigs on soundchec
 
 Cristobal Urbina, Drag & Drop, Ostrich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maus/)*

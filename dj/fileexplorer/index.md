@@ -1,8 +1,8 @@
 # File Explorer
 
-File Explorer is a Jungle and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at QQQ ST. Park, Melbourne on Fri, 26 Feb 2027.
+File Explorer is a Jungle and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at QQQ ST. Park, Melbourne on Fri, 26 Feb 2027.
 
-File Explorer is a jungle and electro artist based in Australia, with 10 gigs on soundcheck across Beijing, Chengdu, Chongqing and Chubu and 5 more. Often billed alongside nabii, ADEAD and Bearback. Next up: QQQ ST. Park, Melbourne on Fri 26 Feb.
+File Explorer is a jungle and electro artist based in Australia, with 10 gigs on soundcheck across Beijing, Chengdu, Chongqing and Chubu and 5 more. Often billed alongside nabii, ADEAD and anolis. Next up: QQQ ST. Park, Melbourne on Fri 26 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ File Explorer is a jungle and electro artist based in Australia, with 10 gigs on
 
 ## Shares bills with
 
-nabii, ADEAD, Bearback
+nabii, ADEAD, anolis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fileexplorer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fileexplorer/)*

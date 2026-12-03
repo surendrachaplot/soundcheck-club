@@ -1,8 +1,8 @@
 # Islandman
 
-Islandman is a Electronica and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+Islandman is a Electronica and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
-Islandman is an electronica and jazz artist based in Turkey, with 25 gigs on soundcheck across Amsterdam, Berlin, Bristol and Copenhagen and 9 more. Often billed alongside Ameli Paul, AWEN and BULLY. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+Islandman is an electronica and jazz artist based in Turkey, with 25 gigs on soundcheck across Amsterdam, Berlin, Bristol and Copenhagen and 9 more. Often billed alongside Ameli Paul, AWEN and Balance. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Islandman is an electronica and jazz artist based in Turkey, with 25 gigs on sou
 
 ## Shares bills with
 
-Ameli Paul, AWEN, BULLY
+Ameli Paul, AWEN, Balance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/islandman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/islandman/)*

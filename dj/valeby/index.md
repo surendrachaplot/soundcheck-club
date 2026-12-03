@@ -1,8 +1,8 @@
 # Valeby
 
-Valeby is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frappant, Hamburg on Fri, 11 Dec 2026.
+Valeby is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Frappant, Hamburg on Fri, 11 Dec 2026.
 
-Valeby is a techno and house artist based in Germany, with 125 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 3 more. Often billed alongside Redfocks, Schwesta P and Toni Scheppat. Next up: Frappant, Hamburg on Fri 11 Dec.
+Valeby is a techno and house artist based in Germany, with 125 gigs on soundcheck across Amsterdam, Berlin, Cologne and Dortmund / Essen and 3 more. Often billed alongside Redfocks, Schwesta P and snoritz. Next up: Frappant, Hamburg on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Valeby is a techno and house artist based in Germany, with 125 gigs on soundchec
 
 ## Shares bills with
 
-Redfocks, Schwesta P, Toni Scheppat
+Redfocks, Schwesta P, snoritz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/valeby/)*

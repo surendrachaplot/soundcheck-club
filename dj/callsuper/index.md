@@ -1,6 +1,6 @@
 # Call Super
 
-Call Super is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
+Call Super is a House and Techno artist with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Sat, 5 Dec 2026.
 
 Call Super is a house and techno artist based in United Kingdom, with 246 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Bali and 79 more. Often billed alongside Shanti Celeste, Ogazón and Ryan Elliott. Next up: FOLD, London on Sat 5 Dec.
 
@@ -35,4 +35,4 @@ Call Super is a house and techno artist based in United Kingdom, with 246 gigs o
 
 Shanti Celeste, Ogazón, Ryan Elliott
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callsuper/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/callsuper/)*

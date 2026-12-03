@@ -1,6 +1,6 @@
 # Smelteverket
 
-Smelteverket is a music venue in Oslo with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Power pony" on Sat, 5 Dec 2026.
+Smelteverket is a music venue in Oslo with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Power pony" on Sat, 5 Dec 2026.
 
 Smelteverket is a music venue in Oslo listed on soundcheck. 4 upcoming gigs, with line-ups including AMO, Epifanov, Safira and slindre and 1 more. See dates, start times and who's playing. Vulkan 5, 0182 Oslo.
 
@@ -17,4 +17,4 @@ Smelteverket is a music venue in Oslo listed on soundcheck. 4 upcoming gigs, wit
 
 Vulkan 5, 0182 Oslo, Oslo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/smelteverket/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/oslo/club/smelteverket/)*

@@ -1,6 +1,6 @@
 # Odonien
 
-Odonien is a music venue in Cologne with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "EhrenKlub in Odonien #31" on Fri, 4 Dec 2026.
+Odonien is a music venue in Cologne with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "EhrenKlub in Odonien #31" on Fri, 4 Dec 2026.
 
 Odonien is a music venue in Cologne listed on soundcheck. 8 upcoming gigs, with line-ups including AEKO, Alyne, andré wiese and Bergen and 2 more. See dates, start times and who's playing. Hornstrasse 85; 50825 Cologne; Germany.
 
@@ -21,4 +21,4 @@ Odonien is a music venue in Cologne listed on soundcheck. 8 upcoming gigs, with 
 
 Hornstrasse 85; 50825 Cologne; Germany, Cologne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/odonien/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/cologne/club/odonien/)*

@@ -1,8 +1,8 @@
 # Isla Den
 
-Isla Den is a Pop and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Igloofest, Montreal on Sat, 23 Jan 2027.
+Isla Den is a Pop and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Igloofest, Montreal on Sat, 23 Jan 2027.
 
-Isla Den is a pop and trance artist based in Canada, with 37 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 11 more. Often billed alongside ESP, Malibu and Outback. Next up: Igloofest, Montreal on Sat 23 Jan.
+Isla Den is a pop and trance artist based in Canada, with 37 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 11 more. Often billed alongside baby ganoush, ESP and Malibu. Next up: Igloofest, Montreal on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Isla Den is a pop and trance artist based in Canada, with 37 gigs on soundcheck 
 
 ## Shares bills with
 
-ESP, Malibu, Outback
+baby ganoush, ESP, Malibu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isladen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isladen/)*

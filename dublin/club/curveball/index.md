@@ -1,6 +1,6 @@
 # Curveball
 
-Curveball is a music venue in Dublin with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Quick Dip - The 40 Foot (Live), KLN, COB, F32W" on Fri, 11 Dec 2026.
+Curveball is a music venue in Dublin with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Quick Dip - The 40 Foot (Live), KLN, COB, F32W" on Fri, 11 Dec 2026.
 
 Curveball is a music venue in Dublin listed on soundcheck. 4 upcoming gigs, with line-ups including Carl Flynn, Isaac Newtune, Jonah Babb and Micknasty and 2 more. See dates, start times and who's playing. Curved St, Temple Bar, Dublin, D02 RD26.
 
@@ -17,4 +17,4 @@ Curveball is a music venue in Dublin listed on soundcheck. 4 upcoming gigs, with
 
 Curved St, Temple Bar, Dublin, D02 RD26, Dublin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/curveball/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/curveball/)*

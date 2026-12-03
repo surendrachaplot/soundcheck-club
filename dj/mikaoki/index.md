@@ -1,8 +1,8 @@
 # Mika Oki
 
-Mika Oki is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 4 Dec 2026.
+Mika Oki is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lux Fragil, Lisbon on Fri, 4 Dec 2026.
 
-Mika Oki is a techno and bass artist based in France, with 74 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 29 more. Often billed alongside Sara Persico, ojoo and NVST. Next up: Lux Fragil, Lisbon on Fri 4 Dec.
+Mika Oki is a techno and bass artist based in France, with 74 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 29 more. Often billed alongside ojoo, Sara Persico and NVST. Next up: Lux Fragil, Lisbon on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Mika Oki is a techno and bass artist based in France, with 74 gigs on soundcheck
 
 ## Shares bills with
 
-Sara Persico, ojoo, NVST
+ojoo, Sara Persico, NVST
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikaoki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mikaoki/)*

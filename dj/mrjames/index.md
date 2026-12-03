@@ -1,6 +1,6 @@
 # Mr James
 
-Mr James is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
+Mr James is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at KOKO, London on Sat, 5 Dec 2026.
 
 Mr James is a house and disco artist based in United Kingdom, with 24 gigs on soundcheck across London. Often billed alongside Max Sinàl, Tilt DJs and Studio Batsumi. Next up: KOKO, London on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Mr James is a house and disco artist based in United Kingdom, with 24 gigs on so
 
 Max Sinàl, Tilt DJs, Studio Batsumi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrjames/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrjames/)*

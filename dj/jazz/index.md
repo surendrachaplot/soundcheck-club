@@ -1,8 +1,8 @@
 # Softi
 
-Softi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shredenhams, Bristol on Thu, 31 Dec 2026.
+Softi is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shredenhams, Bristol on Thu, 31 Dec 2026.
 
-Softi is a techno and house artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 21 more. Often billed alongside Alicia (UK), Dj wiggles and Sybil. Next up: Shredenhams, Bristol on Thu 31 Dec.
+Softi is a techno and house artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 21 more. Often billed alongside Alicia (UK), Dj wiggles and mixtress. Next up: Shredenhams, Bristol on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Softi is a techno and house artist based in United Kingdom, with 93 gigs on soun
 
 ## Shares bills with
 
-Alicia (UK), Dj wiggles, Sybil
+Alicia (UK), Dj wiggles, mixtress
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jazz/)*

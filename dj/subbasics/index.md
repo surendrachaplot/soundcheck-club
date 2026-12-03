@@ -1,6 +1,6 @@
 # Sub Basics
 
-Sub Basics is a Dubstep and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
+Sub Basics is a Dubstep and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Sat, 5 Dec 2026.
 
 Sub Basics is a dubstep and dub techno artist based in United Kingdom, with 32 gigs on soundcheck across Adelaide, Auckland, Barcelona and Berlin and 12 more. Often billed alongside Truant (UK), Witch Trials and Fearless Dread. Next up: Paloma, Berlin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Sub Basics is a dubstep and dub techno artist based in United Kingdom, with 32 g
 
 Truant (UK), Witch Trials, Fearless Dread
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subbasics/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/subbasics/)*

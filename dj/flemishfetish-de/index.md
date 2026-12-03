@@ -1,6 +1,6 @@
 # Flemish.Fetish
 
-Flemish.Fetish is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
+Flemish.Fetish is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OXI, Berlin on Thu, 31 Dec 2026.
 
 Flemish.Fetish is a house and techno artist based in Germany, with 46 gigs on soundcheck across Antwerp, Berlin, Brussels and Cape Town and 3 more. Often billed alongside Jana Falcon, ADAM MUNNINGS and Cheriii. Next up: OXI, Berlin on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Flemish.Fetish is a house and techno artist based in Germany, with 46 gigs on so
 
 Jana Falcon, ADAM MUNNINGS, Cheriii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flemishfetish-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flemishfetish-de/)*

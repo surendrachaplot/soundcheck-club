@@ -1,6 +1,6 @@
 # Ether Pleaser
 
-Ether Pleaser is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Mondo, Baltimore on Sat, 5 Dec 2026.
+Ether Pleaser is a Techno and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Mondo, Baltimore on Sat, 5 Dec 2026.
 
 Ether Pleaser is a techno and club artist based in United States of America, with 58 gigs on soundcheck across Baltimore, New York City, Philadelphia and Richmond and 1 more. Often billed alongside Girlypop Princess, znorthy and CYB3R T0NIN. Next up: Le Mondo, Baltimore on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Ether Pleaser is a techno and club artist based in United States of America, wit
 
 Girlypop Princess, znorthy, CYB3R T0NIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etherpleaser/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/etherpleaser/)*

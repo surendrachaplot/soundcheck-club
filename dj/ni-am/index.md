@@ -1,8 +1,8 @@
 # Ni-am
 
-Ni-am is a Tech House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cu, London on Fri, 18 Dec 2026.
+Ni-am is a Bass and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cu, London on Fri, 18 Dec 2026.
 
-Ni-am is a tech house and trance artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Alien Izz, Mary X and Sleepy Jean. Next up: Cu, London on Fri 18 Dec.
+Ni-am is a bass and house artist based in United Kingdom, with 7 gigs on soundcheck across London. Often billed alongside Alien Izz, Mary X and Sleepy Jean. Next up: Cu, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Ni-am is a tech house and trance artist based in United Kingdom, with 7 gigs on 
 
 Alien Izz, Mary X, Sleepy Jean
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ni-am/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ni-am/)*

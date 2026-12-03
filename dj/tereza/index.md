@@ -1,8 +1,8 @@
 # Tereza
 
-Tereza is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Charlie, Munich on Sat, 19 Dec 2026.
+Tereza is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Charlie, Munich on Sat, 19 Dec 2026.
 
-Tereza is a house and disco artist based in Germany, with 82 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 16 more. Often billed alongside Danilo Plessow, ASA 808 and MLE (UK). Next up: Charlie, Munich on Sat 19 Dec.
+Tereza is a house and disco artist based in Germany, with 82 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 16 more. Often billed alongside Danilo Plessow, ASA 808 and Manuel Kim. Next up: Charlie, Munich on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Tereza is a house and disco artist based in Germany, with 82 gigs on soundcheck 
 
 ## Shares bills with
 
-Danilo Plessow, ASA 808, MLE (UK)
+Danilo Plessow, ASA 808, Manuel Kim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tereza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tereza/)*

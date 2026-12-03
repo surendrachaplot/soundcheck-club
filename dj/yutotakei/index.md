@@ -1,13 +1,14 @@
 # Yuto Takei
 
-Yuto Takei is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bonobo, Tokyo on Thu, 17 Dec 2026.
+Yuto Takei is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at San Francisco, Amsterdam on Thu, 3 Dec 2026.
 
-Yuto Takei is a house and techno artist based in Japan, with 84 gigs on soundcheck across Amsterdam, Bologna, Brussels and Ghent and 8 more. Often billed alongside Ario, Dihi and HiToshi. Next up: Bonobo, Tokyo on Thu 17 Dec.
+Yuto Takei is a house and techno artist based in Japan, with 85 gigs on soundcheck across Amsterdam, Bologna, Brussels and Ghent and 8 more. Often billed alongside Ario, Dihi and HiToshi. Next up: San Francisco, Amsterdam on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Thu, 3 Dec 2026 | San Francisco | Amsterdam |
 | Thu, 17 Dec 2026 | Bonobo | Tokyo |
 
 ## Recently played
@@ -25,4 +26,4 @@ Yuto Takei is a house and techno artist based in Japan, with 84 gigs on soundche
 
 Ario, Dihi, HiToshi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yutotakei/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yutotakei/)*

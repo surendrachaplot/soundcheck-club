@@ -1,6 +1,6 @@
 # Lucyd
 
-Lucyd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jasna 1, Warsaw on Fri, 11 Dec 2026.
+Lucyd is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jasna 1, Warsaw on Fri, 11 Dec 2026.
 
 Lucyd is a techno and house artist, with 45 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Istanbul and 5 more. Often billed alongside Mislaw, Hekato and Rethe. Next up: Jasna 1, Warsaw on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ Lucyd is a techno and house artist, with 45 gigs on soundcheck across Amsterdam,
 
 Mislaw, Hekato, Rethe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucyd/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lucyd/)*

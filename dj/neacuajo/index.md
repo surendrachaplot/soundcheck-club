@@ -1,8 +1,8 @@
 # nea.cuajo
 
-nea.cuajo is a Breakbeat and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Fri, 18 Dec 2026.
+nea.cuajo is a Breakbeat and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Fri, 18 Dec 2026.
 
-nea.cuajo is a breakbeat and techno artist, with 22 gigs on soundcheck across Berlin, Leipzig and Medellin. Often billed alongside Cafgar, Gladee and discobabe2. Next up: Distillery, Leipzig on Fri 18 Dec.
+nea.cuajo is a breakbeat and techno artist, with 22 gigs on soundcheck across Berlin, Leipzig and Medellin. Often billed alongside Cafgar, discobabe2 and Gladee. Next up: Distillery, Leipzig on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ nea.cuajo is a breakbeat and techno artist, with 22 gigs on soundcheck across Be
 
 ## Shares bills with
 
-Cafgar, Gladee, discobabe2
+Cafgar, discobabe2, Gladee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neacuajo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/neacuajo/)*

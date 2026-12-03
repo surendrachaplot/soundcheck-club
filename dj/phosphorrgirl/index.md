@@ -1,6 +1,6 @@
 # phosphorrgirl
 
-phosphorrgirl is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
+phosphorrgirl is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 19 Dec 2026.
 
 phosphorrgirl is a hardcore and techno artist based in United States of America, with 6 gigs on soundcheck across Washington DC. Often billed alongside Hissyfit, America Loves Me and Angel Jelly. Next up: 618 DC, Washington DC on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ phosphorrgirl is a hardcore and techno artist based in United States of America,
 
 Hissyfit, America Loves Me, Angel Jelly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phosphorrgirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/phosphorrgirl/)*

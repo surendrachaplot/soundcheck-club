@@ -1,8 +1,8 @@
 # HKS97
 
-HKS97 is a Downtempo and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Sat, 23 Jan 2027.
+HKS97 is a Ambient and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Sat, 23 Jan 2027.
 
-HKS97 is a downtempo and techno artist based in Germany, with 14 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Barbara Hofmann, Silva Rymd and Alice in Flames. Next up: ://about blank, Berlin on Sat 23 Jan.
+HKS97 is an ambient and downtempo artist based in Germany, with 14 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Barbara Hofmann, Silva Rymd and a:tok. Next up: ://about blank, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ HKS97 is a downtempo and techno artist based in Germany, with 14 gigs on soundch
 
 ## Shares bills with
 
-Barbara Hofmann, Silva Rymd, Alice in Flames
+Barbara Hofmann, Silva Rymd, a:tok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hks97/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hks97/)*

@@ -1,8 +1,8 @@
 # Submorphics
 
-Submorphics is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club M2 Miami, Miami on Fri, 11 Dec 2026.
+Submorphics is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club M2 Miami, Miami on Fri, 11 Dec 2026.
 
-Submorphics is a drum & bass and jungle artist based in United States of America, with 28 gigs on soundcheck across Amsterdam, Austin, Bristol and Chicago and 10 more. Often billed alongside Lenzman, MC Fox and khariszma. Next up: Club M2 Miami, Miami on Fri 11 Dec.
+Submorphics is a drum & bass and jungle artist based in United States of America, with 28 gigs on soundcheck across Amsterdam, Austin, Bristol and Chicago and 10 more. Often billed alongside khariszma, Lenzman and MC Fox. Next up: Club M2 Miami, Miami on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Submorphics is a drum & bass and jungle artist based in United States of America
 
 ## Shares bills with
 
-Lenzman, MC Fox, khariszma
+khariszma, Lenzman, MC Fox
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/submorphics/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/submorphics/)*

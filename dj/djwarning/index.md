@@ -1,8 +1,8 @@
 # Dj Warning
 
-Dj Warning is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
+Dj Warning is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Fri, 4 Dec 2026.
 
-Dj Warning is a techno and house artist based in United States of America, with 88 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 13 more. Often billed alongside Trax Unit, 1morning and Miss Parker. Next up: Club Rawhide, New York City on Fri 4 Dec.
+Dj Warning is a techno and house artist based in United States of America, with 89 gigs on soundcheck across Amsterdam, Atlanta, Austin and Berlin and 13 more. Often billed alongside Trax Unit, 1morning and Miss Parker. Next up: Club Rawhide, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ Dj Warning is a techno and house artist based in United States of America, with 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Club Rawhide | New York City |
 | Sat, 5 Dec 2026 | TBA | Los Angeles |
+| Sun, 13 Dec 2026 | TBA - Ticket Holders Only | New York City |
 | Thu, 17 Dec 2026 | Bossa Nova Civic Club | New York City |
 | Thu, 31 Dec 2026 | Paragon | New York City |
 
@@ -28,4 +29,4 @@ Dj Warning is a techno and house artist based in United States of America, with 
 
 Trax Unit, 1morning, Miss Parker
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwarning/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djwarning/)*

@@ -1,6 +1,6 @@
 # Tomas Reid
 
-Tomas Reid is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
+Tomas Reid is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
 
 Tomas Reid is a minimal and house artist based in Chile, with 23 gigs on soundcheck across Berlin and Mexico City. Often billed alongside Itza Chacón, Ernest Duke and Mejia. Next up: nueve cero nueve, Mexico City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Tomas Reid is a minimal and house artist based in Chile, with 23 gigs on soundch
 
 Itza Chacón, Ernest Duke, Mejia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasreid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomasreid/)*

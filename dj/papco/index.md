@@ -1,8 +1,8 @@
 # PAPCO
 
-PAPCO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 19 Dec 2026.
+PAPCO is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Radost Music Club, Bratislava on Sat, 19 Dec 2026.
 
-PAPCO is a techno and house artist based in Slovakia, with 21 gigs on soundcheck across Bratislava and Sydney. Often billed alongside Bryan Ro, LIIA and Nadine B. Next up: Radost Music Club, Bratislava on Sat 19 Dec.
+PAPCO is a techno and acid artist based in Slovakia, with 21 gigs on soundcheck across Bratislava and Sydney. Often billed alongside Bryan Ro, LIIA and Nadine B. Next up: Radost Music Club, Bratislava on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ PAPCO is a techno and house artist based in Slovakia, with 21 gigs on soundcheck
 
 Bryan Ro, LIIA, Nadine B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/papco/)*

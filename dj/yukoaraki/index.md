@@ -1,8 +1,8 @@
 # YUKO ARAKI
 
-YUKO ARAKI is a Experimental and Noise artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Wed, 27 Jan 2027.
+YUKO ARAKI is a Experimental and Noise artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Wed, 27 Jan 2027.
 
-YUKO ARAKI is an experimental and noise artist based in Japan, with 24 gigs on soundcheck across Berlin, Brussels, London and Rome and 4 more. Often billed alongside mlosims, Aho Ssan and JACKSON kaki. Next up: Berghain | Panorama Bar | Säule, Berlin on Wed 27 Jan.
+YUKO ARAKI is an experimental and noise artist based in Japan, with 24 gigs on soundcheck across Berlin, Brussels, London and Rome and 4 more. Often billed alongside mlosims, Aho Ssan and egomania. Next up: Berghain | Panorama Bar | Säule, Berlin on Wed 27 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ YUKO ARAKI is an experimental and noise artist based in Japan, with 24 gigs on s
 
 ## Shares bills with
 
-mlosims, Aho Ssan, JACKSON kaki
+mlosims, Aho Ssan, egomania
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yukoaraki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yukoaraki/)*

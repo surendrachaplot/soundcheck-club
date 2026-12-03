@@ -1,6 +1,6 @@
 # CC:DISCO!
 
-CC:DISCO! is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
+CC:DISCO! is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club 77, Sydney on Sat, 5 Dec 2026.
 
 CC:DISCO! is a house and disco artist based in Australia, with 163 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austria and 48 more. Often billed alongside Chima Isaaro, Erol Alkan and Jennifer Loveless. Next up: Club 77, Sydney on Sat 5 Dec.
 
@@ -31,4 +31,4 @@ CC:DISCO! is a house and disco artist based in Australia, with 163 gigs on sound
 
 Chima Isaaro, Erol Alkan, Jennifer Loveless
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ccdisco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ccdisco/)*

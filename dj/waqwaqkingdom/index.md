@@ -1,8 +1,8 @@
 # WaqWaq Kingdom
 
-WaqWaq Kingdom is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WUK, Vienna on Sat, 5 Dec 2026.
+WaqWaq Kingdom is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WUK, Vienna on Sat, 5 Dec 2026.
 
-WaqWaq Kingdom is an experimental and techno artist based in Japan, with 21 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Lisbon and 8 more. Often billed alongside DJ Scotch Egg, Deadbeat and Eiko Ishibashi. Next up: WUK, Vienna on Sat 5 Dec.
+WaqWaq Kingdom is an experimental and techno artist based in Japan, with 21 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Lisbon and 8 more. Often billed alongside Deadbeat, DJ Scotch Egg and Eiko Ishibashi. Next up: WUK, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ WaqWaq Kingdom is an experimental and techno artist based in Japan, with 21 gigs
 
 ## Shares bills with
 
-DJ Scotch Egg, Deadbeat, Eiko Ishibashi
+Deadbeat, DJ Scotch Egg, Eiko Ishibashi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waqwaqkingdom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/waqwaqkingdom/)*

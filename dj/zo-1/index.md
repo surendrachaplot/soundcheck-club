@@ -1,6 +1,6 @@
 # ZÖ (1)
 
-ZÖ (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
+ZÖ (1) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 11 Dec 2026.
 
 ZÖ is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Berlin, Cologne and Leipzig. Often billed alongside KERT (DE), Klangpusch and Lisatrix. Next up: ://about blank, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ ZÖ is a techno and trance artist based in Germany, with 37 gigs on soundcheck a
 
 KERT (DE), Klangpusch, Lisatrix
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zo-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zo-1/)*

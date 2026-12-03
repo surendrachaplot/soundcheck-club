@@ -1,6 +1,6 @@
 # Idjut Boys
 
-Idjut Boys is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Duro de Matar, Lisbon on Sun, 6 Dec 2026.
+Idjut Boys is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Duro de Matar, Lisbon on Sun, 6 Dec 2026.
 
 Idjut Boys is a disco and house artist based in United Kingdom, with 36 gigs on soundcheck across Athens, Bali, Barcelona and Berlin and 11 more. Often billed alongside C.L.A.W.S., Galen and Grace Sands. Next up: Duro de Matar, Lisbon on Sun 6 Dec.
 
@@ -26,4 +26,4 @@ Idjut Boys is a disco and house artist based in United Kingdom, with 36 gigs on 
 
 C.L.A.W.S., Galen, Grace Sands
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idjutboys/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/idjutboys/)*

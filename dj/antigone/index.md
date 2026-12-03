@@ -1,6 +1,6 @@
 # Antigone
 
-Antigone is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SMUT Athens, Athens on Sat, 12 Dec 2026.
+Antigone is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SMUT Athens, Athens on Sat, 12 Dec 2026.
 
 Antigone is a techno and house artist based in France, with 94 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 40 more. Often billed alongside Parallx, Bours? and Afem Syko. Next up: SMUT Athens, Athens on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ Antigone is a techno and house artist based in France, with 94 gigs on soundchec
 
 Parallx, Bours?, Afem Syko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antigone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/antigone/)*

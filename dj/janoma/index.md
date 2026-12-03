@@ -1,8 +1,8 @@
 # Janoma
 
-Janoma is a Downtempo and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beate Uwe, Berlin on Thu, 31 Dec 2026.
+Janoma is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beate Uwe, Berlin on Thu, 31 Dec 2026.
 
-Janoma is a downtempo and techno artist based in Germany, with 29 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Vienna. Often billed alongside doob, Borella and Corios. Next up: Beate Uwe, Berlin on Thu 31 Dec.
+Janoma is a downtempo and electronica artist based in Germany, with 29 gigs on soundcheck across Berlin, Copenhagen, Hamburg and Vienna. Often billed alongside doob, Borella and Corios. Next up: Beate Uwe, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Janoma is a downtempo and techno artist based in Germany, with 29 gigs on soundc
 
 doob, Borella, Corios
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janoma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/janoma/)*

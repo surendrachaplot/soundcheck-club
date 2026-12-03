@@ -1,8 +1,8 @@
 # Uncle Waffles
 
-Uncle Waffles is a Amapiano and Afrobeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MASSHOUSE, Nairobi on Sat, 5 Dec 2026.
+Uncle Waffles is a Amapiano and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MASSHOUSE, Nairobi on Sat, 5 Dec 2026.
 
-Uncle Waffles is an amapiano and afrobeat artist based in South Africa, with 31 gigs on soundcheck across Atlanta, Barcelona, Berlin and Cape Town and 13 more. Often billed alongside Dj Maphorisa, Groove and ID. Next up: MASSHOUSE, Nairobi on Sat 5 Dec.
+Uncle Waffles is an amapiano and afro house artist based in South Africa, with 31 gigs on soundcheck across Atlanta, Barcelona, Berlin and Cape Town and 13 more. Often billed alongside Dj Maphorisa, Groove and ID. Next up: MASSHOUSE, Nairobi on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Uncle Waffles is an amapiano and afrobeat artist based in South Africa, with 31 
 
 Dj Maphorisa, Groove, ID
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unclewaffles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unclewaffles/)*

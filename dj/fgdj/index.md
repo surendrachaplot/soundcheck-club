@@ -1,6 +1,6 @@
 # Fgdj
 
-Fgdj is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
+Fgdj is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 18 Dec 2026.
 
 Fgdj is a techno and minimal techno artist based in Spain, with 17 gigs on soundcheck across Madrid. Often billed alongside KRSDJ, Pylerinstinct1 and Rodri Martin. Next up: Hangar48 Club, Madrid on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Fgdj is a techno and minimal techno artist based in Spain, with 17 gigs on sound
 
 KRSDJ, Pylerinstinct1, Rodri Martin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fgdj/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fgdj/)*

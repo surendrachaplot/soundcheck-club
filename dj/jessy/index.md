@@ -1,8 +1,8 @@
 # Jessy
 
-Jessy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
+Jessy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Fri, 11 Dec 2026.
 
-Jessy is a house and techno artist based in Norway, with 20 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Gothenburg and 3 more. Often billed alongside Cucut, Dj Henny and Mateo Blanco. Next up: Skatecafe, Amsterdam on Fri 11 Dec.
+Jessy is a house and techno artist based in Norway, with 20 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Gothenburg and 3 more. Often billed alongside amïro, Cucut and Dj Henny. Next up: Skatecafe, Amsterdam on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jessy is a house and techno artist based in Norway, with 20 gigs on soundcheck a
 
 ## Shares bills with
 
-Cucut, Dj Henny, Mateo Blanco
+amïro, Cucut, Dj Henny
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jessy/)*

@@ -1,6 +1,6 @@
 # General Levy
 
-General Levy is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Network, Sheffield on Sat, 12 Dec 2026.
+General Levy is a Jungle and Drum & Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Network, Sheffield on Sat, 12 Dec 2026.
 
 General Levy is a jungle and drum & bass artist based in United Kingdom, with 64 gigs on soundcheck across Birmingham, Brighton, Bristol and Dublin and 12 more. Often billed alongside Deekline, Navigator and Killa P. Next up: Network, Sheffield on Sat 12 Dec.
 
@@ -28,4 +28,4 @@ General Levy is a jungle and drum & bass artist based in United Kingdom, with 64
 
 Deekline, Navigator, Killa P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/generallevy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/generallevy/)*

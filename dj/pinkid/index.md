@@ -1,8 +1,8 @@
 # Pink Id
 
-Pink Id is a Hardcore and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at City Hall, Barcelona on Wed, 9 Dec 2026.
+Pink Id is a Acid and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at City Hall, Barcelona on Wed, 9 Dec 2026.
 
-Pink Id is a hardcore and acid artist based in Argentina, with 8 gigs on soundcheck across Barcelona. Often billed alongside ANDHRAY, Atari Stacey and Claramonte. Next up: City Hall, Barcelona on Wed 9 Dec.
+Pink Id is an acid and hardcore artist based in Argentina, with 8 gigs on soundcheck across Barcelona. Often billed alongside ANDHRAY, Atari Stacey and Claramonte. Next up: City Hall, Barcelona on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Pink Id is a hardcore and acid artist based in Argentina, with 8 gigs on soundch
 
 ANDHRAY, Atari Stacey, Claramonte
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinkid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pinkid/)*

@@ -1,8 +1,8 @@
 # DECADANCE
 
-DECADANCE is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Savoy, Cork on Mon, 28 Dec 2026.
+DECADANCE is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Savoy, Cork on Mon, 28 Dec 2026.
 
-DECADANCE is a techno and trance artist based in Ireland, with 31 gigs on soundcheck across Amsterdam, Belgrade, Cologne and Copenhagen and 6 more. Often billed alongside Tiarnola, Alec Dienaar and Cenk Tripper. Next up: Savoy, Cork on Mon 28 Dec.
+DECADANCE is a techno and acid artist based in Ireland, with 31 gigs on soundcheck across Amsterdam, Belgrade, Cologne and Copenhagen and 6 more. Often billed alongside Tiarnola, Alec Dienaar and Cenk Tripper. Next up: Savoy, Cork on Mon 28 Dec.
 
 ## Upcoming shows
 
@@ -27,4 +27,4 @@ DECADANCE is a techno and trance artist based in Ireland, with 31 gigs on soundc
 
 Tiarnola, Alec Dienaar, Cenk Tripper
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decadance/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/decadance/)*

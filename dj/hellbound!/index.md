@@ -1,8 +1,8 @@
 # HELLBOUND!
 
-HELLBOUND! is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Fri, 8 Jan 2027.
+HELLBOUND! is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Fri, 8 Jan 2027.
 
-HELLBOUND! is a techno and industrial artist based in United States of America, with 14 gigs on soundcheck across Atlanta, Berlin, Los Angeles and Miami and 6 more. Often billed alongside DRAKK, Kayzo and ÖTAK. Next up: The Flinders, Sydney on Fri 8 Jan.
+HELLBOUND! is a techno and electro artist based in United States of America, with 14 gigs on soundcheck across Atlanta, Berlin, Los Angeles and Miami and 6 more. Often billed alongside DRAKK, Kayzo and ÖTAK. Next up: The Flinders, Sydney on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ HELLBOUND! is a techno and industrial artist based in United States of America, 
 
 DRAKK, Kayzo, ÖTAK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellbound!/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hellbound!/)*

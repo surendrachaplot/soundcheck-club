@@ -1,6 +1,6 @@
 # Flug
 
-Flug is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
+Flug is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fabrik, Madrid on Sat, 5 Dec 2026.
 
 Flug is a techno and house artist based in Argentina, with 86 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 17 more. Often billed alongside Linkan Ray, Coyu and Lino Fuso. Next up: Fabrik, Madrid on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Flug is a techno and house artist based in Argentina, with 86 gigs on soundcheck
 
 Linkan Ray, Coyu, Lino Fuso
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flug/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/flug/)*

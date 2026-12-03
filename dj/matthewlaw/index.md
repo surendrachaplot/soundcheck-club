@@ -1,6 +1,6 @@
 # Matthew Law
 
-Matthew Law is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Margolis Music Lounge, Philadelphia on Sat, 12 Dec 2026.
+Matthew Law is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Margolis Music Lounge, Philadelphia on Sat, 12 Dec 2026.
 
 Matthew Law is a house and club artist based in United States of America, with 64 gigs on soundcheck across Miami, New York City, Philadelphia and Richmond. Often billed alongside Khalil, DJ Dommis and DJ Sylo. Next up: Margolis Music Lounge, Philadelphia on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Matthew Law is a house and club artist based in United States of America, with 6
 
 Khalil, DJ Dommis, DJ Sylo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewlaw/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/matthewlaw/)*

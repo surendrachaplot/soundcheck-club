@@ -1,6 +1,6 @@
 # Benji B
 
-Benji B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Standard, London, London on Thu, 31 Dec 2026.
+Benji B is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Standard, London, London on Thu, 31 Dec 2026.
 
 Benji B is a house and techno artist based in United Kingdom, with 67 gigs on soundcheck across Amsterdam, Barcelona, Detroit and Helsinki and 15 more. Often billed alongside &ME, Bradley Zero and Dan Shake. Next up: The Standard, London, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Benji B is a house and techno artist based in United Kingdom, with 67 gigs on so
 
 &ME, Bradley Zero, Dan Shake
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjib/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benjib/)*

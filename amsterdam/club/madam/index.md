@@ -1,6 +1,6 @@
 # Madam
 
-Madam is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Madam by Night invites: Casa Très" on Fri, 4 Dec 2026.
+Madam is a music venue in Amsterdam with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Madam by Night invites: Casa Très" on Fri, 4 Dec 2026.
 
 Madam is a music venue in Amsterdam listed on soundcheck. 11 upcoming gigs, with line-ups including Kepler, Aldo, andela and Burnski and 2 more. See dates, start times and who's playing. Overhoeksplein 3, 1031 KS Amsterdam, Netherlands.
 
@@ -23,4 +23,4 @@ Madam is a music venue in Amsterdam listed on soundcheck. 11 upcoming gigs, with
 
 Overhoeksplein 3, 1031 KS Amsterdam, Netherlands, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/madam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/madam/)*

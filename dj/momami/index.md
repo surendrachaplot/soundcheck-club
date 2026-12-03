@@ -1,8 +1,8 @@
 # Mo Mami
 
-Mo Mami is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Indigo Mrkto, Chicago on Fri, 4 Dec 2026.
+Mo Mami is a Club and Ghetto Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Indigo Mrkto, Chicago on Fri, 4 Dec 2026.
 
-Mo Mami is a club and ghetto tech artist based in United States of America, with 23 gigs on soundcheck across Chicago, Detroit and New York City. Often billed alongside Constantine (US), DJ Lady D and Mr. Apop. Next up: Indigo Mrkto, Chicago on Fri 4 Dec.
+Mo Mami is a club and ghetto tech artist based in United States of America, with 23 gigs on soundcheck across Chicago, Detroit and New York City. Often billed alongside Constantine (US), dev.n and DJ Lady D. Next up: Indigo Mrkto, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mo Mami is a club and ghetto tech artist based in United States of America, with
 
 ## Shares bills with
 
-Constantine (US), DJ Lady D, Mr. Apop
+Constantine (US), dev.n, DJ Lady D
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/momami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/momami/)*

@@ -1,6 +1,6 @@
 # Kader Grad Kodeljevo
 
-Kader Grad Kodeljevo is a music venue in Ljubljana with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Vouk je Nazaj" on Thu, 31 Dec 2026.
+Kader Grad Kodeljevo is a music venue in Ljubljana with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Vouk je Nazaj" on Thu, 31 Dec 2026.
 
 Kader Grad Kodeljevo is a music venue in Ljubljana listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Kader Grad Kodeljevo is a music venue in Ljubljana listed on soundcheck. 1 upcom
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Vouk je Nazaj |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/ljubljana/club/kader-grad-kodeljevo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/ljubljana/club/kader-grad-kodeljevo/)*

@@ -1,6 +1,6 @@
 # Christian Grade
 
-Christian Grade is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
+Christian Grade is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Fri, 18 Dec 2026.
 
 Christian Grade is a techno and tech house artist based in Germany, with 27 gigs on soundcheck across Berlin, Brandenburg and Vienna. Often billed alongside Felix Reichelt, Cat Vermillion and Ronny Luft. Next up: Der Weiße Hase, Berlin on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Christian Grade is a techno and tech house artist based in Germany, with 27 gigs
 
 Felix Reichelt, Cat Vermillion, Ronny Luft
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christiangrade/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/christiangrade/)*

@@ -1,6 +1,6 @@
 # nuarrrrr
 
-nuarrrrr is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
+nuarrrrr is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
 
 nuarrrrr is a house and techno artist based in Ukraine, with 130 gigs on soundcheck across Berlin, Brussels, Krakow and Poznan and 2 more. Often billed alongside Nadezh No, Sava and Aslamin. Next up: 119, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ nuarrrrr is a house and techno artist based in Ukraine, with 130 gigs on soundch
 
 Nadezh No, Sava (3), Aslamin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuarrrrr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nuarrrrr/)*

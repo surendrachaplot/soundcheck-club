@@ -1,6 +1,6 @@
 # Redshift (2)
 
-Redshift (2) is a Electro and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Fri, 4 Dec 2026.
+Redshift (2) is a Electro and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soup, Manchester on Fri, 4 Dec 2026.
 
 Redshift is an electro and house artist based in United Kingdom, with 30 gigs on soundcheck across Leeds, London, Manchester and Newcastle. Often billed alongside Cam Harrop, LEN. and Oliver Kristian. Next up: Soup, Manchester on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Redshift is an electro and house artist based in United Kingdom, with 30 gigs on
 
 Cam Harrop, LEN., Oliver Kristian
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redshift-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/redshift-2/)*

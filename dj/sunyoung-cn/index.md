@@ -1,6 +1,6 @@
 # Sunyoung
 
-Sunyoung is a Electro and Acid artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
+Sunyoung is a Electro and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 12 x 12, Bangkok on Wed, 9 Dec 2026.
 
 Sunyoung is an electro and acid artist based in China, with 97 gigs on soundcheck across Bangkok, Beijing, Chengdu and Chongqing and 2 more. Often billed alongside B.AI, DJ-BLUE and Jeff Chong. Next up: 12 x 12, Bangkok on Wed 9 Dec.
 
@@ -15,6 +15,7 @@ Sunyoung is an electro and acid artist based in China, with 97 gigs on soundchec
 
 ## Recently played
 
+- Cici Park, Chongqing · Wed, 2 Dec 2026
 - Nulab Chengdu, Chengdu · Sat, 14 Nov 2026
 - Nulab Chengdu, Chengdu · Sat, 7 Nov 2026
 - Cici Park, Chongqing · Fri, 6 Nov 2026
@@ -22,10 +23,9 @@ Sunyoung is an electro and acid artist based in China, with 97 gigs on soundchec
 - Cici Park, Chongqing · Wed, 21 Oct 2026
 - TBA - 京南华美胜地, Beijing · Mon, 5 Oct 2026
 - To Another Galaxy, Chengdu · Thu, 1 Oct 2026
-- Cici Park, Chongqing · Wed, 30 Sept 2026
 
 ## Shares bills with
 
 B.AI, DJ-BLUE, Jeff Chong
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunyoung-cn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sunyoung-cn/)*

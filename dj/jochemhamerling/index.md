@@ -1,6 +1,6 @@
 # Jochem Hamerling
 
-Jochem Hamerling is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Het Sieraad, Amsterdam on Thu, 31 Dec 2026.
+Jochem Hamerling is a Progressive House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Het Sieraad, Amsterdam on Thu, 31 Dec 2026.
 
 Jochem Hamerling is a progressive house and house artist, with 29 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Jaap Ligthart, Project89 and Mike Scot. Next up: Het Sieraad, Amsterdam on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Jochem Hamerling is a progressive house and house artist, with 29 gigs on soundc
 
 Jaap Ligthart, Project89, Mike Scot
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jochemhamerling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jochemhamerling/)*

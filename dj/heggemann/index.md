@@ -1,8 +1,8 @@
 # Mika Heggemann
 
-Mika Heggemann is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Academy LA, Los Angeles on Fri, 4 Dec 2026.
+Mika Heggemann is a Techno and Trance artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Academy LA, Los Angeles on Fri, 4 Dec 2026.
 
-Mika Heggemann is a techno and trance artist based in Germany, with 199 gigs on soundcheck across Amsterdam, Antwerp, Augsburg and Barcelona and 49 more. Often billed alongside Cleopard2000, Trancemaster Krause and davyboi. Next up: Academy LA, Los Angeles on Fri 4 Dec.
+Mika Heggemann is a techno and trance artist based in Germany, with 199 gigs on soundcheck across Amsterdam, Antwerp, Augsburg and Barcelona and 49 more. Often billed alongside Cleopard2000, davyboi and Trancemaster Krause. Next up: Academy LA, Los Angeles on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -28,6 +28,6 @@ Mika Heggemann is a techno and trance artist based in Germany, with 199 gigs on 
 
 ## Shares bills with
 
-Cleopard2000, Trancemaster Krause, davyboi
+Cleopard2000, davyboi, Trancemaster Krause
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heggemann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/heggemann/)*

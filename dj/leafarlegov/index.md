@@ -1,8 +1,8 @@
 # Leafar Legov
 
-Leafar Legov is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
+Leafar Legov is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Soundscapes Zanzi, Tanzania on Thu, 21 Jan 2027.
 
-Leafar Legov is a house and techno artist based in Germany, with 115 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Bali and 44 more. Often billed alongside Konstantin, Edward and Map.ache. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
+Leafar Legov is a house and techno artist based in Germany, with 117 gigs on soundcheck across Amsterdam, Antwerp, Atlanta and Bali and 44 more. Often billed alongside Konstantin, Edward and Map.ache. Next up: Soundscapes Zanzi, Tanzania on Thu 21 Jan.
 
 ## Upcoming shows
 
@@ -10,6 +10,8 @@ Leafar Legov is a house and techno artist based in Germany, with 115 gigs on sou
 | --- | --- | --- |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 | Fri, 22 Jan 2027 | TBA | Cape Town |
+| Sat, 30 Jan 2027 | NUMBER 90 LONDON | London |
+| Sat, 6 Feb 2027 | Frontón Bucareli | Mexico City |
 
 ## Recently played
 
@@ -26,4 +28,4 @@ Leafar Legov is a house and techno artist based in Germany, with 115 gigs on sou
 
 Konstantin, Edward, Map.ache
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leafarlegov/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leafarlegov/)*

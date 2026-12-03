@@ -1,6 +1,6 @@
 # Kanedo
 
-Kanedo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Macarena Club, Barcelona on Tue, 15 Dec 2026.
+Kanedo is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Macarena Club, Barcelona on Tue, 15 Dec 2026.
 
 Kanedo is a house and deep house artist based in Spain, with 138 gigs on soundcheck across Athens, Barcelona, Cape Town and Ibiza and 2 more. Often billed alongside Viktor Olle, Michael Sutton and Naommi. Next up: Macarena Club, Barcelona on Tue 15 Dec.
 
@@ -25,4 +25,4 @@ Kanedo is a house and deep house artist based in Spain, with 138 gigs on soundch
 
 Viktor Olle, Michael Sutton, Naommi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanedo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanedo/)*

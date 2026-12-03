@@ -1,8 +1,8 @@
 # Mat Eclair
 
-Mat Eclair is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Marlborough Red Room, Glasgow on Fri, 11 Dec 2026.
+Mat Eclair is a House and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Marlborough Red Room, Glasgow on Fri, 11 Dec 2026.
 
-Mat Eclair is a house and garage artist based in Denmark, with 7 gigs on soundcheck across Amsterdam, Copenhagen, Glasgow and Münster and 1 more. Often billed alongside Caleb Laurenson, Emma B and Gaskin. Next up: The Marlborough Red Room, Glasgow on Fri 11 Dec.
+Mat Eclair is a house and garage artist based in Denmark, with 7 gigs on soundcheck across Amsterdam, Copenhagen, Glasgow and Münster and 1 more. Often billed alongside bullet tooth, Caleb Laurenson and Emma B. Next up: The Marlborough Red Room, Glasgow on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Mat Eclair is a house and garage artist based in Denmark, with 7 gigs on soundch
 
 ## Shares bills with
 
-Caleb Laurenson, Emma B, Gaskin
+bullet tooth, Caleb Laurenson, Emma B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mateclair/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mateclair/)*

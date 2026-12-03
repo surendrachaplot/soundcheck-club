@@ -1,6 +1,6 @@
 # Gus The Goof
 
-Gus The Goof is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
+Gus The Goof is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Blaq Lyte Bloq, Bangkok on Fri, 4 Dec 2026.
 
 Gus The Goof is an electro and techno artist based in Thailand, with 36 gigs on soundcheck across Bangkok. Often billed alongside DukeDumb, DJ Krit Morton and Yoongying. Next up: Blaq Lyte Bloq, Bangkok on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Gus The Goof is an electro and techno artist based in Thailand, with 36 gigs on 
 
 DukeDumb, DJ Krit Morton, Yoongying
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gusthegoof/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gusthegoof/)*

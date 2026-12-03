@@ -1,8 +1,8 @@
 # Zar (UK)
 
-Zar (UK) is a Drum & Bass and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Jazz Cafe, London on Sat, 5 Dec 2026.
+Zar (UK) is a Drum & Bass and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Jazz Cafe, London on Sat, 5 Dec 2026.
 
-Zar (UK) is a drum & bass and house artist based in United Kingdom, with 14 gigs on soundcheck across London and Manchester. Often billed alongside Stella Z, Rohan Rakhit and Sway Of The Verses. Next up: The Jazz Cafe, London on Sat 5 Dec.
+Zar (UK) is a drum & bass and balearic artist based in United Kingdom, with 14 gigs on soundcheck across London and Manchester. Often billed alongside Stella Z, Rohan Rakhit and Sway Of The Verses. Next up: The Jazz Cafe, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Zar (UK) is a drum & bass and house artist based in United Kingdom, with 14 gigs
 
 Stella Z, Rohan Rakhit, Sway Of The Verses
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zar-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zar-uk/)*

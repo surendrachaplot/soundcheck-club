@@ -1,6 +1,6 @@
 # Lincoln Factory
 
-Lincoln Factory is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Max Watts & Isaac Prieto with DJ Cent" on Fri, 4 Dec 2026.
+Lincoln Factory is a music venue in Detroit with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Max Watts & Isaac Prieto with DJ Cent" on Fri, 4 Dec 2026.
 
 Lincoln Factory is a music venue in Detroit listed on soundcheck. 3 upcoming gigs, with line-ups including BeatLoaf, DJ Cent, DJ PHATS and Isaac Prieto and 2 more. See dates, start times and who's playing. 1331 Holden Street, Detroit, MI 48202, USA.
 
@@ -16,4 +16,4 @@ Lincoln Factory is a music venue in Detroit listed on soundcheck. 3 upcoming gig
 
 1331 Holden Street, Detroit, MI 48202, USA, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/lincoln-factory/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/lincoln-factory/)*

@@ -1,8 +1,8 @@
 # bunnyboygirl
 
-bunnyboygirl is a Hardcore and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
+bunnyboygirl is a Club and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
 
-bunnyboygirl is a hardcore and club artist based in United States of America, with 10 gigs on soundcheck across Baltimore, Richmond and Washington DC. Often billed alongside Girlypop Princess, CYB3R T0NIN and DJ KORIS. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
+bunnyboygirl is a club and hardcore artist based in United States of America, with 10 gigs on soundcheck across Baltimore, Richmond and Washington DC. Often billed alongside Girlypop Princess, CYB3R T0NIN and DJ KORIS. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ bunnyboygirl is a hardcore and club artist based in United States of America, wi
 
 Girlypop Princess, CYB3R T0NIN, DJ KORIS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunnyboygirl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bunnyboygirl/)*

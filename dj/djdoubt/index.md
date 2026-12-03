@@ -1,8 +1,8 @@
 # DJ Doubt
 
-DJ Doubt is a Jungle and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Croft, Bristol on Thu, 3 Dec 2026.
+DJ Doubt is a Jungle and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Croft, Bristol on Thu, 3 Dec 2026.
 
-DJ Doubt is a jungle and hardcore artist based in United Kingdom, with 28 gigs on soundcheck across Bristol, London, Nottingham and Sheffield. Often billed alongside Deselecta, DJ Azure and Fez the Kid. Next up: The Croft, Bristol on Thu 3 Dec.
+DJ Doubt is a jungle and breakbeat artist based in United Kingdom, with 28 gigs on soundcheck across Bristol, London, Nottingham and Sheffield. Often billed alongside Deselecta, DJ Azure and Fez the Kid. Next up: The Croft, Bristol on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DJ Doubt is a jungle and hardcore artist based in United Kingdom, with 28 gigs o
 
 Deselecta, DJ Azure, Fez the Kid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdoubt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djdoubt/)*

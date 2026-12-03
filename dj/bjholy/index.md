@@ -1,6 +1,6 @@
 # BJ Holy
 
-BJ Holy is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at World Creation Studio, Montreal on Thu, 3 Dec 2026.
+BJ Holy is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at World Creation Studio, Montreal on Thu, 3 Dec 2026.
 
 BJ Holy is an experimental and electronica artist based in United Kingdom, with 20 gigs on soundcheck across London, Montreal, Paris and Turin. Often billed alongside Kenichi Iwasa, Coby Sey and Bianca Scout. Next up: World Creation Studio, Montreal on Thu 3 Dec.
 
@@ -25,4 +25,4 @@ BJ Holy is an experimental and electronica artist based in United Kingdom, with 
 
 Kenichi Iwasa, Coby Sey, Bianca Scout
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bjholy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bjholy/)*

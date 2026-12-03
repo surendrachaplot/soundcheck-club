@@ -1,8 +1,8 @@
 # snoritz
 
-snoritz is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
+snoritz is a Techno and Trance artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sat, 5 Dec 2026.
 
-snoritz is a techno and trance artist based in Germany, with 124 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 14 more. Often billed alongside Valeby, dylliboi_91 and Schwesta P. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
+snoritz is a techno and trance artist based in Germany, with 124 gigs on soundcheck across Amsterdam, Basel, Berlin and Cologne and 14 more. Often billed alongside dylliboi_91, Valeby and Schwesta P. Next up: Lokschuppen Berlin, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ snoritz is a techno and trance artist based in Germany, with 124 gigs on soundch
 
 ## Shares bills with
 
-Valeby, dylliboi_91, Schwesta P
+dylliboi_91, Valeby, Schwesta P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snoritz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/snoritz/)*

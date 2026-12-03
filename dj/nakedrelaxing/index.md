@@ -1,8 +1,8 @@
 # naked relaxing
 
-naked relaxing is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Prozak 2.0, Krakow on Sat, 5 Dec 2026.
+naked relaxing is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Prozak 2.0, Krakow on Sat, 5 Dec 2026.
 
-naked relaxing is a techno and trance artist based in Poland, with 65 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Kuriozum, Meg (PL) and Truant. Next up: Prozak 2.0, Krakow on Sat 5 Dec.
+naked relaxing is a techno and trance artist based in Poland, with 65 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Kuriozum, Meg (PL) and daisy cutter. Next up: Prozak 2.0, Krakow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ naked relaxing is a techno and trance artist based in Poland, with 65 gigs on so
 
 ## Shares bills with
 
-Kuriozum, Meg (PL), Truant
+Kuriozum, Meg (PL), daisy cutter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nakedrelaxing/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nakedrelaxing/)*

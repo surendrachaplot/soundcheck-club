@@ -1,14 +1,15 @@
 # DJ Senc
 
-DJ Senc is a House and Tech House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frieda's Büxe, Zurich on Fri, 18 Dec 2026.
+DJ Senc is a House and Minimal artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Frieda's Büxe, Zurich on Fri, 18 Dec 2026.
 
-DJ Senc is a house and tech house artist based in Italy, with 144 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 31 more. Often billed alongside Samuel Deep, Doudou MD and E.LINA. Next up: Frieda's Büxe, Zurich on Fri 18 Dec.
+DJ Senc is a house and minimal artist based in Italy, with 145 gigs on soundcheck across Amsterdam, Bali, Barcelona and Berlin and 32 more. Often billed alongside Samuel Deep, Doudou MD and E.LINA. Next up: Frieda's Büxe, Zurich on Fri 18 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 18 Dec 2026 | Frieda's Büxe | Zurich |
+| Sat, 19 Dec 2026 | Tokonoma Club | Frankfurt |
 | Thu, 14 Jan 2027 | Zanzibar - Various Venues | Tanzania |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 
@@ -27,4 +28,4 @@ DJ Senc is a house and tech house artist based in Italy, with 144 gigs on soundc
 
 Samuel Deep, Doudou MD, E.LINA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsenc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djsenc/)*

@@ -1,8 +1,8 @@
 # Syd Minsky
 
-Syd Minsky is a New Wave and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Golden Lion, Manchester on Sat, 5 Dec 2026.
+Syd Minsky is a Electronica and New Wave artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Golden Lion, Manchester on Sat, 5 Dec 2026.
 
-Syd Minsky is a new wave and electronica artist based in United Kingdom, with 26 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Matt Hum, Make A Dance and Royal Male. Next up: The Golden Lion, Manchester on Sat 5 Dec.
+Syd Minsky is an electronica and new wave artist based in United Kingdom, with 26 gigs on soundcheck across Leeds, Manchester and Sheffield. Often billed alongside Matt Hum, Make A Dance and Royal Male. Next up: The Golden Lion, Manchester on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Syd Minsky is a new wave and electronica artist based in United Kingdom, with 26
 
 Matt Hum, Make A Dance, Royal Male
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sydminsky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sydminsky/)*

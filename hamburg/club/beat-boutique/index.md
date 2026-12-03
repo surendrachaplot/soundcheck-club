@@ -1,6 +1,6 @@
 # Beat Boutique
 
-Beat Boutique is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "2F2H - Too Fast To Hide III" on Sat, 5 Dec 2026.
+Beat Boutique is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "2F2H - Too Fast To Hide III" on Sat, 5 Dec 2026.
 
 Beat Boutique is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs, with line-ups including Goatchu, Jenay, Luka Tera and Majandra and 2 more. See dates, start times and who's playing. Altländer Str. 12, 20095 Hamburg, Germany.
 
@@ -17,4 +17,4 @@ Beat Boutique is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs,
 
 Altländer Str. 12, 20095 Hamburg, Germany, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/beat-boutique/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/beat-boutique/)*

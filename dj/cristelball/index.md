@@ -1,6 +1,6 @@
 # Cristel Ball
 
-Cristel Ball is a Post-Punk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Thu, 24 Dec 2026.
+Cristel Ball is a Post-Punk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at nachbar, Amsterdam on Thu, 24 Dec 2026.
 
 Cristel Ball is a post-punk artist, with 24 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Bonne Reijn, DJ Bone and Eric Fender. Next up: nachbar, Amsterdam on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Cristel Ball is a post-punk artist, with 24 gigs on soundcheck across Amsterdam 
 
 Bonne Reijn, DJ Bone, Eric Fender
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristelball/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cristelball/)*

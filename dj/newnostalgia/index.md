@@ -1,8 +1,8 @@
 # New Nostalgia
 
-New Nostalgia is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1015 Folsom, San Francisco/Oakland on Thu, 3 Dec 2026.
+New Nostalgia is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 1015 Folsom, San Francisco/Oakland on Thu, 3 Dec 2026.
 
-New Nostalgia is a house and club artist based in United States of America, with 20 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Vertigo, erika (SF) and Clearcast. Next up: 1015 Folsom, San Francisco/Oakland on Thu 3 Dec.
+New Nostalgia is a house and club artist based in United States of America, with 20 gigs on soundcheck across San Francisco/Oakland. Often billed alongside erika (SF), Vertigo and at-at. Next up: 1015 Folsom, San Francisco/Oakland on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ New Nostalgia is a house and club artist based in United States of America, with
 
 ## Shares bills with
 
-Vertigo, erika (SF), Clearcast
+erika (SF), Vertigo, at-at
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newnostalgia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/newnostalgia/)*

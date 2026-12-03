@@ -1,8 +1,8 @@
 # Pietro Gentile
 
-Pietro Gentile is a Deep House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rooftop Henriksberg, Gothenburg on Sun, 6 Dec 2026.
+Pietro Gentile is a Deep House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rooftop Henriksberg, Gothenburg on Sun, 6 Dec 2026.
 
-Pietro Gentile is a deep house and techno artist based in Sweden, with 14 gigs on soundcheck across Gothenburg. Often billed alongside peter m.lander, EILLOM and John H (SE). Next up: Rooftop Henriksberg, Gothenburg on Sun 6 Dec.
+Pietro Gentile is a deep house and techno artist based in Sweden, with 14 gigs on soundcheck across Gothenburg. Often billed alongside peter m.lander, EILLOM and il Stefano. Next up: Rooftop Henriksberg, Gothenburg on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Pietro Gentile is a deep house and techno artist based in Sweden, with 14 gigs o
 
 ## Shares bills with
 
-peter m.lander, EILLOM, John H (SE)
+peter m.lander, EILLOM, il Stefano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pietrogentile/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pietrogentile/)*

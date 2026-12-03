@@ -1,6 +1,6 @@
 # Luska
 
-Luska is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cadavra, Madrid on Sat, 5 Dec 2026.
+Luska is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cadavra, Madrid on Sat, 5 Dec 2026.
 
 Luska is a techno and electronica artist based in Spain, with 70 gigs on soundcheck across Barcelona, Madrid, Malaga and New York City and 2 more. Often billed alongside Nurias, OXNA and Avo (ES). Next up: Cadavra, Madrid on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Luska is a techno and electronica artist based in Spain, with 70 gigs on soundch
 
 Nurias, OXNA, Avo (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luska/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luska/)*

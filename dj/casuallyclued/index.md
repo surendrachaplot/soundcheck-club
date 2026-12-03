@@ -1,6 +1,6 @@
 # CasuallyClued
 
-CasuallyClued is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Greyhound, London on Fri, 29 Jan 2027.
+CasuallyClued is a Broken Beat and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Greyhound, London on Fri, 29 Jan 2027.
 
 CasuallyClued is a broken beat and house artist based in United Kingdom, with 43 gigs on soundcheck across Brighton, Leeds and London. Often billed alongside Marvin Jupiter, Juno and Bugz in the Attic. Next up: The Greyhound, London on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ CasuallyClued is a broken beat and house artist based in United Kingdom, with 43
 
 Marvin Jupiter, Juno (4), Bugz in the Attic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casuallyclued/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/casuallyclued/)*

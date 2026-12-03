@@ -1,6 +1,6 @@
 # Afem Syko
 
-Afem Syko is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Valsemøllen, Bergen on Sat, 12 Dec 2026.
+Afem Syko is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Valsemøllen, Bergen on Sat, 12 Dec 2026.
 
 Afem Syko is a techno and trance artist based in Germany, with 203 gigs on soundcheck across Amsterdam, Ankara, Antwerp and Atlanta and 65 more. Often billed alongside In Verruf, Johannes Schuster and Somewhen. Next up: Valsemøllen, Bergen on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Afem Syko is a techno and trance artist based in Germany, with 203 gigs on sound
 
 In Verruf, Johannes Schuster, Somewhen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afemsyko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/afemsyko/)*

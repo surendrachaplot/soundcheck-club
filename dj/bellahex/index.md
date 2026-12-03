@@ -1,6 +1,6 @@
 # Bella Hex
 
-Bella Hex is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Refuge, New York City on Fri, 18 Dec 2026.
+Bella Hex is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Refuge, New York City on Fri, 18 Dec 2026.
 
 Bella Hex is a techno and house artist based in United States of America, with 7 gigs on soundcheck across New York City. Often billed alongside STARLOTTE, JOHNNY O and 2HOT2PLAY. Next up: Refuge, New York City on Fri 18 Dec.
 
@@ -23,4 +23,4 @@ Bella Hex is a techno and house artist based in United States of America, with 7
 
 STARLOTTE, JOHNNY O, 2HOT2PLAY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellahex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bellahex/)*

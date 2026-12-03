@@ -1,6 +1,6 @@
 # Locky
 
-Locky is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SILO, New York City on Sat, 12 Dec 2026.
+Locky is a House and Tech House artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SILO, New York City on Sat, 12 Dec 2026.
 
 Locky is a house and tech house artist based in United Kingdom, with 163 gigs on soundcheck across Aberdeen, Amsterdam, Austria and Barcelona and 37 more. Often billed alongside Mad.Again, Luke Dean_ and Max Dean. Next up: SILO, New York City on Sat 12 Dec.
 
@@ -32,4 +32,4 @@ Locky is a house and tech house artist based in United Kingdom, with 163 gigs on
 
 Mad.Again (2), Luke Dean_, Max Dean
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/locky/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/locky/)*

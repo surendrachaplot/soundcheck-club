@@ -1,6 +1,6 @@
 # SAM (9)
 
-SAM (9) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Solfa, Tokyo on Wed, 23 Dec 2026.
+SAM (9) is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Solfa, Tokyo on Wed, 23 Dec 2026.
 
 SAM is a house and techno artist based in Germany, with 78 gigs on soundcheck across Berlin, Brussels, Cologne and Dresden and 12 more. Often billed alongside jewelry, OLIV and Marie Montexier. Next up: Solfa, Tokyo on Wed 23 Dec.
 
@@ -27,4 +27,4 @@ SAM is a house and techno artist based in Germany, with 78 gigs on soundcheck ac
 
 jewelry, OLIV, Marie Montexier
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sam-9/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sam-9/)*

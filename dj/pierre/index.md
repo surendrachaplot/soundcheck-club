@@ -1,6 +1,6 @@
 # Pierre
 
-Pierre is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 12 Dec 2026.
+Pierre is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Revolver Upstairs, Melbourne on Sat, 12 Dec 2026.
 
 Pierre is a techno and house artist based in Belgium, with 12 gigs on soundcheck across Antwerp, Brussels, Ghent and Melbourne and 2 more. Often billed alongside Deg, Joris Voorn and Pan-Pot. Next up: Revolver Upstairs, Melbourne on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Pierre is a techno and house artist based in Belgium, with 12 gigs on soundcheck
 
 Deg, Joris Voorn, Pan-Pot
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierre/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pierre/)*

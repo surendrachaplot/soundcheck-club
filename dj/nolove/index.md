@@ -1,6 +1,6 @@
 # Nolove
 
-Nolove is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
+Nolove is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
 
 Nolove is a house and techno artist based in South Korea, with 138 gigs on soundcheck across Seoul and South Korea. Often billed alongside Youngseok, Mignon and JNS. Next up: Stoked&stoned, Seoul on Mon 30 Nov.
 
@@ -26,4 +26,4 @@ Nolove is a house and techno artist based in South Korea, with 138 gigs on sound
 
 Youngseok, Mignon (2), JNS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nolove/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nolove/)*

@@ -1,8 +1,8 @@
 # Boral Kibil
 
-Boral Kibil is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Suma Han, Istanbul on Sat, 19 Dec 2026.
+Boral Kibil is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Suma Han, Istanbul on Sat, 19 Dec 2026.
 
-Boral Kibil is a techno and house artist based in Turkey, with 7 gigs on soundcheck across Istanbul. Often billed alongside Emirhan Kacar, Alican and Atakan Uysal. Next up: Suma Han, Istanbul on Sat 19 Dec.
+Boral Kibil is a house and techno artist based in Turkey, with 7 gigs on soundcheck across Istanbul. Often billed alongside Emirhan Kacar, Alican and Atakan Uysal. Next up: Suma Han, Istanbul on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Boral Kibil is a techno and house artist based in Turkey, with 7 gigs on soundch
 
 Emirhan Kacar, Alican, Atakan Uysal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boralkibil/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/boralkibil/)*

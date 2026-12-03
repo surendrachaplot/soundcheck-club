@@ -1,8 +1,8 @@
 # natq
 
-natq is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Basement Vesterbro, Copenhagen on Sat, 12 Dec 2026.
+natq is a Electronica and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Basement Vesterbro, Copenhagen on Sat, 12 Dec 2026.
 
-natq is an experimental and electronica artist based in Denmark, with 14 gigs on soundcheck across Berlin, Copenhagen, Malmo and Vienna. Often billed alongside Cristian Vogel, Mesak and Abul Mogard. Next up: Basement Vesterbro, Copenhagen on Sat 12 Dec.
+natq is an electronica and experimental artist based in Denmark, with 14 gigs on soundcheck across Berlin, Copenhagen, Malmo and Vienna. Often billed alongside Cristian Vogel, Mesak and ¥ØU$UK€ ¥UK1MAT$U. Next up: Basement Vesterbro, Copenhagen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ natq is an experimental and electronica artist based in Denmark, with 14 gigs on
 
 ## Shares bills with
 
-Cristian Vogel, Mesak, Abul Mogard
+Cristian Vogel, Mesak, ¥ØU$UK€ ¥UK1MAT$U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natq/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/natq/)*

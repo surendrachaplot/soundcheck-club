@@ -1,8 +1,8 @@
 # Liminal
 
-Liminal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
+Liminal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
 
-Liminal is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Berlin, Detroit, Guadalajara and Malaga. Often billed alongside .hisham, Tylr and hypemelo. Next up: Studio Club Malaga, Malaga on Sat 12 Dec.
+Liminal is a techno and house artist based in United States of America, with 11 gigs on soundcheck across Berlin, Detroit, Guadalajara and Malaga. Often billed alongside .hisham, hypemelo and Tylr. Next up: Studio Club Malaga, Malaga on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Liminal is a techno and house artist based in United States of America, with 11 
 
 ## Shares bills with
 
-.hisham, Tylr, hypemelo
+.hisham, hypemelo, Tylr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liminal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/liminal/)*

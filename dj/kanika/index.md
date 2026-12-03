@@ -1,8 +1,8 @@
 # KANIKA
 
-KANIKA is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+KANIKA is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-KANIKA is a trance and techno artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Florelle, jeanska and *Tia*. Next up: ://about blank, Berlin on Fri 4 Dec.
+KANIKA is a techno and trance artist based in Germany, with 6 gigs on soundcheck across Berlin. Often billed alongside Florelle, jeanska and *Tia*. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ KANIKA is a trance and techno artist based in Germany, with 6 gigs on soundcheck
 
 Florelle, jeanska, *Tia*
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanika/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kanika/)*

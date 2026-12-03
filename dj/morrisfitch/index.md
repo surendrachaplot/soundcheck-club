@@ -1,6 +1,6 @@
 # Morris Fitch
 
-Morris Fitch is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
+Morris Fitch is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
 
 Morris Fitch is a techno and tech house artist, with 47 gigs on soundcheck across Berlin. Often billed alongside Bisk, Maschine and DAV3. Next up: Der Weiße Hase, Berlin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Morris Fitch is a techno and tech house artist, with 47 gigs on soundcheck acros
 
 Bisk, Maschine, DAV3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morrisfitch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/morrisfitch/)*

@@ -1,8 +1,8 @@
 # Jano
 
-Jano is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Symphonie, Mexico City on Fri, 4 Dec 2026.
+Jano is a Afro House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Symphonie, Mexico City on Fri, 4 Dec 2026.
 
-Jano is a techno and house artist based in United Kingdom, with 16 gigs on soundcheck across Bangkok, Brussels, Manchester and Mexico City and 4 more. Often billed alongside HIDRA, IZIK and MOSTASH. Next up: Symphonie, Mexico City on Fri 4 Dec.
+Jano is an afro house and deep house artist based in United Kingdom, with 16 gigs on soundcheck across Bangkok, Brussels, Manchester and Mexico City and 4 more. Often billed alongside crystal crimez, HIDRA and IZIK. Next up: Symphonie, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Jano is a techno and house artist based in United Kingdom, with 16 gigs on sound
 
 ## Shares bills with
 
-HIDRA, IZIK, MOSTASH
+crystal crimez (2), HIDRA, IZIK
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jano/)*

@@ -1,8 +1,8 @@
 # WPIERDOLL
 
-WPIERDOLL is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Noce KRK, Krakow on Fri, 18 Dec 2026.
+WPIERDOLL is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Noce KRK, Krakow on Fri, 18 Dec 2026.
 
-WPIERDOLL is a techno and hardcore artist based in Poland, with 3 gigs on soundcheck across Krakow. Often billed alongside 2LAV, AB and Adnable. Next up: Noce KRK, Krakow on Fri 18 Dec.
+WPIERDOLL is a techno and electronica artist based in Poland, with 3 gigs on soundcheck across Krakow. Often billed alongside 2LAV, AB and Adnable. Next up: Noce KRK, Krakow on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ WPIERDOLL is a techno and hardcore artist based in Poland, with 3 gigs on soundc
 
 2LAV, AB, Adnable
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wpierdoll/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wpierdoll/)*

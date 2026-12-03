@@ -1,8 +1,8 @@
 # buktuu
 
-buktuu is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Wed, 30 Dec 2026.
+buktuu is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Wed, 30 Dec 2026.
 
-buktuu is a drum & bass and techno artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside Upzet, Sagrivox and Aynaet. Next up: Void Club, Berlin on Wed 30 Dec.
+buktuu is a drum & bass and techno artist based in Germany, with 5 gigs on soundcheck across Berlin. Often billed alongside Upzet, Sagrivox and access:dance. Next up: Void Club, Berlin on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ buktuu is a drum & bass and techno artist based in Germany, with 5 gigs on sound
 
 ## Shares bills with
 
-Upzet, Sagrivox, Aynaet
+Upzet, Sagrivox, access:dance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buktuu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buktuu/)*

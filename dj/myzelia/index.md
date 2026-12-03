@@ -1,8 +1,8 @@
 # myzelia
 
-myzelia is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatehalle Berlin, Berlin on Fri, 4 Dec 2026.
+myzelia is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatehalle Berlin, Berlin on Fri, 4 Dec 2026.
 
-myzelia is a techno and trance artist based in Germany, with 19 gigs on soundcheck across Berlin and Geneva. Often billed alongside Carotin, ELOISA and Limoncello. Next up: Skatehalle Berlin, Berlin on Fri 4 Dec.
+myzelia is a techno and trance artist based in Germany, with 19 gigs on soundcheck across Berlin and Geneva. Often billed alongside Carotin, ELOISA and e.leptic. Next up: Skatehalle Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ myzelia is a techno and trance artist based in Germany, with 19 gigs on soundche
 
 ## Shares bills with
 
-Carotin, ELOISA, Limoncello
+Carotin, ELOISA, e.leptic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myzelia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/myzelia/)*

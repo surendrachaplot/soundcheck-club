@@ -1,14 +1,15 @@
 # Photek
 
-Photek is a Drum & Bass and Jungle artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
+Photek is a Drum & Bass and Jungle artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Thu, 3 Dec 2026.
 
-Photek is a drum & bass and jungle artist based in United Kingdom, with 29 gigs on soundcheck across Antwerp, Berlin, Boston and Bristol and 15 more. Often billed alongside Goldie, Diverge and Ant TC1. Next up: Factory Town, Miami on Thu 3 Dec.
+Photek is a drum & bass and jungle artist based in United Kingdom, with 30 gigs on soundcheck across Antwerp, Baltimore, Berlin and Boston and 16 more. Often billed alongside Goldie, Diverge and Ant TC1. Next up: Factory Town, Miami on Thu 3 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 3 Dec 2026 | Factory Town | Miami |
+| Fri, 4 Dec 2026 | Baltimore Soundstage | Baltimore |
 | Sat, 5 Dec 2026 | TRANSMISSION DC | Washington DC |
 | Fri, 11 Dec 2026 | TBA - Los Angeles (Warehouse) | Los Angeles |
 | Sat, 12 Dec 2026 | Public Works | San Francisco/Oakland |
@@ -31,4 +32,4 @@ Photek is a drum & bass and jungle artist based in United Kingdom, with 29 gigs 
 
 Goldie, Diverge, Ant TC1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/photek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/photek/)*

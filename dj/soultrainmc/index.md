@@ -1,8 +1,8 @@
 # Soultrain MC
 
-Soultrain MC is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OST, Berlin on Sat, 12 Dec 2026.
+Soultrain MC is a Jungle and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OST, Berlin on Sat, 12 Dec 2026.
 
-Soultrain MC is a techno and jungle artist based in Germany, with 11 gigs on soundcheck across Berlin, Hamburg and Mannheim. Often billed alongside Diaz-Soto, Dj Quien and Wittes. Next up: OST, Berlin on Sat 12 Dec.
+Soultrain MC is a jungle and techno artist based in Germany, with 11 gigs on soundcheck across Berlin, Hamburg and Mannheim. Often billed alongside Diaz-Soto, Dj Quien and Wittes. Next up: OST, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Soultrain MC is a techno and jungle artist based in Germany, with 11 gigs on sou
 
 Diaz-Soto, Dj Quien, Wittes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soultrainmc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soultrainmc/)*

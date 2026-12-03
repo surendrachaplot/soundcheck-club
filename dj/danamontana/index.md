@@ -1,8 +1,8 @@
 # Dana Montana
 
-Dana Montana is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Capital, Antwerp on Thu, 31 Dec 2026.
+Dana Montana is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Capital, Antwerp on Thu, 31 Dec 2026.
 
-Dana Montana is a techno and house artist based in Belgium, with 135 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 50 more. Often billed alongside Montana, OGUZ and Pegassi. Next up: Club Capital, Antwerp on Thu 31 Dec.
+Dana Montana is a techno and house artist based in Belgium, with 135 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Beijing and 50 more. Often billed alongside Montana, fka.m4a and OGUZ. Next up: Club Capital, Antwerp on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Dana Montana is a techno and house artist based in Belgium, with 135 gigs on sou
 
 ## Shares bills with
 
-Montana, OGUZ, Pegassi
+Montana, fka.m4a, OGUZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danamontana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danamontana/)*

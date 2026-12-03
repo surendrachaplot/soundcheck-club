@@ -1,8 +1,8 @@
 # Juniör
 
-Juniör is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Downtown Los Angeles, Los Angeles on Fri, 4 Dec 2026.
+Juniör is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Downtown Los Angeles, Los Angeles on Fri, 4 Dec 2026.
 
-Juniör is a house and techno artist based in United States of America, with 6 gigs on soundcheck across Los Angeles. Often billed alongside Scott Tillett, John Smith and Stacy Christine. Next up: TBA - Downtown Los Angeles, Los Angeles on Fri 4 Dec.
+Juniör is a house and acid artist based in United States of America, with 6 gigs on soundcheck across Los Angeles. Often billed alongside Scott Tillett, bilaliwood and John Smith. Next up: TBA - Downtown Los Angeles, Los Angeles on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Juniör is a house and techno artist based in United States of America, with 6 g
 
 ## Shares bills with
 
-Scott Tillett, John Smith, Stacy Christine
+Scott Tillett, bilaliwood, John Smith
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junior-usa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/junior-usa/)*

@@ -1,6 +1,6 @@
 # Luke Una
 
-Luke Una is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Document, Bristol on Fri, 4 Dec 2026.
+Luke Una is a House and Disco artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Document, Bristol on Fri, 4 Dec 2026.
 
 Luke Una is a house and disco artist based in United Kingdom, with 153 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Athens and 38 more. Often billed alongside Erol Alkan, Joey T and Mr Scruff. Next up: Document, Bristol on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Luke Una is a house and disco artist based in United Kingdom, with 153 gigs on s
 
 Erol Alkan, Joey T, Mr Scruff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeuna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lukeuna/)*

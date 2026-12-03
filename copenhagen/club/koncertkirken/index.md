@@ -1,6 +1,6 @@
 # Koncertkirken
 
-Koncertkirken is a music venue in Copenhagen with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Organ Sound Art Festival 2026" on Fri, 11 Dec 2026.
+Koncertkirken is a music venue in Copenhagen with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Organ Sound Art Festival 2026" on Fri, 11 Dec 2026.
 
 Koncertkirken is a music venue in Copenhagen listed on soundcheck. 1 upcoming gig. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ Koncertkirken is a music venue in Copenhagen listed on soundcheck. 1 upcoming gi
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | Organ Sound Art Festival 2026 |  |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/koncertkirken/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/copenhagen/club/koncertkirken/)*

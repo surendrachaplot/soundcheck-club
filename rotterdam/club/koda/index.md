@@ -1,6 +1,6 @@
 # Koda
 
-Koda is a music venue in Rotterdam with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Bange Nerds" on Fri, 4 Dec 2026.
+Koda is a music venue in Rotterdam with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Bange Nerds" on Fri, 4 Dec 2026.
 
 Koda is a music venue in Rotterdam listed on soundcheck. 6 upcoming gigs, with line-ups including Kaarst, Legowelt, Lulu (NL) and Zena-Rae. See dates, start times and who's playing. Makkersstraat 11, Schiedam.
 
@@ -19,4 +19,4 @@ Koda is a music venue in Rotterdam listed on soundcheck. 6 upcoming gigs, with l
 
 Makkersstraat 11, Schiedam, Rotterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/koda/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/rotterdam/club/koda/)*

@@ -1,8 +1,8 @@
 # Exhausted Modern
 
-Exhausted Modern is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at QUEST!, Prague on Thu, 10 Dec 2026.
+Exhausted Modern is a Techno and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at QUEST!, Prague on Thu, 10 Dec 2026.
 
-Exhausted Modern is a techno and experimental artist based in Czech Republic, with 34 gigs on soundcheck across Barcelona, Krakow, Prague and Warsaw. Often billed alongside NEW MAGIC MEDIA, Nastya Muravyova and Surrealita. Next up: QUEST!, Prague on Thu 10 Dec.
+Exhausted Modern is a techno and experimental artist based in Czech Republic, with 34 gigs on soundcheck across Barcelona, Krakow, Prague and Warsaw. Often billed alongside Nastya Muravyova, NEW MAGIC MEDIA and Surrealita. Next up: QUEST!, Prague on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Exhausted Modern is a techno and experimental artist based in Czech Republic, wi
 
 ## Shares bills with
 
-NEW MAGIC MEDIA, Nastya Muravyova, Surrealita
+Nastya Muravyova, NEW MAGIC MEDIA, Surrealita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/exhaustedmodern/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/exhaustedmodern/)*

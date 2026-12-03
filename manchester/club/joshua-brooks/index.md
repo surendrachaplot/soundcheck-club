@@ -1,6 +1,6 @@
 # Joshua Brooks
 
-Joshua Brooks is a music venue in Manchester with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Metalheadz: Manchester" on Fri, 4 Dec 2026.
+Joshua Brooks is a music venue in Manchester with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Metalheadz: Manchester" on Fri, 4 Dec 2026.
 
 Joshua Brooks is a music venue in Manchester listed on soundcheck. 11 upcoming gigs, with line-ups including ADR (UK), Andy Manston, AYDN and Benny L and 2 more. See dates, start times and who's playing. 106 Princess Street; Manchester; M1 6NG, United Kingdom.
 
@@ -23,4 +23,4 @@ Joshua Brooks is a music venue in Manchester listed on soundcheck. 11 upcoming g
 
 106 Princess Street; Manchester; M1 6NG, United Kingdom, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/joshua-brooks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/joshua-brooks/)*

@@ -1,8 +1,8 @@
 # Eliza Rose
 
-Eliza Rose is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mondo, Madrid on Thu, 3 Dec 2026.
+Eliza Rose is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mondo, Madrid on Thu, 3 Dec 2026.
 
-Eliza Rose is a house and tech house artist based in United Kingdom, with 149 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Basel and 44 more. Often billed alongside Dan Shake, Sally C and TSHA. Next up: Mondo, Madrid on Thu 3 Dec.
+Eliza Rose is a house and tech house artist based in United Kingdom, with 149 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Basel and 44 more. Often billed alongside Dan Shake, Sally C and salute. Next up: Mondo, Madrid on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Eliza Rose is a house and tech house artist based in United Kingdom, with 149 gi
 
 ## Shares bills with
 
-Dan Shake, Sally C, TSHA
+Dan Shake, Sally C, salute
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elizarose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elizarose/)*

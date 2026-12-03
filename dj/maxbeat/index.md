@@ -1,8 +1,8 @@
 # Max Beat
 
-Max Beat is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NEO CLUB ROMA, Rome on Sat, 5 Dec 2026.
+Max Beat is a Club and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NEO CLUB ROMA, Rome on Sat, 5 Dec 2026.
 
-Max Beat is a house and club artist based in Italy, with 55 gigs on soundcheck across Rome. Often billed alongside Flavio Rago, Marco Rea and Kikko. Next up: NEO CLUB ROMA, Rome on Sat 5 Dec.
+Max Beat is a club and house artist based in Italy, with 55 gigs on soundcheck across Rome. Often billed alongside Flavio Rago, Marco Rea and Kikko. Next up: NEO CLUB ROMA, Rome on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Max Beat is a house and club artist based in Italy, with 55 gigs on soundcheck a
 
 Flavio Rago, Marco Rea, Kikko
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxbeat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxbeat/)*

@@ -1,8 +1,8 @@
 # 2tongues
 
-2tongues is a Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at dubble, Amsterdam on Sat, 19 Dec 2026.
+2tongues is a Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at dubble, Amsterdam on Sat, 19 Dec 2026.
 
-2tongues is a club artist based in Netherlands, with 4 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside Albal, Bella Sarris and DEROZAN. Next up: dubble, Amsterdam on Sat 19 Dec.
+2tongues is a club artist based in Netherlands, with 4 gigs on soundcheck across Amsterdam and Utrecht. Often billed alongside acidheaven, Albal and Bella Sarris. Next up: dubble, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -18,6 +18,6 @@
 
 ## Shares bills with
 
-Albal, Bella Sarris, DEROZAN
+acidheaven, Albal, Bella Sarris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2tongues/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2tongues/)*

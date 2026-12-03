@@ -1,8 +1,8 @@
 # XNBTNI
 
-XNBTNI is a Hardcore and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Unit 58, London on Fri, 18 Dec 2026.
+XNBTNI is a Hardcore and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Unit 58, London on Fri, 18 Dec 2026.
 
-XNBTNI is a hardcore and dubstep artist based in United Kingdom, with 24 gigs on soundcheck across Barcelona, Berlin, Brussels and Glasgow and 6 more. Often billed alongside Slayphex Twins, pissxie and Blood of Aza. Next up: Unit 58, London on Fri 18 Dec.
+XNBTNI is a hardcore and dubstep artist based in United Kingdom, with 24 gigs on soundcheck across Barcelona, Berlin, Brussels and Glasgow and 6 more. Often billed alongside pissxie, Slayphex Twins and Blood of Aza. Next up: Unit 58, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ XNBTNI is a hardcore and dubstep artist based in United Kingdom, with 24 gigs on
 
 ## Shares bills with
 
-Slayphex Twins, pissxie, Blood of Aza
+pissxie, Slayphex Twins, Blood of Aza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xnbtni/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xnbtni/)*

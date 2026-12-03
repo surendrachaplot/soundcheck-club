@@ -1,8 +1,8 @@
 # Lee Van Cliff
 
-Lee Van Cliff is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Deposito Pontecorvo, Florence on Sat, 5 Dec 2026.
+Lee Van Cliff is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Deposito Pontecorvo, Florence on Sat, 5 Dec 2026.
 
-Lee Van Cliff is a techno and house artist based in Italy, with 7 gigs on soundcheck across Florence, Milan and Turin. Often billed alongside Bassik, Distorted Planet and Hëit. Next up: Deposito Pontecorvo, Florence on Sat 5 Dec.
+Lee Van Cliff is a techno and dub techno artist based in Italy, with 7 gigs on soundcheck across Florence, Milan and Turin. Often billed alongside Bassik, Distorted Planet and Hëit. Next up: Deposito Pontecorvo, Florence on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Lee Van Cliff is a techno and house artist based in Italy, with 7 gigs on soundc
 
 Bassik, Distorted Planet, Hëit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leevancliff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leevancliff/)*

@@ -1,8 +1,8 @@
 # Stefano Lot
 
-Stefano Lot is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Dept 184, Milan on Sat, 19 Dec 2026.
+Stefano Lot is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Dept 184, Milan on Sat, 19 Dec 2026.
 
-Stefano Lot is a techno and acid artist, with 6 gigs on soundcheck across Bologna and Milan. Often billed alongside ALXV, Alex Brasile and DJ Vietnam. Next up: Club Dept 184, Milan on Sat 19 Dec.
+Stefano Lot is a techno and acid artist, with 6 gigs on soundcheck across Bologna and Milan. Often billed alongside Alex Brasile, ALXV and DJ Vietnam. Next up: Club Dept 184, Milan on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Stefano Lot is a techno and acid artist, with 6 gigs on soundcheck across Bologn
 
 ## Shares bills with
 
-ALXV, Alex Brasile, DJ Vietnam
+Alex Brasile, ALXV, DJ Vietnam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefanolot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/stefanolot/)*

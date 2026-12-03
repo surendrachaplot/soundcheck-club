@@ -1,8 +1,8 @@
 # Unconformist
 
-Unconformist is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Martigny Expo., Lausanne on Sat, 23 Jan 2027.
+Unconformist is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Martigny Expo., Lausanne on Sat, 23 Jan 2027.
 
-Unconformist is a techno and hardcore artist, with 11 gigs on soundcheck across Basel, Lausanne, Lisbon and Madrid and 4 more. Often billed alongside Midinoize, John-E and AMORAL. Next up: Martigny Expo., Lausanne on Sat 23 Jan.
+Unconformist is a techno and electro artist, with 11 gigs on soundcheck across Basel, Lausanne, Lisbon and Madrid and 4 more. Often billed alongside Midinoize, John-E and AMORAL. Next up: Martigny Expo., Lausanne on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Unconformist is a techno and hardcore artist, with 11 gigs on soundcheck across 
 
 Midinoize, John-E, AMORAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unconformist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unconformist/)*

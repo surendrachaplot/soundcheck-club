@@ -1,6 +1,6 @@
 # chukimaandal
 
-chukimaandal is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at vurt., Seoul on Fri, 4 Dec 2026.
+chukimaandal is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at vurt., Seoul on Fri, 4 Dec 2026.
 
 chukimaandal is a techno and house artist based in South Korea, with 100 gigs on soundcheck across Bangkok, Hanoi, Seoul and Taipei and 1 more. Often billed alongside Zorba, Knaif and Inger. Next up: vurt., Seoul on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ chukimaandal is a techno and house artist based in South Korea, with 100 gigs on
 
 Zorba, Knaif, Inger
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chukimaandal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chukimaandal/)*

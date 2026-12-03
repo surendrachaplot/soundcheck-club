@@ -1,6 +1,6 @@
 # Post Bar
 
-Post Bar is a music venue in Helsinki with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Interlink: Marcal, Paula Koski, CEB" on Fri, 4 Dec 2026.
+Post Bar is a music venue in Helsinki with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Interlink: Marcal, Paula Koski, CEB" on Fri, 4 Dec 2026.
 
 Post Bar is a music venue in Helsinki listed on soundcheck. 10 upcoming gigs, with line-ups including Aurora Halal, babybel, Catalina and CEB (FI) and 2 more. See dates, start times and who's playing. Kaikukatu 2.
 
@@ -23,4 +23,4 @@ Post Bar is a music venue in Helsinki listed on soundcheck. 10 upcoming gigs, wi
 
 Kaikukatu 2, Helsinki
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/post-bar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/helsinki/club/post-bar/)*

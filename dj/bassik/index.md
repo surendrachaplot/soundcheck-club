@@ -1,6 +1,6 @@
 # Bassik
 
-Bassik is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 4 Dec 2026.
+Bassik is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Ostrich Farm, Cape-town on Fri, 4 Dec 2026.
 
 Bassik is a techno and house artist based in Italy, with 34 gigs on soundcheck across Barcelona, Cape Town, Florence and Istanbul and 3 more. Often billed alongside Distorted Planet, Gandalf and Lee Van Cliff. Next up: The Ostrich Farm, Cape Town on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Bassik is a techno and house artist based in Italy, with 34 gigs on soundcheck a
 
 Distorted Planet, Gandalf, Lee Van Cliff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bassik/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bassik/)*

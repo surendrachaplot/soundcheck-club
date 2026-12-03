@@ -1,8 +1,8 @@
 # Kyomi
 
-Kyomi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Kyomi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
-Kyomi is a techno and house artist based in Japan, with 31 gigs on soundcheck across Mexico City, Seoul, Taipei and Thailand and 1 more. Often billed alongside FFAN, OCCA and KABUTO. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
+Kyomi is a techno and house artist based in Japan, with 31 gigs on soundcheck across Mexico City, Seoul, Taipei and Thailand and 1 more. Often billed alongside FFAN, OCCA and adak7. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kyomi is a techno and house artist based in Japan, with 31 gigs on soundcheck ac
 
 ## Shares bills with
 
-FFAN, OCCA, KABUTO
+FFAN, OCCA, adak7
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyomi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kyomi/)*

@@ -1,8 +1,8 @@
 # Mindset
 
-Mindset is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
+Mindset is a House and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fair Park, Dallas-fort-worth on Wed, 30 Dec 2026.
 
-Mindset is a house and deep house artist based in Argentina, with 8 gigs on soundcheck across Austin, Dallas Fort Worth and Madrid. Often billed alongside Anzhio, HerShe and Azyr. Next up: Fair Park, Dallas Fort Worth on Wed 30 Dec.
+Mindset is a house and bass artist based in Argentina, with 8 gigs on soundcheck across Austin, Dallas Fort Worth and Madrid. Often billed alongside Anzhio, HerShe and Azyr. Next up: Fair Park, Dallas Fort Worth on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Mindset is a house and deep house artist based in Argentina, with 8 gigs on soun
 
 Anzhio, HerShe, Azyr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mindset/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mindset/)*

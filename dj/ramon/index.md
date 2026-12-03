@@ -1,8 +1,8 @@
 # Ramón
 
-Ramón is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
+Ramón is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 2 Oct 2027.
 
-Ramón is a techno and house artist based in Germany, with 5 gigs on soundcheck across Cologne, Dortmund / Essen and Munich. Often billed alongside ANNA, Bergen and Cecilia Tosh. Next up: Odonien, Cologne on Sat 2 Oct.
+Ramón is a techno and house artist based in Germany, with 5 gigs on soundcheck across Cologne, Dortmund / Essen and Munich. Often billed alongside ANNA, andré wiese and Bergen. Next up: Odonien, Cologne on Sat 2 Oct.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Ramón is a techno and house artist based in Germany, with 5 gigs on soundcheck 
 
 ## Shares bills with
 
-ANNA, Bergen, Cecilia Tosh
+ANNA, andré wiese, Bergen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ramon/)*

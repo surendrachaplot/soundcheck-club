@@ -1,8 +1,8 @@
 # Sköne
 
-Sköne is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at D! Club, Lausanne on Fri, 11 Dec 2026.
+Sköne is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at D! Club, Lausanne on Fri, 11 Dec 2026.
 
-Sköne is a techno and hardcore artist based in France, with 41 gigs on soundcheck across Bangkok, Barcelona, Berlin and Bologna and 14 more. Often billed alongside Protokseed, EARGASM GOD and OMAKS. Next up: D! Club, Lausanne on Fri 11 Dec.
+Sköne is a techno and hardcore artist based in France, with 41 gigs on soundcheck across Bangkok, Barcelona, Berlin and Bologna and 14 more. Often billed alongside Protokseed, billx and EARGASM GOD. Next up: D! Club, Lausanne on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Sköne is a techno and hardcore artist based in France, with 41 gigs on soundche
 
 ## Shares bills with
 
-Protokseed, EARGASM GOD, OMAKS
+Protokseed, billx, EARGASM GOD
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skone/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skone/)*

@@ -1,6 +1,6 @@
 # MINJA
 
-MINJA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
+MINJA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at KitKatClub, Berlin on Fri, 4 Dec 2026.
 
 MINJA is a techno and house artist based in Germany, with 45 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Berlin and 2 more. Often billed alongside Horst Haller, Amed Nheiro and Annie O. Next up: KitKatClub, Berlin on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ MINJA is a techno and house artist based in Germany, with 45 gigs on soundcheck 
 
 Horst Haller, Amed Nheiro, Annie O
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minja/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/minja/)*

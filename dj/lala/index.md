@@ -1,6 +1,6 @@
 # La La
 
-La La is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 20 Dec 2026.
+La La is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Thuishaven, Amsterdam on Sun, 20 Dec 2026.
 
 La La is a house and techno artist based in United Kingdom, with 153 gigs on soundcheck across Aberdeen, Amsterdam, Bali and Barcelona and 42 more. Often billed alongside AIRKEY, Interplanetary Criminal and Ben Hemsley. Next up: Thuishaven, Amsterdam on Sun 20 Dec.
 
@@ -26,4 +26,4 @@ La La is a house and techno artist based in United Kingdom, with 153 gigs on sou
 
 AIRKEY, Interplanetary Criminal, Ben Hemsley
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lala/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lala/)*

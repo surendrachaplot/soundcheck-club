@@ -1,8 +1,8 @@
 # MARTYR (AL)
 
-MARTYR (AL) is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tirana Olympic Park, Tirana on Thu, 24 Dec 2026.
+MARTYR (AL) is a Afro House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tirana Olympic Park, Tirana on Thu, 24 Dec 2026.
 
-MARTYR (AL) is a house and afro house artist based in Albania, with 11 gigs on soundcheck across Tirana. Often billed alongside MUCHI, Altin Boshnjaku and Anitë. Next up: Tirana Olympic Park, Tirana on Thu 24 Dec.
+MARTYR (AL) is an afro house and house artist based in Albania, with 11 gigs on soundcheck across Tirana. Often billed alongside MUCHI, Altin Boshnjaku and Anitë. Next up: Tirana Olympic Park, Tirana on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MARTYR (AL) is a house and afro house artist based in Albania, with 11 gigs on s
 
 MUCHI (1), Altin Boshnjaku, Anitë
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martyral/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/martyral/)*

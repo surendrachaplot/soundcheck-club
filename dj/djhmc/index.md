@@ -1,8 +1,8 @@
 # DJ HMC
 
-DJ HMC is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
+DJ HMC is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Leighton's Farm, Auckland on Wed, 30 Dec 2026.
 
-DJ HMC is a house and techno artist based in Australia, with 7 gigs on soundcheck across Adelaide, Auckland and Melbourne. Often billed alongside Late Nite Tuff Guy, Alan Braxe and DJ F16 Falcon. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
+DJ HMC is a house and techno artist based in Australia, with 7 gigs on soundcheck across Adelaide, Auckland and Melbourne. Often billed alongside Late Nite Tuff Guy, Alan Braxe and Dirty South. Next up: Leighton's Farm, Auckland on Wed 30 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ DJ HMC is a house and techno artist based in Australia, with 7 gigs on soundchec
 
 ## Shares bills with
 
-Late Nite Tuff Guy, Alan Braxe, DJ F16 Falcon
+Late Nite Tuff Guy, Alan Braxe, Dirty South
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhmc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djhmc/)*

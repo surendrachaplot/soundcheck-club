@@ -1,6 +1,6 @@
 # Lyo XS
 
-Lyo XS is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
+Lyo XS is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CHICO, Mexico City on Sat, 12 Dec 2026.
 
 Lyo XS is a techno and club artist based in Mexico, with 116 gigs on soundcheck across Barcelona, Berlin, Guadalajara and Mexico City. Often billed alongside fka phaedra, Enya Botello and Mensik. Next up: CHICO, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Lyo XS is a techno and club artist based in Mexico, with 116 gigs on soundcheck 
 
 fka phaedra, Enya Botello, Mensik
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyoxs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lyoxs/)*

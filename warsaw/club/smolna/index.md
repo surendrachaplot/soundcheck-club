@@ -1,6 +1,6 @@
 # Smolna
 
-Smolna is a music venue in Warsaw with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Smolna: future.666, ÅMRTÜM" on Fri, 4 Dec 2026.
+Smolna is a music venue in Warsaw with 21 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Smolna: future.666, ÅMRTÜM" on Fri, 4 Dec 2026.
 
 Smolna is a music venue in Warsaw listed on soundcheck. 21 upcoming gigs, with line-ups including AMRTUM, Ane, Butwho and Enzio Etchaberri and 2 more. See dates, start times and who's playing. Smolna 38, 00-375 Warszawa.
 
@@ -23,4 +23,4 @@ Smolna is a music venue in Warsaw listed on soundcheck. 21 upcoming gigs, with l
 
 Smolna 38, 00-375 Warszawa, Warsaw
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/smolna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/warsaw/club/smolna/)*

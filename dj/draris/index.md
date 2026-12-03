@@ -1,8 +1,8 @@
 # Draris
 
-Draris is a Industrial and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cabaret Berlin, Montreal on Thu, 31 Dec 2026.
+Draris is a EBM and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cabaret Berlin, Montreal on Thu, 31 Dec 2026.
 
-Draris is an industrial and ebm artist based in Canada, with 14 gigs on soundcheck across Montreal. Often billed alongside Creature (CA), Mickey Dagger and Anarchotech. Next up: Cabaret Berlin, Montreal on Thu 31 Dec.
+Draris is an ebm and industrial artist based in Canada, with 14 gigs on soundcheck across Montreal. Often billed alongside Creature (CA), Mickey Dagger and Anarchotech. Next up: Cabaret Berlin, Montreal on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Draris is an industrial and ebm artist based in Canada, with 14 gigs on soundche
 
 Creature (CA), Mickey Dagger, Anarchotech
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/draris/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/draris/)*

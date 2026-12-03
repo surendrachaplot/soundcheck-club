@@ -1,6 +1,6 @@
 # Pygmalion
 
-Pygmalion is a music venue in Dublin with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Timeless House / Fiesta/Justus at Pyg Xmas Afterwork free party" on Fri, 4 Dec 2026.
+Pygmalion is a music venue in Dublin with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Timeless House / Fiesta/Justus at Pyg Xmas Afterwork free party" on Fri, 4 Dec 2026.
 
 Pygmalion is a music venue in Dublin listed on soundcheck. 6 upcoming gigs, with line-ups including Darius Syrossian, Dean Sherry, DJ Deece and Dr.Flamer and 2 more. See dates, start times and who's playing. 59 William St S, Dublin, Ireland.
 
@@ -19,4 +19,4 @@ Pygmalion is a music venue in Dublin listed on soundcheck. 6 upcoming gigs, with
 
 59 William St S, Dublin, Ireland, Dublin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/pygmalion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dublin/club/pygmalion/)*

@@ -1,6 +1,6 @@
 # Jungist
 
-Jungist is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Trough X Sydney, Sydney on Sat, 5 Dec 2026.
+Jungist is a Bass and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Trough X Sydney, Sydney on Sat, 5 Dec 2026.
 
 Jungist is a bass and techno artist based in Australia, with 107 gigs on soundcheck across Brisbane, Hong Kong, Melbourne and Shenzhen and 2 more. Often billed alongside Alec Sander, Monako and Autogenesis. Next up: Trough X Sydney, Sydney on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Jungist is a bass and techno artist based in Australia, with 107 gigs on soundch
 
 Alec Sander, Monako, Autogenesis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jungist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jungist/)*

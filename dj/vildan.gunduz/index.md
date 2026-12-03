@@ -1,8 +1,8 @@
 # V
 
-V is a House and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at gallery 1986, Vilnius on Fri, 18 Dec 2026.
+V is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at gallery 1986, Vilnius on Fri, 18 Dec 2026.
 
-V is a house and italo disco artist based in Turkey, with 27 gigs on soundcheck across Berlin, Dortmund / Essen, Glasgow and Liverpool and 5 more. Often billed alongside Clicklounge, Gemayel and Roe Deers. Next up: gallery 1986, Vilnius on Fri 18 Dec.
+V is a house and baile funk artist based in Turkey, with 27 gigs on soundcheck across Berlin, Dortmund / Essen, Glasgow and Liverpool and 5 more. Often billed alongside Clicklounge, Gemayel and Roe Deers. Next up: gallery 1986, Vilnius on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ V is a house and italo disco artist based in Turkey, with 27 gigs on soundcheck 
 
 Clicklounge, Gemayel, Roe Deers
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vildan.gunduz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vildan.gunduz/)*

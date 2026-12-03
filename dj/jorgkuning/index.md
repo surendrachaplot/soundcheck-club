@@ -1,6 +1,6 @@
 # Jorg Kuning
 
-Jorg Kuning is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
+Jorg Kuning is a House and Tech House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NUMBER 90 LONDON, London on Sat, 5 Dec 2026.
 
 Jorg Kuning is a house and tech house artist based in United Kingdom, with 72 gigs on soundcheck across Amsterdam, Antwerp, Athens and Berlin and 17 more. Often billed alongside Bitzer Maloney, Daisy Moon and K-LONE. Next up: NUMBER 90 LONDON, London on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Jorg Kuning is a house and tech house artist based in United Kingdom, with 72 gi
 
 Bitzer Maloney, Daisy Moon, K-LONE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgkuning/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgkuning/)*

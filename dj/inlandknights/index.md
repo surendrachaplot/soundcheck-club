@@ -1,6 +1,6 @@
 # Inland Knights
 
-Inland Knights is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Brickworks, Nottingham on Fri, 11 Dec 2026.
+Inland Knights is a House and Deep House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Brickworks, Nottingham on Fri, 11 Dec 2026.
 
 Inland Knights is a house and deep house artist based in United Kingdom, with 39 gigs on soundcheck across Amsterdam, Barcelona, Birmingham and Bristol and 12 more. Often billed alongside Bobby O'Donnell, Buckley and Dan Shake. Next up: The Brickworks, Nottingham on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ Inland Knights is a house and deep house artist based in United Kingdom, with 39
 
 Bobby O'Donnell, Buckley, Dan Shake
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inlandknights/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/inlandknights/)*

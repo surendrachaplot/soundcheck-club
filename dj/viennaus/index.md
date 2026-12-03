@@ -1,6 +1,6 @@
 # Viennaus
 
-Viennaus is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 18 Dec 2026.
+Viennaus is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 18 Dec 2026.
 
 Viennaus is a techno and house artist based in Poland, with 31 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside Dedenia, Edvvin and Mohji. Next up: K-Bar Powiśle, Warsaw on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Viennaus is a techno and house artist based in Poland, with 31 gigs on soundchec
 
 Dedenia, Edvvin, Mohji
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viennaus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/viennaus/)*

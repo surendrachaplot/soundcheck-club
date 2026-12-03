@@ -1,8 +1,8 @@
 # Altinbas
 
-Altinbas is a Techno and House artist with 9 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stereo, Montreal on Fri, 4 Dec 2026.
+Altinbas is a Techno and House artist with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stereo, Montreal on Fri, 4 Dec 2026.
 
-Altinbas is a techno and house artist based in Belgium, with 208 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 65 more. Often billed alongside GiGi FM, Phara and Marie-Julie. Next up: Stereo, Montreal on Fri 4 Dec.
+Altinbas is a techno and house artist based in Belgium, with 209 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 65 more. Often billed alongside GiGi FM, Phara and Marie-Julie. Next up: Stereo, Montreal on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,7 @@ Altinbas is a techno and house artist based in Belgium, with 208 gigs on soundch
 | Sat, 2 Jan 2027 | Berghain / Panorama Bar / Säule | Berlin |
 | Sat, 9 Jan 2027 | Printhouse | Munich |
 | Fri, 15 Jan 2027 | essaim | Paris |
+| Fri, 22 Jan 2027 | CLUB RAUM | Amsterdam |
 
 ## Recently played
 
@@ -33,4 +34,4 @@ Altinbas is a techno and house artist based in Belgium, with 208 gigs on soundch
 
 GiGi FM, Phara, Marie-Julie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/altinbas/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/altinbas/)*

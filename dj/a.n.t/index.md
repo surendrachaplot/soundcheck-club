@@ -1,6 +1,6 @@
 # A.N.T
 
-A.N.T is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
+A.N.T is a Jungle and Garage artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Fri, 4 Dec 2026.
 
 A.N.T is a jungle and garage artist based in United Kingdom, with 52 gigs on soundcheck across London and San Francisco/Oakland. Often billed alongside Marky V, Abby Daze and CITIZEN. Next up: Planet Wax, London on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ A.N.T is a jungle and garage artist based in United Kingdom, with 52 gigs on sou
 
 Marky V, Abby Daze, CITIZEN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a.n.t/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/a.n.t/)*

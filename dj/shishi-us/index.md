@@ -1,6 +1,6 @@
 # Shi Shi
 
-Shi Shi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Thu, 10 Dec 2026.
+Shi Shi is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Thu, 10 Dec 2026.
 
 Shi Shi is a house and club artist based in United States of America, with 41 gigs on soundcheck across Chicago, London, Los Angeles and New York City and 3 more. Often billed alongside Pacer, AceMo and sqip. Next up: The Sound Lounge at Percy, Philadelphia on Thu 10 Dec.
 
@@ -25,4 +25,4 @@ Shi Shi is a house and club artist based in United States of America, with 41 gi
 
 Pacer, AceMo, sqip
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shishi-us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shishi-us/)*

@@ -1,8 +1,8 @@
 # Vilhelm Hasselgren
 
-Vilhelm Hasselgren is a Jungle and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bron, Stockholm on Sat, 5 Dec 2026.
+Vilhelm Hasselgren is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Bron, Stockholm on Sat, 5 Dec 2026.
 
-Vilhelm Hasselgren is a jungle and drum & bass artist based in Sweden, with 9 gigs on soundcheck across Gothenburg, Manchester and Stockholm. Often billed alongside Theomega, Aberrant Electro and DJ Seduce. Next up: Under Bron, Stockholm on Sat 5 Dec.
+Vilhelm Hasselgren is a drum & bass and jungle artist based in Sweden, with 9 gigs on soundcheck across Gothenburg, Manchester and Stockholm. Often billed alongside Theomega, Aberrant Electro and DJ Seduce. Next up: Under Bron, Stockholm on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Vilhelm Hasselgren is a jungle and drum & bass artist based in Sweden, with 9 gi
 
 Theomega, Aberrant Electro, DJ Seduce
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilhelmhasselgren/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vilhelmhasselgren/)*

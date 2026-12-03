@@ -1,6 +1,6 @@
 # Miss Monique
 
-Miss Monique is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Zurich on Fri, 4 Dec 2026.
+Miss Monique is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Zurich on Fri, 4 Dec 2026.
 
 Miss Monique is a techno and house artist based in Ukraine, with 265 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 66 more. Often billed alongside Hugel, Artbat and CamelPhat. Next up: TBA, Zurich on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Miss Monique is a techno and house artist based in Ukraine, with 265 gigs on sou
 
 Hugel, Artbat, CamelPhat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missmonique/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/missmonique/)*

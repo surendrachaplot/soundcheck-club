@@ -1,8 +1,8 @@
 # AGA2L
 
-AGA2L is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 18 Dec 2026.
+AGA2L is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vektor - The Klub, Budapest on Fri, 18 Dec 2026.
 
-AGA2L is a techno and trance artist based in Hungary, with 104 gigs on soundcheck across Belgrade and Budapest. Often billed alongside Indirect Movement, Mankind and Cvrdwell. Next up: Vektor - The Klub, Budapest on Fri 18 Dec.
+AGA2L is a techno and house artist based in Hungary, with 104 gigs on soundcheck across Belgrade and Budapest. Often billed alongside Indirect Movement, Mankind and Cvrdwell. Next up: Vektor - The Klub, Budapest on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ AGA2L is a techno and trance artist based in Hungary, with 104 gigs on soundchec
 
 Indirect Movement, Mankind, Cvrdwell
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aga2l/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aga2l/)*

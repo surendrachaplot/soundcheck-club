@@ -1,8 +1,8 @@
 # Paul Ritch
 
-Paul Ritch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sonorama, Medellin on Fri, 25 Dec 2026.
+Paul Ritch is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sonorama, Medellin on Fri, 25 Dec 2026.
 
-Paul Ritch is a techno and house artist based in France, with 18 gigs on soundcheck across Bogotá, Hong Kong, Lisbon and London and 8 more. Often billed alongside Adrian Hex, STE-VÍ and Secret Raver. Next up: Sonorama, Medellin on Fri 25 Dec.
+Paul Ritch is a techno and house artist based in France, with 18 gigs on soundcheck across Bogotá, Hong Kong, Lisbon and London and 8 more. Often billed alongside Adrian Hex, Secret Raver and STE-VÍ. Next up: Sonorama, Medellin on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Paul Ritch is a techno and house artist based in France, with 18 gigs on soundch
 
 ## Shares bills with
 
-Adrian Hex, STE-VÍ, Secret Raver
+Adrian Hex, Secret Raver, STE-VÍ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulritch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulritch/)*

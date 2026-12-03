@@ -1,6 +1,6 @@
 # Berg
 
-Berg is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
+Berg is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Inkonst, Malmo on Sat, 12 Dec 2026.
 
 Berg is a techno and psytrance artist based in Germany, with 10 gigs on soundcheck across Cologne, Freiburg, London and Malmo and 4 more. Often billed alongside Liquid Soul, Astrix and Agents Of Time. Next up: Inkonst, Malmo on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Berg is a techno and psytrance artist based in Germany, with 10 gigs on soundche
 
 Liquid Soul, Astrix, Agents Of Time
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berg/)*

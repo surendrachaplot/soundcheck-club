@@ -1,6 +1,6 @@
 # Abn - P2z
 
-Abn - P2z is a Deep House and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cômerie, Marseille on Sat, 12 Dec 2026.
+Abn - P2z is a Deep House and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cômerie, Marseille on Sat, 12 Dec 2026.
 
 Abn - P2z is a deep house and ambient artist based in France, with 6 gigs on soundcheck across Marseille and Paris. Often billed alongside P2z, Deep Tears On Clamart and Ben Kaczor. Next up: La Cômerie, Marseille on Sat 12 Dec.
 
@@ -22,4 +22,4 @@ Abn - P2z is a deep house and ambient artist based in France, with 6 gigs on sou
 
 P2z, Deep Tears On Clamart, Ben Kaczor
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abn-p2z/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/abn-p2z/)*

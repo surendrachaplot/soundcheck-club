@@ -1,8 +1,8 @@
 # Wittes
 
-Wittes is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OST, Berlin on Sat, 12 Dec 2026.
+Wittes is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OST, Berlin on Sat, 12 Dec 2026.
 
-Wittes is a techno and jungle artist based in Germany, with 26 gigs on soundcheck across Berlin, Dublin, Oslo and Seoul and 2 more. Often billed alongside DJ KILLING, Miley Serious and Soultrain MC. Next up: OST, Berlin on Sat 12 Dec.
+Wittes is a techno and house artist based in Germany, with 26 gigs on soundcheck across Berlin, Dublin, Oslo and Seoul and 2 more. Often billed alongside DJ KILLING, Miley Serious and Soultrain MC. Next up: OST, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Wittes is a techno and jungle artist based in Germany, with 26 gigs on soundchec
 
 DJ KILLING, Miley Serious, Soultrain MC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wittes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wittes/)*

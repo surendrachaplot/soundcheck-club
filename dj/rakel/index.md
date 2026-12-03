@@ -1,8 +1,8 @@
 # Rakel
 
-Rakel is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bridge 48, Barcelona on Sat, 5 Dec 2026.
+Rakel is a Minimal Techno and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bridge 48, Barcelona on Sat, 5 Dec 2026.
 
-Rakel is a techno and minimal techno artist based in Spain, with 8 gigs on soundcheck across Barcelona and Lisbon. Often billed alongside Casteh, Diffuse Reality and Dj Cherry. Next up: Bridge 48, Barcelona on Sat 5 Dec.
+Rakel is a minimal techno and techno artist based in Spain, with 8 gigs on soundcheck across Barcelona and Lisbon. Often billed alongside Casteh, Diffuse Reality and Dj Cherry. Next up: Bridge 48, Barcelona on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Rakel is a techno and minimal techno artist based in Spain, with 8 gigs on sound
 
 Casteh, Diffuse Reality, Dj Cherry
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakel/)*

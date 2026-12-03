@@ -1,6 +1,6 @@
 # Studio 1111
 
-Studio 1111 is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Keyhole: Yung Prado B2B Kean Farrar, Ojos de miel" on Sat, 5 Dec 2026.
+Studio 1111 is a music venue in Berlin with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Keyhole: Yung Prado B2B Kean Farrar, Ojos de miel" on Sat, 5 Dec 2026.
 
 Studio 1111 is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, with line-ups including 0neo, Kean Farrar, MRWIZE and Ojos de miel and 2 more. See dates, start times and who's playing. Potsdamer Str. 96 10785 Berlin.
 
@@ -15,4 +15,4 @@ Studio 1111 is a music venue in Berlin listed on soundcheck. 2 upcoming gigs, wi
 
 Potsdamer Str. 96 10785 Berlin, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/studio-1111/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/studio-1111/)*

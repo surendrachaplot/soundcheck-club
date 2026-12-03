@@ -1,8 +1,8 @@
 # MIRA 新伝統
 
-MIRA 新伝統 is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+MIRA 新伝統 is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-MIRA 新伝統 is a bass and club artist based in Japan, with 16 gigs on soundcheck across Athens, Berlin, Manchester and Paris and 2 more. Often billed alongside Anna Vs June, Casey MQ and NYYYCOL. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+MIRA 新伝統 is a bass and breakbeat artist based in Japan, with 16 gigs on soundcheck across Athens, Berlin, Manchester and Paris and 2 more. Often billed alongside Anna Vs June, Casey MQ and fatalism. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MIRA 新伝統 is a bass and club artist based in Japan, with 16 gigs on soundch
 
 ## Shares bills with
 
-Anna Vs June, Casey MQ, NYYYCOL
+Anna Vs June, Casey MQ, fatalism
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mira-jp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mira-jp/)*

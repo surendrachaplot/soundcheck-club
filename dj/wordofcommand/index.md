@@ -1,8 +1,8 @@
 # Word of Command
 
-Word of Command is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Copenhagen on Sat, 12 Dec 2026.
+Word of Command is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Copenhagen on Sat, 12 Dec 2026.
 
-Word of Command is a techno and house artist based in United States of America, with 85 gigs on soundcheck across Austin, Barcelona, Berlin and Chicago and 10 more. Often billed alongside DJ Clone, Sevyn 0000 and flirty800. Next up: TBA, Copenhagen on Sat 12 Dec.
+Word of Command is a techno and house artist based in United States of America, with 85 gigs on soundcheck across Austin, Barcelona, Berlin and Chicago and 10 more. Often billed alongside DJ Clone, flirty800 and Sevyn 0000. Next up: TBA, Copenhagen on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Word of Command is a techno and house artist based in United States of America, 
 
 ## Shares bills with
 
-DJ Clone, Sevyn 0000, flirty800
+DJ Clone, flirty800, Sevyn 0000
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wordofcommand/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wordofcommand/)*

@@ -1,8 +1,8 @@
 # Jennifer Walton
 
-Jennifer Walton is a Experimental and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 28 Jan 2027.
+Jennifer Walton is a Experimental and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Berghain | Panorama Bar | Säule, Berlin on Thu, 28 Jan 2027.
 
-Jennifer Walton is an experimental and club artist based in United Kingdom, with 32 gigs on soundcheck across Berlin, Glasgow, Liverpool and London and 6 more. Often billed alongside aya, 96 Back and Microplastics. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 28 Jan.
+Jennifer Walton is an experimental and bass artist based in United Kingdom, with 32 gigs on soundcheck across Berlin, Glasgow, Liverpool and London and 6 more. Often billed alongside aya, 96 Back and Microplastics. Next up: Berghain | Panorama Bar | Säule, Berlin on Thu 28 Jan.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Jennifer Walton is an experimental and club artist based in United Kingdom, with
 
 aya, 96 Back, Microplastics
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenniferwalton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jenniferwalton/)*

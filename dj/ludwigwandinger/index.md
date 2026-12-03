@@ -1,8 +1,8 @@
 # Ludwig Wandinger
 
-Ludwig Wandinger is a Experimental and IDM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Silent Green, Berlin on Fri, 11 Dec 2026.
+Ludwig Wandinger is a Experimental and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Silent Green, Berlin on Fri, 11 Dec 2026.
 
-Ludwig Wandinger is an experimental and idm artist based in Germany, with 27 gigs on soundcheck across Basel, Berlin, Bologna and Frankfurt and 1 more. Often billed alongside Yves B Golden, Sara Persico and Dorian Electra. Next up: Silent Green, Berlin on Fri 11 Dec.
+Ludwig Wandinger is an experimental and breakbeat artist based in Germany, with 27 gigs on soundcheck across Basel, Berlin, Bologna and Frankfurt and 1 more. Often billed alongside Yves B Golden, Sara Persico and Dorian Electra. Next up: Silent Green, Berlin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Ludwig Wandinger is an experimental and idm artist based in Germany, with 27 gig
 
 Yves B Golden, Sara Persico, Dorian Electra
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ludwigwandinger/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ludwigwandinger/)*

@@ -1,6 +1,6 @@
 # Chris Wolter
 
-Chris Wolter is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Schiller Saigon, Ho Chi Minh City on Sat, 19 Dec 2026.
+Chris Wolter is a Techno and Minimal Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Schiller Saigon, Ho Chi Minh City on Sat, 19 Dec 2026.
 
 Chris Wolter is a techno and minimal techno artist based in Vietnam, with 14 gigs on soundcheck across Ho Chi Minh City and Vietnam. Often billed alongside Moth1, B.A.X. and 1DAN. Next up: Schiller Saigon, Ho Chi Minh City on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Chris Wolter is a techno and minimal techno artist based in Vietnam, with 14 gig
 
 Moth1, B.A.X., 1DAN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chriswolter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chriswolter/)*

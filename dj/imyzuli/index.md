@@ -1,8 +1,8 @@
 # imyzuli
 
-imyzuli is a Experimental and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
+imyzuli is a Experimental and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Wed, 16 Dec 2026.
 
-imyzuli is an experimental and pop artist based in United Kingdom, with 8 gigs on soundcheck across London and Manchester. Often billed alongside Unit YoRHa, sparrows and Akamwave. Next up: The White Hotel, Manchester on Wed 16 Dec.
+imyzuli is an experimental and electro artist based in United Kingdom, with 8 gigs on soundcheck across London and Manchester. Often billed alongside sparrows, Unit YoRHa and Akamwave. Next up: The White Hotel, Manchester on Wed 16 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ imyzuli is an experimental and pop artist based in United Kingdom, with 8 gigs o
 
 ## Shares bills with
 
-Unit YoRHa, sparrows, Akamwave
+sparrows, Unit YoRHa, Akamwave
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imyzuli/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/imyzuli/)*

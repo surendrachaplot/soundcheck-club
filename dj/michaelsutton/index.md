@@ -1,6 +1,6 @@
 # Michael Sutton
 
-Michael Sutton is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Halo, Cape Town on Sat, 5 Dec 2026.
+Michael Sutton is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Halo, Cape Town on Sat, 5 Dec 2026.
 
 Michael Sutton is a house and deep house artist based in South Africa, with 35 gigs on soundcheck across Barcelona, Cape Town and Ibiza. Often billed alongside Kanedo, 2lani The Warrior and ALDAVE. Next up: Halo, Cape Town on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Michael Sutton is a house and deep house artist based in South Africa, with 35 g
 
 Kanedo, 2lani The Warrior, ALDAVE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelsutton/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/michaelsutton/)*

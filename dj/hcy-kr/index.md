@@ -1,6 +1,6 @@
 # hcy.
 
-hcy. is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
+hcy. is a Techno and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Stoked&stoned, Seoul on Mon, 30 Nov 2026.
 
 hcy. is a techno and house artist based in South Korea, with 68 gigs on soundcheck across Seoul. Often billed alongside Sunghoon, Xanexx and Ve Bogel. Next up: Stoked&stoned, Seoul on Mon 30 Nov.
 
@@ -28,4 +28,4 @@ hcy. is a techno and house artist based in South Korea, with 68 gigs on soundche
 
 Sunghoon, Xanexx, Ve Bogel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hcy-kr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hcy-kr/)*

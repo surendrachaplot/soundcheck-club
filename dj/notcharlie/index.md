@@ -1,8 +1,8 @@
 # Not Charlie
 
-Not Charlie is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Doggy Klœb, Malaga on Fri, 1 Jan 2027.
+Not Charlie is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Doggy Klœb, Malaga on Fri, 1 Jan 2027.
 
-Not Charlie is a techno and experimental artist based in Spain, with 10 gigs on soundcheck across Barcelona, Berlin, Dortmund / Essen and Düsseldorf and 2 more. Often billed alongside 9LALEY, Amaro (ES) and Anuli. Next up: Doggy Klœb, Malaga on Fri 1 Jan.
+Not Charlie is a techno and club artist based in Spain, with 10 gigs on soundcheck across Barcelona, Berlin, Dortmund / Essen and Düsseldorf and 2 more. Often billed alongside 9LALEY, Amaro (ES) and Anuli. Next up: Doggy Klœb, Malaga on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Not Charlie is a techno and experimental artist based in Spain, with 10 gigs on 
 
 9LALEY, Amaro (ES), Anuli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notcharlie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notcharlie/)*

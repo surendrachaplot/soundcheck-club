@@ -1,13 +1,14 @@
 # Ryu
 
-Ryu is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Namba Hatch, Osaka on Thu, 24 Dec 2026.
+Ryu is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Sat, 19 Dec 2026.
 
-Ryu is a house and techno artist based in China, with 21 gigs on soundcheck across Amsterdam, Krakow, Los Angeles and Osaka and 2 more. Often billed alongside KONDO Mitsuo, yu-more and DJ B2B. Next up: Namba Hatch, Osaka on Thu 24 Dec.
+Ryu is a house and techno artist based in China, with 22 gigs on soundcheck across Amsterdam, Krakow, Los Angeles and Osaka and 3 more. Often billed alongside KONDO Mitsuo, yu-more and aqtagawa. Next up: Fuchs2, Prague on Sat 19 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 19 Dec 2026 | Fuchs2 | Prague |
 | Thu, 24 Dec 2026 | Namba Hatch | Osaka |
 
 ## Recently played
@@ -23,6 +24,6 @@ Ryu is a house and techno artist based in China, with 21 gigs on soundcheck acro
 
 ## Shares bills with
 
-KONDO Mitsuo, yu-more, DJ B2B
+KONDO Mitsuo, yu-more, aqtagawa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryu-1-ch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryu-1-ch/)*

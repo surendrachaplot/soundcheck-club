@@ -1,14 +1,15 @@
 # Pergo
 
-Pergo is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 6 Dec 2026.
+Pergo is a Techno and Club artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Para Klub Beograd, Belgrade on Sun, 6 Dec 2026.
 
-Pergo is a techno and club artist based in Spain, with 23 gigs on soundcheck across Barcelona, Belgrade, Madrid and Malaga and 5 more. Often billed alongside Anna Jevills, Horacio Cruz and Vibrations of Gravity. Next up: Para Klub Beograd, Belgrade on Sun 6 Dec.
+Pergo is a techno and club artist based in Spain, with 24 gigs on soundcheck across Barcelona, Belgrade, Madrid and Malaga and 5 more. Often billed alongside Anna Jevills, Horacio Cruz and JAIROSKUN. Next up: Para Klub Beograd, Belgrade on Sun 6 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sun, 6 Dec 2026 | Para Klub Beograd | Belgrade |
+| Thu, 24 Dec 2026 | The Bassement | Madrid |
 | Thu, 31 Dec 2026 | DETROIT CLUB | Barcelona |
 | Sat, 30 Jan 2027 | Fabrik | Madrid |
 
@@ -25,6 +26,6 @@ Pergo is a techno and club artist based in Spain, with 23 gigs on soundcheck acr
 
 ## Shares bills with
 
-Anna Jevills, Horacio Cruz, Vibrations of Gravity
+Anna Jevills, Horacio Cruz, JAIROSKUN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pergo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pergo/)*

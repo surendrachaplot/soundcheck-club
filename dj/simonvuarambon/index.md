@@ -1,6 +1,6 @@
 # Simon Vuarambon
 
-Simon Vuarambon is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Bosques Cacheuta, Mendoza, Argentina on Sat, 5 Dec 2026.
+Simon Vuarambon is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Bosques Cacheuta, Mendoza, Argentina on Sat, 5 Dec 2026.
 
 Simon Vuarambon is a progressive house and deep house artist based in Switzerland, with 80 gigs on soundcheck across Amsterdam, Argentina, Barcelona and Berlin and 29 more. Often billed alongside Guy Mantzur, John Digweed and Henry Saiz. Next up: TBA - Bosques Cacheuta, Mendoza, Argentina on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Simon Vuarambon is a progressive house and deep house artist based in Switzerlan
 
 Guy Mantzur, John Digweed, Henry Saiz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonvuarambon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/simonvuarambon/)*

@@ -1,6 +1,6 @@
 # Rabent
 
-Rabent is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Moog Club, Barcelona on Fri, 4 Dec 2026.
+Rabent is a Techno and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Moog Club, Barcelona on Fri, 4 Dec 2026.
 
 Rabent is a techno and electronica artist based in Spain, with 58 gigs on soundcheck across Barcelona. Often billed alongside Eybel, KARELBLADE and NAUAL. Next up: Moog Club, Barcelona on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Rabent is a techno and electronica artist based in Spain, with 58 gigs on soundc
 
 Eybel, KARELBLADE, NAUAL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rabent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rabent/)*

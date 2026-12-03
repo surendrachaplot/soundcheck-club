@@ -1,6 +1,6 @@
 # The Foundry
 
-The Foundry is a music venue in San Francisco/Oakland with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Mija, Just Tosh" on Thu, 3 Dec 2026.
+The Foundry is a music venue in San Francisco/Oakland with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Mija, Just Tosh" on Thu, 3 Dec 2026.
 
 The Foundry is a music venue in San Francisco/Oakland listed on soundcheck. 4 upcoming gigs, with line-ups including Arreola Grande, Beverly Chills, flirty800 and Josh Steers and 2 more. See dates, start times and who's playing. 1425 Folsom St, San Francisco, CA 94103.
 
@@ -17,4 +17,4 @@ The Foundry is a music venue in San Francisco/Oakland listed on soundcheck. 4 up
 
 1425 Folsom St, San Francisco, CA 94103, San Francisco/Oakland
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-foundry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/the-foundry/)*

@@ -1,8 +1,8 @@
 # Bob Sinclar
 
-Bob Sinclar is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Happy Bay Beach, Saint-martin on Wed, 17 Mar 2027.
+Bob Sinclar is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Happy Bay Beach, Saint-martin on Wed, 17 Mar 2027.
 
-Bob Sinclar is a house and electro artist based in France, with 49 gigs on soundcheck across Barcelona, Bordeaux, Chicago and Dubai and 17 more. Often billed alongside DJ Gregory, DJ Yellow and DJ Cam. Next up: Happy Bay Beach, Saint Martin on Wed 17 Mar.
+Bob Sinclar is a house and electro artist based in France, with 49 gigs on soundcheck across Barcelona, Bordeaux, Chicago and Dubai and 17 more. Often billed alongside DJ Gregory, DJ Yellow and David Guetta. Next up: Happy Bay Beach, Saint Martin on Wed 17 Mar.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Bob Sinclar is a house and electro artist based in France, with 49 gigs on sound
 
 ## Shares bills with
 
-DJ Gregory, DJ Yellow, DJ Cam
+DJ Gregory, DJ Yellow, David Guetta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobsinclar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobsinclar/)*

@@ -1,8 +1,8 @@
 # C Razey
 
-C Razey is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
+C Razey is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ://about blank, Berlin on Fri, 4 Dec 2026.
 
-C Razey is a techno and trance artist based in Poland, with 23 gigs on soundcheck across Berlin, Bratislava and Krakow. Often billed alongside Aetha, RAJZ and outta_8. Next up: ://about blank, Berlin on Fri 4 Dec.
+C Razey is a techno and industrial artist based in Poland, with 23 gigs on soundcheck across Berlin, Bratislava and Krakow. Often billed alongside Aetha, outta_8 and RAJZ. Next up: ://about blank, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ C Razey is a techno and trance artist based in Poland, with 23 gigs on soundchec
 
 ## Shares bills with
 
-Aetha, RAJZ, outta_8
+Aetha, outta_8, RAJZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/crazey/)*

@@ -1,6 +1,6 @@
 # AIEAIEAIE
 
-AIEAIEAIE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
+AIEAIEAIE is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Canal 54, Geneva on Fri, 11 Dec 2026.
 
 AIEAIEAIE is a techno and trance artist based in Switzerland, with 8 gigs on soundcheck across Geneva and Lausanne. Often billed alongside Rebelo, picchu and Ecar. Next up: Canal 54, Geneva on Fri 11 Dec.
 
@@ -24,4 +24,4 @@ AIEAIEAIE is a techno and trance artist based in Switzerland, with 8 gigs on sou
 
 Rebelo, picchu, Ecar
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aieaieaie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aieaieaie/)*

@@ -1,8 +1,8 @@
 # keha
 
-keha is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Das Werk, Vienna on Fri, 18 Dec 2026.
+keha is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Das Werk, Vienna on Fri, 18 Dec 2026.
 
-keha is a trance and techno artist based in Austria, with 30 gigs on soundcheck across Nürnberg and Vienna. Often billed alongside Joey, Crystal O and KILIÅN. Next up: Das Werk, Vienna on Fri 18 Dec.
+keha is a techno and trance artist based in Austria, with 30 gigs on soundcheck across Nürnberg and Vienna. Often billed alongside Joey, Crystal O and KILIÅN. Next up: Das Werk, Vienna on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ keha is a trance and techno artist based in Austria, with 30 gigs on soundcheck 
 
 Joey (2), Crystal O, KILIÅN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/keha/)*

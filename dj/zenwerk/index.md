@@ -1,8 +1,8 @@
 # zenwerk
 
-zenwerk is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Fri, 25 Dec 2026.
+zenwerk is a Tech House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Fri, 25 Dec 2026.
 
-zenwerk is a tech house and techno artist based in Poland, with 60 gigs on soundcheck across Dresden, Krakow, Lisbon and Poznan and 1 more. Often billed alongside aist (LT), zuzaeksperyment and Helga. Next up: Mastak, Warsaw on Fri 25 Dec.
+zenwerk is a tech house and techno artist based in Poland, with 60 gigs on soundcheck across Dresden, Krakow, Lisbon and Poznan and 1 more. Often billed alongside aist (LT), zuzaeksperyment and anke schön. Next up: Mastak, Warsaw on Fri 25 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ zenwerk is a tech house and techno artist based in Poland, with 60 gigs on sound
 
 ## Shares bills with
 
-aist (LT), zuzaeksperyment, Helga
+aist (LT), zuzaeksperyment, anke schön
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zenwerk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zenwerk/)*

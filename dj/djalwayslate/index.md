@@ -1,6 +1,6 @@
 # DJ Alwayslate
 
-DJ Alwayslate is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Elastica, Vilnius on Fri, 4 Dec 2026.
+DJ Alwayslate is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Elastica, Vilnius on Fri, 4 Dec 2026.
 
 DJ Alwayslate is a house and techno artist based in Lithuania, with 21 gigs on soundcheck across Lithuania and Vilnius. Often billed alongside Valdagger, SOUL FOOD and BIG BOI. Next up: Elastica, Vilnius on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ DJ Alwayslate is a house and techno artist based in Lithuania, with 21 gigs on s
 
 Valdagger, SOUL FOOD, BIG BOI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djalwayslate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djalwayslate/)*

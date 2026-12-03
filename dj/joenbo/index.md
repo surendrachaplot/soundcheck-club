@@ -1,8 +1,8 @@
 # Joe NBO
 
-Joe NBO is a Afro House and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
+Joe NBO is a Afro House and Afrobeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
 
-Joe NBO is an afro house and jungle artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Alcemist, Chanel Carmichael and Serial Killaz. Next up: Ministry Of Sound, London on Thu 31 Dec.
+Joe NBO is an afro house and afrobeat artist based in United Kingdom, with 10 gigs on soundcheck across London. Often billed alongside Alcemist, Chanel Carmichael and Serial Killaz. Next up: Ministry Of Sound, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Joe NBO is an afro house and jungle artist based in United Kingdom, with 10 gigs
 
 Alcemist, Chanel Carmichael, Serial Killaz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joenbo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joenbo/)*

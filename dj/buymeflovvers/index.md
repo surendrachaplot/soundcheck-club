@@ -1,6 +1,6 @@
 # BUYMEFLOVVERS
 
-BUYMEFLOVVERS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
+BUYMEFLOVVERS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
 
 BUYMEFLOVVERS is a techno and industrial artist based in Canada, with 34 gigs on soundcheck across Montreal, Quebec City and Toronto. Often billed alongside ucanquit, D.Blavatsky and Karscher. Next up: Bar Datcha, Montreal on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ BUYMEFLOVVERS is a techno and industrial artist based in Canada, with 34 gigs on
 
 ucanquit, D.Blavatsky, Karscher
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buymeflovvers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/buymeflovvers/)*

@@ -1,8 +1,8 @@
 # digidaria
 
-digidaria is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
+digidaria is a Electronica and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Uus Laine, Tallinn on Fri, 4 Dec 2026.
 
-digidaria is a minimal and electronica artist based in Estonia, with 5 gigs on soundcheck across Berlin and Tallinn. Often billed alongside Dharma Doom, Arto and Buttechno. Next up: Uus Laine, Tallinn on Fri 4 Dec.
+digidaria is an electronica and minimal artist based in Estonia, with 5 gigs on soundcheck across Berlin and Tallinn. Often billed alongside Dharma Doom, adobeprincess and Arto. Next up: Uus Laine, Tallinn on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ digidaria is a minimal and electronica artist based in Estonia, with 5 gigs on s
 
 ## Shares bills with
 
-Dharma Doom, Arto, Buttechno
+Dharma Doom, adobeprincess, Arto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/digidaria/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/digidaria/)*

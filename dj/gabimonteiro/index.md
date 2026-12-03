@@ -1,8 +1,8 @@
 # Gabi Monteiro
 
-Gabi Monteiro is a Reggaeton and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
+Gabi Monteiro is a Afrobeat and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
 
-Gabi Monteiro is a reggaeton and baile funk artist based in Brazil, with 15 gigs on soundcheck across Berlin and Hamburg. Often billed alongside kimbwazo, ARN4L2 and Acid.Foxy. Next up: ÆDEN, Berlin on Fri 4 Dec.
+Gabi Monteiro is an afrobeat and baile funk artist based in Brazil, with 15 gigs on soundcheck across Berlin and Hamburg. Often billed alongside kimbwazo, _hiø and Acid.Foxy. Next up: ÆDEN, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Gabi Monteiro is a reggaeton and baile funk artist based in Brazil, with 15 gigs
 
 ## Shares bills with
 
-kimbwazo, ARN4L2, Acid.Foxy
+kimbwazo, _hiø, Acid.Foxy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabimonteiro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabimonteiro/)*

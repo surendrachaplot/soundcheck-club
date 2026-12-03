@@ -1,14 +1,15 @@
 # Konstantin Sibold
 
-Konstantin Sibold is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at INPUT High Fidelity Dance Club, Barcelona on Fri, 11 Dec 2026.
+Konstantin Sibold is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at INPUT High Fidelity Dance Club, Barcelona on Fri, 11 Dec 2026.
 
-Konstantin Sibold is a techno and house artist based in Germany, with 132 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 47 more. Often billed alongside Kevin de Vries, Bart Skils and Adam Beyer. Next up: INPUT High Fidelity Dance Club, Barcelona on Fri 11 Dec.
+Konstantin Sibold is a techno and house artist based in Germany, with 133 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 47 more. Often billed alongside Kevin de Vries, Bart Skils and Adam Beyer. Next up: INPUT High Fidelity Dance Club, Barcelona on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | INPUT High Fidelity Dance Club | Barcelona |
+| Thu, 24 Dec 2026 | Kowalski | Stuttgart |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Konstantin Sibold is a techno and house artist based in Germany, with 132 gigs o
 
 Kevin de Vries, Bart Skils, Adam Beyer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konstantinsibold/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/konstantinsibold/)*

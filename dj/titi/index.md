@@ -1,8 +1,8 @@
 # TiTi
 
-TiTi is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pavilhão Carlos Lopes, Lisbon on Sat, 19 Dec 2026.
+TiTi is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pavilhão Carlos Lopes, Lisbon on Sat, 19 Dec 2026.
 
-TiTi is a techno and industrial artist based in China, with 27 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Brussels and 13 more. Often billed alongside BLNK, LIEKS and BØĘRY. Next up: Pavilhão Carlos Lopes, Lisbon on Sat 19 Dec.
+TiTi is a techno and hardcore artist based in China, with 27 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Brussels and 13 more. Often billed alongside BLNK, LIEKS and BØĘRY. Next up: Pavilhão Carlos Lopes, Lisbon on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ TiTi is a techno and industrial artist based in China, with 27 gigs on soundchec
 
 BLNK, LIEKS, BØĘRY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/titi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/titi/)*

@@ -1,6 +1,6 @@
 # Tom Trago
 
-Tom Trago is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Say No More Madrid, Madrid on Fri, 4 Dec 2026.
+Tom Trago is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Say No More Madrid, Madrid on Fri, 4 Dec 2026.
 
 Tom Trago is a house and techno artist based in Netherlands, with 143 gigs on soundcheck across Adelaide, Amsterdam, Auckland and Bali and 27 more. Often billed alongside BELLA (NL), David Vunk and Carlos Valdes. Next up: Say No More Madrid, Madrid on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Tom Trago is a house and techno artist based in Netherlands, with 143 gigs on so
 
 BELLA (NL), David Vunk, Carlos Valdes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomtrago/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomtrago/)*

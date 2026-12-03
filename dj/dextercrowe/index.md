@@ -1,6 +1,6 @@
 # Dexter Crowe
 
-Dexter Crowe is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NWHR, Montreal on Fri, 4 Dec 2026.
+Dexter Crowe is a Deep House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NWHR, Montreal on Fri, 4 Dec 2026.
 
 Dexter Crowe is a deep house and progressive house artist based in Australia, with 25 gigs on soundcheck across Berlin, Dresden, Montreal and New York City. Often billed alongside Kora (CA), Guillaume Michaud and Guthrie. Next up: NWHR, Montreal on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Dexter Crowe is a deep house and progressive house artist based in Australia, wi
 
 Kora (CA), Guillaume Michaud, Guthrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dextercrowe/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dextercrowe/)*

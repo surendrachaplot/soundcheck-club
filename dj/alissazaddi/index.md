@@ -1,17 +1,18 @@
 # Alissa Zaddi
 
-Alissa Zaddi is a Club and EBM artist with 1 upcoming gig listed on soundcheck as of Fri, 20 Nov 2026. Next at Geist im Glas, Berlin on Fri, 20 Nov 2026.
+Alissa Zaddi is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kalle Live Neukölln, Berlin on Thu, 10 Dec 2026.
 
-Alissa Zaddi is a club and ebm artist, with 13 gigs on soundcheck across Berlin, Cape Town, Hamburg and Paris. Often billed alongside JADA MORAES, breakdnz and mx.pinky. Next up: Geist im Glas, Berlin on Fri 20 Nov.
+Alissa Zaddi is a bass and club artist, with 14 gigs on soundcheck across Berlin, Cape Town, Hamburg and Paris. Often billed alongside breakdnz, JADA MORAES and mx.pinky. Next up: Kalle Live Neukölln, Berlin on Thu 10 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Fri, 20 Nov 2026 | Geist im Glas | Berlin |
+| Thu, 10 Dec 2026 | Kalle Live Neukölln | Berlin |
 
 ## Recently played
 
+- Geist im Glas, Berlin · Fri, 20 Nov 2026
 - Point Ephémère, Paris · Thu, 25 Jun 2026
 - Mødular., Cape Town · Fri, 12 Dec 2025
 - Fitzroy, Berlin · Fri, 17 Oct 2025
@@ -19,10 +20,9 @@ Alissa Zaddi is a club and ebm artist, with 13 gigs on soundcheck across Berlin,
 - Festsaal Kreuzberg, Berlin · Sat, 14 Jun 2025
 - Mojo, Hamburg · Sat, 26 Apr 2025
 - OXI, Berlin · Sat, 15 Feb 2025
-- 90mil, Berlin · Fri, 13 Sept 2024
 
 ## Shares bills with
 
-JADA MORAES, breakdnz, mx.pinky
+breakdnz, JADA MORAES, mx.pinky
 
-*Updated Fri, 20 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/alissazaddi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alissazaddi/)*

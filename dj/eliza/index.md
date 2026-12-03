@@ -1,8 +1,8 @@
 # Eliza
 
-Eliza is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawn Shop, Dublin on Fri, 4 Dec 2026.
+Eliza is a Electro and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawn Shop, Dublin on Fri, 4 Dec 2026.
 
-Eliza is an electro and techno artist based in Ireland, with 52 gigs on soundcheck across Amsterdam, Basel, Berlin and Bristol and 7 more. Often billed alongside Lolz, Maeve O'Neill and Tr One. Next up: Pawn Shop, Dublin on Fri 4 Dec.
+Eliza is an electro and techno artist based in Ireland, with 52 gigs on soundcheck across Amsterdam, Basel, Berlin and Bristol and 7 more. Often billed alongside Maeve O'Neill, Lolz and Tr One. Next up: Pawn Shop, Dublin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Eliza is an electro and techno artist based in Ireland, with 52 gigs on soundche
 
 ## Shares bills with
 
-Lolz, Maeve O'Neill, Tr One
+Maeve O'Neill, Lolz, Tr One
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eliza/)*

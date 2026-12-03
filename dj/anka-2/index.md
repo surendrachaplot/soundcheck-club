@@ -1,8 +1,8 @@
 # ANKA (2)
 
-ANKA (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
+ANKA (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 12 Dec 2026.
 
-ANKA is a techno and house artist based in Germany, with 19 gigs on soundcheck across Hamburg and Leipzig. Often billed alongside genelle, ILOVDADDYZ and clju_2k. Next up: elipamanoke, Leipzig on Sat 12 Dec.
+ANKA is a techno and house artist based in Germany, with 19 gigs on soundcheck across Hamburg and Leipzig. Often billed alongside genelle, clju_2k and ILOVDADDYZ. Next up: elipamanoke, Leipzig on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ANKA is a techno and house artist based in Germany, with 19 gigs on soundcheck a
 
 ## Shares bills with
 
-genelle, ILOVDADDYZ, clju_2k
+genelle, clju_2k, ILOVDADDYZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anka-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anka-2/)*

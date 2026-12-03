@@ -1,6 +1,6 @@
 # Dylan Fogarty
 
-Dylan Fogarty is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frame, Dublin on Sat, 19 Dec 2026.
+Dylan Fogarty is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Frame, Dublin on Sat, 19 Dec 2026.
 
 Dylan Fogarty is a techno and house artist based in Ireland, with 131 gigs on soundcheck across Aberdeen, Amsterdam, Belfast and Belgrade and 33 more. Often billed alongside CULT, Antigone and MEJMI. Next up: Frame, Dublin on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Dylan Fogarty is a techno and house artist based in Ireland, with 131 gigs on so
 
 CULT, Antigone, MEJMI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanfogarty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dylanfogarty/)*

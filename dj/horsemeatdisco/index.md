@@ -1,25 +1,25 @@
 # Horse Meat Disco
 
-Horse Meat Disco is a House and Disco artist with 18 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
+Horse Meat Disco is a House and Disco artist with 23 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SWG3, Glasgow on Sat, 5 Dec 2026.
 
-Horse Meat Disco is a house and disco artist based in United Kingdom, with 433 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 67 more. Often billed alongside Luke Howard, James Hillard and Severino. Next up: SWG3, Glasgow on Sat 5 Dec.
+Horse Meat Disco is a house and disco artist based in United Kingdom, with 438 gigs on soundcheck across Amsterdam, Antwerp, Athens and Atlanta and 67 more. Often billed alongside Luke Howard, James Hillard and Severino. Next up: SWG3, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | SWG3 | Glasgow |
+| Sun, 6 Dec 2026 | The Eagle | London |
 | Fri, 11 Dec 2026 | smartbar | Chicago |
+| Sun, 13 Dec 2026 | The Eagle | London |
 | Fri, 18 Dec 2026 | Sala Villanos | Madrid |
+| Sun, 20 Dec 2026 | The Eagle | London |
 | Sat, 26 Dec 2026 | Lux Fragil | Lisbon |
+| Sun, 27 Dec 2026 | The Eagle | London |
 | Thu, 31 Dec 2026 | Outernet Live | London |
 | Thu, 31 Dec 2026 | Baltic Market | Liverpool |
 | Fri, 1 Jan 2027 | The Great Northern | San Francisco/Oakland |
 | Fri, 1 Jan 2027 | Patterns | Brighton |
-| Sun, 3 Jan 2027 | Museu do Amanhã | Rio de Janeiro |
-| Sat, 16 Jan 2027 | MAD Club Live | Miami |
-| Fri, 29 Jan 2027 | THE OTHER SIDE | Amsterdam |
-| Sat, 27 Feb 2027 | Albert Hall | Manchester |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ Horse Meat Disco is a house and disco artist based in United Kingdom, with 433 g
 
 Luke Howard, James Hillard, Severino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horsemeatdisco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/horsemeatdisco/)*

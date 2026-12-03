@@ -1,6 +1,6 @@
 # Tobi Neumann
 
-Tobi Neumann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
+Tobi Neumann is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Gate, Berlin on Sat, 19 Dec 2026.
 
 Tobi Neumann is a house and techno artist based in Germany, with 66 gigs on soundcheck across Basel, Berlin, Brussels and Cologne and 15 more. Often billed alongside Britta Arnold, Chris Di Perri and Maurizio Schmitz. Next up: Golden Gate, Berlin on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Tobi Neumann is a house and techno artist based in Germany, with 66 gigs on soun
 
 Britta Arnold, Chris Di Perri, Maurizio Schmitz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tobineumann/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tobineumann/)*

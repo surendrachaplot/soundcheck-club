@@ -1,8 +1,8 @@
 # AARON SEVILLA
 
-AARON SEVILLA is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
+AARON SEVILLA is a Afro House and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Uruguay on Mon, 21 Dec 2026.
 
-AARON SEVILLA is an afro house and house artist based in Mexico, with 84 gigs on soundcheck across Athens, Bali, Barcelona and Bogotá and 21 more. Often billed alongside Claudia León, Hugel and Miss Monique. Next up: TBA, Uruguay on Mon 21 Dec.
+AARON SEVILLA is an afro house and house artist based in Mexico, with 84 gigs on soundcheck across Athens, Bali, Barcelona and Bogotá and 21 more. Often billed alongside Claudia León, Hugel and MËSTIZA. Next up: TBA, Uruguay on Mon 21 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ AARON SEVILLA is an afro house and house artist based in Mexico, with 84 gigs on
 
 ## Shares bills with
 
-Claudia León, Hugel, Miss Monique
+Claudia León, Hugel, MËSTIZA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronsevilla/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aaronsevilla/)*

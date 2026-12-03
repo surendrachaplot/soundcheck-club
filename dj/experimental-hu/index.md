@@ -1,8 +1,8 @@
 # Experimental
 
-Experimental is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at the inner circle vienna / wien, Vienna on Sat, 5 Dec 2026.
+Experimental is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at the inner circle vienna / wien, Vienna on Sat, 5 Dec 2026.
 
-Experimental is an experimental and techno artist based in Hungary, with 11 gigs on soundcheck across Berlin, Brussels, Canberra and Denver and 3 more. Often billed alongside Drone (UK), Above The Shoulders and Bass. Next up: the inner circle vienna / wien, Vienna on Sat 5 Dec.
+Experimental is an experimental and techno artist based in Hungary, with 11 gigs on soundcheck across Berlin, Brussels, Canberra and Denver and 3 more. Often billed alongside Drone (UK), Above The Shoulders and aehm. Next up: the inner circle vienna / wien, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Experimental is an experimental and techno artist based in Hungary, with 11 gigs
 
 ## Shares bills with
 
-Drone (UK), Above The Shoulders, Bass
+Drone (UK), Above The Shoulders, aehm
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/experimental-hu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/experimental-hu/)*

@@ -1,8 +1,8 @@
 # MAXIM (8)
 
-MAXIM (8) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - ARCH, Tokyo on Sat, 5 Dec 2026.
+MAXIM (8) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - ARCH, Tokyo on Sat, 5 Dec 2026.
 
-MAXIM is a house and electro artist based in Japan, with 27 gigs on soundcheck across Tokyo. Often billed alongside MUNÉO, RUKE and DJ EYELASH. Next up: TBA - ARCH, Tokyo on Sat 5 Dec.
+MAXIM is a house and electro artist based in Japan, with 27 gigs on soundcheck across Tokyo. Often billed alongside MUNÉO, RUKE and crazist. Next up: TBA - ARCH, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ MAXIM is a house and electro artist based in Japan, with 27 gigs on soundcheck a
 
 ## Shares bills with
 
-MUNÉO, RUKE, DJ EYELASH
+MUNÉO, RUKE, crazist
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxim-8/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxim-8/)*

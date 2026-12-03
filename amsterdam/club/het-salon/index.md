@@ -1,6 +1,6 @@
 # Het Salon
 
-Het Salon is a music venue in Amsterdam with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tobana" on Fri, 4 Dec 2026.
+Het Salon is a music venue in Amsterdam with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Tobana" on Fri, 4 Dec 2026.
 
 Het Salon is a music venue in Amsterdam listed on soundcheck. 2 upcoming gigs, with line-ups including Luna Ludmila, Rolmar and Romance Brothers. See dates, start times and who's playing. Condensatorweg 36, 1014 AX Amsterdam.
 
@@ -15,4 +15,4 @@ Het Salon is a music venue in Amsterdam listed on soundcheck. 2 upcoming gigs, w
 
 Condensatorweg 36, 1014 AX Amsterdam, Amsterdam
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/het-salon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/amsterdam/club/het-salon/)*

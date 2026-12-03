@@ -1,14 +1,15 @@
 # C.ru.z
 
-C.ru.z is a Electro and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
+C.ru.z is a Electro and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Seaseaclub Barcelona, Barcelona on Sat, 12 Dec 2026.
 
-C.ru.z is an electro and techno artist based in Argentina, with 32 gigs on soundcheck across Barcelona, Berlin, Bucharest and Florence and 6 more. Often billed alongside Dizzy, DJ Tree and Lumiere. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
+C.ru.z is an electro and techno artist based in Argentina, with 33 gigs on soundcheck across Barcelona, Berlin, Bucharest and Florence and 6 more. Often billed alongside Dizzy, DJ Tree and Lumiere. Next up: Seaseaclub Barcelona, Barcelona on Sat 12 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 12 Dec 2026 | Seaseaclub Barcelona | Barcelona |
+| Fri, 18 Dec 2026 | Core | Madrid |
 | Thu, 31 Dec 2026 | Les Enfants Brillants | Barcelona |
 | Thu, 31 Dec 2026 | TBA | Barcelona |
 | Tue, 5 Jan 2027 | Les Enfants Brillants | Barcelona |
@@ -28,4 +29,4 @@ C.ru.z is an electro and techno artist based in Argentina, with 32 gigs on sound
 
 Dizzy, DJ Tree, Lumiere
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c.ru.z/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c.ru.z/)*

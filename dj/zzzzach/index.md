@@ -1,6 +1,6 @@
 # zzzzach
 
-zzzzach is a Club and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
+zzzzach is a Club and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 4 Dec 2026.
 
 zzzzach is a club and house artist based in United States of America, with 15 gigs on soundcheck across Detroit, Los Angeles, New York City and Washington DC. Often billed alongside Adelaide, Christinathesaintt and Elysian. Next up: Paragon, New York City on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ zzzzach is a club and house artist based in United States of America, with 15 gi
 
 Adelaide (1), Christinathesaintt, Elysian (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zzzzach/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zzzzach/)*

@@ -1,6 +1,6 @@
 # LIL RISK
 
-LIL RISK is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
+LIL RISK is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Sun, 6 Dec 2026.
 
 LIL RISK is a club and techno artist based in United States of America, with 31 gigs on soundcheck across Berlin, Hong Kong, Leipzig and Los Angeles and 1 more. Often billed alongside Amowia, Hyperaktivist and Kikelomo. Next up: Fitzroy, Berlin on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ LIL RISK is a club and techno artist based in United States of America, with 31 
 
 Amowia, Hyperaktivist, Kikelomo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilrisk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilrisk/)*

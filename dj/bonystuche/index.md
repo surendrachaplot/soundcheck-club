@@ -1,6 +1,6 @@
 # Bony Stuche
 
-Bony Stuche is a House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Casa Amante Club, Madrid on Tue, 8 Dec 2026.
+Bony Stuche is a House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Casa Amante Club, Madrid on Tue, 8 Dec 2026.
 
 Bony Stuche is a house artist, with 7 gigs on soundcheck across Madrid. Often billed alongside Kamboya, Ctrls and Finesse. Next up: Casa Amante Club, Madrid on Tue 8 Dec.
 
@@ -23,4 +23,4 @@ Bony Stuche is a house artist, with 7 gigs on soundcheck across Madrid. Often bi
 
 Kamboya, Ctrls, Finesse
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonystuche/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bonystuche/)*

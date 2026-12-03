@@ -1,8 +1,8 @@
 # Space Cowboy
 
-Space Cowboy is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Funk Club, Zagreb on Sat, 5 Dec 2026.
+Space Cowboy is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Funk Club, Zagreb on Sat, 5 Dec 2026.
 
-Space Cowboy is a house and disco artist, with 7 gigs on soundcheck across Rio de Janeiro, San Francisco/Oakland, Valencia and Zagreb. Often billed alongside DJ SOL, Deckard and Dub Pistols. Next up: Funk Club, Zagreb on Sat 5 Dec.
+Space Cowboy is a house and disco artist, with 7 gigs on soundcheck across Rio de Janeiro, San Francisco/Oakland, Valencia and Zagreb. Often billed alongside Deckard, DJ SOL and Dub Pistols. Next up: Funk Club, Zagreb on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Space Cowboy is a house and disco artist, with 7 gigs on soundcheck across Rio d
 
 ## Shares bills with
 
-DJ SOL, Deckard, Dub Pistols
+Deckard, DJ SOL, Dub Pistols
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spacecowboy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/spacecowboy/)*

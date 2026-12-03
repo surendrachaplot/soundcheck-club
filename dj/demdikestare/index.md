@@ -1,8 +1,8 @@
 # Demdike Stare
 
-Demdike Stare is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Sat, 5 Dec 2026.
+Demdike Stare is a Dub and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Sat, 5 Dec 2026.
 
-Demdike Stare is a dub and experimental artist based in United Kingdom, with 50 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 15 more. Often billed alongside Andy Stott, Appleblim and Low End Activist. Next up: M.O.T, London on Sat 5 Dec.
+Demdike Stare is a dub and experimental artist based in United Kingdom, with 50 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 15 more. Often billed alongside Andy Stott, Appleblim and i-sha. Next up: M.O.T, London on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Demdike Stare is a dub and experimental artist based in United Kingdom, with 50 
 
 ## Shares bills with
 
-Andy Stott, Appleblim, Low End Activist
+Andy Stott, Appleblim, i-sha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demdikestare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demdikestare/)*

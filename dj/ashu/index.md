@@ -1,8 +1,8 @@
 # ashu
 
-ashu is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
+ashu is a Hardcore and Gabber artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spread, Tokyo on Sat, 5 Dec 2026.
 
-ashu is a hardcore and gabber artist based in Japan, with 2 gigs on soundcheck across Tokyo. Often billed alongside KYLE MIKASA, TAIYO and Elen Payne. Next up: Spread, Tokyo on Sat 5 Dec.
+ashu is a hardcore and gabber artist based in Japan, with 2 gigs on soundcheck across Tokyo. Often billed alongside KYLE MIKASA, TAIYO and egomania. Next up: Spread, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ ashu is a hardcore and gabber artist based in Japan, with 2 gigs on soundcheck a
 
 ## Shares bills with
 
-KYLE MIKASA, TAIYO (2), Elen Payne
+KYLE MIKASA, TAIYO (2), egomania
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ashu/)*

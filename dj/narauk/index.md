@@ -1,8 +1,8 @@
 # NARA (UK)
 
-NARA (UK) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
+NARA (UK) is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sat, 19 Dec 2026.
 
-NARA (UK) is a techno and industrial artist, with 7 gigs on soundcheck across London. Often billed alongside V.40, AYLIN IDAH and Amanda Mussi. Next up: E1, London on Sat 19 Dec.
+NARA (UK) is a techno and industrial artist, with 7 gigs on soundcheck across London. Often billed alongside V.40, abs8lute and Amanda Mussi. Next up: E1, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ NARA (UK) is a techno and industrial artist, with 7 gigs on soundcheck across Lo
 
 ## Shares bills with
 
-V.40, AYLIN IDAH, Amanda Mussi
+V.40, abs8lute, Amanda Mussi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/narauk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/narauk/)*

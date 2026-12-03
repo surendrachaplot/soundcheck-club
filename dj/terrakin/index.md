@@ -1,8 +1,8 @@
 # Terrakin
 
-Terrakin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
+Terrakin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at BRET, Amsterdam on Sun, 13 Dec 2026.
 
-Terrakin is a house and techno artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Berlin and Glasgow. Often billed alongside Vinz Sosa, Liam Reddan and Vuur. Next up: BRET, Amsterdam on Sun 13 Dec.
+Terrakin is a house and techno artist based in Netherlands, with 16 gigs on soundcheck across Amsterdam, Berlin and Glasgow. Often billed alongside Vinz Sosa, annalogue and Liam Reddan. Next up: BRET, Amsterdam on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Terrakin is a house and techno artist based in Netherlands, with 16 gigs on soun
 
 ## Shares bills with
 
-Vinz Sosa, Liam Reddan, Vuur
+Vinz Sosa, annalogue, Liam Reddan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrakin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/terrakin/)*

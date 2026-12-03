@@ -1,6 +1,6 @@
 # Davico
 
-Davico is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flac, Seoul on Sat, 5 Dec 2026.
+Davico is a Tech House and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Flac, Seoul on Sat, 5 Dec 2026.
 
 Davico is a tech house and house artist based in South Korea, with 94 gigs on soundcheck across Bangkok and Seoul. Often billed alongside Departs, Demuk and Sudowoo. Next up: Flac, Seoul on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Davico is a tech house and house artist based in South Korea, with 94 gigs on so
 
 Departs, Demuk, Sudowoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davico/)*

@@ -1,8 +1,8 @@
 # Sleazus Christ
 
-Sleazus Christ is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mister Zhangs, Cleveland on Fri, 4 Dec 2026.
+Sleazus Christ is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mister Zhangs, Cleveland on Fri, 4 Dec 2026.
 
-Sleazus Christ is a house and techno artist based in United States of America, with 13 gigs on soundcheck across Cleveland. Often billed alongside Teddy Eisenberg, Le Schlippy and ASL Princess. Next up: Mister Zhangs, Cleveland on Fri 4 Dec.
+Sleazus Christ is a house and club artist based in United States of America, with 13 gigs on soundcheck across Cleveland. Often billed alongside Teddy Eisenberg, Le Schlippy and Ash Lauryn. Next up: Mister Zhangs, Cleveland on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sleazus Christ is a house and techno artist based in United States of America, w
 
 ## Shares bills with
 
-Teddy Eisenberg, Le Schlippy, ASL Princess
+Teddy Eisenberg, Le Schlippy, Ash Lauryn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sleazuschrist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sleazuschrist/)*

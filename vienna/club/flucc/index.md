@@ -1,8 +1,8 @@
 # FLUCC
 
-FLUCC is a music venue in Vienna with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BOOSTER CLUB F+CK DIE WELT FUNDRAISER" on Fri, 4 Dec 2026.
+FLUCC is a music venue in Vienna with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BOOSTER CLUB F+CK DIE WELT FUNDRAISER" on Fri, 4 Dec 2026.
 
-FLUCC is a music venue in Vienna listed on soundcheck. 10 upcoming gigs, with line-ups including BLUDHOUND, Bobbery, DJ Keshi and DJ Lucy Bakanal and 2 more. See dates, start times and who's playing. Praterstern 5; Vienna 1020; Austria.
+FLUCC is a music venue in Vienna listed on soundcheck. 11 upcoming gigs, with line-ups including BLUDHOUND, Bobbery, DJ Keshi and DJ Lucy Bakanal and 2 more. See dates, start times and who's playing. Praterstern 5; Vienna 1020; Austria.
 
 ## What's on
 
@@ -17,10 +17,10 @@ FLUCC is a music venue in Vienna listed on soundcheck. 10 upcoming gigs, with li
 | Fri, 11 Dec 2026 | Amore AG x VNV with Fafi Abdel Nour | Fafi Abdel Nour |
 | Fri, 11 Dec 2026 | Sniffin' Glue | Xeno & Oaklander |
 | Sat, 12 Dec 2026 | CIVIC: Pressure | BLUDHOUND, LUZZT |
-| Fri, 18 Dec 2026 | ✰ HYPERTRASH - LOUD, QUEER, AND ANNOYING ✰ | DJ Keshi |
+| Sat, 12 Dec 2026 | Im Freudentaumel - Tanz der Schneeflöckchen | Kollektiv Sheesh |
 
 ## Address
 
 Praterstern 5; Vienna 1020; Austria, Vienna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/flucc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/vienna/club/flucc/)*

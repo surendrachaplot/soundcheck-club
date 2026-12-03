@@ -1,6 +1,6 @@
 # OllyK
 
-OllyK is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
+OllyK is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metamorphika Studio, London on Sat, 5 Dec 2026.
 
 OllyK is a techno artist based in Ukraine, with 20 gigs on soundcheck across Krakow and London. Often billed alongside Yova Yager, Luc * and 1BYAKKO. Next up: Metamorphika Studio, London on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ OllyK is a techno artist based in Ukraine, with 20 gigs on soundcheck across Kra
 
 Yova Yager, Luc *, 1BYAKKO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ollyk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ollyk/)*

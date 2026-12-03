@@ -1,6 +1,6 @@
 # Dirty Dale
 
-Dirty Dale is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1point4hertz, Toronto on Thu, 31 Dec 2026.
+Dirty Dale is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1point4hertz, Toronto on Thu, 31 Dec 2026.
 
 Dirty Dale is a house and club artist based in Canada, with 15 gigs on soundcheck across Toronto. Often billed alongside Yogi, Jason Palma and Iced Misto. Next up: 1point4hertz, Toronto on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Dirty Dale is a house and club artist based in Canada, with 15 gigs on soundchec
 
 Yogi, Jason Palma, Iced Misto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtydale/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dirtydale/)*

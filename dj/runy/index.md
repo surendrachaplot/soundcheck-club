@@ -1,6 +1,6 @@
 # Runy
 
-Runy is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Tunnel, Serbia on Sat, 5 Dec 2026.
+Runy is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Tunnel, Serbia on Sat, 5 Dec 2026.
 
 Runy is a house and techno artist based in Serbia, with 36 gigs on soundcheck across Amsterdam, Barcelona, Belgrade and Serbia and 2 more. Often billed alongside Anna Wall, Janko and Nemax. Next up: Club Tunnel, Serbia on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Runy is a house and techno artist based in Serbia, with 36 gigs on soundcheck ac
 
 Anna Wall, Janko, Nemax
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runy/)*

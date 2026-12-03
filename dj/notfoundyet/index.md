@@ -1,6 +1,6 @@
 # Not Found Yet
 
-Not Found Yet is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
+Not Found Yet is a House and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at YuYu Cine Club, Mexico City on Sat, 19 Dec 2026.
 
 Not Found Yet is a house and afro house artist based in Belgium, with 6 gigs on soundcheck across Mexico City. Often billed alongside TRIZTAN, Botelo and Disco 86. Next up: YuYu Cine Club, Mexico City on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ Not Found Yet is a house and afro house artist based in Belgium, with 6 gigs on 
 
 TRIZTAN, Botelo, Disco 86
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notfoundyet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/notfoundyet/)*

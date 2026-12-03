@@ -1,8 +1,8 @@
 # Ricardo Morales
 
-Ricardo Morales is a Techno and IDM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lasociaciøn, Madrid on Sat, 19 Dec 2026.
+Ricardo Morales is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lasociaciøn, Madrid on Sat, 19 Dec 2026.
 
-Ricardo Morales is a techno and idm artist based in Spain, with 40 gigs on soundcheck across Madrid. Often billed alongside Nöle, Unkle Fon and Bas Mooy. Next up: Lasociaciøn, Madrid on Sat 19 Dec.
+Ricardo Morales is a techno and dub techno artist based in Spain, with 40 gigs on soundcheck across Madrid. Often billed alongside Nöle, Unkle Fon and Bas Mooy. Next up: Lasociaciøn, Madrid on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ricardo Morales is a techno and idm artist based in Spain, with 40 gigs on sound
 
 Nöle, Unkle Fon, Bas Mooy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardomorales/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ricardomorales/)*

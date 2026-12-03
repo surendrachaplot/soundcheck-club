@@ -1,13 +1,14 @@
 # SKALAH (UK)
 
-SKALAH (UK) is a Dubstep and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Otherways Site, Mallorca, Mallorca on Fri, 30 Apr 2027.
+SKALAH (UK) is a Dubstep and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Wed, 16 Dec 2026.
 
-SKALAH (UK) is a dubstep and bass artist based in United Kingdom, with 52 gigs on soundcheck across Amsterdam, Brighton, Bristol and Cardiff and 12 more. Often billed alongside JAZ IMSKY, Saint Ludo and Plastician. Next up: TBA - Otherways Site, Mallorca, Mallorca on Fri 30 Apr.
+SKALAH (UK) is a dubstep and bass artist based in United Kingdom, with 53 gigs on soundcheck across Amsterdam, Brighton, Bristol and Cardiff and 12 more. Often billed alongside JAZ IMSKY, Saint Ludo and Plastician. Next up: Colour Factory, London on Wed 16 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Wed, 16 Dec 2026 | Colour Factory | London |
 | Fri, 30 Apr 2027 | TBA - Otherways Site, Mallorca | Mallorca |
 | Thu, 22 Jul 2027 | The Garden Tisno | London |
 
@@ -26,4 +27,4 @@ SKALAH (UK) is a dubstep and bass artist based in United Kingdom, with 52 gigs o
 
 JAZ IMSKY, Saint Ludo, Plastician
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skala-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skala-uk/)*

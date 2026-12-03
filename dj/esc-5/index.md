@@ -1,6 +1,6 @@
 # ESC (5)
 
-ESC (5) is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at High On Sugar, Thessaloniki on Sat, 5 Dec 2026.
+ESC (5) is a Garage and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at High On Sugar, Thessaloniki on Sat, 5 Dec 2026.
 
 ESC is a garage and bass artist based in United Kingdom, with 57 gigs on soundcheck across Antwerp, Barcelona, Berlin and Brighton and 18 more. Often billed alongside Silva Bumpa, Bakey and Diffrent. Next up: High On Sugar, Thessaloniki on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ ESC is a garage and bass artist based in United Kingdom, with 57 gigs on soundch
 
 Silva Bumpa, Bakey, Diffrent
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esc-5/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/esc-5/)*

@@ -1,6 +1,6 @@
 # Ogazón
 
-Ogazón is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
+Ogazón is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Open Ground, Wuppertal on Sat, 5 Dec 2026.
 
 Ogazón is a techno and house artist based in Luxembourg, with 320 gigs on soundcheck across Amsterdam, Antwerp, Athens and Bali and 81 more. Often billed alongside Ryan Elliott, BASHKKA and Marcel Dettmann. Next up: Open Ground, Wuppertal on Sat 5 Dec.
 
@@ -36,4 +36,4 @@ Ogazón is a techno and house artist based in Luxembourg, with 320 gigs on sound
 
 Ryan Elliott, BASHKKA, Marcel Dettmann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ogazon/)*

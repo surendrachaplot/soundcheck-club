@@ -1,8 +1,8 @@
 # GRACE..
 
-GRACE.. is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
+GRACE.. is a House and Broken Beat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hackney Bridge, London on Fri, 4 Dec 2026.
 
-GRACE.. is a house and club artist based in United Kingdom, with 17 gigs on soundcheck across Leeds, London and Osaka. Often billed alongside Cable!, Jamie Joy and dOnüt. Next up: Hackney Bridge, London on Fri 4 Dec.
+GRACE.. is a house and broken beat artist based in United Kingdom, with 17 gigs on soundcheck across Leeds, London and Osaka. Often billed alongside Cable!, dOnüt and Jamie Joy. Next up: Hackney Bridge, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ GRACE.. is a house and club artist based in United Kingdom, with 17 gigs on soun
 
 ## Shares bills with
 
-Cable!, Jamie Joy, dOnüt
+Cable!, dOnüt, Jamie Joy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grace../)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/grace../)*

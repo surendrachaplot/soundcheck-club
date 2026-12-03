@@ -1,8 +1,8 @@
 # Only Child
 
-Only Child is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Sat, 26 Dec 2026.
+Only Child is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Sat, 26 Dec 2026.
 
-Only Child is a techno and house artist based in United States of America, with 14 gigs on soundcheck across New York City and Sydney. Often billed alongside Significant Other, Khalilah and Lucy. Next up: TBA, Sydney on Sat 26 Dec.
+Only Child is a house and techno artist based in United States of America, with 14 gigs on soundcheck across New York City and Sydney. Often billed alongside Significant Other, Khalilah and Lucy. Next up: TBA, Sydney on Sat 26 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Only Child is a techno and house artist based in United States of America, with 
 
 Significant Other, Khalilah, Lucy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onlychild/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/onlychild/)*

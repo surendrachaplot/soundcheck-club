@@ -1,8 +1,8 @@
 # KIPO
 
-KIPO is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
+KIPO is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 11 Dec 2026.
 
-KIPO is a house and deep house artist based in Georgia, with 17 gigs on soundcheck across Tbilisi. Often billed alongside Parna, MICRO BAX and Memotech. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
+KIPO is a house and deep house artist based in Georgia, with 17 gigs on soundcheck across Tbilisi. Often billed alongside Parna, Memotech and MICRO BAX. Next up: Mtkvarze, Tbilisi on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KIPO is a house and deep house artist based in Georgia, with 17 gigs on soundche
 
 ## Shares bills with
 
-Parna, MICRO BAX, Memotech
+Parna, Memotech, MICRO BAX
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kipo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kipo/)*

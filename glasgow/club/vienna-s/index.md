@@ -1,6 +1,6 @@
 # Vienna's
 
-Vienna's is a music venue in Glasgow with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Resurrection: Mannequins, Ikon, Suburbia reunion" on Sat, 5 Dec 2026.
+Vienna's is a music venue in Glasgow with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Resurrection: Mannequins, Ikon, Suburbia reunion" on Sat, 5 Dec 2026.
 
 Vienna's is a music venue in Glasgow listed on soundcheck. 5 upcoming gigs, with line-ups including MC Stompin and NRG Trax. See dates, start times and who's playing. 20 New St, Paisley PA1 1YB.
 
@@ -18,4 +18,4 @@ Vienna's is a music venue in Glasgow listed on soundcheck. 5 upcoming gigs, with
 
 20 New St, Paisley PA1 1YB, Glasgow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/vienna-s/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/glasgow/club/vienna-s/)*

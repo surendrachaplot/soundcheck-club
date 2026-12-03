@@ -1,8 +1,8 @@
 # Andy Luff
 
-Andy Luff is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Starlane São Paulo, Sao Paulo on Fri, 4 Dec 2026.
+Andy Luff is a House and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Starlane São Paulo, Sao Paulo on Fri, 4 Dec 2026.
 
-Andy Luff is a house and techno artist based in United Kingdom, with 117 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 21 more. Often billed alongside Jos, Tadeusz and Loa Szala. Next up: Starlane São Paulo, Sao Paulo on Fri 4 Dec.
+Andy Luff is a house and electro artist based in United Kingdom, with 117 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belfast and 21 more. Often billed alongside Jos, Tadeusz and Loa Szala. Next up: Starlane São Paulo, Sao Paulo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Andy Luff is a house and techno artist based in United Kingdom, with 117 gigs on
 
 Jos, Tadeusz, Loa Szala
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andyluff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andyluff/)*

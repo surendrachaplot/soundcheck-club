@@ -1,6 +1,6 @@
 # Mr Scruff
 
-Mr Scruff is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Doka, Amsterdam on Sat, 5 Dec 2026.
+Mr Scruff is a House and Disco artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Doka, Amsterdam on Sat, 5 Dec 2026.
 
 Mr Scruff is a house and disco artist based in United Kingdom, with 118 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Birmingham and 24 more. Often billed alongside Aroop Roy, Luke Una and Chunky. Next up: Doka, Amsterdam on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Mr Scruff is a house and disco artist based in United Kingdom, with 118 gigs on 
 
 Aroop Roy, Luke Una, Chunky
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrscruff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrscruff/)*

@@ -1,6 +1,6 @@
 # Honey's
 
-Honey's is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Resonance: Oscil / Uttaraa / Alter / Qtea" on Thu, 3 Dec 2026.
+Honey's is a music venue in New York City with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Resonance: Oscil / Uttaraa / Alter / Qtea" on Thu, 3 Dec 2026.
 
 Honey's is a music venue in New York City listed on soundcheck. 4 upcoming gigs, with line-ups including alter.world, ANICHE, Ashley DuFour and Bea Levy and 2 more. See dates, start times and who's playing. 93 Scott Avenue, Brooklyn, NY 11237.
 
@@ -17,4 +17,4 @@ Honey's is a music venue in New York City listed on soundcheck. 4 upcoming gigs,
 
 93 Scott Avenue, Brooklyn, NY 11237, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/honey-s/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/honey-s/)*

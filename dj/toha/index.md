@@ -1,8 +1,8 @@
 # TOHA
 
-TOHA is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 12 Dec 2026.
+TOHA is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Sat, 12 Dec 2026.
 
-TOHA is a techno and electro artist based in Poland, with 14 gigs on soundcheck across Warsaw. Often billed alongside PayoYayo, Abrew and Dedenia. Next up: K-Bar Powiśle, Warsaw on Sat 12 Dec.
+TOHA is a techno and bass artist based in Poland, with 14 gigs on soundcheck across Warsaw. Often billed alongside PayoYayo, Abrew and Dedenia. Next up: K-Bar Powiśle, Warsaw on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TOHA is a techno and electro artist based in Poland, with 14 gigs on soundcheck 
 
 PayoYayo, Abrew, Dedenia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/toha/)*

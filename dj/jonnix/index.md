@@ -1,8 +1,8 @@
 # Jonnix
 
-Jonnix is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bsmt 254, Toronto on Sat, 2 Jan 2027.
+Jonnix is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bsmt 254, Toronto on Sat, 2 Jan 2027.
 
-Jonnix is a techno and deep house artist based in Canada, with 16 gigs on soundcheck across Toronto. Often billed alongside 2HZY, Jose Carbonell and Sartrax. Next up: Bsmt 254, Toronto on Sat 2 Jan.
+Jonnix is a techno and deep house artist based in Canada, with 16 gigs on soundcheck across Toronto. Often billed alongside 2HZY, Jose Carbonell and kathy beu. Next up: Bsmt 254, Toronto on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jonnix is a techno and deep house artist based in Canada, with 16 gigs on soundc
 
 ## Shares bills with
 
-2HZY, Jose Carbonell, Sartrax
+2HZY, Jose Carbonell, kathy beu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnix/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jonnix/)*

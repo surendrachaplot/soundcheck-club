@@ -1,6 +1,6 @@
 # Wrisk
 
-Wrisk is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
+Wrisk is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bongo Club, Edinburgh on Thu, 31 Dec 2026.
 
 Wrisk is a techno and hardcore artist based in United Kingdom, with 80 gigs on soundcheck across Dundee and Edinburgh. Often billed alongside DV60, Smiff and Lara Sinclair. Next up: The Bongo Club, Edinburgh on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Wrisk is a techno and hardcore artist based in United Kingdom, with 80 gigs on s
 
 DV60, Smiff, Lara Sinclair
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wrisk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wrisk/)*

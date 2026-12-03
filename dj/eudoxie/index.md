@@ -1,6 +1,6 @@
 # Eudoxie
 
-Eudoxie is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
+Eudoxie is a Techno and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at FOLD, London on Fri, 5 Feb 2027.
 
 Eudoxie is a techno and jungle artist based in France, with 26 gigs on soundcheck across Berlin and London. Often billed alongside MAXUCA, Hopeless Romantic and Lau.tastic. Next up: FOLD, London on Fri 5 Feb.
 
@@ -25,4 +25,4 @@ Eudoxie is a techno and jungle artist based in France, with 26 gigs on soundchec
 
 MAXUCA, Hopeless Romantic, Lau.tastic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eudoxie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eudoxie/)*

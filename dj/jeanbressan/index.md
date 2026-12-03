@@ -1,8 +1,8 @@
 # Jean Bressan
 
-Jean Bressan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 2 Jan 2027.
+Jean Bressan is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Les Enfants Brillants, Barcelona on Sat, 2 Jan 2027.
 
-Jean Bressan is a house and techno artist based in Italy, with 18 gigs on soundcheck across Barcelona, Bogotá and Miami. Often billed alongside Breezywav, Farres and Javier Carballo. Next up: Les Enfants Brillants, Barcelona on Sat 2 Jan.
+Jean Bressan is a house and electro artist based in Italy, with 18 gigs on soundcheck across Barcelona, Bogotá and Miami. Often billed alongside Breezywav, Farres and ildec. Next up: Les Enfants Brillants, Barcelona on Sat 2 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Jean Bressan is a house and techno artist based in Italy, with 18 gigs on soundc
 
 ## Shares bills with
 
-Breezywav, Farres, Javier Carballo
+Breezywav, Farres, ildec
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanbressan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeanbressan/)*

@@ -1,6 +1,6 @@
 # Macadam
 
-Macadam is a music venue in Nantes with 21 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Macadam • Binary Digit (live) ~ Multifun ~ Somoine B2B CHOREOPHILA" on Fri, 4 Dec 2026.
+Macadam is a music venue in Nantes with 21 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Macadam • Binary Digit (live) ~ Multifun ~ Somoine B2B CHOREOPHILA" on Fri, 4 Dec 2026.
 
 Macadam is a music venue in Nantes listed on soundcheck. 21 upcoming gigs, with line-ups including Akira Yamagata, Alexia, Bambi (FR) and Bennet and 2 more. See dates, start times and who's playing. 17 rue Jules Launey 44100 Nantes.
 
@@ -23,4 +23,4 @@ Macadam is a music venue in Nantes listed on soundcheck. 21 upcoming gigs, with 
 
 17 rue Jules Launey 44100 Nantes, Nantes
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nantes/club/macadam/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/nantes/club/macadam/)*

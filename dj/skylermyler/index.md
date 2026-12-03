@@ -1,8 +1,8 @@
 # SKYLERMYLER
 
-SKYLERMYLER is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Phonox, London on Fri, 18 Dec 2026.
+SKYLERMYLER is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Phonox, London on Fri, 18 Dec 2026.
 
-SKYLERMYLER is an electronica and house artist based in United Kingdom, with 7 gigs on soundcheck across Glasgow and London. Often billed alongside CLO, Céleste and DART. Next up: Phonox, London on Fri 18 Dec.
+SKYLERMYLER is an electronica and house artist based in United Kingdom, with 7 gigs on soundcheck across Glasgow and London. Often billed alongside Céleste, CLO and Danse Atmos. Next up: Phonox, London on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ SKYLERMYLER is an electronica and house artist based in United Kingdom, with 7 g
 
 ## Shares bills with
 
-CLO (2), Céleste, DART
+Céleste, CLO (2), Danse Atmos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skylermyler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/skylermyler/)*

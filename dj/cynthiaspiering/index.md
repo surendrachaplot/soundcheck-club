@@ -1,6 +1,6 @@
 # Cynthia Spiering
 
-Cynthia Spiering is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
+Cynthia Spiering is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Klokgebouw, Eindhoven on Thu, 31 Dec 2026.
 
 Cynthia Spiering is a techno and house artist based in Netherlands, with 119 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Budapest and 22 more. Often billed alongside DIØN, KARAH and Aphøtic. Next up: Klokgebouw, Eindhoven on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Cynthia Spiering is a techno and house artist based in Netherlands, with 119 gig
 
 DIØN, KARAH, Aphøtic
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynthiaspiering/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cynthiaspiering/)*

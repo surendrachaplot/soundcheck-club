@@ -1,6 +1,6 @@
 # Fundbureau
 
-Fundbureau is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "AOTM X Fundbureau w/ JULA" on Sat, 5 Dec 2026.
+Fundbureau is a music venue in Hamburg with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "AOTM X Fundbureau w/ JULA" on Sat, 5 Dec 2026.
 
 Fundbureau is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs, with line-ups including DINKS, DJ Achim Feuervogel, Eightball and Jula and 2 more. See dates, start times and who's playing. Altländer Str. 1120095 Hamburg, Germany.
 
@@ -17,4 +17,4 @@ Fundbureau is a music venue in Hamburg listed on soundcheck. 4 upcoming gigs, wi
 
 Altländer Str. 1120095 Hamburg, Germany, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/fundbureau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/fundbureau/)*

@@ -1,6 +1,6 @@
 # Cinnaman
 
-Cinnaman is a House and Bass artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Thu, 24 Dec 2026.
+Cinnaman is a House and Bass artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at nachbar, Amsterdam on Thu, 24 Dec 2026.
 
 Cinnaman is a house and bass artist based in Netherlands, with 106 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Paris and 4 more. Often billed alongside Passion DEEZ, Monty DJ and Nèna. Next up: nachbar, Amsterdam on Thu 24 Dec.
 
@@ -29,4 +29,4 @@ Cinnaman is a house and bass artist based in Netherlands, with 106 gigs on sound
 
 Passion DEEZ, Monty DJ, Nèna
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinnaman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cinnaman/)*

@@ -1,6 +1,6 @@
 # Mo the prophet
 
-Mo the prophet is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Goldener Reiter, Munich on Sat, 12 Dec 2026.
+Mo the prophet is a House and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Goldener Reiter, Munich on Sat, 12 Dec 2026.
 
 Mo the prophet is a house and balearic artist based in Germany, with 25 gigs on soundcheck across Hamburg, Munich and Vienna. Often billed alongside heronymus, Chet Rubbs and Julie Fleischer. Next up: Goldener Reiter, Munich on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Mo the prophet is a house and balearic artist based in Germany, with 25 gigs on 
 
 heronymus, Chet Rubbs, Julie Fleischer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motheprophet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/motheprophet/)*

@@ -1,6 +1,6 @@
 # HIKARU
 
-HIKARU is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Triangle, Osaka on Wed, 30 Dec 2026.
+HIKARU is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Triangle, Osaka on Wed, 30 Dec 2026.
 
 HIKARU is a house and hip-hop artist based in Japan, with 73 gigs on soundcheck across Kyoto, Los Angeles, Osaka and Tokyo. Often billed alongside MICO, nosuke and LoversOnly. Next up: Triangle, Osaka on Wed 30 Dec.
 
@@ -25,4 +25,4 @@ HIKARU is a house and hip-hop artist based in Japan, with 73 gigs on soundcheck 
 
 MICO, nosuke, LoversOnly
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hikaru/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hikaru/)*

@@ -1,6 +1,6 @@
 # Connor (UK)
 
-Connor (UK) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The DBA, Manchester on Fri, 18 Dec 2026.
+Connor (UK) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The DBA, Manchester on Fri, 18 Dec 2026.
 
 Connor (UK) is a techno and house artist, with 34 gigs on soundcheck across Berlin, Bogotá, Liverpool and London and 4 more. Often billed alongside Deventi, quarter ohm and Rosie (UK). Next up: The DBA, Manchester on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Connor (UK) is a techno and house artist, with 34 gigs on soundcheck across Berl
 
 Deventi, quarter ohm, Rosie (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/connor-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/connor-uk/)*

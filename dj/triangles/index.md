@@ -1,6 +1,6 @@
 # Triangles
 
-Triangles is a House and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
+Triangles is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paragon, New York City on Fri, 22 Jan 2027.
 
 Triangles is a house and club artist based in United States of America, with 16 gigs on soundcheck across Miami and New York City. Often billed alongside nextdimensional, HONEY B and Nicole GS. Next up: Paragon, New York City on Fri 22 Jan.
 
@@ -25,4 +25,4 @@ Triangles is a house and club artist based in United States of America, with 16 
 
 nextdimensional, HONEY B, Nicole GS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/triangles/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/triangles/)*

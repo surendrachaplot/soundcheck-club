@@ -1,8 +1,8 @@
 # Natural Goofy
 
-Natural Goofy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Under Bron, Stockholm on Fri, 18 Dec 2026.
+Natural Goofy is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Under Bron, Stockholm on Fri, 18 Dec 2026.
 
-Natural Goofy is a house and techno artist based in Spain, with 35 gigs on soundcheck across Barcelona, Berlin, East and Hamburg and 7 more. Often billed alongside Comik Sans, Arista and Cortazar. Next up: Under Bron, Stockholm on Fri 18 Dec.
+Natural Goofy is a house and techno artist based in Spain, with 35 gigs on soundcheck across Barcelona, Berlin, East and Hamburg and 7 more. Often billed alongside Comik Sans, Arista and beccs. Next up: Under Bron, Stockholm on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Natural Goofy is a house and techno artist based in Spain, with 35 gigs on sound
 
 ## Shares bills with
 
-Comik Sans, Arista, Cortazar
+Comik Sans, Arista, beccs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naturalgoofy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naturalgoofy/)*

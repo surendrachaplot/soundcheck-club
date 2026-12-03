@@ -1,8 +1,8 @@
 # Linda shiro
 
-Linda shiro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
+Linda shiro is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 18 Dec 2026.
 
-Linda shiro is a techno and house artist based in Italy, with 39 gigs on soundcheck across Barcelona, Berlin and Florence. Often billed alongside Planetary Echoes, maniac&me and Caligula. Next up: ÆDEN, Berlin on Fri 18 Dec.
+Linda shiro is a techno and house artist based in Italy, with 39 gigs on soundcheck across Barcelona, Berlin and Florence. Often billed alongside maniac&me, Planetary Echoes and Caligula. Next up: ÆDEN, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Linda shiro is a techno and house artist based in Italy, with 39 gigs on soundch
 
 ## Shares bills with
 
-Planetary Echoes, maniac&me, Caligula
+maniac&me, Planetary Echoes, Caligula
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lindashiro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lindashiro/)*

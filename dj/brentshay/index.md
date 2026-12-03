@@ -1,8 +1,8 @@
 # Brent Shay
 
-Brent Shay is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
+Brent Shay is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spkrbox, Detroit on Wed, 2 Dec 2026.
 
-Brent Shay is a techno and house artist based in United States of America, with 106 gigs on soundcheck across Detroit, London, New York City and Orlando and 3 more. Often billed alongside Dj Disc, Pitchblnd and madeera. Next up: Spkrbox, Detroit on Wed 2 Dec.
+Brent Shay is a techno and house artist based in United States of America, with 106 gigs on soundcheck across Detroit, London, New York City and Orlando and 3 more. Often billed alongside Dj Disc, madeera and Pitchblnd. Next up: Spkrbox, Detroit on Wed 2 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ Brent Shay is a techno and house artist based in United States of America, with 
 
 ## Recently played
 
+- Spkrbox, Detroit · Wed, 2 Dec 2026
 - Corktown Tavern, Detroit · Wed, 25 Nov 2026
 - TBA, Detroit · Sat, 21 Nov 2026
 - Well Done Goods, Detroit · Sun, 8 Nov 2026
@@ -20,10 +21,9 @@ Brent Shay is a techno and house artist based in United States of America, with 
 - TV Lounge, Detroit · Fri, 23 Oct 2026
 - Corktown Tavern, Detroit · Sat, 17 Oct 2026
 - Magic Stick, Detroit · Sun, 11 Oct 2026
-- Spkrbox, Detroit · Wed, 7 Oct 2026
 
 ## Shares bills with
 
-Dj Disc, Pitchblnd, madeera
+Dj Disc, madeera, Pitchblnd
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brentshay/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brentshay/)*

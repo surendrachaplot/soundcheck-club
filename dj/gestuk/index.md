@@ -1,6 +1,6 @@
 # GEST (UK)
 
-GEST (UK) is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rote Sonne, Munich on Fri, 11 Dec 2026.
+GEST (UK) is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rote Sonne, Munich on Fri, 11 Dec 2026.
 
 GEST (UK) is a drum & bass and techno artist based in United Kingdom, with 31 gigs on soundcheck across Antwerp, Basel, Berlin and Brighton and 10 more. Often billed alongside PRTCL, Mc Jamie White and Survey. Next up: Rote Sonne, Munich on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ GEST (UK) is a drum & bass and techno artist based in United Kingdom, with 31 gi
 
 PRTCL, Mc Jamie White, Survey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gestuk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gestuk/)*

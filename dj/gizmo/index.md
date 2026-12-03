@@ -1,6 +1,6 @@
 # Gizmo
 
-Gizmo is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+Gizmo is a Techno and House artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
 Gizmo is a techno and house artist based in Germany, with 36 gigs on soundcheck across Amsterdam, Berlin, Frankfurt and Ghent and 4 more. Often billed alongside Lazykid, Shabiki and Rad.Lez. Next up: club asia, Tokyo on Fri 4 Dec.
 
@@ -31,4 +31,4 @@ Gizmo is a techno and house artist based in Germany, with 36 gigs on soundcheck 
 
 Lazykid, Shabiki, Rad.Lez
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gizmo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gizmo/)*

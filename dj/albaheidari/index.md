@@ -1,8 +1,8 @@
 # Alba Heidari
 
-Alba Heidari is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NUMBER 90 LONDON, London on Fri, 11 Dec 2026.
+Alba Heidari is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NUMBER 90 LONDON, London on Fri, 11 Dec 2026.
 
-Alba Heidari is a techno and house artist based in Spain, with 54 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dortmund / Essen and 4 more. Often billed alongside James Newmarch, Voicedrone and Anabel Arroyo. Next up: NUMBER 90 LONDON, London on Fri 11 Dec.
+Alba Heidari is a techno and acid artist based in Spain, with 54 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Dortmund / Essen and 4 more. Often billed alongside James Newmarch, Voicedrone and Anabel Arroyo. Next up: NUMBER 90 LONDON, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alba Heidari is a techno and house artist based in Spain, with 54 gigs on soundc
 
 James Newmarch, Voicedrone, Anabel Arroyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albaheidari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/albaheidari/)*

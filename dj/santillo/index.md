@@ -1,8 +1,8 @@
 # Santillo
 
-Santillo is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
+Santillo is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Not For Sale Gallery, London on Fri, 1 Jan 2027.
 
-Santillo is a techno and drum & bass artist, with 6 gigs on soundcheck across London. Often billed alongside Atlants, Braden and DJ Hexxen. Next up: Not For Sale Gallery, London on Fri 1 Jan.
+Santillo is a drum & bass and techno artist, with 6 gigs on soundcheck across London. Often billed alongside Atlants, Braden and DJ Hexxen. Next up: Not For Sale Gallery, London on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Santillo is a techno and drum & bass artist, with 6 gigs on soundcheck across Lo
 
 Atlants, Braden, DJ Hexxen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santillo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/santillo/)*

@@ -1,8 +1,8 @@
 # YKK (CN)
 
-YKK (CN) is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Heim Shanghai, Shanghai on Fri, 4 Dec 2026.
+YKK (CN) is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Heim Shanghai, Shanghai on Fri, 4 Dec 2026.
 
-YKK (CN) is a techno and club artist based in China, with 108 gigs on soundcheck across Bangkok, Beijing, Chengdu and Chongqing and 5 more. Often billed alongside Taidi, DJ Pex and Sanyo. Next up: Heim Shanghai, Shanghai on Fri 4 Dec.
+YKK (CN) is a techno and club artist based in China, with 108 gigs on soundcheck across Bangkok, Beijing, Chengdu and Chongqing and 5 more. Often billed alongside Taidi, DJ Pex and echocatcher. Next up: Heim Shanghai, Shanghai on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ YKK (CN) is a techno and club artist based in China, with 108 gigs on soundcheck
 
 ## Shares bills with
 
-Taidi, DJ Pex, Sanyo
+Taidi, DJ Pex, echocatcher
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ykk-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ykk-1/)*

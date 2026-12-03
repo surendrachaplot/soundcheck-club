@@ -1,8 +1,8 @@
 # Reysha Rami
 
-Reysha Rami is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elsewhere, New York City on Fri, 11 Dec 2026.
+Reysha Rami is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elsewhere, New York City on Fri, 11 Dec 2026.
 
-Reysha Rami is a techno and club artist based in United States of America, with 9 gigs on soundcheck across Glasgow, Los Angeles, Manchester and New York City and 4 more. Often billed alongside Shane Thomas, flirty800 and 9-System. Next up: Elsewhere, New York City on Fri 11 Dec.
+Reysha Rami is a club and techno artist based in United States of America, with 9 gigs on soundcheck across Glasgow, Los Angeles, Manchester and New York City and 4 more. Often billed alongside flirty800, Shane Thomas and 9-System. Next up: Elsewhere, New York City on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Reysha Rami is a techno and club artist based in United States of America, with 
 
 ## Shares bills with
 
-Shane Thomas, flirty800, 9-System
+flirty800, Shane Thomas, 9-System
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reysharami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reysharami/)*

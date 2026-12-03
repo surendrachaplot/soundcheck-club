@@ -1,6 +1,6 @@
 # Quiet Pack
 
-Quiet Pack is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Underground SF, San Francisco/Oakland on Thu, 3 Dec 2026.
+Quiet Pack is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Underground SF, San Francisco/Oakland on Thu, 3 Dec 2026.
 
 Quiet Pack is a techno and electro artist, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside Moonpie, xtcemi and 40split. Next up: Underground SF, San Francisco/Oakland on Thu 3 Dec.
 
@@ -22,4 +22,4 @@ Quiet Pack is a techno and electro artist, with 6 gigs on soundcheck across San 
 
 Moonpie, xtcemi, 40split
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quietpack/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/quietpack/)*

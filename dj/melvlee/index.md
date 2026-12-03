@@ -1,8 +1,8 @@
 # MELV!EE
 
-MELV!EE is a Afrobeats and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Maassilo, Rotterdam on Thu, 31 Dec 2026.
+MELV!EE is a Afrobeats and Dancehall artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Maassilo, Rotterdam on Thu, 31 Dec 2026.
 
-MELV!EE is an afrobeats and hip-hop artist based in Netherlands, with 6 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Rockefellababe, Jan Koster and ARRA. Next up: Maassilo, Rotterdam on Thu 31 Dec.
+MELV!EE is an afrobeats and dancehall artist based in Netherlands, with 6 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside Rockefellababe, Jan Koster and Alex Ranzino. Next up: Maassilo, Rotterdam on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ MELV!EE is an afrobeats and hip-hop artist based in Netherlands, with 6 gigs on 
 
 ## Shares bills with
 
-Rockefellababe, Jan Koster, ARRA
+Rockefellababe, Jan Koster, Alex Ranzino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melvlee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melvlee/)*

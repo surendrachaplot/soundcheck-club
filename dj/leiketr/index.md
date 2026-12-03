@@ -1,8 +1,8 @@
 # Lieke TR
 
-Lieke TR is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+Lieke TR is a House and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
-Lieke TR is a house and bass artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside Jorn Liefdeshuis, Passion DEEZ and askmelater. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
+Lieke TR is a house and bass artist based in Netherlands, with 40 gigs on soundcheck across Amsterdam, Rotterdam, The Hague and Utrecht. Often billed alongside Jorn Liefdeshuis, askmelater and Passion DEEZ. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lieke TR is a house and bass artist based in Netherlands, with 40 gigs on soundc
 
 ## Shares bills with
 
-Jorn Liefdeshuis, Passion DEEZ, askmelater
+Jorn Liefdeshuis, askmelater, Passion DEEZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leiketr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leiketr/)*

@@ -1,6 +1,6 @@
 # Ruby
 
-Ruby is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Coil, Melbourne on Fri, 4 Dec 2026.
+Ruby is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Coil, Melbourne on Fri, 4 Dec 2026.
 
 Ruby is a house and techno artist, with 30 gigs on soundcheck across Berlin, Christchurch, Ghent and Ibiza and 7 more. Often billed alongside DJ RMR, George Davis and Gerd Janson. Next up: Coil, Melbourne on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Ruby is a house and techno artist, with 30 gigs on soundcheck across Berlin, Chr
 
 DJ RMR, George Davis, Gerd Janson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruby1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ruby1/)*

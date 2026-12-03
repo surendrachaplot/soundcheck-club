@@ -1,6 +1,6 @@
 # sellycious
 
-sellycious is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Sat, 12 Dec 2026.
+sellycious is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at AMT, Berlin on Sat, 12 Dec 2026.
 
 sellycious is a techno and trance artist based in Germany, with 18 gigs on soundcheck across Berlin, Cologne, Dortmund / Essen and Hamburg. Often billed alongside DJ ASS TITS, Annemalie and Athina. Next up: AMT, Berlin on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ sellycious is a techno and trance artist based in Germany, with 18 gigs on sound
 
 DJ ASS TITS, Annemalie, Athina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sellycious/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sellycious/)*

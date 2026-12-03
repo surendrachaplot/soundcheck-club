@@ -1,6 +1,6 @@
 # Domenico Rosa
 
-Domenico Rosa is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
+Domenico Rosa is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Rome on Sat, 5 Dec 2026.
 
 Domenico Rosa is an electro and house artist based in Italy, with 51 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bologna and 7 more. Often billed alongside Marcolino, GNMR and Giammarco Orsini. Next up: TBA, Rome on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Domenico Rosa is an electro and house artist based in Italy, with 51 gigs on sou
 
 Marcolino, GNMR, Giammarco Orsini
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domenicorosa/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/domenicorosa/)*

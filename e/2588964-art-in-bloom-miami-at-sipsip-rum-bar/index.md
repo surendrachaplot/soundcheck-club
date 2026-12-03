@@ -1,6 +1,6 @@
 # Art in Bloom Miami at Sipsip Rum Bar
 
-Art in Bloom Miami at Sipsip Rum Bar on Sat 5 Dec, Miami. 2 artists: Kike Roldan and Rohan Alyan. Deep House. See the line-up on soundcheck.
+Art in Bloom Miami at Sipsip Rum Bar on Sat 5 Dec, Miami. 3 artists: Atomyard, Kike Roldan and Penny Lane. Deep House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -10,7 +10,8 @@ Art in Bloom Miami at Sipsip Rum Bar on Sat 5 Dec, Miami. 2 artists: Kike Roldan
 
 ## Line-up
 
+- Atomyard
 - Kike Roldan
-- Rohan Alyan
+- Penny Lane
 
 *Source: [soundcheck](https://soundcheck.club/e/2588964-art-in-bloom-miami-at-sipsip-rum-bar/)*

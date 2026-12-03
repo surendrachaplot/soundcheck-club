@@ -1,8 +1,8 @@
 # ALTÉGO
 
-ALTÉGO is a Electronica and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Modus Berlin, Berlin on Sat, 23 Jan 2027.
+ALTÉGO is a Electronica and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Modus Berlin, Berlin on Sat, 23 Jan 2027.
 
-ALTÉGO is an electronica and pop artist, with 8 gigs on soundcheck across Berlin, London, Los Angeles and Malta and 2 more. Often billed alongside Amarji King, BROWNSKINHAZEL and Baby Weight. Next up: Modus Berlin, Berlin on Sat 23 Jan.
+ALTÉGO is an electronica and pop artist, with 8 gigs on soundcheck across Berlin, London, Los Angeles and Malta and 2 more. Often billed alongside Amarji King, Baby Weight and BROWNSKINHAZEL. Next up: Modus Berlin, Berlin on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ ALTÉGO is an electronica and pop artist, with 8 gigs on soundcheck across Berli
 
 ## Shares bills with
 
-Amarji King, BROWNSKINHAZEL, Baby Weight
+Amarji King, Baby Weight, BROWNSKINHAZEL
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/altego-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/altego-uk/)*

@@ -1,8 +1,8 @@
 # DJ BlackGold
 
-DJ BlackGold is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
+DJ BlackGold is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
 
-DJ BlackGold is a house and disco artist based in Canada, with 12 gigs on soundcheck across Montreal and Toronto. Often billed alongside G L O W Z I, JADALAREIGN and h1bou. Next up: Ausgang Plaza, Montreal on Thu 3 Dec.
+DJ BlackGold is a house and deep house artist based in Canada, with 12 gigs on soundcheck across Montreal and Toronto. Often billed alongside G L O W Z I, h1bou and JADALAREIGN. Next up: Ausgang Plaza, Montreal on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ DJ BlackGold is a house and disco artist based in Canada, with 12 gigs on soundc
 
 ## Shares bills with
 
-G L O W Z I, JADALAREIGN, h1bou
+G L O W Z I, h1bou, JADALAREIGN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djblackgold/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djblackgold/)*

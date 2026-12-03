@@ -1,6 +1,6 @@
 # The Night Cat
 
-The Night Cat is a music venue in Melbourne with 10 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Spritz! ft Mikaelah Watego, with Ess, Ruby Lou" on Thu, 3 Dec 2026.
+The Night Cat is a music venue in Melbourne with 10 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Spritz! ft Mikaelah Watego, with Ess, Ruby Lou" on Thu, 3 Dec 2026.
 
 The Night Cat is a music venue in Melbourne listed on soundcheck. 10 upcoming gigs, with line-ups including Ayebatonye, Bellaire, Champagnemuma and Elsie and 2 more. See dates, start times and who's playing. 137-141 Johnston St, Fitzroy VIC 3065, Australia.
 
@@ -23,4 +23,4 @@ The Night Cat is a music venue in Melbourne listed on soundcheck. 10 upcoming gi
 
 137-141 Johnston St, Fitzroy VIC 3065, Australia, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-night-cat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/the-night-cat/)*

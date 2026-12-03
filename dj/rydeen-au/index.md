@@ -1,8 +1,8 @@
 # Rydeen (AU)
 
-Rydeen (AU) is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Meredith Supernatural Ampitheatre, Melbourne on Sat, 6 Mar 2027.
+Rydeen (AU) is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Meredith Supernatural Ampitheatre, Melbourne on Sat, 6 Mar 2027.
 
-Rydeen (AU) is a techno and club artist based in Australia, with 79 gigs on soundcheck across Adelaide, Bangkok, Ho Chi Minh City and Melbourne and 4 more. Often billed alongside sovblkpssy, Kuya Neil and Aquenta. Next up: Meredith Supernatural Ampitheatre, Melbourne on Sat 6 Mar.
+Rydeen (AU) is a club and techno artist based in Australia, with 79 gigs on soundcheck across Adelaide, Bangkok, Ho Chi Minh City and Melbourne and 4 more. Often billed alongside sovblkpssy, Kuya Neil and Aquenta. Next up: Meredith Supernatural Ampitheatre, Melbourne on Sat 6 Mar.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Rydeen (AU) is a techno and club artist based in Australia, with 79 gigs on soun
 
 sovblkpssy, Kuya Neil, Aquenta
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rydeen-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rydeen-au/)*

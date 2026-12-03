@@ -1,6 +1,6 @@
 # Moxie
 
-Moxie is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
+Moxie is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at public records, New York City on Sat, 12 Dec 2026.
 
 Moxie is a house and techno artist based in United Kingdom, with 206 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 59 more. Often billed alongside Leon Vynehall, Shanti Celeste and NIKS. Next up: public records, New York City on Sat 12 Dec.
 
@@ -29,4 +29,4 @@ Moxie is a house and techno artist based in United Kingdom, with 206 gigs on sou
 
 Leon Vynehall, Shanti Celeste, NIKS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moxie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/moxie/)*

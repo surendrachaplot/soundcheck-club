@@ -1,14 +1,15 @@
 # Lilly Palmer
 
-Lilly Palmer is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Rebel, Toronto on Sat, 5 Dec 2026.
+Lilly Palmer is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Rebel, Toronto on Sat, 5 Dec 2026.
 
-Lilly Palmer is a techno and house artist based in Switzerland, with 175 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 70 more. Often billed alongside Gregor Tresher, I Hate Models and Reinier Zonneveld. Next up: Rebel, Toronto on Sat 5 Dec.
+Lilly Palmer is a techno and house artist based in Switzerland, with 176 gigs on soundcheck across Amsterdam, Athens, Austin and Bangkok and 70 more. Often billed alongside Gregor Tresher, I Hate Models and Reinier Zonneveld. Next up: Rebel, Toronto on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Rebel | Toronto |
+| Fri, 19 Feb 2027 | Ritter Butzke | Berlin |
 | Fri, 23 Apr 2027 | Panther Island Pavilion | Dallas-fort-worth |
 
 ## Recently played
@@ -26,4 +27,4 @@ Lilly Palmer is a techno and house artist based in Switzerland, with 175 gigs on
 
 Gregor Tresher, I Hate Models, Reinier Zonneveld
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lillypalmer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lillypalmer/)*

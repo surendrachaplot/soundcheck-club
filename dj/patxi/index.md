@@ -1,6 +1,6 @@
 # Patxi
 
-Patxi is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
+Patxi is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Lyon - Confluence, Lyon on Wed, 9 Dec 2026.
 
 Patxi is an electro and house artist based in France, with 21 gigs on soundcheck across Lyon and Paris. Often billed alongside Pedro Bertho, Warum and Dom Peter. Next up: TBA - Lyon - Confluence, Lyon on Wed 9 Dec.
 
@@ -26,4 +26,4 @@ Patxi is an electro and house artist based in France, with 21 gigs on soundcheck
 
 Pedro Bertho, Warum, Dom Peter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patxi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/patxi/)*

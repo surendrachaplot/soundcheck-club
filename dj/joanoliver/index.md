@@ -1,8 +1,8 @@
 # JOANØLIVER
 
-JOANØLIVER is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Selva Club, East on Fri, 11 Dec 2026.
+JOANØLIVER is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Selva Club, East on Fri, 11 Dec 2026.
 
-JOANØLIVER is a techno artist based in Spain, with 6 gigs on soundcheck across Berlin and East. Often billed alongside FJAAK, Felix Kröcher and Grace Dahl. Next up: Selva Club, East on Fri 11 Dec.
+JOANØLIVER is a techno artist based in Spain, with 6 gigs on soundcheck across Berlin and East. Often billed alongside Felix Kröcher, FJAAK and Grace Dahl. Next up: Selva Club, East on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ JOANØLIVER is a techno artist based in Spain, with 6 gigs on soundcheck across 
 
 ## Shares bills with
 
-FJAAK, Felix Kröcher, Grace Dahl
+Felix Kröcher, FJAAK, Grace Dahl
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joanoliver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joanoliver/)*

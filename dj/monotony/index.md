@@ -1,6 +1,6 @@
 # monotony
 
-monotony is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
+monotony is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
 
 monotony is a trance and techno artist based in Germany, with 15 gigs on soundcheck across Berlin, Dresden and Leipzig. Often billed alongside GoaGraf, Acid Goldee and Lars Goldammer. Next up: elipamanoke, Leipzig on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ monotony is a trance and techno artist based in Germany, with 15 gigs on soundch
 
 GoaGraf, Acid Goldee, Lars Goldammer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monotony/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monotony/)*

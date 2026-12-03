@@ -1,8 +1,8 @@
 # G4G0
 
-G4G0 is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lasociaciøn, Madrid on Sat, 12 Dec 2026.
+G4G0 is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lasociaciøn, Madrid on Sat, 12 Dec 2026.
 
-G4G0 is a techno and electronica artist based in Spain, with 8 gigs on soundcheck across Madrid. Often billed alongside ADRI.G, Cynth and Gabriel D'or & Bordoy. Next up: Lasociaciøn, Madrid on Sat 12 Dec.
+G4G0 is a techno and electronica artist based in Spain, with 8 gigs on soundcheck across Madrid. Often billed alongside ADRI.G, Gabriel D'or & Bordoy and Angelo Stasi. Next up: Lasociaciøn, Madrid on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ G4G0 is a techno and electronica artist based in Spain, with 8 gigs on soundchec
 
 ## Shares bills with
 
-ADRI.G, Cynth, Gabriel D'or & Bordoy
+ADRI.G, Gabriel D'or & Bordoy, Angelo Stasi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g4g0/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/g4g0/)*

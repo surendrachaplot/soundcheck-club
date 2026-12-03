@@ -1,8 +1,8 @@
 # FISK
 
-FISK is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio dB, Berlin on Fri, 18 Dec 2026.
+FISK is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio dB, Berlin on Fri, 18 Dec 2026.
 
-FISK is an experimental and bass artist, with 34 gigs on soundcheck across Berlin. Often billed alongside PAULAH, Tempestfeather and schulze. Next up: Studio dB, Berlin on Fri 18 Dec.
+FISK is a bass and club artist, with 34 gigs on soundcheck across Berlin. Often billed alongside PAULAH, Tempestfeather and schulze. Next up: Studio dB, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ FISK is an experimental and bass artist, with 34 gigs on soundcheck across Berli
 
 PAULAH, Tempestfeather, schulze
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fisk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fisk/)*

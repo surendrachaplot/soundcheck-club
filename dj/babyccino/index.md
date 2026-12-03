@@ -1,6 +1,6 @@
 # Babyccino
 
-Babyccino is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Saints of Ingram, Glasgow on Tue, 29 Dec 2026.
+Babyccino is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Saints of Ingram, Glasgow on Tue, 29 Dec 2026.
 
 Babyccino is a house and techno artist based in United Kingdom, with 67 gigs on soundcheck across Aberdeen, Dundee, Edinburgh and Glasgow and 2 more. Often billed alongside McCart, Domenic Cappello and Kairogen. Next up: Saints of Ingram, Glasgow on Tue 29 Dec.
 
@@ -26,4 +26,4 @@ Babyccino is a house and techno artist based in United Kingdom, with 67 gigs on 
 
 McCart, Domenic Cappello, Kairogen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babyccino/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/babyccino/)*

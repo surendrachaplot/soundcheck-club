@@ -1,8 +1,8 @@
 # Nile Fee
 
-Nile Fee is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Say No More Madrid, Madrid on Mon, 7 Dec 2026.
+Nile Fee is a Electronica and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Say No More Madrid, Madrid on Mon, 7 Dec 2026.
 
-Nile Fee is a house and electronica artist based in Spain, with 51 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside John Heaven, Daniel 2000 and Marcelo Pantani. Next up: Say No More Madrid, Madrid on Mon 7 Dec.
+Nile Fee is an electronica and house artist based in Spain, with 51 gigs on soundcheck across Barcelona, Berlin and Madrid. Often billed alongside John Heaven, Daniel 2000 and Marcelo Pantani. Next up: Say No More Madrid, Madrid on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Nile Fee is a house and electronica artist based in Spain, with 51 gigs on sound
 
 John Heaven, Daniel 2000, Marcelo Pantani
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nilefee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nilefee/)*

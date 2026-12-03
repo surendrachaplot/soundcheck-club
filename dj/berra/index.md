@@ -1,6 +1,6 @@
 # BERRA
 
-BERRA is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+BERRA is a Garage and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 BERRA is a garage and bass artist based in United Kingdom, with 13 gigs on soundcheck across Bristol, London, Manchester and Nottingham. Often billed alongside Killa P, Akira and JAZ IMSKY. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ BERRA is a garage and bass artist based in United Kingdom, with 13 gigs on sound
 
 Killa P, Akira, JAZ IMSKY
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/berra/)*

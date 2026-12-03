@@ -1,6 +1,6 @@
 # Isablu
 
-Isablu is a Guaracha and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Video Club, Bogotá on Sat, 12 Dec 2026.
+Isablu is a Guaracha and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Video Club, Bogotá on Sat, 12 Dec 2026.
 
 Isablu is a guaracha and latin bass artist based in Colombia, with 50 gigs on soundcheck across Barcelona, Berlin, Bogot and Bogotá and 20 more. Often billed alongside Aleroj, 2AT and Nixss. Next up: Video Club, Bogotá on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Isablu is a guaracha and latin bass artist based in Colombia, with 50 gigs on so
 
 Aleroj, 2AT, Nixss
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isablu/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/isablu/)*

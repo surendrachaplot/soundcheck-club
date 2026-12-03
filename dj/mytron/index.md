@@ -1,8 +1,8 @@
 # Mytron
 
-Mytron is a Acid and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Cheetah Club, Glasgow on Sat, 5 Dec 2026.
+Mytron is a Acid and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Cheetah Club, Glasgow on Sat, 5 Dec 2026.
 
-Mytron is an acid and disco artist based in United Kingdom, with 10 gigs on soundcheck across Glasgow, London, Manchester and Montreal and 2 more. Often billed alongside Romare, ATARMAL and Alex Kassian. Next up: La Cheetah Club, Glasgow on Sat 5 Dec.
+Mytron is an acid and balearic artist based in United Kingdom, with 10 gigs on soundcheck across Glasgow, London, Manchester and Montreal and 2 more. Often billed alongside Romare, Alex Kassian and Alexia Glensy. Next up: La Cheetah Club, Glasgow on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mytron is an acid and disco artist based in United Kingdom, with 10 gigs on soun
 
 ## Shares bills with
 
-Romare, ATARMAL, Alex Kassian
+Romare, Alex Kassian, Alexia Glensy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mytron/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mytron/)*

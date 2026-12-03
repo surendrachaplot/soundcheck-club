@@ -1,8 +1,8 @@
 # Kat (BE)
 
-Kat (BE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
+Kat (BE) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at C12, Brussels on Sat, 5 Dec 2026.
 
-Kat (BE) is a techno and trance artist based in Belgium, with 11 gigs on soundcheck across Brussels and Ghent. Often billed alongside Nemea6, Hysope and ALI3N. Next up: C12, Brussels on Sat 5 Dec.
+Kat (BE) is a techno and trance artist based in Belgium, with 11 gigs on soundcheck across Brussels and Ghent. Often billed alongside Nemea6, Hysope and abs8lute. Next up: C12, Brussels on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kat (BE) is a techno and trance artist based in Belgium, with 11 gigs on soundch
 
 ## Shares bills with
 
-Nemea6, Hysope, ALI3N
+Nemea6, Hysope, abs8lute
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kat-12/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kat-12/)*

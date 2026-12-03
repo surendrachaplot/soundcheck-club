@@ -1,8 +1,8 @@
 # Highrise
 
-Highrise is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arks of Deptford, London on Sat, 19 Dec 2026.
+Highrise is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arks of Deptford, London on Sat, 19 Dec 2026.
 
-Highrise is a garage and house artist based in United Kingdom, with 21 gigs on soundcheck across Berlin, Brussels, Glasgow and London and 3 more. Often billed alongside Dwarde, Strange Signals and ohmydais. Next up: Arks of Deptford, London on Sat 19 Dec.
+Highrise is a garage and house artist based in United Kingdom, with 21 gigs on soundcheck across Berlin, Brussels, Glasgow and London and 3 more. Often billed alongside Dwarde, ohmydais and Strange Signals. Next up: Arks of Deptford, London on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Highrise is a garage and house artist based in United Kingdom, with 21 gigs on s
 
 ## Shares bills with
 
-Dwarde, Strange Signals, ohmydais
+Dwarde, ohmydais, Strange Signals
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/highrise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/highrise/)*

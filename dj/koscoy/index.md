@@ -1,6 +1,6 @@
 # Koscoy
 
-Koscoy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fünk, Mexico City on Thu, 31 Dec 2026.
+Koscoy is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fünk, Mexico City on Thu, 31 Dec 2026.
 
 Koscoy is a techno and house artist based in Mexico, with 38 gigs on soundcheck across Mexico City. Often billed alongside Bluecommand, Deejay Energy and Fig (DYN). Next up: Fünk, Mexico City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Koscoy is a techno and house artist based in Mexico, with 38 gigs on soundcheck 
 
 Bluecommand, Deejay Energy, Fig (DYN)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koscoy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koscoy/)*

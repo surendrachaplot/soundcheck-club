@@ -1,6 +1,6 @@
 # ALYF
 
-ALYF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fusion Club, Münster on Thu, 31 Dec 2026.
+ALYF is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fusion Club, Münster on Thu, 31 Dec 2026.
 
 ALYF is a house and techno artist based in Germany, with 35 gigs on soundcheck across Münster and Vienna. Often billed alongside Redfocks, skathi and Khetama. Next up: Fusion Club, Münster on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ ALYF is a house and techno artist based in Germany, with 35 gigs on soundcheck a
 
 Redfocks, skathi, Khetama
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alyf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alyf/)*

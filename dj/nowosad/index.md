@@ -1,6 +1,6 @@
 # Nowosad
 
-Nowosad is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
+Nowosad is a House and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ciało, Wroclaw on Fri, 11 Dec 2026.
 
 Nowosad is a house and tech house artist based in Poland, with 41 gigs on soundcheck across Berlin, Warsaw and Wroclaw. Often billed alongside Jellin, Easy Audio and Schmeltzer. Next up: Ciało, Wroclaw on Fri 11 Dec.
 
@@ -26,4 +26,4 @@ Nowosad is a house and tech house artist based in Poland, with 41 gigs on soundc
 
 Jellin, Easy Audio, Schmeltzer
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nowosad/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nowosad/)*

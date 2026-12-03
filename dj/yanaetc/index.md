@@ -1,6 +1,6 @@
 # YANA ETC
 
-YANA ETC is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
+YANA ETC is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Arzenal, Budapest on Thu, 31 Dec 2026.
 
 YANA ETC is a techno and industrial artist based in Belarus, with 34 gigs on soundcheck across Amsterdam, Berlin, Budapest and Istanbul and 11 more. Often billed alongside BTFL, PARAPHER and SAS. Next up: Arzenal, Budapest on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ YANA ETC is a techno and industrial artist based in Belarus, with 34 gigs on sou
 
 BTFL, PARAPHER, SAS (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanaetc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yanaetc/)*

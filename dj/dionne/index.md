@@ -1,8 +1,8 @@
 # Dionne
 
-Dionne is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 24 Dec 2026.
+Dionne is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Golden Pudel Club, Hamburg on Thu, 24 Dec 2026.
 
-Dionne is a house and progressive house artist based in Germany, with 36 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Gerd Janson, Charmaine and Lennault. Next up: Golden Pudel Club, Hamburg on Thu 24 Dec.
+Dionne is a house and deep house artist based in Germany, with 36 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Gerd Janson, Charmaine and Lennault. Next up: Golden Pudel Club, Hamburg on Thu 24 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dionne is a house and progressive house artist based in Germany, with 36 gigs on
 
 Gerd Janson, Charmaine, Lennault
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dionne/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dionne/)*

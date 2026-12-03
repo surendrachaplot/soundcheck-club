@@ -1,6 +1,6 @@
 # Susan Right
 
-Susan Right is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Shelter Antwerp, Antwerp on Thu, 3 Dec 2026.
+Susan Right is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Shelter Antwerp, Antwerp on Thu, 3 Dec 2026.
 
 Susan Right is a house and techno artist based in Netherlands, with 25 gigs on soundcheck across Amsterdam, Antwerp, Rotterdam and The Hague and 1 more. Often billed alongside Hedda Stenberg, Mees Salomé and Olivier Weiter. Next up: Shelter Antwerp, Antwerp on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Susan Right is a house and techno artist based in Netherlands, with 25 gigs on s
 
 Hedda Stenberg, Mees Salomé, Olivier Weiter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/susanright/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/susanright/)*

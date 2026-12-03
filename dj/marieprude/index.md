@@ -1,8 +1,8 @@
 # MariePrude
 
-MariePrude is a Tech House and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Chapiteau - Marseille, Marseille on Sat, 12 Dec 2026.
+MariePrude is a Minimal Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Chapiteau - Marseille, Marseille on Sat, 12 Dec 2026.
 
-MariePrude is a tech house and minimal techno artist based in France, with 6 gigs on soundcheck across Barcelona, Marseille and Paris. Often billed alongside Cherman, Abajour and Amau. Next up: Le Chapiteau - Marseille, Marseille on Sat 12 Dec.
+MariePrude is a minimal techno and tech house artist based in France, with 6 gigs on soundcheck across Barcelona, Marseille and Paris. Often billed alongside Cherman, Abajour and Amau. Next up: Le Chapiteau - Marseille, Marseille on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ MariePrude is a tech house and minimal techno artist based in France, with 6 gig
 
 Cherman, Abajour, Amau
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marieprude/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marieprude/)*

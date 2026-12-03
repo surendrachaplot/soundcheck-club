@@ -1,8 +1,8 @@
 # Levi Love
 
-Levi Love is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soup, Manchester on Sat, 12 Dec 2026.
+Levi Love is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soup, Manchester on Sat, 12 Dec 2026.
 
-Levi Love is a house and funk / soul artist based in United Kingdom, with 66 gigs on soundcheck across Liverpool, London and Manchester. Often billed alongside Joey T, Stallone (UK) and Marley Reid. Next up: Soup, Manchester on Sat 12 Dec.
+Levi Love is a house and electro artist based in United Kingdom, with 66 gigs on soundcheck across Liverpool, London and Manchester. Often billed alongside Joey T, Stallone (UK) and Marley Reid. Next up: Soup, Manchester on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Levi Love is a house and funk / soul artist based in United Kingdom, with 66 gig
 
 Joey T, Stallone (UK), Marley Reid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levilove-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/levilove-uk/)*

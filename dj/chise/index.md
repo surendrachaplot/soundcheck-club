@@ -1,8 +1,8 @@
 # CHISE
 
-CHISE is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Area_osaka, Osaka on Thu, 10 Dec 2026.
+CHISE is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Area_osaka, Osaka on Thu, 10 Dec 2026.
 
-CHISE is a techno and bass artist based in Japan, with 84 gigs on soundcheck across Osaka and Tokyo. Often billed alongside TERU, yu-more and SCUM PRIEST. Next up: Area_osaka, Osaka on Thu 10 Dec.
+CHISE is a techno and bass artist based in Japan, with 84 gigs on soundcheck across Osaka and Tokyo. Often billed alongside TERU, yu-more and matres. Next up: Area_osaka, Osaka on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ CHISE is a techno and bass artist based in Japan, with 84 gigs on soundcheck acr
 
 ## Shares bills with
 
-TERU, yu-more, SCUM PRIEST
+TERU, yu-more, matres
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/chise/)*

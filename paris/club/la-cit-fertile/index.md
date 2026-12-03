@@ -1,6 +1,6 @@
 # La Cité Fertile
 
-La Cité Fertile is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Tapas Nocturne Présente Fahrenight#1" on Sat, 5 Dec 2026.
+La Cité Fertile is a music venue in Paris with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Tapas Nocturne Présente Fahrenight#1" on Sat, 5 Dec 2026.
 
 La Cité Fertile is a music venue in Paris listed on soundcheck. 4 upcoming gigs, with line-ups including Jacob (UK), Mando, Niotech and THISO and 2 more. See dates, start times and who's playing. 14 avenue Edouard Vaillant, 93500 Pantin.
 
@@ -17,4 +17,4 @@ La Cité Fertile is a music venue in Paris listed on soundcheck. 4 upcoming gigs
 
 14 avenue Edouard Vaillant, 93500 Pantin, Paris
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-cit-fertile/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/paris/club/la-cit-fertile/)*

@@ -1,8 +1,8 @@
 # JOMA (2)
 
-JOMA (2) is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
+JOMA (2) is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at VENT, Tokyo on Fri, 4 Dec 2026.
 
-JOMA is a techno and house artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside DANA NADA, SOGI and manato. Next up: VENT, Tokyo on Fri 4 Dec.
+JOMA is a techno and electronica artist based in Japan, with 6 gigs on soundcheck across Tokyo. Often billed alongside DANA NADA, manato and SOGI. Next up: VENT, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ JOMA is a techno and house artist based in Japan, with 6 gigs on soundcheck acro
 
 ## Shares bills with
 
-DANA NADA, SOGI, manato
+DANA NADA, manato, SOGI
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joma-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joma-2/)*

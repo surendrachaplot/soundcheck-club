@@ -1,8 +1,8 @@
 # Nótt
 
-Nótt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Warehouse Location, Toronto on Sat, 20 Feb 2027.
+Nótt is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Warehouse Location, Toronto on Sat, 20 Feb 2027.
 
-Nótt is a techno and house artist based in Canada, with 12 gigs on soundcheck across Toronto. Often billed alongside A.J. Matos, A_C_E. and Anfisa Letyago. Next up: TBA - Warehouse Location, Toronto on Sat 20 Feb.
+Nótt is a techno and house artist based in Canada, with 12 gigs on soundcheck across Toronto. Often billed alongside A_C_E., A.J. Matos and Anfisa Letyago. Next up: TBA - Warehouse Location, Toronto on Sat 20 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Nótt is a techno and house artist based in Canada, with 12 gigs on soundcheck a
 
 ## Shares bills with
 
-A.J. Matos, A_C_E., Anfisa Letyago
+A_C_E., A.J. Matos, Anfisa Letyago
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nott/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nott/)*

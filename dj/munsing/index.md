@@ -1,8 +1,8 @@
 # Mun Sing
 
-Mun Sing is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
+Mun Sing is a Experimental and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Sat, 12 Dec 2026.
 
-Mun Sing is an experimental and club artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 24 more. Often billed alongside Slikback, KAVARI and ASJ. Next up: Ormside Projects, London on Sat 12 Dec.
+Mun Sing is an experimental and club artist based in United Kingdom, with 48 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 24 more. Often billed alongside Slikback, KAVARI and ¥ØU$UK€ ¥UK1MAT$U. Next up: Ormside Projects, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mun Sing is an experimental and club artist based in United Kingdom, with 48 gig
 
 ## Shares bills with
 
-Slikback, KAVARI, ASJ
+Slikback, KAVARI, ¥ØU$UK€ ¥UK1MAT$U
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/munsing/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/munsing/)*

@@ -1,8 +1,8 @@
 # LUKE (3)
 
-LUKE (3) is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
+LUKE (3) is a House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Apotheke, Los Angeles on Sun, 6 Dec 2026.
 
-LUKE is a house and techno artist, with 6 gigs on soundcheck across Los Angeles, Tbilisi and Tokyo. Often billed alongside Adam Rose, AiMii and DJason. Next up: Apotheke, Los Angeles on Sun 6 Dec.
+LUKE is a house and deep house artist, with 6 gigs on soundcheck across Los Angeles, Tbilisi and Tokyo. Often billed alongside Adam Rose, AiMii and DJason. Next up: Apotheke, Los Angeles on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ LUKE is a house and techno artist, with 6 gigs on soundcheck across Los Angeles,
 
 Adam Rose, AiMii, DJason
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luke-3/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luke-3/)*

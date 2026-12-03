@@ -1,8 +1,8 @@
 # Freaks
 
-Freaks is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
+Freaks is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Comfort Zone, Toronto on Thu, 31 Dec 2026.
 
-Freaks is a techno and drum & bass artist based in United Kingdom, with 6 gigs on soundcheck across Amsterdam, Bratislava, Cologne and Paris and 2 more. Often billed alongside A Little Sound, Blooom and Delta Heavy. Next up: The Comfort Zone, Toronto on Thu 31 Dec.
+Freaks is a drum & bass and techno artist based in United Kingdom, with 6 gigs on soundcheck across Amsterdam, Bratislava, Cologne and Paris and 2 more. Often billed alongside A Little Sound, Blooom and Delta Heavy. Next up: The Comfort Zone, Toronto on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Freaks is a techno and drum & bass artist based in United Kingdom, with 6 gigs o
 
 A Little Sound, Blooom, Delta Heavy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freaks/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/freaks/)*

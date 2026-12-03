@@ -1,8 +1,8 @@
 # Roo (1)
 
-Roo (1) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Electric Bristol, Bristol on Sat, 27 Feb 2027.
+Roo (1) is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Electric Bristol, Bristol on Sat, 27 Feb 2027.
 
-Roo is a techno and house artist based in United Kingdom, with 16 gigs on soundcheck across Birmingham, Brighton, Bristol and London and 1 more. Often billed alongside Døra, Just Her and Koipinoxia. Next up: Electric Bristol, Bristol on Sat 27 Feb.
+Roo is a techno and deep house artist based in United Kingdom, with 16 gigs on soundcheck across Birmingham, Brighton, Bristol and London and 1 more. Often billed alongside deadright, Døra and Just Her. Next up: Electric Bristol, Bristol on Sat 27 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Roo is a techno and house artist based in United Kingdom, with 16 gigs on soundc
 
 ## Shares bills with
 
-Døra, Just Her, Koipinoxia
+deadright, Døra, Just Her
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roo-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/roo-1/)*

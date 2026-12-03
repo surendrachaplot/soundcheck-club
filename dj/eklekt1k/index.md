@@ -1,8 +1,8 @@
 # Eklekt1k
 
-Eklekt1k is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lauschangriff, Berlin on Thu, 3 Dec 2026.
+Eklekt1k is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lauschangriff, Berlin on Thu, 3 Dec 2026.
 
-Eklekt1k is a bass and breakbeat artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Hovercat, Dub Isotope and Matryoschka. Next up: Lauschangriff, Berlin on Thu 3 Dec.
+Eklekt1k is a bass and breakbeat artist based in Germany, with 15 gigs on soundcheck across Berlin. Often billed alongside Hovercat, alllone and Dub Isotope. Next up: Lauschangriff, Berlin on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Eklekt1k is a bass and breakbeat artist based in Germany, with 15 gigs on soundc
 
 ## Shares bills with
 
-Hovercat, Dub Isotope, Matryoschka
+Hovercat, alllone, Dub Isotope
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eklekt1k/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eklekt1k/)*

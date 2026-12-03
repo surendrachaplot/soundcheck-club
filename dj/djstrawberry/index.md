@@ -1,8 +1,8 @@
 # DJ Strawberry
 
-DJ Strawberry is a Footwork and Bass artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Cakeshop, Seoul on Sat, 5 Dec 2026.
+DJ Strawberry is a Footwork and Bass artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Cakeshop, Seoul on Sat, 5 Dec 2026.
 
-DJ Strawberry is a footwork and bass artist based in Turkey, with 61 gigs on soundcheck across Athens, Berlin, Chicago and Chubu and 14 more. Often billed alongside King Softy, Fosil and Jonah P.. Next up: Cakeshop, Seoul on Sat 5 Dec.
+DJ Strawberry is a footwork and bass artist based in Turkey, with 61 gigs on soundcheck across Athens, Berlin, Chicago and Chubu and 14 more. Often billed alongside King Softy, Fosil and freedjom. Next up: Cakeshop, Seoul on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -28,6 +28,6 @@ DJ Strawberry is a footwork and bass artist based in Turkey, with 61 gigs on sou
 
 ## Shares bills with
 
-King Softy, Fosil, Jonah P.
+King Softy, Fosil, freedjom
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstrawberry/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djstrawberry/)*

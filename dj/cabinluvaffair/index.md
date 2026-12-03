@@ -1,6 +1,6 @@
 # Cabin Luv Affair
 
-Cabin Luv Affair is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Nubel, Madrid on Sun, 6 Dec 2026.
+Cabin Luv Affair is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Nubel, Madrid on Sun, 6 Dec 2026.
 
 Cabin Luv Affair is a house and electronica artist based in Spain, with 18 gigs on soundcheck across Amsterdam and Madrid. Often billed alongside Jay Luna, BIHABI and CINCOCEROSEIS. Next up: Nubel, Madrid on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Cabin Luv Affair is a house and electronica artist based in Spain, with 18 gigs 
 
 Jay Luna, BIHABI, CINCOCEROSEIS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cabinluvaffair/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cabinluvaffair/)*

@@ -1,8 +1,8 @@
 # Alliezz
 
-Alliezz is a Hardcore and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 27 Dec 2026.
+Alliezz is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Lokschuppen Berlin, Berlin on Sun, 27 Dec 2026.
 
-Alliezz is a hardcore and trance artist based in Germany, with 29 gigs on soundcheck across Berlin, Cologne, Nürnberg and Stuttgart. Often billed alongside DJ Henk, LØUS and m4tsch1. Next up: Lokschuppen Berlin, Berlin on Sun 27 Dec.
+Alliezz is a hardcore and techno artist based in Germany, with 29 gigs on soundcheck across Berlin, Cologne, Nürnberg and Stuttgart. Often billed alongside DJ Henk, LØUS and m4tsch1. Next up: Lokschuppen Berlin, Berlin on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Alliezz is a hardcore and trance artist based in Germany, with 29 gigs on soundc
 
 DJ Henk, LØUS, m4tsch1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alliezz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alliezz/)*

@@ -1,8 +1,8 @@
 # Mabe Fratti
 
-Mabe Fratti is a Experimental and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Barbican Hall, London on Sun, 24 Jan 2027.
+Mabe Fratti is a Experimental and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Barbican Hall, London on Sun, 24 Jan 2027.
 
-Mabe Fratti is an experimental and electro artist based in Guatemala, with 8 gigs on soundcheck across Buenos Aires, Idaho, Krakow and London and 4 more. Often billed alongside Clarissa Connelly, Mark William Lewis and Juliana Huxtable. Next up: The Barbican Hall, London on Sun 24 Jan.
+Mabe Fratti is an experimental and ambient artist based in Guatemala, with 8 gigs on soundcheck across Buenos Aires, Idaho, Krakow and London and 4 more. Often billed alongside Clarissa Connelly, Mark William Lewis and Juliana Huxtable. Next up: The Barbican Hall, London on Sun 24 Jan.
 
 ## Upcoming shows
 
@@ -24,4 +24,4 @@ Mabe Fratti is an experimental and electro artist based in Guatemala, with 8 gig
 
 Clarissa Connelly, Mark William Lewis, Juliana Huxtable
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mabefratti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mabefratti/)*

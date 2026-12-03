@@ -1,8 +1,8 @@
 # Julani
 
-Julani is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tagada, Vienna on Sat, 5 Dec 2026.
+Julani is a House and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tagada, Vienna on Sat, 5 Dec 2026.
 
-Julani is a house and acid artist based in Austria, with 22 gigs on soundcheck across Barcelona and Vienna. Often billed alongside PJPJPJ, Anni Herzer and Momo Trosman. Next up: Tagada, Vienna on Sat 5 Dec.
+Julani is a house and acid artist based in Austria, with 22 gigs on soundcheck across Barcelona and Vienna. Often billed alongside PJPJPJ, Anni Herzer and grey.ish. Next up: Tagada, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Julani is a house and acid artist based in Austria, with 22 gigs on soundcheck a
 
 ## Shares bills with
 
-PJPJPJ, Anni Herzer, Momo Trosman
+PJPJPJ, Anni Herzer, grey.ish
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/julani/)*

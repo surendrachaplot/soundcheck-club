@@ -1,8 +1,8 @@
 # Fake Agent
 
-Fake Agent is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
+Fake Agent is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Fri, 4 Dec 2026.
 
-Fake Agent is a techno and house artist, with 31 gigs on soundcheck across Bratislava and Prague. Often billed alongside Pink Concrete, aláya and Adamatron. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
+Fake Agent is a techno and house artist, with 31 gigs on soundcheck across Bratislava and Prague. Often billed alongside aláya, Pink Concrete and Adamatron. Next up: Ankali & Planeta Za, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Fake Agent is a techno and house artist, with 31 gigs on soundcheck across Brati
 
 ## Shares bills with
 
-Pink Concrete, aláya, Adamatron
+aláya, Pink Concrete, Adamatron
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakeagent/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fakeagent/)*

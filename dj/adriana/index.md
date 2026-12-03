@@ -1,6 +1,6 @@
 # Adriana (1)
 
-Adriana (1) is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
+Adriana (1) is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sidney Myer Music Bowl, Melbourne on Thu, 31 Dec 2026.
 
 Adriana is a house and disco artist based in Australia, with 56 gigs on soundcheck across Adelaide, Amsterdam, Athens and Auckland and 9 more. Often billed alongside Milo Eastwood, Zjoso and Elsie. Next up: Sidney Myer Music Bowl, Melbourne on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Adriana is a house and disco artist based in Australia, with 56 gigs on soundche
 
 Milo Eastwood, Zjoso, Elsie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adriana/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adriana/)*

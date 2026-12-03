@@ -1,6 +1,6 @@
 # CORP (IRE)
 
-CORP (IRE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
+CORP (IRE) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - SECRET LOCATION, Belfast on Thu, 31 Dec 2026.
 
 CORP (IRE) is a techno and house artist based in United Kingdom, with 10 gigs on soundcheck across Belfast, Glasgow, London and Manchester. Often billed alongside Laithal, GUZZ. and 222babychai. Next up: TBA - SECRET LOCATION, Belfast on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ CORP (IRE) is a techno and house artist based in United Kingdom, with 10 gigs on
 
 Laithal, GUZZ., 222babychai
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/corp-ire/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/corp-ire/)*

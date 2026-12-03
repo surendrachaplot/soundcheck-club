@@ -1,6 +1,6 @@
 # DJ Moppy
 
-DJ Moppy is a Funk / Soul and Jazz artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Woodbridge Pub, Detroit on Mon, 4 Jan 2027.
+DJ Moppy is a Funk / Soul and Jazz artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Woodbridge Pub, Detroit on Mon, 4 Jan 2027.
 
 DJ Moppy is a funk / soul and jazz artist based in United States of America, with 36 gigs on soundcheck across Detroit. Often billed alongside Donna Gardner, Isaac Prieto and Bruce Bailey. Next up: Woodbridge Pub, Detroit on Mon 4 Jan.
 
@@ -25,4 +25,4 @@ DJ Moppy is a funk / soul and jazz artist based in United States of America, wit
 
 Donna Gardner, Isaac Prieto, Bruce Bailey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmoppy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djmoppy/)*

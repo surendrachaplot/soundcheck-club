@@ -1,6 +1,6 @@
 # DEMEN-TEK
 
-DEMEN-TEK is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
+DEMEN-TEK is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chapinero, Bogotá on Wed, 9 Dec 2026.
 
 DEMEN-TEK is a techno and hardcore artist based in Colombia, with 22 gigs on soundcheck across Bogotá, Detroit, Dresden and New York City and 1 more. Often billed alongside Giovani, PARADEX and Destro187. Next up: Chapinero, Bogotá on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ DEMEN-TEK is a techno and hardcore artist based in Colombia, with 22 gigs on sou
 
 Giovani, PARADEX, Destro187
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demen-tek/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/demen-tek/)*

@@ -1,6 +1,6 @@
 # zøntanos
 
-zøntanos is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at IT Athens, Athens on Fri, 11 Dec 2026.
+zøntanos is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at IT Athens, Athens on Fri, 11 Dec 2026.
 
 zøntanos is a techno and minimal techno artist based in Greece, with 12 gigs on soundcheck across Athens. Often billed alongside Brazi, Alma Libre and MVRU. Next up: IT Athens, Athens on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ zøntanos is a techno and minimal techno artist based in Greece, with 12 gigs on
 
 Brazi, Alma Libre, MVRU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zontanos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zontanos/)*

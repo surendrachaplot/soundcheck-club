@@ -1,8 +1,8 @@
 # Shamus
 
-Shamus is a Electro and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at White Bay Power Station, Sydney on Fri, 2 Apr 2027.
+Shamus is a Acid and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at White Bay Power Station, Sydney on Fri, 2 Apr 2027.
 
-Shamus is an electro and disco artist based in Australia, with 5 gigs on soundcheck across Hanoi and Sydney. Often billed alongside Ben Morris, GABBY and Goodwill. Next up: White Bay Power Station, Sydney on Fri 2 Apr.
+Shamus is an acid and disco artist based in Australia, with 5 gigs on soundcheck across Hanoi and Sydney. Often billed alongside Ben Morris, GABBY and Goodwill. Next up: White Bay Power Station, Sydney on Fri 2 Apr.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Shamus is an electro and disco artist based in Australia, with 5 gigs on soundch
 
 Ben Morris, GABBY, Goodwill
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shamus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shamus/)*

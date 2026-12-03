@@ -1,8 +1,8 @@
 # Trontsephore
 
-Trontsephore is a Ambient and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Barebone, Dublin on Sun, 13 Dec 2026.
+Trontsephore is a Acid and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Barebone, Dublin on Sun, 13 Dec 2026.
 
-Trontsephore is an ambient and acid artist based in Ireland, with 13 gigs on soundcheck across Dublin and Leeds. Often billed alongside Nessa Johnston, John Paynter and Aero. Next up: Barebone, Dublin on Sun 13 Dec.
+Trontsephore is an acid and ambient artist based in Ireland, with 13 gigs on soundcheck across Dublin and Leeds. Often billed alongside Nessa Johnston, John Paynter and Aero. Next up: Barebone, Dublin on Sun 13 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Trontsephore is an ambient and acid artist based in Ireland, with 13 gigs on sou
 
 Nessa Johnston, John Paynter, Aero (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trontsephore/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trontsephore/)*

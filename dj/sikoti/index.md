@@ -1,6 +1,6 @@
 # SIKOTI
 
-SIKOTI is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Melbourne Pavilion, Melbourne on Thu, 31 Dec 2026.
+SIKOTI is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Melbourne Pavilion, Melbourne on Thu, 31 Dec 2026.
 
 SIKOTI is a techno and trance artist based in United Kingdom, with 143 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 42 more. Often billed alongside Alex Farell, Azyr and Faster Horses. Next up: Melbourne Pavilion, Melbourne on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ SIKOTI is a techno and trance artist based in United Kingdom, with 143 gigs on s
 
 Alex Farell, Azyr, Faster Horses
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikoti/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sikoti/)*

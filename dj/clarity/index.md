@@ -1,8 +1,8 @@
 # Clarity
 
-Clarity is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tunnel Club, Birmingham on Fri, 4 Dec 2026.
+Clarity is a Techno and Drum & Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tunnel Club, Birmingham on Fri, 4 Dec 2026.
 
-Clarity is a techno and house artist based in United Kingdom, with 19 gigs on soundcheck across Birmingham, Bristol, Leipzig and London and 5 more. Often billed alongside Anina, Pessimist and Mackenzie (UK). Next up: Tunnel Club, Birmingham on Fri 4 Dec.
+Clarity is a techno and drum & bass artist based in United Kingdom, with 19 gigs on soundcheck across Birmingham, Bristol, Leipzig and London and 5 more. Often billed alongside Anina, Pessimist and Mackenzie (UK). Next up: Tunnel Club, Birmingham on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Clarity is a techno and house artist based in United Kingdom, with 19 gigs on so
 
 Anina, Pessimist, Mackenzie (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarity/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarity/)*

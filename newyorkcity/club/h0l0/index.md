@@ -1,8 +1,8 @@
 # H0L0
 
-H0L0 is a music venue in New York City with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Rhythm Cartel x Rare Heaven" on Thu, 3 Dec 2026.
+H0L0 is a music venue in New York City with 13 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Rhythm Cartel x Rare Heaven" on Thu, 3 Dec 2026.
 
-H0L0 is a music venue in New York City listed on soundcheck. 12 upcoming gigs, with line-ups including Abril IRL, Brett Johnson, Danny Daze and DNC and 2 more. See dates, start times and who's playing. 1090 Wyckoff Ave, Queens, NY 11385, United States.
+H0L0 is a music venue in New York City listed on soundcheck. 13 upcoming gigs, with line-ups including Abril IRL, Brett Johnson, Danny Daze and DICAP and 2 more. See dates, start times and who's playing. 1090 Wyckoff Ave, Queens, NY 11385, United States.
 
 ## What's on
 
@@ -16,11 +16,11 @@ H0L0 is a music venue in New York City listed on soundcheck. 12 upcoming gigs, w
 | Sat, 12 Dec 2026 | MUSCLECARS, Toribio, Love Injection: Together Again | Love Injection, MUSCLECARS, Toribio |
 | Fri, 18 Dec 2026 | SHEILA | Eggz, LUVr, Ushka, phlegm |
 | Sat, 19 Dec 2026 | GRAVEDGR & Guests | GRAVEDGR |
+| Wed, 30 Dec 2026 | Juliana Huxtable presents: SHOCK VALUE | DICAP, Fakethias, Juliana Huxtable, LCN, LOKA (US), Neon Christina, Nick León, SOLTERA, Via App, sydfalls |
 | Thu, 31 Dec 2026 | ReSolute New Year's Eve and Day Extravaganza |  |
-| Sat, 16 Jan 2027 | KEIN KLUB |  |
 
 ## Address
 
 1090 Wyckoff Ave, Queens, NY 11385, United States, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/h0l0/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/h0l0/)*

@@ -1,6 +1,6 @@
 # 2 Bad Mice
 
-2 Bad Mice is a Hardcore and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Pitt Market, Edinburgh on Sat, 30 Jan 2027.
+2 Bad Mice is a Hardcore and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Pitt Market, Edinburgh on Sat, 30 Jan 2027.
 
 2 Bad Mice is a hardcore and jungle artist based in United Kingdom, with 42 gigs on soundcheck across Amsterdam, Birmingham, Brighton and Bristol and 6 more. Often billed alongside Billy Daniel Bunter, Slipmatt and Jerome Hill. Next up: The Pitt Market, Edinburgh on Sat 30 Jan.
 
@@ -26,4 +26,4 @@
 
 Billy Daniel Bunter, Slipmatt, Jerome Hill
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2badmice/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/2badmice/)*

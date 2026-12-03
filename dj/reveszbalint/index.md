@@ -1,8 +1,8 @@
 # reveszbalint
 
-reveszbalint is a Minimal and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Magma Club Budapest, Budapest on Thu, 31 Dec 2026.
+reveszbalint is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Magma Club Budapest, Budapest on Thu, 31 Dec 2026.
 
-reveszbalint is a minimal and house artist based in Hungary, with 10 gigs on soundcheck across Budapest, Sofia and Zagreb. Often billed alongside Octile, Indirect Movement and Krudy C. Next up: Magma Club Budapest, Budapest on Thu 31 Dec.
+reveszbalint is a house and minimal artist based in Hungary, with 10 gigs on soundcheck across Budapest, Sofia and Zagreb. Often billed alongside Octile, Indirect Movement and klpflrtpr. Next up: Magma Club Budapest, Budapest on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ reveszbalint is a minimal and house artist based in Hungary, with 10 gigs on sou
 
 ## Shares bills with
 
-Octile, Indirect Movement, Krudy C
+Octile, Indirect Movement, klpflrtpr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reveszbalint/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/reveszbalint/)*

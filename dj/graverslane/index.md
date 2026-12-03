@@ -1,6 +1,6 @@
 # Gravers Lane
 
-Gravers Lane is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bastet, Philadelphia on Sat, 9 Jan 2027.
+Gravers Lane is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bastet, Philadelphia on Sat, 9 Jan 2027.
 
 Gravers Lane is a techno and club artist based in United States of America, with 32 gigs on soundcheck across Philadelphia. Often billed alongside Lady Prowl, hopifer and Alex Burkat. Next up: Bastet, Philadelphia on Sat 9 Jan.
 
@@ -25,4 +25,4 @@ Gravers Lane is a techno and club artist based in United States of America, with
 
 Lady Prowl, hopifer, Alex Burkat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/graverslane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/graverslane/)*

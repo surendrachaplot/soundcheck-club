@@ -1,6 +1,6 @@
 # Club Rawhide
 
-Club Rawhide is a music venue in New York City with 12 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "CODED Thursdays 12.03.26 w/ Giovannii, Jooosh" on Thu, 3 Dec 2026.
+Club Rawhide is a music venue in New York City with 12 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "CODED Thursdays 12.03.26 w/ Giovannii, Jooosh" on Thu, 3 Dec 2026.
 
 Club Rawhide is a music venue in New York City listed on soundcheck. 12 upcoming gigs, with line-ups including ALEXIS DE LA ROSA, Benny Soto, Ben Wagner and DJ Miss Parker and 2 more. See dates, start times and who's playing. 250 W 26TH ST.
 
@@ -23,4 +23,4 @@ Club Rawhide is a music venue in New York City listed on soundcheck. 12 upcoming
 
 250 W 26TH ST, New York City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/club-rawhide/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/newyorkcity/club/club-rawhide/)*

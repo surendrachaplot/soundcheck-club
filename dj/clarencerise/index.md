@@ -1,8 +1,8 @@
 # Clarence Rise
 
-Clarence Rise is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Karmen Camina, Strasbourg on Sat, 12 Dec 2026.
+Clarence Rise is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Karmen Camina, Strasbourg on Sat, 12 Dec 2026.
 
-Clarence Rise is a techno and house artist based in France, with 18 gigs on soundcheck across London, Lyon, Paris and Strasbourg. Often billed alongside FTFL, STU (FR) and Sklaer. Next up: Karmen Camina, Strasbourg on Sat 12 Dec.
+Clarence Rise is a techno and house artist based in France, with 18 gigs on soundcheck across London, Lyon, Paris and Strasbourg. Often billed alongside FTFL, Sklaer and STU (FR). Next up: Karmen Camina, Strasbourg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Clarence Rise is a techno and house artist based in France, with 18 gigs on soun
 
 ## Shares bills with
 
-FTFL, STU (FR), Sklaer
+FTFL, Sklaer, STU (FR)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarencerise/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clarencerise/)*

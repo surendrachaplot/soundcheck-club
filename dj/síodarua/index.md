@@ -1,8 +1,8 @@
 # Síoda Rua
 
-Síoda Rua is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawn Shop, Dublin on Fri, 11 Dec 2026.
+Síoda Rua is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawn Shop, Dublin on Fri, 11 Dec 2026.
 
-Síoda Rua is a techno and dub techno artist based in Ireland, with 6 gigs on soundcheck across Berlin and Dublin. Often billed alongside Refracted, Temple Rat and AMSL. Next up: Pawn Shop, Dublin on Fri 11 Dec.
+Síoda Rua is a techno and dub techno artist based in Ireland, with 6 gigs on soundcheck across Berlin and Dublin. Often billed alongside Refracted, Temple Rat and Alexia. Next up: Pawn Shop, Dublin on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Síoda Rua is a techno and dub techno artist based in Ireland, with 6 gigs on so
 
 ## Shares bills with
 
-Refracted, Temple Rat, AMSL
+Refracted, Temple Rat, Alexia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/síodarua/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/síodarua/)*

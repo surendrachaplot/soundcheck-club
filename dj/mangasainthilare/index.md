@@ -1,6 +1,6 @@
 # Manga Saint Hilare
 
-Manga Saint Hilare is a Grime and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
+Manga Saint Hilare is a Grime and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Garden Tisno, London on Thu, 22 Jul 2027.
 
 Manga Saint Hilare is a grime and garage artist based in United Kingdom, with 45 gigs on soundcheck across Berlin, Birmingham, Brighton and Bristol and 8 more. Often billed alongside Grandmixxer, Logan_olm and CHAMBER45. Next up: The Garden Tisno, London on Thu 22 Jul.
 
@@ -25,4 +25,4 @@ Manga Saint Hilare is a grime and garage artist based in United Kingdom, with 45
 
 Grandmixxer, Logan_olm, CHAMBER45
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mangasainthilare/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mangasainthilare/)*

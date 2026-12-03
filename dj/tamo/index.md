@@ -1,8 +1,8 @@
 # TAMO
 
-TAMO is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
+TAMO is a Techno and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Great Northern, San Francisco/Oakland on Fri, 1 Jan 2027.
 
-TAMO is a techno and progressive house artist based in Japan, with 27 gigs on soundcheck across Berlin, Kyoto, Osaka and San Francisco/Oakland. Often billed alongside Takekiyo Ishimoto, Nao Nomura and KONDO Mitsuo. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
+TAMO is a techno and deep house artist based in Japan, with 27 gigs on soundcheck across Berlin, Kyoto, Osaka and San Francisco/Oakland. Often billed alongside Takekiyo Ishimoto, Nao Nomura and KONDO Mitsuo. Next up: The Great Northern, San Francisco/Oakland on Fri 1 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ TAMO is a techno and progressive house artist based in Japan, with 27 gigs on so
 
 Takekiyo Ishimoto, Nao Nomura, KONDO Mitsuo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamo/)*

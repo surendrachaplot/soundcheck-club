@@ -1,6 +1,6 @@
 # Lust For Youth
 
-Lust For Youth is a New Wave and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Plan B, Malmo on Sat, 12 Dec 2026.
+Lust For Youth is a New Wave and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Plan B, Malmo on Sat, 12 Dec 2026.
 
 Lust For Youth is a new wave and post-punk artist based in Sweden, with 31 gigs on soundcheck across Belgrade, Berlin, Copenhagen and Glasgow and 9 more. Often billed alongside Croatian Amor, POTOCHKINE and C.A.R.. Next up: Plan B, Malmo on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Lust For Youth is a new wave and post-punk artist based in Sweden, with 31 gigs 
 
 Croatian Amor, POTOCHKINE, C.A.R.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lustforyouth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lustforyouth/)*

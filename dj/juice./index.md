@@ -1,8 +1,8 @@
 # Juice.
 
-Juice. is a Techno and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Flash, Washington DC on Sat, 19 Dec 2026.
+Juice. is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Flash, Washington DC on Sat, 19 Dec 2026.
 
-Juice. is a techno and dubstep artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and Washington DC. Often billed alongside Annie Lew, Apsara and BAUGRUPPE90. Next up: Flash, Washington DC on Sat 19 Dec.
+Juice. is a drum & bass and dubstep artist based in United States of America, with 6 gigs on soundcheck across Los Angeles and Washington DC. Often billed alongside Annie Lew, Apsara and Bajro. Next up: Flash, Washington DC on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Juice. is a techno and dubstep artist based in United States of America, with 6 
 
 ## Shares bills with
 
-Annie Lew, Apsara, BAUGRUPPE90
+Annie Lew, Apsara, Bajro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juice./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juice./)*

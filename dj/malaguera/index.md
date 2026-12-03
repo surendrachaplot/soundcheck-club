@@ -1,8 +1,8 @@
 # MALAGÜERA
 
-MALAGÜERA is a House and Guaracha artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
+MALAGÜERA is a House and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ÆDEN, Berlin on Fri, 4 Dec 2026.
 
-MALAGÜERA is a house and guaracha artist based in Chile, with 17 gigs on soundcheck across Berlin. Often billed alongside Isa GT, Lazy Rosario and B. Clarke. Next up: ÆDEN, Berlin on Fri 4 Dec.
+MALAGÜERA is a house and baile funk artist based in Chile, with 17 gigs on soundcheck across Berlin. Often billed alongside Isa GT, Lazy Rosario and B. Clarke. Next up: ÆDEN, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ MALAGÜERA is a house and guaracha artist based in Chile, with 17 gigs on soundc
 
 Isa GT, Lazy Rosario, B. Clarke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaguera/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/malaguera/)*

@@ -1,6 +1,6 @@
 # La Fille
 
-La Fille is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - The Good Landing, London on Sat, 19 Dec 2026.
+La Fille is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - The Good Landing, London on Sat, 19 Dec 2026.
 
 La Fille is a house and techno artist based in Germany, with 10 gigs on soundcheck across Berlin, London, Mexico City and New York City. Often billed alongside Distal_, Eli Escobar and L KAE F. Next up: TBA - The Good Landing, London on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ La Fille is a house and techno artist based in Germany, with 10 gigs on soundche
 
 Distal_, Eli Escobar, L KAE F
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lafille/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lafille/)*

@@ -1,6 +1,6 @@
 # kso12
 
-kso12 is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Frieda's Büxe, Zurich on Sat, 19 Dec 2026.
+kso12 is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Frieda's Büxe, Zurich on Sat, 19 Dec 2026.
 
 kso12 is a techno and house artist based in Switzerland, with 64 gigs on soundcheck across Basel, Berlin, Bern and Dresden and 5 more. Often billed alongside MARCISM, Toni Dextor and Thomas Bianco. Next up: Frieda's Büxe, Zurich on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ kso12 is a techno and house artist based in Switzerland, with 64 gigs on soundch
 
 MARCISM, Toni Dextor, Thomas Bianco
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kso12/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kso12/)*

@@ -1,6 +1,6 @@
 # doctor doms
 
-doctor doms is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
+doctor doms is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Madame Claude, Berlin on Fri, 11 Dec 2026.
 
 doctor doms is a techno and trance artist based in Germany, with 71 gigs on soundcheck across Berlin and Marseille. Often billed alongside Rudy Zigliara, VO227 and OM (COL). Next up: Madame Claude, Berlin on Fri 11 Dec.
 
@@ -25,4 +25,4 @@ doctor doms is a techno and trance artist based in Germany, with 71 gigs on soun
 
 Rudy Zigliara, VO227, OM (COL)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doctordoms/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/doctordoms/)*

@@ -1,8 +1,8 @@
 # Bobaz
 
-Bobaz is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at AMT, Berlin on Fri, 4 Dec 2026.
+Bobaz is a Techno and Trance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at AMT, Berlin on Fri, 4 Dec 2026.
 
-Bobaz is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Berlin and Manchester. Often billed alongside GI.O, KLING&KLANG and bbymeister. Next up: AMT, Berlin on Fri 4 Dec.
+Bobaz is a techno and trance artist based in Germany, with 7 gigs on soundcheck across Berlin and Manchester. Often billed alongside bbymeister, e.leptic and GI.O. Next up: AMT, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ Bobaz is a techno and trance artist based in Germany, with 7 gigs on soundcheck 
 
 ## Shares bills with
 
-GI.O, KLING&KLANG, bbymeister
+bbymeister, e.leptic, GI.O
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobaz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bobaz/)*

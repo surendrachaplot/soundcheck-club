@@ -1,8 +1,8 @@
 # Nestor (IE)
 
-Nestor (IE) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The White Hotel, Manchester on Sat, 12 Dec 2026.
+Nestor (IE) is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The White Hotel, Manchester on Sat, 12 Dec 2026.
 
-Nestor (IE) is a techno and electro artist based in Ireland, with 17 gigs on soundcheck across Cork, Dublin and Manchester. Often billed alongside GFA, Gary Sloan and Kerrie. Next up: The White Hotel, Manchester on Sat 12 Dec.
+Nestor (IE) is a techno and acid artist based in Ireland, with 17 gigs on soundcheck across Cork, Dublin and Manchester. Often billed alongside GFA, Gary Sloan and Kerrie. Next up: The White Hotel, Manchester on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Nestor (IE) is a techno and electro artist based in Ireland, with 17 gigs on sou
 
 GFA, Gary Sloan, Kerrie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nestor-ie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nestor-ie/)*

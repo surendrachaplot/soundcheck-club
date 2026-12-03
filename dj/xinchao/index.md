@@ -1,8 +1,8 @@
 # xinchao
 
-xinchao is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
+xinchao is a Disco and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ankali & Planeta Za, Prague on Sat, 5 Dec 2026.
 
-xinchao is a disco and house artist based in Czech Republic, with 9 gigs on soundcheck across Brno and Prague. Often billed alongside Kirill Astra, duboisi and Denny Krygr. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
+xinchao is a disco and house artist based in Czech Republic, with 9 gigs on soundcheck across Brno and Prague. Often billed alongside duboisi, Kirill Astra and Denny Krygr. Next up: Ankali & Planeta Za, Prague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ xinchao is a disco and house artist based in Czech Republic, with 9 gigs on soun
 
 ## Shares bills with
 
-Kirill Astra, duboisi, Denny Krygr
+duboisi, Kirill Astra, Denny Krygr
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xinchao/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/xinchao/)*

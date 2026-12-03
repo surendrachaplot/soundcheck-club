@@ -1,8 +1,8 @@
 # Shorty
 
-Shorty is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
+Shorty is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 19 Dec 2026.
 
-Shorty is a techno and trance artist based in Romania, with 15 gigs on soundcheck across Berlin, Hamburg, London and Munich. Often billed alongside Bisk, Duppy and Tombish. Next up: Der Weiße Hase, Berlin on Sat 19 Dec.
+Shorty is a techno and tech house artist based in Romania, with 15 gigs on soundcheck across Berlin, Hamburg, London and Munich. Often billed alongside Bisk, Duppy and maniaclina. Next up: Der Weiße Hase, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Shorty is a techno and trance artist based in Romania, with 15 gigs on soundchec
 
 ## Shares bills with
 
-Bisk, Duppy, Tombish
+Bisk, Duppy, maniaclina
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shorty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shorty/)*

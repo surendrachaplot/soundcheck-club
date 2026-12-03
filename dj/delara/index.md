@@ -1,8 +1,8 @@
 # DELARA
 
-DELARA is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
+DELARA is a Techno and Dub Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Aaja Basement, London on Fri, 11 Dec 2026.
 
-DELARA is a techno and electro artist based in Spain, with 34 gigs on soundcheck across London. Often billed alongside TOOTHTAXI, Modlar and LIZAZA. Next up: Aaja Basement, London on Fri 11 Dec.
+DELARA is a techno and dub techno artist based in Spain, with 34 gigs on soundcheck across London. Often billed alongside TOOTHTAXI, Modlar and LIZAZA. Next up: Aaja Basement, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DELARA is a techno and electro artist based in Spain, with 34 gigs on soundcheck
 
 TOOTHTAXI, Modlar, LIZAZA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delara/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/delara/)*

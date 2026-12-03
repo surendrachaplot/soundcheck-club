@@ -1,6 +1,6 @@
 # diy.ffs
 
-diy.ffs is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Hall Pass Chinatown, Philadelphia on Sat, 19 Dec 2026.
+diy.ffs is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Hall Pass Chinatown, Philadelphia on Sat, 19 Dec 2026.
 
 diy.ffs is a club and techno artist based in United States of America, with 6 gigs on soundcheck across Philadelphia. Often billed alongside Amarji King, America Loves Me and Callaia. Next up: TBA - Hall Pass Chinatown, Philadelphia on Sat 19 Dec.
 
@@ -22,4 +22,4 @@ diy.ffs is a club and techno artist based in United States of America, with 6 gi
 
 Amarji King, America Loves Me, Callaia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diy.ffs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/diy.ffs/)*

@@ -1,8 +1,8 @@
 # Kat_Es
 
-Kat_Es is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mokka Mitte Bar / James Simon Park, Berlin on Sat, 12 Dec 2026.
+Kat_Es is a House and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mokka Mitte Bar / James Simon Park, Berlin on Sat, 12 Dec 2026.
 
-Kat_Es is a house and techno artist based in Poland, with 48 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Eva Crystaltips, La Terrasse and Luca Olivotto. Next up: Mokka Mitte Bar / James Simon Park, Berlin on Sat 12 Dec.
+Kat_Es is a house and club artist based in Poland, with 48 gigs on soundcheck across Berlin and Leipzig. Often billed alongside Eva Crystaltips, La Terrasse and Luca Olivotto. Next up: Mokka Mitte Bar / James Simon Park, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kat_Es is a house and techno artist based in Poland, with 48 gigs on soundcheck 
 
 Eva Crystaltips, La Terrasse, Luca Olivotto
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kat_es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kat_es/)*

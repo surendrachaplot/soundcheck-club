@@ -1,8 +1,8 @@
 # Bibi Seck
 
-Bibi Seck is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
+Bibi Seck is a House and Disco artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
 
-Bibi Seck is a house and techno artist based in Belgium, with 129 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside John Noseda, BAVR and Faisal. Next up: Chinese Laundry, Sydney on Fri 4 Dec.
+Bibi Seck is a house and disco artist based in Belgium, with 129 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Berlin and 27 more. Often billed alongside John Noseda, BAVR and Âme. Next up: Chinese Laundry, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ Bibi Seck is a house and techno artist based in Belgium, with 129 gigs on soundc
 
 ## Shares bills with
 
-John Noseda, BAVR, Faisal
+John Noseda, BAVR, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bibiseck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bibiseck/)*

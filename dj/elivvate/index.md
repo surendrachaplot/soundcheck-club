@@ -1,8 +1,8 @@
 # ELIVVATE
 
-ELIVVATE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
+ELIVVATE is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar  Milagro, New York City on Fri, 4 Dec 2026.
 
-ELIVVATE is a techno and house artist based in United States of America, with 12 gigs on soundcheck across New York City and Philadelphia. Often billed alongside MiGS718, Pablo Vitale and a.gar. Next up: Bar  Milagro, New York City on Fri 4 Dec.
+ELIVVATE is a techno and house artist based in United States of America, with 12 gigs on soundcheck across New York City and Philadelphia. Often billed alongside a.gar, MiGS718 and Pablo Vitale. Next up: Bar  Milagro, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ ELIVVATE is a techno and house artist based in United States of America, with 12
 
 ## Shares bills with
 
-MiGS718, Pablo Vitale, a.gar
+a.gar, MiGS718, Pablo Vitale
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elivvate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/elivvate/)*

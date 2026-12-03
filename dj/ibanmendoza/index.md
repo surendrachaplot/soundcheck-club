@@ -1,8 +1,8 @@
 # IBÁN MENDOZA
 
-IBÁN MENDOZA is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Thu, 31 Dec 2026.
+IBÁN MENDOZA is a Deep House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Akasha Las Dalias Club - Ibiza, Ibiza on Thu, 31 Dec 2026.
 
-IBÁN MENDOZA is a house and deep house artist based in Spain, with 22 gigs on soundcheck across Ibiza and Miami. Often billed alongside Audera, Bakean and Andy Bros. Next up: Akasha Las Dalias Club - Ibiza, Ibiza on Thu 31 Dec.
+IBÁN MENDOZA is a deep house and house artist based in Spain, with 22 gigs on soundcheck across Ibiza and Miami. Often billed alongside Audera, Bakean and Andy Bros. Next up: Akasha Las Dalias Club - Ibiza, Ibiza on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ IBÁN MENDOZA is a house and deep house artist based in Spain, with 22 gigs on s
 
 Audera, Bakean, Andy Bros
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ibanmendoza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ibanmendoza/)*

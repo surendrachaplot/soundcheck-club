@@ -1,8 +1,8 @@
 # Israel Sunshine
 
-Israel Sunshine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
+Israel Sunshine is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at T Bag Records, Miami on Fri, 4 Dec 2026.
 
-Israel Sunshine is a house and techno artist based in Venezuela, with 69 gigs on soundcheck across Miami, Orlando and Tampa Bay. Often billed alongside Leo Del Toro, Puma (US) and Lou Flores. Next up: T Bag Records, Miami on Fri 4 Dec.
+Israel Sunshine is a house and club artist based in Venezuela, with 69 gigs on soundcheck across Miami, Orlando and Tampa Bay. Often billed alongside Leo Del Toro, Puma (US) and Lou Flores. Next up: T Bag Records, Miami on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Israel Sunshine is a house and techno artist based in Venezuela, with 69 gigs on
 
 Leo Del Toro, Puma (US), Lou Flores
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/israelsunshine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/israelsunshine/)*

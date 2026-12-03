@@ -1,6 +1,6 @@
 # Peletronic
 
-Peletronic is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tagada, Vienna on Fri, 4 Dec 2026.
+Peletronic is a House and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tagada, Vienna on Fri, 4 Dec 2026.
 
 Peletronic is a house and breakbeat artist, with 23 gigs on soundcheck across Vienna. Often billed alongside Dzc., JP Bechamel and Kid Kodama. Next up: Tagada, Vienna on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Peletronic is a house and breakbeat artist, with 23 gigs on soundcheck across Vi
 
 Dzc., JP Bechamel, Kid Kodama
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peletronic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/peletronic/)*

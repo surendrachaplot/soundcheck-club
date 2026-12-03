@@ -1,6 +1,6 @@
 # Running Hot
 
-Running Hot is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
+Running Hot is a House and Techno artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Fields at Siam Country Club, Thailand on Thu, 3 Dec 2026.
 
 Running Hot is a house and techno artist based in United Kingdom, with 93 gigs on soundcheck across Amsterdam, Bali, Bangkok and Barcelona and 22 more. Often billed alongside Alex Kassian, Vio PRG and PARAMIDA. Next up: The Fields at Siam Country Club, Thailand on Thu 3 Dec.
 
@@ -31,4 +31,4 @@ Running Hot is a house and techno artist based in United Kingdom, with 93 gigs o
 
 Alex Kassian, Vio PRG, PARAMIDA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runninghot/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/runninghot/)*

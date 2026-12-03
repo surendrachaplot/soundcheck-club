@@ -1,6 +1,6 @@
 # NTHR
 
-NTHR is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Blindspot*, Bucharest on Sat, 19 Dec 2026.
+NTHR is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Blindspot*, Bucharest on Sat, 19 Dec 2026.
 
 NTHR is a techno and hardcore artist based in Romania, with 63 gigs on soundcheck across Amsterdam and Bucharest. Often billed alongside GXXXGX, FILTRACK and FACDEZORDINESIPLEC. Next up: Blindspot*, Bucharest on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ NTHR is a techno and hardcore artist based in Romania, with 63 gigs on soundchec
 
 GXXXGX, FILTRACK, FACDEZORDINESIPLEC
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nthr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nthr/)*

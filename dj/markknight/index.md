@@ -1,6 +1,6 @@
 # Mark Knight
 
-Mark Knight is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Albert Hall, Manchester on Sat, 27 Feb 2027.
+Mark Knight is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Albert Hall, Manchester on Sat, 27 Feb 2027.
 
 Mark Knight is a house and tech house artist based in United Kingdom, with 82 gigs on soundcheck across Amsterdam, Austin, Barcelona and Chicago and 24 more. Often billed alongside Martin Ikin, Gene Farris and CASSIMM. Next up: Albert Hall, Manchester on Sat 27 Feb.
 
@@ -25,4 +25,4 @@ Mark Knight is a house and tech house artist based in United Kingdom, with 82 gi
 
 Martin Ikin, Gene Farris, CASSIMM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markknight/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markknight/)*

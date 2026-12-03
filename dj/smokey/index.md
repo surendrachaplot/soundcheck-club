@@ -1,8 +1,8 @@
 # Smokey
 
-Smokey is a Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
+Smokey is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
 
-Smokey is a bass and jungle artist based in Denmark, with 37 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 6 more. Often billed alongside N.E.GIRL, Mama Snake and Solid Blake. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
+Smokey is a bass and breakbeat artist based in Denmark, with 37 gigs on soundcheck across Berlin, Bristol, Brussels and Copenhagen and 6 more. Often billed alongside N.E.GIRL, Mama Snake and Solid Blake. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Smokey is a bass and jungle artist based in Denmark, with 37 gigs on soundcheck 
 
 N.E.GIRL, Mama Snake, Solid Blake
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smokey/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/smokey/)*

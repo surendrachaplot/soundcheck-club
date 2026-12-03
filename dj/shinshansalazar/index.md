@@ -1,8 +1,8 @@
 # Shinshan Salazar
 
-Shinshan Salazar is a Baile Funk and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 5 Dec 2026.
+Shinshan Salazar is a Baile Funk and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 5 Dec 2026.
 
-Shinshan Salazar is a baile funk and house artist based in Netherlands, with 35 gigs on soundcheck across Amsterdam, Berlin, Bratislava and London and 4 more. Often billed alongside Franky Sticks, T.NO and Galecta. Next up: The Grey Space In The Middle, The Hague on Sat 5 Dec.
+Shinshan Salazar is a baile funk and bass artist based in Netherlands, with 35 gigs on soundcheck across Amsterdam, Berlin, Bratislava and London and 4 more. Often billed alongside Franky Sticks, T.NO and awhlkuhn. Next up: The Grey Space In The Middle, The Hague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Shinshan Salazar is a baile funk and house artist based in Netherlands, with 35 
 
 ## Shares bills with
 
-Franky Sticks, T.NO, Galecta (2)
+Franky Sticks, T.NO, awhlkuhn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shinshansalazar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shinshansalazar/)*

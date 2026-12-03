@@ -1,8 +1,8 @@
 # French II
 
-French II is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 22 Jan 2027.
+French II is a Techno and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Fri, 22 Jan 2027.
 
-French II is a techno and house artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 11 more. Often billed alongside Alberta Balsam, Bastian Benjamin and Milio. Next up: Ormside Projects, London on Fri 22 Jan.
+French II is a techno and bass artist based in Netherlands, with 43 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 11 more. Often billed alongside Alberta Balsam, Bastian Benjamin and mad miran. Next up: Ormside Projects, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ French II is a techno and house artist based in Netherlands, with 43 gigs on sou
 
 ## Shares bills with
 
-Alberta Balsam, Bastian Benjamin, Milio
+Alberta Balsam, Bastian Benjamin, mad miran
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frenchii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/frenchii/)*

@@ -1,8 +1,8 @@
 # DVBBS
 
-DVBBS is a House and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at V2 Tokyo, Tokyo on Thu, 3 Dec 2026.
+DVBBS is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at V2 Tokyo, Tokyo on Thu, 3 Dec 2026.
 
-DVBBS is a house and industrial artist based in Canada, with 8 gigs on soundcheck across Austin, Boston, Cologne and London and 4 more. Often billed alongside Junkie Kid and bradeazy. Next up: V2 Tokyo, Tokyo on Thu 3 Dec.
+DVBBS is a house and club artist based in Canada, with 8 gigs on soundcheck across Austin, Boston, Cologne and London and 4 more. Often billed alongside bradeazy and Junkie Kid. Next up: V2 Tokyo, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ DVBBS is a house and industrial artist based in Canada, with 8 gigs on soundchec
 
 ## Shares bills with
 
-Junkie Kid, bradeazy
+bradeazy, Junkie Kid
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvbbs/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dvbbs/)*

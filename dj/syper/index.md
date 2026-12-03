@@ -1,6 +1,6 @@
 # Syper
 
-Syper is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
+Syper is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio Club Malaga, Malaga on Sat, 12 Dec 2026.
 
 Syper is a house and techno artist based in Portugal, with 46 gigs on soundcheck across Amsterdam, Lisbon, Malaga and Porto. Often billed alongside DJ Nox, Analodjica and Gilvaia. Next up: Studio Club Malaga, Malaga on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ Syper is a house and techno artist based in Portugal, with 46 gigs on soundcheck
 
 DJ Nox, Analodjica, Gilvaia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syper/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/syper/)*

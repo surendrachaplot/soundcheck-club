@@ -1,6 +1,6 @@
 # Infinite Jess
 
-Infinite Jess is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Driftwood, San Francisco/Oakland on Sat, 5 Dec 2026.
+Infinite Jess is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Driftwood, San Francisco/Oakland on Sat, 5 Dec 2026.
 
 Infinite Jess is a house and techno artist based in United States of America, with 48 gigs on soundcheck across Los Angeles, New York City and San Francisco/Oakland. Often billed alongside Carlos Souffront, Eichef and Galen. Next up: Driftwood, San Francisco/Oakland on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Infinite Jess is a house and techno artist based in United States of America, wi
 
 Carlos Souffront, Eichef, Galen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infinitejess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/infinitejess/)*

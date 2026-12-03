@@ -1,8 +1,8 @@
 # M'Lover
 
-M'Lover is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Last Arch, London on Sat, 16 Jan 2027.
+M'Lover is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Last Arch, London on Sat, 16 Jan 2027.
 
-M'Lover is a house and electro artist based in United Kingdom, with 21 gigs on soundcheck across Bristol, Liverpool and London. Often billed alongside STEWPOT, Daisybelle and Danny Vito. Next up: Last Arch, London on Sat 16 Jan.
+M'Lover is a house and disco artist based in United Kingdom, with 21 gigs on soundcheck across Bristol, Liverpool and London. Often billed alongside STEWPOT, Daisybelle and Danny Vito. Next up: Last Arch, London on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ M'Lover is a house and electro artist based in United Kingdom, with 21 gigs on s
 
 STEWPOT, Daisybelle, Danny Vito
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mlover/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mlover/)*

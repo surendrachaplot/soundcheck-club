@@ -1,8 +1,8 @@
 # Gabriele Poso
 
-Gabriele Poso is a House and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+Gabriele Poso is a House and Afrobeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
-Gabriele Poso is a house and latin bass artist based in Italy, with 14 gigs on soundcheck across Bali, Barcelona, Idaho and London and 5 more. Often billed alongside Another Taste, BULLY and Balance. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+Gabriele Poso is a house and afrobeat artist based in Italy, with 14 gigs on soundcheck across Bali, Barcelona, Idaho and London and 5 more. Often billed alongside anaiis, Another Taste and Balance. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Gabriele Poso is a house and latin bass artist based in Italy, with 14 gigs on s
 
 ## Shares bills with
 
-Another Taste, BULLY, Balance
+anaiis, Another Taste, Balance
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrieleposo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gabrieleposo/)*

@@ -1,8 +1,8 @@
 # Bushfya
 
-Bushfya is a Electronica and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
+Bushfya is a Electronica and Afro House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Seestraße 1, 13353 Berlin, Berlin on Fri, 4 Dec 2026.
 
-Bushfya is an electronica and house artist based in Germany, with 40 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Margo, senneh and Carluschka. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
+Bushfya is an electronica and afro house artist based in Germany, with 40 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Margo, senneh and beccs. Next up: TBA - Seestraße 1, 13353 Berlin, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Bushfya is an electronica and house artist based in Germany, with 40 gigs on sou
 
 ## Shares bills with
 
-Margo, senneh, Carluschka
+Margo, senneh, beccs
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushfya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bushfya/)*

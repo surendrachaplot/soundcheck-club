@@ -1,6 +1,6 @@
 # Kat Davids
 
-Kat Davids is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
+Kat Davids is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bassiani, Tbilisi on Thu, 31 Dec 2026.
 
 Kat Davids is a house and techno artist based in Germany, with 67 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bogotá and 12 more. Often billed alongside Cecilia Tosh, MASCHA and Jana Falcon. Next up: Bassiani, Tbilisi on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Kat Davids is a house and techno artist based in Germany, with 67 gigs on soundc
 
 Cecilia Tosh, MASCHA, Jana Falcon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katdavids/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/katdavids/)*

@@ -1,6 +1,6 @@
 # Ignez
 
-Ignez is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Palais, London on Fri, 4 Dec 2026.
+Ignez is a Techno and House artist with 15 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Palais, London on Fri, 4 Dec 2026.
 
 Ignez is a techno and house artist based in Netherlands, with 246 gigs on soundcheck across Amsterdam, Antwerp, Athens and Barcelona and 77 more. Often billed alongside Yanamaste, Rene Wise and Rødhåd. Next up: Palais, London on Fri 4 Dec.
 
@@ -36,4 +36,4 @@ Ignez is a techno and house artist based in Netherlands, with 246 gigs on soundc
 
 Yanamaste, Rene Wise, Rødhåd
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ignez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ignez/)*

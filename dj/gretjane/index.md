@@ -1,14 +1,15 @@
 # Gretjane
 
-Gretjane is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 1983, Riga on Fri, 11 Dec 2026.
+Gretjane is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1983, Riga on Fri, 11 Dec 2026.
 
-Gretjane is a techno and electro artist based in Latvia, with 7 gigs on soundcheck across Riga. Often billed alongside 2B, DEP (LV) and Existal. Next up: 1983, Riga on Fri 11 Dec.
+Gretjane is a techno and breakbeat artist based in Latvia, with 8 gigs on soundcheck across Riga. Often billed alongside 2B, DEP (LV) and Existal. Next up: 1983, Riga on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 11 Dec 2026 | 1983 | Riga |
+| Fri, 1 Jan 2027 | B2 Rīga | Riga |
 
 ## Recently played
 
@@ -23,4 +24,4 @@ Gretjane is a techno and electro artist based in Latvia, with 7 gigs on soundche
 
 2B (1), DEP (LV), Existal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretjane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gretjane/)*

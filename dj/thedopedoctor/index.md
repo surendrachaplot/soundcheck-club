@@ -1,6 +1,6 @@
 # The Dope Doctor
 
-The Dope Doctor is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
+The Dope Doctor is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri, 25 Dec 2026.
 
 The Dope Doctor is a hardcore and gabber artist, with 10 gigs on soundcheck across Amsterdam, Frankfurt, Freiburg and Glasgow and 2 more. Often billed alongside Dimitri K, Major Conspiracy and Noxiouz. Next up: P36 Terminal 1 Busparkplatz  / Sonic-Warrior Festival Tours Abfahrt, Frankfurt on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ The Dope Doctor is a hardcore and gabber artist, with 10 gigs on soundcheck acro
 
 Dimitri K, Major Conspiracy, Noxiouz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedopedoctor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/thedopedoctor/)*

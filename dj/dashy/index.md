@@ -1,8 +1,8 @@
 # DASHY
 
-DASHY is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Love Inn, Bristol on Sat, 5 Dec 2026.
+DASHY is a Electro and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Love Inn, Bristol on Sat, 5 Dec 2026.
 
-DASHY is a garage and house artist based in United Kingdom, with 36 gigs on soundcheck across Brighton, Bristol, Leeds and Liverpool and 2 more. Often billed alongside AVA, Azumei and Lolli. Next up: The Love Inn, Bristol on Sat 5 Dec.
+DASHY is an electro and garage artist based in United Kingdom, with 36 gigs on soundcheck across Brighton, Bristol, Leeds and Liverpool and 2 more. Often billed alongside AVA, Azumei and Lolli. Next up: The Love Inn, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ DASHY is a garage and house artist based in United Kingdom, with 36 gigs on soun
 
 AVA (3), Azumei, Lolli
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dashy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dashy/)*

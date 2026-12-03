@@ -1,8 +1,8 @@
 # Adriatique
 
-Adriatique is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Little River Studios, Miami on Sat, 5 Dec 2026.
+Adriatique is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Little River Studios, Miami on Sat, 5 Dec 2026.
 
-Adriatique is a techno and house artist based in Switzerland, with 189 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 51 more. Often billed alongside Mind Against, Colyn and DJ Tennis. Next up: Little River Studios, Miami on Sat 5 Dec.
+Adriatique is a techno and house artist based in Switzerland, with 189 gigs on soundcheck across Amsterdam, Antwerp, Athens and Austin and 51 more. Often billed alongside Mind Against, Colyn and Âme. Next up: Little River Studios, Miami on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -27,6 +27,6 @@ Adriatique is a techno and house artist based in Switzerland, with 189 gigs on s
 
 ## Shares bills with
 
-Mind Against, Colyn, DJ Tennis
+Mind Against, Colyn, Âme
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adriatique/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adriatique/)*

@@ -1,6 +1,6 @@
 # Tash LC
 
-Tash LC is a House and Dancehall artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 4 Dec 2026.
+Tash LC is a House and Dancehall artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at CLUB RAUM, Amsterdam on Fri, 4 Dec 2026.
 
 Tash LC is a house and dancehall artist based in United Kingdom, with 137 gigs on soundcheck across Amsterdam, Athens, Barcelona and Berlin and 32 more. Often billed alongside Ahadadream, Eris Drew and Jamz Supernova. Next up: CLUB RAUM, Amsterdam on Fri 4 Dec.
 
@@ -30,4 +30,4 @@ Tash LC is a house and dancehall artist based in United Kingdom, with 137 gigs o
 
 Ahadadream, Eris Drew, Jamz Supernova
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tash-lc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tash-lc/)*

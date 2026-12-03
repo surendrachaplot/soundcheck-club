@@ -1,8 +1,8 @@
 # Mr. Redley
 
-Mr. Redley is a House and Funk / Soul artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jumbi, London on Thu, 31 Dec 2026.
+Mr. Redley is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jumbi, London on Thu, 31 Dec 2026.
 
-Mr. Redley is a house and funk / soul artist based in United Kingdom, with 76 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Bristol and 5 more. Often billed alongside JAXX TMS, LORA S and NIKS. Next up: Jumbi, London on Thu 31 Dec.
+Mr. Redley is a house and disco artist based in United Kingdom, with 76 gigs on soundcheck across Amsterdam, Berlin, Bogotá and Bristol and 5 more. Often billed alongside JAXX TMS, LORA S and blissy e. Next up: Jumbi, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mr. Redley is a house and funk / soul artist based in United Kingdom, with 76 gi
 
 ## Shares bills with
 
-JAXX TMS, LORA S, NIKS
+JAXX TMS, LORA S, blissy e
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrredley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mrredley/)*

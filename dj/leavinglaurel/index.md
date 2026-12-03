@@ -1,8 +1,8 @@
 # Leaving Laurel
 
-Leaving Laurel is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Cause, London on Sat, 12 Dec 2026.
+Leaving Laurel is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Cause, London on Sat, 12 Dec 2026.
 
-Leaving Laurel is a techno and house artist based in United States of America, with 6 gigs on soundcheck across London, Montreal and New York City. Often billed alongside Braxton, CRi and Rezident. Next up: The Cause, London on Sat 12 Dec.
+Leaving Laurel is a house and techno artist based in United States of America, with 6 gigs on soundcheck across London, Montreal and New York City. Often billed alongside Braxton, CRi and Rezident. Next up: The Cause, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Leaving Laurel is a techno and house artist based in United States of America, w
 
 Braxton, CRi, Rezident
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leavinglaurel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leavinglaurel/)*

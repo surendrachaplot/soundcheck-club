@@ -1,8 +1,8 @@
 # Danjo
 
-Danjo is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at halle02, Heidelberg on Sat, 9 Jan 2027.
+Danjo is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at halle02, Heidelberg on Sat, 9 Jan 2027.
 
-Danjo is a techno and house artist based in Germany, with 20 gigs on soundcheck across Berlin, Copenhagen, Frankfurt and Hamburg and 4 more. Often billed alongside Verena, Mollono.Bass and Katzengold. Next up: halle02, Heidelberg on Sat 9 Jan.
+Danjo is a house and techno artist based in Germany, with 20 gigs on soundcheck across Berlin, Copenhagen, Frankfurt and Hamburg and 4 more. Often billed alongside Verena, Mollono.Bass and Katzengold. Next up: halle02, Heidelberg on Sat 9 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Danjo is a techno and house artist based in Germany, with 20 gigs on soundcheck 
 
 Verena, Mollono.Bass, Katzengold
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danjo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/danjo/)*

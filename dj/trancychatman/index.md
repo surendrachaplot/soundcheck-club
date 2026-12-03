@@ -1,8 +1,8 @@
 # Trancy Chatman
 
-Trancy Chatman is a Trance and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 19 Dec 2026.
+Trancy Chatman is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 19 Dec 2026.
 
-Trancy Chatman is a trance and techno artist based in Germany, with 16 gigs on soundcheck across Berlin, Cologne, Freiburg and Geneva and 3 more. Often billed alongside DJ Henk, RaverPik and SACID. Next up: elipamanoke, Leipzig on Sat 19 Dec.
+Trancy Chatman is a techno and trance artist based in Germany, with 16 gigs on soundcheck across Berlin, Cologne, Freiburg and Geneva and 3 more. Often billed alongside DJ Henk, RaverPik and Sabu!. Next up: elipamanoke, Leipzig on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Trancy Chatman is a trance and techno artist based in Germany, with 16 gigs on s
 
 ## Shares bills with
 
-DJ Henk, RaverPik, SACID
+DJ Henk, RaverPik, Sabu!
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancychatman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/trancychatman/)*

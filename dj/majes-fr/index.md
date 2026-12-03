@@ -1,6 +1,6 @@
 # Majes
 
-Majes is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
+Majes is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Warehouse, Nantes on Fri, 11 Dec 2026.
 
 Majes is a techno and acid artist based in France, with 6 gigs on soundcheck across Amsterdam, Eindhoven, Nantes and Rennes and 2 more. Often billed alongside JAAX, KAAI and KX CHR. Next up: Warehouse, Nantes on Fri 11 Dec.
 
@@ -22,4 +22,4 @@ Majes is a techno and acid artist based in France, with 6 gigs on soundcheck acr
 
 JAAX, KAAI, KX CHR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majes-fr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/majes-fr/)*

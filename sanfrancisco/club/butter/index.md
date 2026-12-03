@@ -1,6 +1,6 @@
 # Butter
 
-Butter is a music venue in San Francisco/Oakland with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sindustry Sundays with Will Be and Jeff Straw" on Sun, 6 Dec 2026.
+Butter is a music venue in San Francisco/Oakland with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sindustry Sundays with Will Be and Jeff Straw" on Sun, 6 Dec 2026.
 
 Butter is a music venue in San Francisco/Oakland listed on soundcheck. 2 upcoming gigs, with line-ups including .KINA and Jeff Straw. See dates, start times and who's playing. 354 11th St, San Francisco, CA, United States.
 
@@ -15,4 +15,4 @@ Butter is a music venue in San Francisco/Oakland listed on soundcheck. 2 upcomin
 
 354 11th St, San Francisco, CA, United States, San Francisco/Oakland
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/butter/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/sanfrancisco/club/butter/)*

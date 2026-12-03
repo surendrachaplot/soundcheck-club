@@ -1,8 +1,8 @@
 # Kessler
 
-Kessler is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 23 Jan 2027.
+Kessler is a Techno and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 23 Jan 2027.
 
-Kessler is a techno and breakbeat artist based in United Kingdom, with 91 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 24 more. Often billed alongside Koboro, Sally C and DJ BORING. Next up: CLUB RAUM, Amsterdam on Sat 23 Jan.
+Kessler is a techno and breakbeat artist based in United Kingdom, with 91 gigs on soundcheck across Amsterdam, Bangkok, Barcelona and Belfast and 24 more. Often billed alongside Koboro, Sally C and dirtydms. Next up: CLUB RAUM, Amsterdam on Sat 23 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kessler is a techno and breakbeat artist based in United Kingdom, with 91 gigs o
 
 ## Shares bills with
 
-Koboro, Sally C, DJ BORING
+Koboro, Sally C, dirtydms
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kessler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kessler/)*

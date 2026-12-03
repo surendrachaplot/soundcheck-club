@@ -1,8 +1,8 @@
 # <777>
 
-<777> is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
+<777> is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Flinders, Sydney on Sat, 5 Dec 2026.
 
-<777> is a techno and industrial artist based in Colombia, with 12 gigs on soundcheck across Sydney. Often billed alongside DBS, Sam I Am and pretzelz. Next up: The Flinders, Sydney on Sat 5 Dec.
+<777> is a techno and industrial artist based in Colombia, with 12 gigs on soundcheck across Sydney. Often billed alongside DBS, pretzelz and Sam I Am. Next up: The Flinders, Sydney on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@
 
 ## Shares bills with
 
-DBS (1), Sam I Am, pretzelz
+DBS (1), pretzelz, Sam I Am
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/-au/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/-au/)*

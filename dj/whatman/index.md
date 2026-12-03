@@ -1,6 +1,6 @@
 # Whatman
 
-Whatman is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+Whatman is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
 Whatman is a techno and bass artist based in Japan, with 55 gigs on soundcheck across Kyoto, Manila, Osaka and Seoul and 1 more. Often billed alongside E.O.U, Vís and ntank. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ Whatman is a techno and bass artist based in Japan, with 55 gigs on soundcheck a
 
 E.O.U, Vís (1), ntank
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whatman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/whatman/)*

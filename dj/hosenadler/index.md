@@ -1,8 +1,8 @@
 # Hosenadler
 
-Hosenadler is a Hip-Hop and Ambient artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Ballhaus Berlin, Berlin on Sun, 20 Dec 2026.
+Hosenadler is a Ambient and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Ballhaus Berlin, Berlin on Sun, 20 Dec 2026.
 
-Hosenadler is a hip-hop and ambient artist based in Germany, with 6 gigs on soundcheck across Berlin and Vienna. Often billed alongside Bovskey, Kat.lysa and Lealaetitia. Next up: Ballhaus Berlin, Berlin on Sun 20 Dec.
+Hosenadler is an ambient and hip-hop artist based in Germany, with 6 gigs on soundcheck across Berlin and Vienna. Often billed alongside angelcentral, Bovskey and Kat.lysa. Next up: Ballhaus Berlin, Berlin on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Hosenadler is a hip-hop and ambient artist based in Germany, with 6 gigs on soun
 
 ## Shares bills with
 
-Bovskey, Kat.lysa, Lealaetitia
+angelcentral, Bovskey, Kat.lysa
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hosenadler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hosenadler/)*

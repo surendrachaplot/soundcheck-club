@@ -1,8 +1,8 @@
 # VCIII
 
-VCIII is a Progressive House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.N.Roy, Mexico City on Thu, 3 Dec 2026.
+VCIII is a Progressive House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.N.Roy, Mexico City on Thu, 3 Dec 2026.
 
-VCIII is a progressive house and electronica artist based in Mexico, with 7 gigs on soundcheck across Mexico City. Often billed alongside SSYSTEM, raūsch and BLUMOR. Next up: M.N.Roy, Mexico City on Thu 3 Dec.
+VCIII is a progressive house and electronica artist based in Mexico, with 7 gigs on soundcheck across Mexico City. Often billed alongside raūsch, SSYSTEM and BLUMOR. Next up: M.N.Roy, Mexico City on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ VCIII is a progressive house and electronica artist based in Mexico, with 7 gigs
 
 ## Shares bills with
 
-SSYSTEM, raūsch, BLUMOR
+raūsch, SSYSTEM, BLUMOR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vciii/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/vciii/)*

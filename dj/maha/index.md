@@ -1,6 +1,6 @@
 # MAHA
 
-MAHA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at WDM, Hannover on Fri, 4 Dec 2026.
+MAHA is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at WDM, Hannover on Fri, 4 Dec 2026.
 
 MAHA is a techno and trance artist based in Germany, with 22 gigs on soundcheck across Amsterdam, Berlin, Cologne and Hannover and 1 more. Often billed alongside Tarkan, Leskus and Alex Tho. Next up: WDM, Hannover on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ MAHA is a techno and trance artist based in Germany, with 22 gigs on soundcheck 
 
 Tarkan, Leskus, Alex Tho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maha/)*

@@ -1,8 +1,8 @@
 # Allen Mock
 
-Allen Mock is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Saloon, Tokyo on Sat, 19 Dec 2026.
+Allen Mock is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Saloon, Tokyo on Sat, 19 Dec 2026.
 
-Allen Mock is a techno and bass artist based in Japan, with 24 gigs on soundcheck across Tokyo. Often billed alongside Herbalistek, Dayzero and Kojiro. Next up: Saloon, Tokyo on Sat 19 Dec.
+Allen Mock is a techno and bass artist based in Japan, with 24 gigs on soundcheck across Tokyo. Often billed alongside Herbalistek, comm and Dayzero. Next up: Saloon, Tokyo on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Allen Mock is a techno and bass artist based in Japan, with 24 gigs on soundchec
 
 ## Shares bills with
 
-Herbalistek, Dayzero, Kojiro
+Herbalistek, comm, Dayzero
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allenmock/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allenmock/)*

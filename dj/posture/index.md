@@ -1,6 +1,6 @@
 # Posture
 
-Posture is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 24 Dec 2026.
+Posture is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Crack Bellmer, Berlin on Thu, 24 Dec 2026.
 
 Posture is a techno and house artist based in Germany, with 76 gigs on soundcheck across Berlin, Copenhagen, Dresden and Mexico City. Often billed alongside Dj handbag, Light Plastic and Sparkly Pony. Next up: Crack Bellmer, Berlin on Thu 24 Dec.
 
@@ -25,4 +25,4 @@ Posture is a techno and house artist based in Germany, with 76 gigs on soundchec
 
 Dj handbag, Light Plastic, Sparkly Pony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/posture/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/posture/)*

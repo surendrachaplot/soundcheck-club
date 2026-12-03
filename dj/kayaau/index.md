@@ -1,8 +1,8 @@
 # KAYA (AU)
 
-KAYA (AU) is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sydney Showgrounds, Sydney on Sat, 16 Jan 2027.
+KAYA (AU) is a Techno and Acid artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sydney Showgrounds, Sydney on Sat, 16 Jan 2027.
 
-KAYA (AU) is a techno and acid artist based in Australia, with 17 gigs on soundcheck across Brisbane, Melbourne, New York City and Perth and 1 more. Often billed alongside Nik Kastel, mara (AU) and Boris Brejcha. Next up: Sydney Showgrounds, Sydney on Sat 16 Jan.
+KAYA (AU) is a techno and acid artist based in Australia, with 17 gigs on soundcheck across Brisbane, Melbourne, New York City and Perth and 1 more. Often billed alongside mara (AU), Nik Kastel and Boris Brejcha. Next up: Sydney Showgrounds, Sydney on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ KAYA (AU) is a techno and acid artist based in Australia, with 17 gigs on soundc
 
 ## Shares bills with
 
-Nik Kastel, mara (AU), Boris Brejcha
+mara (AU), Nik Kastel, Boris Brejcha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kayaau/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kayaau/)*

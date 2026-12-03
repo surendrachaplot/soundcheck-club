@@ -1,8 +1,8 @@
 # S.I.M
 
-S.I.M is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, Los Angeles on Wed, 9 Dec 2026.
+S.I.M is a Techno and Breakbeat artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, Los Angeles on Wed, 9 Dec 2026.
 
-S.I.M is a techno and breakbeat artist based in United States of America, with 16 gigs on soundcheck across Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside JAQ.XS, JustJovani and Saffaire. Next up: TBA - DTLA, Los Angeles on Wed 9 Dec.
+S.I.M is a techno and breakbeat artist based in United States of America, with 16 gigs on soundcheck across Los Angeles, San Diego and San Francisco/Oakland. Often billed alongside cstr, heelbite316 and JAQ.XS. Next up: TBA - DTLA, Los Angeles on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ S.I.M is a techno and breakbeat artist based in United States of America, with 1
 
 ## Shares bills with
 
-JAQ.XS, JustJovani, Saffaire
+cstr, heelbite316, JAQ.XS
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sim.us/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sim.us/)*

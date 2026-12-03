@@ -1,6 +1,6 @@
 # C100
 
-C100 is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Langley Park, Perth on Fri, 1 Jan 2027.
+C100 is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Langley Park, Perth on Fri, 1 Jan 2027.
 
 C100 is a garage and house artist based in Australia, with 13 gigs on soundcheck across Dublin, Manchester, Melbourne and Perth and 1 more. Often billed alongside Charlie Shell, Banno and Becking. Next up: Langley Park, Perth on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ C100 is a garage and house artist based in Australia, with 13 gigs on soundcheck
 
 Charlie Shell, Banno, Becking
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c100/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/c100/)*

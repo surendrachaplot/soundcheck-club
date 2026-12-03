@@ -1,6 +1,6 @@
 # DJ Shiver (2)
 
-DJ Shiver (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Rawhide, New York City on Sat, 5 Dec 2026.
+DJ Shiver (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Rawhide, New York City on Sat, 5 Dec 2026.
 
 DJ Shiver is a techno and house artist based in United States of America, with 10 gigs on soundcheck across Detroit and New York City. Often billed alongside ALEXIS DE LA ROSA, Amino and Angel Money. Next up: Club Rawhide, New York City on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ DJ Shiver is a techno and house artist based in United States of America, with 1
 
 ALEXIS DE LA ROSA, Amino, Angel Money
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshiver-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djshiver-2/)*

@@ -1,8 +1,8 @@
 # Backseat Driver
 
-Backseat Driver is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Sat, 12 Dec 2026.
+Backseat Driver is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gut Level, Sheffield on Sat, 12 Dec 2026.
 
-Backseat Driver is a house and techno artist based in United Kingdom, with 13 gigs on soundcheck across Brisbane and Sheffield. Often billed alongside Paniolo, Bubbles (UK) and Aquamarine. Next up: Gut Level, Sheffield on Sat 12 Dec.
+Backseat Driver is a house and techno artist based in United Kingdom, with 13 gigs on soundcheck across Brisbane and Sheffield. Often billed alongside Paniolo, Bubbles (UK) and alex.aubyn. Next up: Gut Level, Sheffield on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Backseat Driver is a house and techno artist based in United Kingdom, with 13 gi
 
 ## Shares bills with
 
-Paniolo, Bubbles (UK), Aquamarine
+Paniolo, Bubbles (UK), alex.aubyn
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backseatdriver/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/backseatdriver/)*

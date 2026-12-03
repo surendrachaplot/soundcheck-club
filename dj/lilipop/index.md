@@ -1,8 +1,8 @@
 # lilipop
 
-lilipop is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at DOCK B, Paris on Thu, 31 Dec 2026.
+lilipop is a Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at DOCK B, Paris on Thu, 31 Dec 2026.
 
-lilipop is a techno and minimal artist based in France, with 16 gigs on soundcheck across Bordeaux and Paris. Often billed alongside AMAYO, Alex Wilcox and Altinbas. Next up: DOCK B, Paris on Thu 31 Dec.
+lilipop is a techno and minimal artist based in France, with 16 gigs on soundcheck across Bordeaux and Paris. Often billed alongside aerodynamisme, Alex Wilcox and Altinbas. Next up: DOCK B, Paris on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ lilipop is a techno and minimal artist based in France, with 16 gigs on soundche
 
 ## Shares bills with
 
-AMAYO, Alex Wilcox, Altinbas
+aerodynamisme, Alex Wilcox, Altinbas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilipop/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilipop/)*

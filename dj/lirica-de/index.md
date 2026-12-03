@@ -1,6 +1,6 @@
 # LIRICA
 
-LIRICA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 7th Heaven, Hamburg on Thu, 31 Dec 2026.
+LIRICA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 7th Heaven, Hamburg on Thu, 31 Dec 2026.
 
 LIRICA is a techno and house artist based in Germany, with 10 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Alexej, JASHTECH and NELØ. Next up: 7th Heaven, Hamburg on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ LIRICA is a techno and house artist based in Germany, with 10 gigs on soundcheck
 
 Alexej, JASHTECH, NELØ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lirica-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lirica-de/)*

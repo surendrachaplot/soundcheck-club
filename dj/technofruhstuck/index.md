@@ -1,8 +1,8 @@
 # Techno Frühstück
 
-Techno Frühstück is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
+Techno Frühstück is a Hardcore and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M-BIA, Berlin on Fri, 4 Dec 2026.
 
-Techno Frühstück is a techno and hardcore artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Tekk, A² and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
+Techno Frühstück is a hardcore and techno artist based in Germany, with 17 gigs on soundcheck across Berlin. Often billed alongside Tekk, A² and Bass. Next up: M-BIA, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Techno Frühstück is a techno and hardcore artist based in Germany, with 17 gig
 
 Tekk, A², Bass
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technofruhstuck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/technofruhstuck/)*

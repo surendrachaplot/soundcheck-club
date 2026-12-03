@@ -1,6 +1,6 @@
 # shtikman
 
-shtikman is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
+shtikman is a Bass and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Fri, 25 Dec 2026.
 
 shtikman is a bass and experimental artist, with 17 gigs on soundcheck across Kuala Lumpur and Osaka. Often billed alongside MIA (MY), Notion A and 535eye. Next up: Chika-Ikkai, Osaka on Fri 25 Dec.
 
@@ -25,4 +25,4 @@ shtikman is a bass and experimental artist, with 17 gigs on soundcheck across Ku
 
 MIA (MY), Notion A, 535eye
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shtikman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shtikman/)*

@@ -1,8 +1,8 @@
 # David Fogarty
 
-David Fogarty is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mitsuki, Tokyo on Thu, 3 Dec 2026.
+David Fogarty is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mitsuki, Tokyo on Thu, 3 Dec 2026.
 
-David Fogarty is a techno and trance artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Dublin and 16 more. Often billed alongside Sound Metaphors Djs, Temple Rat and Alicia Carrera. Next up: Mitsuki, Tokyo on Thu 3 Dec.
+David Fogarty is a techno and house artist based in Germany, with 62 gigs on soundcheck across Amsterdam, Belgrade, Berlin and Dublin and 16 more. Often billed alongside Sound Metaphors Djs, Temple Rat and Alicia Carrera. Next up: Mitsuki, Tokyo on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,7 @@ David Fogarty is a techno and trance artist based in Germany, with 62 gigs on so
 
 ## Recently played
 
+- BAR Inc, Osaka · Wed, 2 Dec 2026
 - TBA - Inner West Warehouse, Sydney · Sat, 28 Nov 2026
 - Angel Music Bar, Melbourne · Fri, 27 Nov 2026
 - FOLD, London · Sat, 21 Nov 2026
@@ -20,10 +21,9 @@ David Fogarty is a techno and trance artist based in Germany, with 62 gigs on so
 - Berghain | Panorama Bar | Säule, Berlin · Fri, 30 Oct 2026
 - Golden Pudel Club, Hamburg · Sat, 10 Oct 2026
 - Altrove, Milan · Fri, 2 Oct 2026
-- TBA - Near S+U Jannowitzbrücke, Berlin · Thu, 17 Sept 2026
 
 ## Shares bills with
 
 Sound Metaphors Djs, Temple Rat, Alicia Carrera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidfogarty/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/davidfogarty/)*

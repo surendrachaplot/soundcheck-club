@@ -1,8 +1,8 @@
 # WASP
 
-WASP is a House and Hip-Hop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
+WASP is a Hip-Hop and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at club asia, Tokyo on Fri, 4 Dec 2026.
 
-WASP is a house and hip-hop artist based in Japan, with 74 gigs on soundcheck across Bristol, Istanbul, Melbourne and Osaka and 2 more. Often billed alongside George Bolton, Gen Yamada and MARZY. Next up: club asia, Tokyo on Fri 4 Dec.
+WASP is a hip-hop and house artist based in Japan, with 74 gigs on soundcheck across Bristol, Istanbul, Melbourne and Osaka and 2 more. Often billed alongside George Bolton, ecec and Gen Yamada. Next up: club asia, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ WASP is a house and hip-hop artist based in Japan, with 74 gigs on soundcheck ac
 
 ## Shares bills with
 
-George Bolton, Gen Yamada, MARZY
+George Bolton, ecec, Gen Yamada
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wasp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wasp/)*

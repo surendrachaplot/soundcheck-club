@@ -1,8 +1,8 @@
 # KOKETAMC
 
-KOKETAMC is a Techno and Downtempo artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Astron Club, Athens on Sat, 12 Dec 2026.
+KOKETAMC is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Astron Club, Athens on Sat, 12 Dec 2026.
 
-KOKETAMC is a techno and downtempo artist based in Greece, with 32 gigs on soundcheck across Athens, Berlin, Copenhagen and Thessaloniki. Often billed alongside Ayshel, Bighi and DJ Problems. Next up: Astron Club, Athens on Sat 12 Dec.
+KOKETAMC is a techno and acid artist based in Greece, with 32 gigs on soundcheck across Athens, Berlin, Copenhagen and Thessaloniki. Often billed alongside Ayshel, Bighi and DJ Problems. Next up: Astron Club, Athens on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ KOKETAMC is a techno and downtempo artist based in Greece, with 32 gigs on sound
 
 Ayshel, Bighi, DJ Problems
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koketamc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/koketamc/)*

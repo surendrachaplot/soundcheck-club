@@ -1,8 +1,8 @@
 # Sodom
 
-Sodom is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Sat, 5 Dec 2026.
+Sodom is a Techno and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Uebel & Gefährlich, Hamburg on Sat, 5 Dec 2026.
 
-Sodom is a techno and ebm artist based in Germany, with 10 gigs on soundcheck across Hamburg and Kyoto. Often billed alongside Linh, co:co and Alex Benz. Next up: Uebel & Gefährlich, Hamburg on Sat 5 Dec.
+Sodom is a techno and ebm artist based in Germany, with 10 gigs on soundcheck across Hamburg and Kyoto. Often billed alongside co:co, Linh and Alex Benz. Next up: Uebel & Gefährlich, Hamburg on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Sodom is a techno and ebm artist based in Germany, with 10 gigs on soundcheck ac
 
 ## Shares bills with
 
-Linh (2), co:co, Alex Benz
+co:co, Linh (2), Alex Benz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sodom/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sodom/)*

@@ -1,6 +1,6 @@
 # Livid (UK)
 
-Livid (UK) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Veta Festival, Barruelo de Santullán, North on Fri, 2 Jul 2027.
+Livid (UK) is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Veta Festival, Barruelo de Santullán, North on Fri, 2 Jul 2027.
 
 Livid (UK) is a techno and electro artist based in Italy, with 41 gigs on soundcheck across Berlin, Bristol, Edinburgh and Glasgow and 4 more. Often billed alongside Slumber, Sofi. and Desiree'. Next up: TBA - Veta Festival, Barruelo de Santullán, North on Fri 2 Jul.
 
@@ -25,4 +25,4 @@ Livid (UK) is a techno and electro artist based in Italy, with 41 gigs on soundc
 
 Slumber, Sofi., Desiree'
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/livid-uk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/livid-uk/)*

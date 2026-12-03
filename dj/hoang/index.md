@@ -1,8 +1,8 @@
 # Hoang
 
-Hoang is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Royale, Boston on Fri, 22 Jan 2027.
+Hoang is a Bass and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Royale, Boston on Fri, 22 Jan 2027.
 
-Hoang is a bass and club artist based in United States of America, with 8 gigs on soundcheck across Boston, Los Angeles, Philadelphia and Playa Del Carmen and 3 more. Often billed alongside Ian Asher, AMÉMÉ and Adventure Club. Next up: Royale, Boston on Fri 22 Jan.
+Hoang is a bass and club artist based in United States of America, with 8 gigs on soundcheck across Boston, Los Angeles, Philadelphia and Playa Del Carmen and 3 more. Often billed alongside Ian Asher, Adventure Club and Alok. Next up: Royale, Boston on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Hoang is a bass and club artist based in United States of America, with 8 gigs o
 
 ## Shares bills with
 
-Ian Asher, AMÉMÉ, Adventure Club
+Ian Asher, Adventure Club, Alok
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hoang/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hoang/)*

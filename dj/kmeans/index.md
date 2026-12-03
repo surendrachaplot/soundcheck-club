@@ -1,6 +1,6 @@
 # k means
 
-k means is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Strange Brew, Bristol on Fri, 4 Dec 2026.
+k means is a Experimental and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Strange Brew, Bristol on Fri, 4 Dec 2026.
 
 k means is an experimental and techno artist based in Sweden, with 111 gigs on soundcheck across Amsterdam, Berlin, Bristol and Edinburgh and 23 more. Often billed alongside i-sha, Batu and Kode9. Next up: Strange Brew, Bristol on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ k means is an experimental and techno artist based in Sweden, with 111 gigs on s
 
 i-sha, Batu, Kode9
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kmeans/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kmeans/)*

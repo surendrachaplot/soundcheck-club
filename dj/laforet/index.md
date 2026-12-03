@@ -1,8 +1,8 @@
 # La Forêt
 
-La Forêt is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
+La Forêt is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Audio Club, Geneva on Sat, 5 Dec 2026.
 
-La Forêt is a house and techno artist based in Switzerland, with 75 gigs on soundcheck across Cologne, Copenhagen, Geneva and Lausanne and 2 more. Often billed alongside David Armada, DJ Reas and Rimbu (CH). Next up: Audio Club, Geneva on Sat 5 Dec.
+La Forêt is a house and techno artist based in Switzerland, with 76 gigs on soundcheck across Cologne, Copenhagen, Geneva and Lausanne and 2 more. Often billed alongside David Armada, DJ Reas and Rimbu (CH). Next up: Audio Club, Geneva on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -10,6 +10,7 @@ La Forêt is a house and techno artist based in Switzerland, with 75 gigs on sou
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Audio Club | Geneva |
 | Sat, 19 Dec 2026 | Audio Club | Geneva |
+| Fri, 5 Feb 2027 | Grand Central – Warehouse | Geneva |
 
 ## Recently played
 
@@ -26,4 +27,4 @@ La Forêt is a house and techno artist based in Switzerland, with 75 gigs on sou
 
 David Armada, DJ Reas, Rimbu (CH)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laforet/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laforet/)*

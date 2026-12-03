@@ -1,6 +1,6 @@
 # Josh Keit
 
-Josh Keit is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Secret Location, London on Fri, 18 Dec 2026.
+Josh Keit is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Secret Location, London on Fri, 18 Dec 2026.
 
 Josh Keit is a house and techno artist based in United Kingdom, with 54 gigs on soundcheck across Brighton, Leeds, Lisbon and London and 1 more. Often billed alongside Oldfield, Jardine (UK) and Olita (UK). Next up: Secret Location, London on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Josh Keit is a house and techno artist based in United Kingdom, with 54 gigs on 
 
 Oldfield, Jardine (UK), Olita (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshkeit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/joshkeit/)*

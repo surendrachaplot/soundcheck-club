@@ -1,8 +1,8 @@
 # AEMS
 
-AEMS is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 19 Dec 2026.
+AEMS is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SISSI'S Amsterdam, Amsterdam on Sat, 19 Dec 2026.
 
-AEMS is a house and tech house artist, with 5 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside JAEL, KaneLevy and Maysa Chahbari. Next up: SISSI'S Amsterdam, Amsterdam on Sat 19 Dec.
+AEMS is a house and garage artist, with 5 gigs on soundcheck across Amsterdam and Rotterdam. Often billed alongside einsteyn, JAEL and KaneLevy. Next up: SISSI'S Amsterdam, Amsterdam on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ AEMS is a house and tech house artist, with 5 gigs on soundcheck across Amsterda
 
 ## Shares bills with
 
-JAEL, KaneLevy, Maysa Chahbari
+einsteyn, JAEL, KaneLevy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aems/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aems/)*

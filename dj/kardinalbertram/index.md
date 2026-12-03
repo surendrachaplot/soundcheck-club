@@ -1,8 +1,8 @@
 # Kardinal Bertram
 
-Kardinal Bertram is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at MODULE, Copenhagen on Fri, 11 Dec 2026.
+Kardinal Bertram is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at MODULE, Copenhagen on Fri, 11 Dec 2026.
 
-Kardinal Bertram is a techno and trance artist based in Denmark, with 84 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 2 more. Often billed alongside Anna Logic, LMN and steamboi. Next up: MODULE, Copenhagen on Fri 11 Dec.
+Kardinal Bertram is a techno and house artist based in Denmark, with 84 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and London and 2 more. Often billed alongside Anna Logic, LMN and steamboi. Next up: MODULE, Copenhagen on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Kardinal Bertram is a techno and trance artist based in Denmark, with 84 gigs on
 
 Anna Logic, LMN (1), steamboi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kardinalbertram/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kardinalbertram/)*

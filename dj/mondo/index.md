@@ -1,8 +1,8 @@
 # MONDO
 
-MONDO is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
+MONDO is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Heebie Jeebies, Liverpool on Fri, 4 Dec 2026.
 
-MONDO is a techno and house artist based in United States of America, with 6 gigs on soundcheck across Chicago, Liverpool, New York City and Pittsburgh and 2 more. Often billed alongside AMARI, Alex Kislov and Amit. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
+MONDO is a techno and disco artist based in United States of America, with 6 gigs on soundcheck across Chicago, Liverpool, New York City and Pittsburgh and 2 more. Often billed alongside Alex Kislov, AMARI and Amit. Next up: Heebie Jeebies, Liverpool on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ MONDO is a techno and house artist based in United States of America, with 6 gig
 
 ## Shares bills with
 
-AMARI, Alex Kislov, Amit
+Alex Kislov, AMARI, Amit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mondo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mondo/)*

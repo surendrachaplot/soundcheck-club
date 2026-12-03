@@ -1,6 +1,6 @@
 # Paul Seul
 
-Paul Seul is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Grand Sud, Lille on Fri, 18 Dec 2026.
+Paul Seul is a Techno and Hardcore artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Grand Sud, Lille on Fri, 18 Dec 2026.
 
 Paul Seul is a techno and hardcore artist based in France, with 60 gigs on soundcheck across Amsterdam, Basel, Beijing and Berlin and 23 more. Often billed alongside Lolalita, Von Bikräv and Gabber Eleganza. Next up: Le Grand Sud, Lille on Fri 18 Dec.
 
@@ -27,4 +27,4 @@ Paul Seul is a techno and hardcore artist based in France, with 60 gigs on sound
 
 Lolalita, Von Bikräv, Gabber Eleganza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulseul/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulseul/)*

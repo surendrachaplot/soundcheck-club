@@ -1,6 +1,6 @@
 # MXGN
 
-MXGN is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
+MXGN is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DRUMSHEDS, London on Sat, 19 Dec 2026.
 
 MXGN is a techno and trance artist based in United Kingdom, with 24 gigs on soundcheck across Berlin, Bristol, Edinburgh and Glasgow and 9 more. Often billed alongside Alex Farell, Faster Horses and Anetha. Next up: DRUMSHEDS, London on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ MXGN is a techno and trance artist based in United Kingdom, with 24 gigs on soun
 
 Alex Farell, Faster Horses, Anetha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mxgn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mxgn/)*

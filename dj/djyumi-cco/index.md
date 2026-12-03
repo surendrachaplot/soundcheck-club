@@ -1,6 +1,6 @@
 # dj yumi-cco
 
-dj yumi-cco is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DJ Bar Bridge, Tokyo on Thu, 3 Dec 2026.
+dj yumi-cco is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DJ Bar Bridge, Tokyo on Thu, 3 Dec 2026.
 
 dj yumi-cco is a house and techno artist based in Japan, with 129 gigs on soundcheck across Tokyo. Often billed alongside DJ Emma, MOCA and Blue Flower. Next up: DJ Bar Bridge, Tokyo on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ dj yumi-cco is a house and techno artist based in Japan, with 129 gigs on soundc
 
 DJ Emma, MOCA, Blue Flower
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyumi-cco/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djyumi-cco/)*

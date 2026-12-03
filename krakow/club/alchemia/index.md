@@ -1,6 +1,6 @@
 # Alchemia
 
-Alchemia is a music venue in Krakow with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Anastasia Rydlevskaya - Alchemia album presentation KRAKOW" on Fri, 4 Dec 2026.
+Alchemia is a music venue in Krakow with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Anastasia Rydlevskaya - Alchemia album presentation KRAKOW" on Fri, 4 Dec 2026.
 
 Alchemia is a music venue in Krakow listed on soundcheck. 2 upcoming gigs, with line-ups including Anastasia Rydlevskaya. See dates, start times and who's playing. Estery 5, 31-000 Kraków.
 
@@ -15,4 +15,4 @@ Alchemia is a music venue in Krakow listed on soundcheck. 2 upcoming gigs, with 
 
 Estery 5, 31-000 Kraków, Krakow
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/alchemia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/krakow/club/alchemia/)*

@@ -1,6 +1,6 @@
 # Raya (2)
 
-Raya (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Low Key Records, Sofia on Sun, 13 Dec 2026.
+Raya (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Low Key Records, Sofia on Sun, 13 Dec 2026.
 
 Raya is a techno and house artist based in Bulgaria, with 33 gigs on soundcheck across Berlin and Sofia. Often billed alongside Ventsislav Gendov, Kiril Dimchev and Mario Milev. Next up: Low Key Records, Sofia on Sun 13 Dec.
 
@@ -25,4 +25,4 @@ Raya is a techno and house artist based in Bulgaria, with 33 gigs on soundcheck 
 
 Ventsislav Gendov, Kiril Dimchev, Mario Milev
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raya-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raya-2/)*

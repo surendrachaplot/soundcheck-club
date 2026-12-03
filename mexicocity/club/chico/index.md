@@ -1,6 +1,6 @@
 # CHICO
 
-CHICO is a music venue in Mexico City with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "BUNNYWORLD experience" on Thu, 3 Dec 2026.
+CHICO is a music venue in Mexico City with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "BUNNYWORLD experience" on Thu, 3 Dec 2026.
 
 CHICO is a music venue in Mexico City listed on soundcheck. 4 upcoming gigs, with line-ups including ALDOX, DIAN, DJLOVETHEPARTY and Enya Botello and 2 more. See dates, start times and who's playing. Colima 367 Roma Nte., Cuauhtemoc, 06700 Ciudad de MÃ©xico, CDMX.
 
@@ -17,4 +17,4 @@ CHICO is a music venue in Mexico City listed on soundcheck. 4 upcoming gigs, wit
 
 Colima 367 Roma Nte., Cuauhtemoc, 06700 Ciudad de MÃ©xico, CDMX, Mexico City
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/chico/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/mexicocity/club/chico/)*

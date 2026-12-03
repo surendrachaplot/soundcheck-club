@@ -1,6 +1,6 @@
 # BLOND:ISH
 
-BLOND:ISH is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
+BLOND:ISH is a House and Techno artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Factory Town, Miami on Wed, 2 Dec 2026.
 
 BLOND:ISH is a house and techno artist based in Canada, with 158 gigs on soundcheck across Amsterdam, Athens, Bali and Barcelona and 40 more. Often billed alongside Seth Troxler, Marco Carola and Vintage Culture. Next up: Factory Town, Miami on Wed 2 Dec.
 
@@ -17,6 +17,7 @@ BLOND:ISH is a house and techno artist based in Canada, with 158 gigs on soundch
 
 ## Recently played
 
+- Factory Town, Miami · Wed, 2 Dec 2026
 - Woldenberg Riverfront Park, New-orleans · Fri, 13 Nov 2026
 - Westerkerk, Amsterdam · Fri, 23 Oct 2026
 - Foro Costanera Norte (FCN), Buenos Aires · Sat, 10 Oct 2026
@@ -24,10 +25,9 @@ BLOND:ISH is a house and techno artist based in Canada, with 158 gigs on soundch
 - Pacha New York, New-york-city · Sat, 3 Oct 2026
 - Pacha New York, New York City · Sat, 26 Sept 2026
 - Club Space Miami, Miami · Fri, 25 Sept 2026
-- TBA, Los Angeles · Sat, 19 Sept 2026
 
 ## Shares bills with
 
 Seth Troxler, Marco Carola, Vintage Culture
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blondish/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blondish/)*

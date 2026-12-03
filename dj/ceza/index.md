@@ -1,8 +1,8 @@
 # ceza
 
-ceza is a Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+ceza is a Bass and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-ceza is a bass and techno artist based in Brazil, with 23 gigs on soundcheck across Tokyo. Often billed alongside DJ PS2 DESBLOQUEADO, Aliceyuki and cera. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+ceza is a bass and baile funk artist based in Brazil, with 23 gigs on soundcheck across Tokyo. Often billed alongside DJ PS2 DESBLOQUEADO, Aliceyuki and cera. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ ceza is a bass and techno artist based in Brazil, with 23 gigs on soundcheck acr
 
 DJ PS2 DESBLOQUEADO, Aliceyuki, cera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceza/)*

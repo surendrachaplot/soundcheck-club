@@ -1,8 +1,8 @@
 # Tess Roby
 
-Tess Roby is a House and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Système, Montreal on Sun, 20 Dec 2026.
+Tess Roby is a House and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Système, Montreal on Sun, 20 Dec 2026.
 
-Tess Roby is a house and trance artist, with 13 gigs on soundcheck across London, Montreal and Toronto. Often billed alongside Gi Gi, Alina (MTL) and Bwi-Bwi. Next up: Système, Montreal on Sun 20 Dec.
+Tess Roby is a house and club artist, with 13 gigs on soundcheck across London, Montreal and Toronto. Often billed alongside Gi Gi, Alina (MTL) and Bwi-Bwi. Next up: Système, Montreal on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Tess Roby is a house and trance artist, with 13 gigs on soundcheck across London
 
 Gi Gi, Alina (MTL), Bwi-Bwi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tessroby/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tessroby/)*

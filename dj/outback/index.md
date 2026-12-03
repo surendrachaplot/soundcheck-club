@@ -1,6 +1,6 @@
 # Outback
 
-Outback is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
+Outback is a Hardcore and Gabber artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at ESC, Montreal on Sat, 19 Dec 2026.
 
 Outback is a hardcore and gabber artist based in Canada, with 70 gigs on soundcheck across Boston, Montreal, New York City and Toronto and 1 more. Often billed alongside the bald girl, Beamskii and Baby Bimbo. Next up: ESC, Montreal on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Outback is a hardcore and gabber artist based in Canada, with 70 gigs on soundch
 
 the bald girl, Beamskii, Baby Bimbo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/outback/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/outback/)*

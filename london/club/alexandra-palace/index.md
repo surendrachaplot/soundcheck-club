@@ -1,6 +1,6 @@
 # Alexandra Palace
 
-Alexandra Palace is a music venue in London with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "Interplanetary Criminal" on Sat, 6 Mar 2027.
+Alexandra Palace is a music venue in London with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "Interplanetary Criminal" on Sat, 6 Mar 2027.
 
 Alexandra Palace is a music venue in London listed on soundcheck. 1 upcoming gig, with line-ups including Interplanetary Criminal. See dates, start times and who's playing. Alexandra Palace Way; Alexandra Palace; London N22 7AY; United Kingdom.
 
@@ -14,4 +14,4 @@ Alexandra Palace is a music venue in London listed on soundcheck. 1 upcoming gig
 
 Alexandra Palace Way; Alexandra Palace; London N22 7AY; United Kingdom, London
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/alexandra-palace/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/london/club/alexandra-palace/)*

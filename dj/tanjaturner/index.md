@@ -1,8 +1,8 @@
 # Tanja Turner
 
-Tanja Turner is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
+Tanja Turner is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funkhaus Wien, Vienna on Fri, 4 Dec 2026.
 
-Tanja Turner is a house and disco artist based in Austria, with 21 gigs on soundcheck across Vienna. Often billed alongside Ambient Animal, DJ Ebhardy and Kobermann. Next up: Funkhaus Wien, Vienna on Fri 4 Dec.
+Tanja Turner is a disco and house artist based in Austria, with 21 gigs on soundcheck across Vienna. Often billed alongside Ambient Animal, DJ Ebhardy and Kobermann. Next up: Funkhaus Wien, Vienna on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Tanja Turner is a house and disco artist based in Austria, with 21 gigs on sound
 
 Ambient Animal, DJ Ebhardy, Kobermann
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjaturner/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tanjaturner/)*

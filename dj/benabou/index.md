@@ -1,8 +1,8 @@
 # Benabou
 
-Benabou is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
+Benabou is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Fri, 29 Jan 2027.
 
-Benabou is a techno and electro artist based in France, with 31 gigs on soundcheck across Berlin, Lyon and Paris. Often billed alongside Zadig, future.666 and ÜBERKIKZ. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
+Benabou is a techno and ambient artist based in France, with 31 gigs on soundcheck across Berlin, Lyon and Paris. Often billed alongside future.666, ÜBERKIKZ and Zadig. Next up: Tresor / Globus, Berlin on Fri 29 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Benabou is a techno and electro artist based in France, with 31 gigs on soundche
 
 ## Shares bills with
 
-Zadig, future.666, ÜBERKIKZ
+future.666, ÜBERKIKZ, Zadig
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benabou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/benabou/)*

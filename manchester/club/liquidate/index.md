@@ -1,6 +1,6 @@
 # Liquidate
 
-Liquidate is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "HARDWeRK 6.5: HARDWeRK DON'T PAY" on Fri, 4 Dec 2026.
+Liquidate is a music venue in Manchester with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "HARDWeRK 6.5: HARDWeRK DON'T PAY" on Fri, 4 Dec 2026.
 
 Liquidate is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, with line-ups including Alex Gaskill, Ed Tomlinson, Industries and ISA (UK) and 2 more. See dates, start times and who's playing. 855 Stockport road.
 
@@ -17,4 +17,4 @@ Liquidate is a music venue in Manchester listed on soundcheck. 4 upcoming gigs, 
 
 855 Stockport road, Manchester
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/liquidate/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/manchester/club/liquidate/)*

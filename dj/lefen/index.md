@@ -1,8 +1,8 @@
 # Lefen
 
-Lefen is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soul SKG, Thessaloniki on Sat, 5 Dec 2026.
+Lefen is a Electronica and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soul SKG, Thessaloniki on Sat, 5 Dec 2026.
 
-Lefen is an electronica and techno artist based in Greece, with 11 gigs on soundcheck across Athens, Greece and Thessaloniki. Often billed alongside Irene Kimova, Jaymod and STOZ. Next up: Soul SKG, Thessaloniki on Sat 5 Dec.
+Lefen is an electronica and techno artist based in Greece, with 11 gigs on soundcheck across Athens, Greece and Thessaloniki. Often billed alongside Irene Kimova, Jaymod and Socrates. Next up: Soul SKG, Thessaloniki on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lefen is an electronica and techno artist based in Greece, with 11 gigs on sound
 
 ## Shares bills with
 
-Irene Kimova, Jaymod, STOZ
+Irene Kimova, Jaymod, Socrates
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lefen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lefen/)*

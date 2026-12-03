@@ -1,6 +1,6 @@
 # 3RDV
 
-3RDV is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 23 Dec 2026.
+3RDV is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 23 Dec 2026.
 
 3RDV is a house and techno artist based in Germany, with 8 gigs on soundcheck across Berlin. Often billed alongside eveava, Coco and Empro. Next up: Tresor / Globus, Berlin on Wed 23 Dec.
 
@@ -24,4 +24,4 @@
 
 eveava, Coco, Empro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3rdv/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3rdv/)*

@@ -1,6 +1,6 @@
 # Hakkabar 院吧
 
-Hakkabar 院吧 is a music venue in Chengdu with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "周五 |「HOUSE JUNGLE」· Dj Blue" on Fri, 4 Dec 2026.
+Hakkabar 院吧 is a music venue in Chengdu with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "周五 |「HOUSE JUNGLE」· Dj Blue" on Fri, 4 Dec 2026.
 
 Hakkabar 院吧 is a music venue in Chengdu listed on soundcheck. 3 upcoming gigs, with line-ups including Dj Blue, HAL and Luwei. See dates, start times and who's playing. 成都市科华北路沸城A座1201.
 
@@ -16,4 +16,4 @@ Hakkabar 院吧 is a music venue in Chengdu listed on soundcheck. 3 upcoming gig
 
 成都市科华北路沸城A座1201, Chengdu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/hakkabar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/chengdu/club/hakkabar/)*

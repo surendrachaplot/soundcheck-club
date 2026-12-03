@@ -1,8 +1,8 @@
 # LARIOUS
 
-LARIOUS is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
+LARIOUS is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Thu, 31 Dec 2026.
 
-LARIOUS is a techno and industrial artist based in Germany, with 5 gigs on soundcheck across Berlin and Leipzig. Often billed alongside SPLINTER, smooksy and AMBROXAN. Next up: elipamanoke, Leipzig on Thu 31 Dec.
+LARIOUS is a techno and bass artist based in Germany, with 5 gigs on soundcheck across Berlin and Leipzig. Often billed alongside smooksy, SPLINTER and Aivee. Next up: elipamanoke, Leipzig on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ LARIOUS is a techno and industrial artist based in Germany, with 5 gigs on sound
 
 ## Shares bills with
 
-SPLINTER (2), smooksy, AMBROXAN
+smooksy, SPLINTER (2), Aivee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larious/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larious/)*

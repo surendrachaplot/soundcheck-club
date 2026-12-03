@@ -1,8 +1,8 @@
 # P.A.L
 
-P.A.L is a Electronica and Italo Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
+P.A.L is a Electronica and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Freedonia, Barcelona on Mon, 7 Dec 2026.
 
-P.A.L is an electronica and italo disco artist, with 12 gigs on soundcheck across Barcelona. Often billed alongside DAVID LOST, Stacey Cute and Atari Stacey. Next up: Freedonia, Barcelona on Mon 7 Dec.
+P.A.L is an electronica and electro artist, with 12 gigs on soundcheck across Barcelona. Often billed alongside DAVID LOST, Stacey Cute and Atari Stacey. Next up: Freedonia, Barcelona on Mon 7 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ P.A.L is an electronica and italo disco artist, with 12 gigs on soundcheck acros
 
 DAVID LOST, Stacey Cute, Atari Stacey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pal-es/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pal-es/)*

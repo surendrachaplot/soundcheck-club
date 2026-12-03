@@ -1,8 +1,8 @@
 # PAULYD33
 
-PAULYD33 is a Club and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jupiter Disco, New York City on Wed, 9 Dec 2026.
+PAULYD33 is a Club and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jupiter Disco, New York City on Wed, 9 Dec 2026.
 
-PAULYD33 is a club and jungle artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside zakariyah, ANDG LUNA and Aleska. Next up: Jupiter Disco, New York City on Wed 9 Dec.
+PAULYD33 is a club and breakbeat artist based in United States of America, with 6 gigs on soundcheck across New York City. Often billed alongside zakariyah, Aleska and Ali Stack. Next up: Jupiter Disco, New York City on Wed 9 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ PAULYD33 is a club and jungle artist based in United States of America, with 6 g
 
 ## Shares bills with
 
-zakariyah, ANDG LUNA, Aleska
+zakariyah, Aleska, Ali Stack
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulyd33/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/paulyd33/)*

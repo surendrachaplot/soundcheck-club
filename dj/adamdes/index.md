@@ -1,8 +1,8 @@
 # Adam Des
 
-Adam Des is a Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
+Adam Des is a Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Universe Athens, Athens on Thu, 31 Dec 2026.
 
-Adam Des is a techno artist based in Greece, with 23 gigs on soundcheck across Athens. Often billed alongside Indelekt, Cirkle and VSSLS. Next up: Universe Athens, Athens on Thu 31 Dec.
+Adam Des is a techno artist based in Greece, with 23 gigs on soundcheck across Athens. Often billed alongside Indelekt, Cirkle and a.metz. Next up: Universe Athens, Athens on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Adam Des is a techno artist based in Greece, with 23 gigs on soundcheck across A
 
 ## Shares bills with
 
-Indelekt, Cirkle, VSSLS
+Indelekt, Cirkle, a.metz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adamdes/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adamdes/)*

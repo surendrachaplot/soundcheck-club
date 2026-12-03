@@ -1,6 +1,6 @@
 # airsine
 
-airsine is a Acid and Balearic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Outlaws Yacht Club, Leeds on Sat, 12 Dec 2026.
+airsine is a Acid and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Outlaws Yacht Club, Leeds on Sat, 12 Dec 2026.
 
 airsine is an acid and balearic artist, with 4 gigs on soundcheck across Brighton, Leeds and London. Often billed alongside John Paynter and Mark Cooper. Next up: Outlaws Yacht Club, Leeds on Sat 12 Dec.
 
@@ -20,4 +20,4 @@ airsine is an acid and balearic artist, with 4 gigs on soundcheck across Brighto
 
 John Paynter, Mark Cooper
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/airsine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/airsine/)*

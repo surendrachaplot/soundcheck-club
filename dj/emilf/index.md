@@ -1,8 +1,8 @@
 # Emil F
 
-Emil F is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 4 Dec 2026.
+Emil F is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Garage Noord, Amsterdam on Fri, 4 Dec 2026.
 
-Emil F is an ambient and experimental artist based in Denmark, with 14 gigs on soundcheck across Amsterdam, Copenhagen, New York City and The Hague. Often billed alongside Frederik Valentin, oqbqbo and Andrea Costanza. Next up: Garage Noord, Amsterdam on Fri 4 Dec.
+Emil F is an ambient and experimental artist based in Denmark, with 14 gigs on soundcheck across Amsterdam, Copenhagen, New York City and The Hague. Often billed alongside Frederik Valentin, oqbqbo and abji_hypersun. Next up: Garage Noord, Amsterdam on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Emil F is an ambient and experimental artist based in Denmark, with 14 gigs on s
 
 ## Shares bills with
 
-Frederik Valentin, oqbqbo, Andrea Costanza
+Frederik Valentin, oqbqbo, abji_hypersun
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emilf/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/emilf/)*

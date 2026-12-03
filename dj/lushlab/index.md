@@ -1,8 +1,8 @@
 # Lush Lab
 
-Lush Lab is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
+Lush Lab is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Renate, Berlin on Thu, 31 Dec 2026.
 
-Lush Lab is a techno and house artist based in Brazil, with 24 gigs on soundcheck across Athens, Berlin and Tbilisi. Often billed alongside Desolate Discotheque, Amy Dabbs and Charlie Vaux. Next up: Renate, Berlin on Thu 31 Dec.
+Lush Lab is a house and techno artist based in Brazil, with 24 gigs on soundcheck across Athens, Berlin and Tbilisi. Often billed alongside Desolate Discotheque, Amy Dabbs and Charlie Vaux. Next up: Renate, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Lush Lab is a techno and house artist based in Brazil, with 24 gigs on soundchec
 
 Desolate Discotheque, Amy Dabbs, Charlie Vaux
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lushlab/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lushlab/)*

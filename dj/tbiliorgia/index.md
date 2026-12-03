@@ -1,8 +1,8 @@
 # Tbili orgia
 
-Tbili orgia is a Dancehall and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
+Tbili orgia is a Dancehall and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Sat, 12 Dec 2026.
 
-Tbili orgia is a dancehall and experimental artist based in Georgia, with 20 gigs on soundcheck across Tbilisi. Often billed alongside Vazhmarr, Anketa and ORBITA. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
+Tbili orgia is a dancehall and experimental artist based in Georgia, with 20 gigs on soundcheck across Tbilisi. Often billed alongside Vazhmarr, Anketa and borisluvv. Next up: Mtkvarze, Tbilisi on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tbili orgia is a dancehall and experimental artist based in Georgia, with 20 gig
 
 ## Shares bills with
 
-Vazhmarr, Anketa, ORBITA
+Vazhmarr, Anketa, borisluvv
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tbiliorgia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tbiliorgia/)*

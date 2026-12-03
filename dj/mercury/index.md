@@ -1,8 +1,8 @@
 # Mercury
 
-Mercury is a Hardcore and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
+Mercury is a Hardcore and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Treefort Music Hall, Idaho on Wed, 31 Mar 2027.
 
-Mercury is a hardcore and electro artist based in Switzerland, with 9 gigs on soundcheck across Athens, Idaho, Lisbon and New York City and 2 more. Often billed alongside Bouzidi, ATEBOI and ATT. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
+Mercury is a hardcore and electro artist based in Switzerland, with 9 gigs on soundcheck across Athens, Idaho, Lisbon and New York City and 2 more. Often billed alongside Bouzidi, Abby and Another Jim. Next up: Treefort Music Hall, Idaho on Wed 31 Mar.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Mercury is a hardcore and electro artist based in Switzerland, with 9 gigs on so
 
 ## Shares bills with
 
-Bouzidi, ATEBOI, ATT
+Bouzidi, Abby, Another Jim
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mercury/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mercury/)*

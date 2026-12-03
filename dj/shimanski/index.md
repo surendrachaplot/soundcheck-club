@@ -1,6 +1,6 @@
 # Shimanski
 
-Shimanski is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Zur Klappe, Berlin on Sat, 5 Dec 2026.
+Shimanski is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Zur Klappe, Berlin on Sat, 5 Dec 2026.
 
 Shimanski is a disco and house artist based in Germany, with 73 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Dublin and 8 more. Often billed alongside Zehlendorfer Disco Squad, Bustin' Loose and Maltitz. Next up: Zur Klappe, Berlin on Sat 5 Dec.
 
@@ -26,4 +26,4 @@ Shimanski is a disco and house artist based in Germany, with 73 gigs on soundche
 
 Zehlendorfer Disco Squad, Bustin' Loose, Maltitz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimanski/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shimanski/)*

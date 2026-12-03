@@ -1,6 +1,6 @@
 # Kiesling
 
-Kiesling is a music venue in Detroit with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sunday Sessions" on Sun, 6 Dec 2026.
+Kiesling is a music venue in Detroit with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sunday Sessions" on Sun, 6 Dec 2026.
 
 Kiesling is a music venue in Detroit listed on soundcheck. 4 upcoming gigs, with line-ups including DJ Scandalous, Eastside Jon, Mike Grant and Shigeto and 1 more. See dates, start times and who's playing. 449 E Milwaukee Ave, Detroit, MI 48202.
 
@@ -17,4 +17,4 @@ Kiesling is a music venue in Detroit listed on soundcheck. 4 upcoming gigs, with
 
 449 E Milwaukee Ave, Detroit, MI 48202, Detroit
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/kiesling/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/detroit/club/kiesling/)*

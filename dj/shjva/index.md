@@ -1,8 +1,8 @@
 # Shjva
 
-Shjva is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Fri, 11 Dec 2026.
+Shjva is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Fri, 11 Dec 2026.
 
-Shjva is a techno and trance artist based in Ukraine, with 91 gigs on soundcheck across Athens, Berlin, Brussels and Cologne and 19 more. Often billed alongside Samogulov, Plastik and Volodymyr Gnatenko. Next up: Mastak, Warsaw on Fri 11 Dec.
+Shjva is a techno and house artist based in Ukraine, with 91 gigs on soundcheck across Athens, Berlin, Brussels and Cologne and 19 more. Often billed alongside Samogulov, Plastik and ira mos. Next up: Mastak, Warsaw on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Shjva is a techno and trance artist based in Ukraine, with 91 gigs on soundcheck
 
 ## Shares bills with
 
-Samogulov, Plastik (1), Volodymyr Gnatenko
+Samogulov, Plastik (1), ira mos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shjva/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shjva/)*

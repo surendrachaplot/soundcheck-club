@@ -1,8 +1,8 @@
 # Naim Zarzour
 
-Naim Zarzour is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MAD Club Live, Miami on Sat, 16 Jan 2027.
+Naim Zarzour is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MAD Club Live, Miami on Sat, 16 Jan 2027.
 
-Naim Zarzour is a techno and house artist based in Venezuela, with 25 gigs on soundcheck across Houston, Los Angeles, Miami and New York City. Often billed alongside Miguel Clark, Robyn Sin Love and Ultrathem. Next up: MAD Club Live, Miami on Sat 16 Jan.
+Naim Zarzour is a house and techno artist based in Venezuela, with 25 gigs on soundcheck across Houston, Los Angeles, Miami and New York City. Often billed alongside Miguel Clark, Robyn Sin Love and Ultrathem. Next up: MAD Club Live, Miami on Sat 16 Jan.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Naim Zarzour is a techno and house artist based in Venezuela, with 25 gigs on so
 
 Miguel Clark, Robyn Sin Love, Ultrathem
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naimzarzour/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naimzarzour/)*

@@ -1,6 +1,6 @@
 # Taxi Drivers
 
-Taxi Drivers is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
+Taxi Drivers is a House and Electronica artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
 
 Taxi Drivers is a house and electronica artist based in France, with 28 gigs on soundcheck across Barcelona, Lisbon, Madrid and Paris. Often billed alongside Memphis, SAMPA and Adria (ES). Next up: Club Malasaña, Madrid on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Taxi Drivers is a house and electronica artist based in France, with 28 gigs on 
 
 Memphis, SAMPA, Adria (ES)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taxidrivers/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/taxidrivers/)*

@@ -1,8 +1,8 @@
 # SHRAY
 
-SHRAY is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Honey's, New York City on Fri, 4 Dec 2026.
+SHRAY is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Honey's, New York City on Fri, 4 Dec 2026.
 
-SHRAY is a techno and house artist based in United States of America, with 36 gigs on soundcheck across New York City and Tokyo. Often billed alongside ceviché, Sam Valle and dj mangovape. Next up: Honey's, New York City on Fri 4 Dec.
+SHRAY is a house and techno artist based in United States of America, with 36 gigs on soundcheck across New York City and Tokyo. Often billed alongside ceviché, Sam Valle and dj mangovape. Next up: Honey's, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ SHRAY is a techno and house artist based in United States of America, with 36 gi
 
 ceviché, Sam Valle, dj mangovape
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shray/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shray/)*

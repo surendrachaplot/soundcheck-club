@@ -1,8 +1,8 @@
 # nonante
 
-nonante is a Dub and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
+nonante is a Dub and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at La Fabriek, Brussels on Thu, 31 Dec 2026.
 
-nonante is a dub and electro artist based in Belgium, with 9 gigs on soundcheck across Brussels and Paris. Often billed alongside Hyas, Pura Pura and STDJ. Next up: La Fabriek, Brussels on Thu 31 Dec.
+nonante is a dub and bass artist based in Belgium, with 9 gigs on soundcheck across Brussels and Paris. Often billed alongside Hyas, Pura Pura and STDJ. Next up: La Fabriek, Brussels on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ nonante is a dub and electro artist based in Belgium, with 9 gigs on soundcheck 
 
 Hyas, Pura Pura, STDJ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonante/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nonante/)*

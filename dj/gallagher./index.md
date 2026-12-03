@@ -1,6 +1,6 @@
 # GALLAGHER.
 
-GALLAGHER. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
+GALLAGHER. is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Evol, Cape Town on Sat, 12 Dec 2026.
 
 GALLAGHER. is a house and techno artist based in South Africa, with 17 gigs on soundcheck across Cape Town. Often billed alongside Hypoestes, Ben Probert and JED (ZA). Next up: Evol, Cape Town on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ GALLAGHER. is a house and techno artist based in South Africa, with 17 gigs on s
 
 Hypoestes, Ben Probert, JED (ZA)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gallagher./)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gallagher./)*

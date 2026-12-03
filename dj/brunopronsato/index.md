@@ -1,8 +1,8 @@
 # Bruno Pronsato
 
-Bruno Pronsato is a Minimal Techno and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
+Bruno Pronsato is a Minimal and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Paloma, Berlin on Fri, 4 Dec 2026.
 
-Bruno Pronsato is a minimal techno and minimal artist based in United States of America, with 12 gigs on soundcheck across Berlin, The Hague and Valencia. Often billed alongside Sammy Dee, Thomas Melchior and Rhadoo. Next up: Paloma, Berlin on Fri 4 Dec.
+Bruno Pronsato is a minimal and minimal techno artist based in United States of America, with 12 gigs on soundcheck across Berlin, The Hague and Valencia. Often billed alongside Sammy Dee, Thomas Melchior and Rhadoo. Next up: Paloma, Berlin on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Bruno Pronsato is a minimal techno and minimal artist based in United States of 
 
 Sammy Dee, Thomas Melchior, Rhadoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brunopronsato/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/brunopronsato/)*

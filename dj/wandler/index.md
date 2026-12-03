@@ -1,8 +1,8 @@
 # Wandler
 
-Wandler is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
+Wandler is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 11 Dec 2026.
 
-Wandler is a house and techno artist based in Switzerland, with 6 gigs on soundcheck across Zurich. Often billed alongside Aline (CH), Leo Gretener and Luka (CH). Next up: Kauz, Zurich on Fri 11 Dec.
+Wandler is a house and techno artist based in Switzerland, with 6 gigs on soundcheck across Zurich. Often billed alongside Aline (CH), arbër and Leo Gretener. Next up: Kauz, Zurich on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -20,6 +20,6 @@ Wandler is a house and techno artist based in Switzerland, with 6 gigs on soundc
 
 ## Shares bills with
 
-Aline (CH), Leo Gretener, Luka (CH)
+Aline (CH), arbër, Leo Gretener
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wandler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wandler/)*

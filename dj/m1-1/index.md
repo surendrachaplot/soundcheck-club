@@ -1,6 +1,6 @@
 # m1 (1)
 
-m1 (1) is a R&B and Pop artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Thu, 31 Dec 2026.
+m1 (1) is a R&B and Pop artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sneaky Pete's, Edinburgh on Thu, 31 Dec 2026.
 
 m1 is a r&b and pop artist based in United Kingdom, with 41 gigs on soundcheck across Edinburgh and Glasgow. Often billed alongside monicat, Buckfast Barbie and Humza. Next up: Sneaky Pete's, Edinburgh on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ m1 is a r&b and pop artist based in United Kingdom, with 41 gigs on soundcheck a
 
 monicat, Buckfast Barbie, Humza
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m1-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/m1-1/)*

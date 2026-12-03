@@ -1,14 +1,15 @@
 # Mathias Birnbaum
 
-Mathias Birnbaum is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
+Mathias Birnbaum is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
 
-Mathias Birnbaum is a techno and tech house artist based in Germany, with 40 gigs on soundcheck across Berlin and Poznan. Often billed alongside Honschu Lee, Maschine and Oliver Raumklang. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
+Mathias Birnbaum is a techno and tech house artist based in Germany, with 41 gigs on soundcheck across Berlin and Poznan. Often billed alongside Honschu Lee, Maschine and Oliver Raumklang. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Der Weiße Hase | Berlin |
+| Fri, 18 Dec 2026 | Void Club | Berlin |
 
 ## Recently played
 
@@ -25,4 +26,4 @@ Mathias Birnbaum is a techno and tech house artist based in Germany, with 40 gig
 
 Honschu Lee, Maschine, Oliver Raumklang
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathiasbirnbaum/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mathiasbirnbaum/)*

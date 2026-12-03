@@ -1,6 +1,6 @@
 # Soichi Terada
 
-Soichi Terada is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at HVEN, Tokyo on Fri, 4 Dec 2026.
+Soichi Terada is a House and Techno artist with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at HVEN, Tokyo on Fri, 4 Dec 2026.
 
 Soichi Terada is a house and techno artist based in Japan, with 133 gigs on soundcheck across Amsterdam, Auckland, Bali and Bangkok and 41 more. Often billed alongside Antal, SAMO (JP) and Marcellus Pittman. Next up: HVEN, Tokyo on Fri 4 Dec.
 
@@ -32,4 +32,4 @@ Soichi Terada is a house and techno artist based in Japan, with 133 gigs on soun
 
 Antal, SAMO (JP), Marcellus Pittman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichiterada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/soichiterada/)*

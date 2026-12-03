@@ -1,8 +1,8 @@
 # Kobashi Mitsuki
 
-Kobashi Mitsuki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
+Kobashi Mitsuki is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at WOMB, Tokyo on Sat, 5 Dec 2026.
 
-Kobashi Mitsuki is a house and techno artist based in Japan, with 86 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Terax, niwa and lostbaggage. Next up: WOMB, Tokyo on Sat 5 Dec.
+Kobashi Mitsuki is a house and techno artist based in Japan, with 86 gigs on soundcheck across Osaka and Tokyo. Often billed alongside niwa, Terax and lostbaggage. Next up: WOMB, Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Kobashi Mitsuki is a house and techno artist based in Japan, with 86 gigs on sou
 
 ## Shares bills with
 
-Terax, niwa, lostbaggage
+niwa, Terax, lostbaggage
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kobashimitsuki/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kobashimitsuki/)*

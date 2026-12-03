@@ -1,6 +1,6 @@
 # Karmen Camina
 
-Karmen Camina is a music venue in Strasbourg with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO • INKUBATOR • Noirnor • user8806]" on Thu, 3 Dec 2026.
+Karmen Camina is a music venue in Strasbourg with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "COMBO CLUB x VOLIA la résistance ukrainienne [HRUDNENKO • INKUBATOR • Noirnor • user8806]" on Thu, 3 Dec 2026.
 
 Karmen Camina is a music venue in Strasbourg listed on soundcheck. 11 upcoming gigs, with line-ups including 7seconds, abs8lute, angelboy and Angel D'lite and 2 more. See dates, start times and who's playing. 4 cour des Cigarières 67000 Strasbourg.
 
@@ -23,4 +23,4 @@ Karmen Camina is a music venue in Strasbourg listed on soundcheck. 11 upcoming g
 
 4 cour des Cigarières 67000 Strasbourg, Strasbourg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/strasbourg/club/karmen-camina/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/strasbourg/club/karmen-camina/)*

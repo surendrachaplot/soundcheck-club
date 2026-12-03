@@ -1,6 +1,6 @@
 # Jeremy Underground
 
-Jeremy Underground is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Rex Club, Paris on Fri, 8 Jan 2027.
+Jeremy Underground is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Rex Club, Paris on Fri, 8 Jan 2027.
 
 Jeremy Underground is a house and disco artist based in France, with 98 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 25 more. Often billed alongside Kerri Chandler, Mr. G and AliA. Next up: Rex Club, Paris on Fri 8 Jan.
 
@@ -25,4 +25,4 @@ Jeremy Underground is a house and disco artist based in France, with 98 gigs on 
 
 Kerri Chandler, Mr. G, AliA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremyunderground/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jeremyunderground/)*

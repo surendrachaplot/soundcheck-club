@@ -1,8 +1,8 @@
 # Max Mira
 
-Max Mira is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
+Max Mira is a House and EBM artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bar Datcha, Montreal on Thu, 17 Dec 2026.
 
-Max Mira is a house and techno artist, with 13 gigs on soundcheck across Montreal. Often billed alongside Katamina, Jorel and Pascale Project. Next up: Bar Datcha, Montreal on Thu 17 Dec.
+Max Mira is a house and ebm artist, with 13 gigs on soundcheck across Montreal. Often billed alongside Katamina, Jorel and Pascale Project. Next up: Bar Datcha, Montreal on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Max Mira is a house and techno artist, with 13 gigs on soundcheck across Montrea
 
 Katamina, Jorel, Pascale Project
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxmira/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maxmira/)*

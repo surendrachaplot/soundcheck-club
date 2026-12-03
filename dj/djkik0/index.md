@@ -1,8 +1,8 @@
 # DJ KIK0
 
-DJ KIK0 is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 22 Jan 2027.
+DJ KIK0 is a Experimental and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 22 Jan 2027.
 
-DJ KIK0 is an experimental and bass artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside Joutema, bloodonmybalmains and flippedcrosses. Next up: M.O.T, London on Fri 22 Jan.
+DJ KIK0 is an experimental and bass artist based in United Kingdom, with 5 gigs on soundcheck across London. Often billed alongside bloodonmybalmains, flippedcrosses and Joutema. Next up: M.O.T, London on Fri 22 Jan.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ DJ KIK0 is an experimental and bass artist based in United Kingdom, with 5 gigs 
 
 ## Shares bills with
 
-Joutema, bloodonmybalmains, flippedcrosses
+bloodonmybalmains, flippedcrosses, Joutema
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkik0/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djkik0/)*

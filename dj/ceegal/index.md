@@ -1,13 +1,14 @@
 # Ceegal
 
-Ceegal is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Loco Klub, Bristol on Thu, 31 Dec 2026.
+Ceegal is a Techno and Ambient artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Loco Klub, Bristol on Sat, 5 Dec 2026.
 
-Ceegal is a techno and house artist based in United Kingdom, with 9 gigs on soundcheck across Bristol. Often billed alongside Field Case, Bambi (FR) and Clarisa Kimskii. Next up: The Loco Klub, Bristol on Thu 31 Dec.
+Ceegal is a techno and ambient artist based in United Kingdom, with 10 gigs on soundcheck across Bristol. Often billed alongside Field Case, Bambi (FR) and Clarisa Kimskii. Next up: The Loco Klub, Bristol on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | The Loco Klub | Bristol |
 | Thu, 31 Dec 2026 | The Loco Klub | Bristol |
 
 ## Recently played
@@ -25,4 +26,4 @@ Ceegal is a techno and house artist based in United Kingdom, with 9 gigs on soun
 
 Field Case, Bambi (FR), Clarisa Kimskii
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceegal/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ceegal/)*

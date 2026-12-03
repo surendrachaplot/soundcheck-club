@@ -1,14 +1,15 @@
 # Mark Radford
 
-Mark Radford is a Deep House and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Vittoria Wharf Studio, London on Sat, 5 Dec 2026.
+Mark Radford is a Deep House and House artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Vittoria Wharf Studio, London on Sat, 5 Dec 2026.
 
-Mark Radford is a deep house and house artist based in United Kingdom, with 125 gigs on soundcheck across Birmingham and London. Often billed alongside Shenin Amara, Lance Morgan and B3. Next up: Vittoria Wharf Studio, London on Sat 5 Dec.
+Mark Radford is a deep house and house artist based in United Kingdom, with 126 gigs on soundcheck across Birmingham and London. Often billed alongside Shenin Amara, Lance Morgan and B3. Next up: Vittoria Wharf Studio, London on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Sat, 5 Dec 2026 | Vittoria Wharf Studio | London |
+| Sat, 19 Dec 2026 | The Steel Yard | London |
 | Thu, 31 Dec 2026 | Egg London | London |
 | Fri, 15 Jan 2027 | Fire & Lightbox | London |
 
@@ -27,4 +28,4 @@ Mark Radford is a deep house and house artist based in United Kingdom, with 125 
 
 Shenin Amara, Lance Morgan, B3
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markradford/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/markradford/)*

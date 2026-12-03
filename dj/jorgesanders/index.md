@@ -1,6 +1,6 @@
 # Jorge Sanders
 
-Jorge Sanders is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
+Jorge Sanders is a Techno and Minimal Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at 618 DC, Washington DC on Sat, 12 Dec 2026.
 
 Jorge Sanders is a techno and minimal techno artist based in United States of America, with 8 gigs on soundcheck across New York City and Washington DC. Often billed alongside Anthorp, Constructible and JADE CAO. Next up: 618 DC, Washington DC on Sat 12 Dec.
 
@@ -24,4 +24,4 @@ Jorge Sanders is a techno and minimal techno artist based in United States of Am
 
 Anthorp, Constructible, JADE CAO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgesanders/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jorgesanders/)*

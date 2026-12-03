@@ -1,6 +1,6 @@
 # The Cell
 
-The Cell is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. The next is "SUONARE SESSIONS presents: FINKY [House / Tech House]" on Sat, 6 Feb 2027.
+The Cell is a music venue in Nottingham with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. The next is "SUONARE SESSIONS presents: FINKY [House / Tech House]" on Sat, 6 Feb 2027.
 
 The Cell is a music venue in Nottingham listed on soundcheck. 1 upcoming gig, with line-ups including FINKY. See dates, start times and who's playing.
 
@@ -10,4 +10,4 @@ The Cell is a music venue in Nottingham listed on soundcheck. 1 upcoming gig, wi
 | --- | --- | --- |
 | Sat, 6 Feb 2027 | SUONARE SESSIONS presents: FINKY [House / Tech House] | FINKY |
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/the-cell/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/nottingham/club/the-cell/)*

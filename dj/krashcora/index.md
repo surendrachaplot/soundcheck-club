@@ -1,6 +1,6 @@
 # Krash Cora
 
-Krash Cora is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
+Krash Cora is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Distillery, Leipzig on Fri, 4 Dec 2026.
 
 Krash Cora is a techno and trance artist based in Germany, with 112 gigs on soundcheck across Berlin, Cologne, Dresden and Frankfurt and 7 more. Often billed alongside Jacky Ickx, KLING&KLANG and Melanchromie. Next up: Distillery, Leipzig on Fri 4 Dec.
 
@@ -28,4 +28,4 @@ Krash Cora is a techno and trance artist based in Germany, with 112 gigs on soun
 
 Jacky Ickx, KLING&KLANG, Melanchromie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krashcora/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krashcora/)*

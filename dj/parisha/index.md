@@ -1,8 +1,8 @@
 # Parisha
 
-Parisha is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Fitzroy, Berlin on Sat, 19 Dec 2026.
+Parisha is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Fitzroy, Berlin on Sat, 19 Dec 2026.
 
-Parisha is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Bangkok, Berlin and Leipzig. Often billed alongside The Blackmailer, die Berts and Esther. Next up: Fitzroy, Berlin on Sat 19 Dec.
+Parisha is a techno and house artist based in Germany, with 27 gigs on soundcheck across Bangkok, Berlin and Leipzig. Often billed alongside die Berts, The Blackmailer and Esther. Next up: Fitzroy, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Parisha is a techno and trance artist based in Germany, with 27 gigs on soundche
 
 ## Shares bills with
 
-The Blackmailer, die Berts, Esther
+die Berts, The Blackmailer, Esther
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parisha/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/parisha/)*

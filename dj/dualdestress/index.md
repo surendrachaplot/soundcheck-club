@@ -1,8 +1,8 @@
 # Dual DeStress
 
-Dual DeStress is a Techno and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kassa Boat, Budapest on Thu, 31 Dec 2026.
+Dual DeStress is a Techno and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kassa Boat, Budapest on Thu, 31 Dec 2026.
 
-Dual DeStress is a techno and tech house artist based in Hungary, with 22 gigs on soundcheck across Budapest and Vienna. Often billed alongside Dreadsun, Gary Beck and Alena Noctis. Next up: Kassa Boat, Budapest on Thu 31 Dec.
+Dual DeStress is a techno and progressive house artist based in Hungary, with 22 gigs on soundcheck across Budapest and Vienna. Often billed alongside Dreadsun, Gary Beck and Alena Noctis. Next up: Kassa Boat, Budapest on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dual DeStress is a techno and tech house artist based in Hungary, with 22 gigs o
 
 Dreadsun, Gary Beck, Alena Noctis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dualdestress/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dualdestress/)*

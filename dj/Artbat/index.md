@@ -1,6 +1,6 @@
 # Artbat
 
-Artbat is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Zurich on Fri, 4 Dec 2026.
+Artbat is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Zurich on Fri, 4 Dec 2026.
 
 Artbat is a techno and house artist based in Ukraine, with 148 gigs on soundcheck across Amsterdam, Athens, Austin and Bali and 46 more. Often billed alongside Miss Monique, Adam Beyer and Argy. Next up: TBA, Zurich on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Artbat is a techno and house artist based in Ukraine, with 148 gigs on soundchec
 
 Miss Monique, Adam Beyer, Argy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Artbat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/Artbat/)*

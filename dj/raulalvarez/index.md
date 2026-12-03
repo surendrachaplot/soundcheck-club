@@ -1,6 +1,6 @@
 # Raul Alvarez
 
-Raul Alvarez is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 4 Dec 2026.
+Raul Alvarez is a Techno and Industrial artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Hangar48 Club, Madrid on Fri, 4 Dec 2026.
 
 Raul Alvarez is a techno and industrial artist based in Spain, with 35 gigs on soundcheck across Barcelona, Ibiza and Madrid. Often billed alongside R. Martin, Ayako Mori and Carlos Fernández. Next up: Hangar48 Club, Madrid on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Raul Alvarez is a techno and industrial artist based in Spain, with 35 gigs on s
 
 R. Martin, Ayako Mori, Carlos Fernández
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raulalvarez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raulalvarez/)*

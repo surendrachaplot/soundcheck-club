@@ -1,8 +1,8 @@
 # Matt Lecler
 
-Matt Lecler is a Bass and Grime artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+Matt Lecler is a Bass and Footwork artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-Matt Lecler is a bass and grime artist based in Italy, with 3 gigs on soundcheck across Tokyo. Often billed alongside 478, Andrew (TREKKIE TRAX) and Carpainter. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+Matt Lecler is a bass and footwork artist based in Italy, with 3 gigs on soundcheck across Tokyo. Often billed alongside 478, Andrew (TREKKIE TRAX) and Carpainter. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,4 +19,4 @@ Matt Lecler is a bass and grime artist based in Italy, with 3 gigs on soundcheck
 
 478 (1), Andrew (TREKKIE TRAX), Carpainter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattlecler/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattlecler/)*

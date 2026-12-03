@@ -1,8 +1,8 @@
 # Ed Culprit
 
-Ed Culprit is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Planet Wax, London on Fri, 11 Dec 2026.
+Ed Culprit is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Planet Wax, London on Fri, 11 Dec 2026.
 
-Ed Culprit is a drum & bass and jungle artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Conspiracy, Counter Culture and DJ Melinki. Next up: Planet Wax, London on Fri 11 Dec.
+Ed Culprit is a drum & bass and jungle artist based in United Kingdom, with 3 gigs on soundcheck across London. Often billed alongside Conspiracy, Counter Culture and Decaz. Next up: Planet Wax, London on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -17,6 +17,6 @@ Ed Culprit is a drum & bass and jungle artist based in United Kingdom, with 3 gi
 
 ## Shares bills with
 
-Conspiracy, Counter Culture, DJ Melinki
+Conspiracy, Counter Culture, Decaz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edculprit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/edculprit/)*

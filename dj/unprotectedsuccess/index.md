@@ -1,6 +1,6 @@
 # Unprotected Success
 
-Unprotected Success is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
+Unprotected Success is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
 
 Unprotected Success is a house and techno artist based in Australia, with 28 gigs on soundcheck across Sydney. Often billed alongside Alex Diwa, Harry Court and Milkpaste. Next up: Oxford Art Factory, Sydney on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Unprotected Success is a house and techno artist based in Australia, with 28 gig
 
 Alex Diwa, Harry Court, Milkpaste
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unprotectedsuccess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unprotectedsuccess/)*

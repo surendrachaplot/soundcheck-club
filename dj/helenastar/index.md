@@ -1,13 +1,14 @@
 # Heléna Star
 
-Heléna Star is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jumbi, London on Fri, 18 Dec 2026.
+Heléna Star is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Love Inn, Bristol on Fri, 11 Dec 2026.
 
-Heléna Star is a house and techno artist based in United Kingdom, with 52 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 2 more. Often billed alongside Jaye Ward, Michelle Manetti and Louise Chen. Next up: Jumbi, London on Fri 18 Dec.
+Heléna Star is a house and techno artist based in United Kingdom, with 53 gigs on soundcheck across Amsterdam, Berlin, Bristol and Brussels and 2 more. Often billed alongside Jaye Ward, Michelle Manetti and Louise Chen. Next up: The Love Inn, Bristol on Fri 11 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 11 Dec 2026 | The Love Inn | Bristol |
 | Fri, 18 Dec 2026 | Jumbi | London |
 
 ## Recently played
@@ -25,4 +26,4 @@ Heléna Star is a house and techno artist based in United Kingdom, with 52 gigs 
 
 Jaye Ward, Michelle Manetti, Louise Chen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenastar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/helenastar/)*

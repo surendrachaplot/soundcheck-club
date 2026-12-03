@@ -1,8 +1,8 @@
 # Hemmer
 
-Hemmer is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.N.Roy, Mexico City on Fri, 4 Dec 2026.
+Hemmer is a House and Downtempo artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.N.Roy, Mexico City on Fri, 4 Dec 2026.
 
-Hemmer is a house and electronica artist based in Mexico, with 5 gigs on soundcheck across Mexico City. Often billed alongside Alby Esc, Alo and Awa (uwu). Next up: M.N.Roy, Mexico City on Fri 4 Dec.
+Hemmer is a house and downtempo artist based in Mexico, with 5 gigs on soundcheck across Mexico City. Often billed alongside acidheaven, Alby Esc and Alo. Next up: M.N.Roy, Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Hemmer is a house and electronica artist based in Mexico, with 5 gigs on soundch
 
 ## Shares bills with
 
-Alby Esc, Alo, Awa (uwu)
+acidheaven, Alby Esc, Alo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hemmer/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hemmer/)*

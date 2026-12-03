@@ -1,8 +1,8 @@
 # Talisman
 
-Talisman is a Drum & Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chika-Ikkai, Osaka on Sat, 12 Dec 2026.
+Talisman is a Drum & Bass and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chika-Ikkai, Osaka on Sat, 12 Dec 2026.
 
-Talisman is a drum & bass and techno artist based in United Kingdom, with 17 gigs on soundcheck across Amsterdam, Berlin, Canberra and Leeds and 4 more. Often billed alongside Basstronauten, Daniel Boon and LD50. Next up: Chika-Ikkai, Osaka on Sat 12 Dec.
+Talisman is a drum & bass and psytrance artist based in United Kingdom, with 17 gigs on soundcheck across Amsterdam, Berlin, Canberra and Leeds and 4 more. Often billed alongside Basstronauten, Daniel Boon and LD50. Next up: Chika-Ikkai, Osaka on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Talisman is a drum & bass and techno artist based in United Kingdom, with 17 gig
 
 Basstronauten, Daniel Boon, LD50
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talisman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/talisman/)*

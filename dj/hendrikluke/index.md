@@ -1,8 +1,8 @@
 # Hendrik Luke
 
-Hendrik Luke is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Soho, Mannheim on Fri, 4 Dec 2026.
+Hendrik Luke is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Soho, Mannheim on Fri, 4 Dec 2026.
 
-Hendrik Luke is a techno and trance artist based in Germany, with 5 gigs on soundcheck across Amsterdam, Berlin, Karlsruhe and Mannheim. Often billed alongside Conor O'Sullivan, Aamun Koi and Anton Quasi. Next up: Soho, Mannheim on Fri 4 Dec.
+Hendrik Luke is a techno and acid artist based in Germany, with 5 gigs on soundcheck across Amsterdam, Berlin, Karlsruhe and Mannheim. Often billed alongside Conor O'Sullivan, Aamun Koi and anna G. Next up: Soho, Mannheim on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Hendrik Luke is a techno and trance artist based in Germany, with 5 gigs on soun
 
 ## Shares bills with
 
-Conor O'Sullivan, Aamun Koi, Anton Quasi
+Conor O'Sullivan, Aamun Koi, anna G
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hendrikluke/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hendrikluke/)*

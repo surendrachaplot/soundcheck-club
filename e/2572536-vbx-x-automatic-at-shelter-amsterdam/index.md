@@ -1,6 +1,6 @@
 # VBX x Automatic at Shelter Amsterdam
 
-VBX x Automatic at Shelter Amsterdam on Fri 11 Dec, Amsterdam. 6 artists: Automatic Writing, Cap, E.LINA and Morgan and 2 more. House. See the line-up on soundcheck.
+VBX x Automatic at Shelter Amsterdam on Fri 11 Dec, Amsterdam. 7 artists: Automatic Writing, Cap, E.LINA and Morgan and 3 more. House. See the line-up on soundcheck.
 
 | Field | Value |
 | --- | --- |
@@ -16,5 +16,6 @@ VBX x Automatic at Shelter Amsterdam on Fri 11 Dec, Amsterdam. 6 artists: Automa
 - Morgan
 - Noach
 - Sonja Moonear
+- Voss
 
 *Source: [soundcheck](https://soundcheck.club/e/2572536-vbx-x-automatic-at-shelter-amsterdam/)*

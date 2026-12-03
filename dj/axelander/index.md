@@ -1,8 +1,8 @@
 # Axelander
 
-Axelander is a Post-Punk and New Wave artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sameheads, Berlin on Fri, 18 Dec 2026.
+Axelander is a New Wave and Post-Punk artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Fri, 18 Dec 2026.
 
-Axelander is a post-punk and new wave artist based in Belgium, with 2 gigs on soundcheck across Berlin and Brussels. Often billed alongside Caillou (DE), DJ soFa and Kinzua. Next up: Sameheads, Berlin on Fri 18 Dec.
+Axelander is a new wave and post-punk artist based in Belgium, with 2 gigs on soundcheck across Berlin and Brussels. Often billed alongside Caillou (DE), DJ soFa and Kinzua. Next up: Sameheads, Berlin on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -15,4 +15,4 @@ Axelander is a post-punk and new wave artist based in Belgium, with 2 gigs on so
 
 Caillou (DE), DJ soFa, Kinzua
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axelander/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axelander/)*

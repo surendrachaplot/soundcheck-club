@@ -1,6 +1,6 @@
 # Rissa Garcia
 
-Rissa Garcia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
+Rissa Garcia is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Good Room, New York City on Sun, 6 Dec 2026.
 
 Rissa Garcia is a house and disco artist based in United States of America, with 51 gigs on soundcheck across Boston, Detroit, Miami and Minneapolis/St Paul and 2 more. Often billed alongside Danny Krivit, Ruez and Francois K. Next up: Good Room, New York City on Sun 6 Dec.
 
@@ -25,4 +25,4 @@ Rissa Garcia is a house and disco artist based in United States of America, with
 
 Danny Krivit, Ruez, Francois K
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rissagarcia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rissagarcia/)*

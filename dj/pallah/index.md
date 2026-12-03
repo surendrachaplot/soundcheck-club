@@ -1,8 +1,8 @@
 # PALLAH
 
-PALLAH is a electronic artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at DEX, Moscow on Fri, 11 Dec 2026.
+PALLAH is a electronic artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at DEX, Moscow on Fri, 11 Dec 2026.
 
-PALLAH is an electronic artist based in Russia, with 2 gigs on soundcheck across Berlin and Moscow. Often billed alongside ALOD, Annie and Aslan. Next up: DEX, Moscow on Fri 11 Dec.
+PALLAH is an electronic artist based in Russia, with 2 gigs on soundcheck across Berlin and Moscow. Often billed alongside ÆCSEDI, ALOD and Annie. Next up: DEX, Moscow on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -13,6 +13,6 @@ PALLAH is an electronic artist based in Russia, with 2 gigs on soundcheck across
 
 ## Shares bills with
 
-ALOD, Annie, Aslan (3)
+ÆCSEDI, ALOD, Annie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pallah/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pallah/)*

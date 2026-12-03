@@ -1,8 +1,8 @@
 # Virtual Flavor
 
-Virtual Flavor is a electronic artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+Virtual Flavor is a electronic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
-Virtual Flavor is an electronic artist based in Spain, with 12 gigs on soundcheck across Barcelona and Madrid. Often billed alongside BZZHOUND, DJ2D2 and Kaidara. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
+Virtual Flavor is an electronic artist based in Spain, with 12 gigs on soundcheck across Barcelona and Madrid. Often billed alongside DJ2D2, BZZHOUND and Kaidara. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Virtual Flavor is an electronic artist based in Spain, with 12 gigs on soundchec
 
 ## Shares bills with
 
-BZZHOUND, DJ2D2, Kaidara
+DJ2D2, BZZHOUND, Kaidara
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/virtualflavor/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/virtualflavor/)*

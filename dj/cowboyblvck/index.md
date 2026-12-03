@@ -1,8 +1,8 @@
 # Cowboy Blvck
 
-Cowboy Blvck is a Club and Latin Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - DTLA, California on Sat, 5 Dec 2026.
+Cowboy Blvck is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - DTLA, California on Sat, 5 Dec 2026.
 
-Cowboy Blvck is a club and latin bass artist based in United States of America, with 5 gigs on soundcheck across California, Los Angeles and San Francisco/Oakland. Often billed alongside BODII, DJ Ari B and EthicalDrvgs. Next up: TBA - DTLA, California on Sat 5 Dec.
+Cowboy Blvck is a club and house artist based in United States of America, with 5 gigs on soundcheck across California, Los Angeles and San Francisco/Oakland. Often billed alongside arktoi, BODII and DJ Ari B. Next up: TBA - DTLA, California on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Cowboy Blvck is a club and latin bass artist based in United States of America, 
 
 ## Shares bills with
 
-BODII, DJ Ari B, EthicalDrvgs
+arktoi, BODII, DJ Ari B
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cowboyblvck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cowboyblvck/)*

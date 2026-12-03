@@ -1,8 +1,8 @@
 # Serafin (AT)
 
-Serafin (AT) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Exil, Vienna on Tue, 8 Dec 2026.
+Serafin (AT) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Exil, Vienna on Tue, 8 Dec 2026.
 
-Serafin (AT) is a techno and trance artist based in Austria, with 9 gigs on soundcheck across Sofia and Vienna. Often billed alongside ASCHENBRENNER, Armin Hermann and Stratera. Next up: Club Exil, Vienna on Tue 8 Dec.
+Serafin (AT) is a techno and trance artist based in Austria, with 9 gigs on soundcheck across Sofia and Vienna. Often billed alongside Armin Hermann, ASCHENBRENNER and Stratera. Next up: Club Exil, Vienna on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Serafin (AT) is a techno and trance artist based in Austria, with 9 gigs on soun
 
 ## Shares bills with
 
-ASCHENBRENNER, Armin Hermann, Stratera
+Armin Hermann, ASCHENBRENNER, Stratera
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serafinat/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/serafinat/)*

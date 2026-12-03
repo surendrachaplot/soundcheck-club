@@ -1,6 +1,6 @@
 # UNAUNA
 
-UNAUNA is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
+UNAUNA is a Acid and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Skatecafe, Amsterdam on Sat, 19 Dec 2026.
 
 UNAUNA is an acid and techno artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Istanbul and Utrecht. Often billed alongside KITT, Jan Koster and Passion DEEZ. Next up: Skatecafe, Amsterdam on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ UNAUNA is an acid and techno artist based in Netherlands, with 27 gigs on soundc
 
 KITT, Jan Koster, Passion DEEZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unauna/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/unauna/)*

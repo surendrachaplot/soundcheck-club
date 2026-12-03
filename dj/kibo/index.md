@@ -1,6 +1,6 @@
 # Kibo
 
-Kibo is a Grime and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pustervik, Gothenburg on Fri, 11 Dec 2026.
+Kibo is a Grime and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pustervik, Gothenburg on Fri, 11 Dec 2026.
 
 Kibo is a grime and techno artist based in United Kingdom, with 26 gigs on soundcheck across Brighton, Glasgow, Gothenburg and London and 5 more. Often billed alongside M.I.C (The Master of Inane Conversation), ISO YSO and Neffa-T. Next up: Pustervik, Gothenburg on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Kibo is a grime and techno artist based in United Kingdom, with 26 gigs on sound
 
 M.I.C (The Master of Inane Conversation), ISO YSO, Neffa-T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kibo/)*

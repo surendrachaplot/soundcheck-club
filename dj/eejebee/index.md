@@ -1,8 +1,8 @@
 # eejebee
 
-eejebee is a House and Jazz artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
+eejebee is a House and Afro House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bolero, Seoul on Sun, 6 Dec 2026.
 
-eejebee is a house and jazz artist based in United Kingdom, with 9 gigs on soundcheck across Osaka, Rio de Janeiro, Seoul and Tokyo. Often billed alongside JUN INAGAWA, KZA and Kenji Takimi. Next up: Bolero, Seoul on Sun 6 Dec.
+eejebee is a house and afro house artist based in United Kingdom, with 9 gigs on soundcheck across Osaka, Rio de Janeiro, Seoul and Tokyo. Often billed alongside JUN INAGAWA, Kenji Takimi and KZA. Next up: Bolero, Seoul on Sun 6 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ eejebee is a house and jazz artist based in United Kingdom, with 9 gigs on sound
 
 ## Shares bills with
 
-JUN INAGAWA, KZA, Kenji Takimi
+JUN INAGAWA, Kenji Takimi, KZA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eejebee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eejebee/)*

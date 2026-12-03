@@ -1,6 +1,6 @@
 # EREZ.JPG
 
-EREZ.JPG is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
+EREZ.JPG is a House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Ground at Club Space, Miami on Thu, 3 Dec 2026.
 
 EREZ.JPG is a house and minimal artist based in United States of America, with 49 gigs on soundcheck across Detroit, Los Angeles, Mexico City and Miami and 3 more. Often billed alongside shanty mane, Armii1n and Bella Mutino. Next up: The Ground at Club Space, Miami on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ EREZ.JPG is a house and minimal artist based in United States of America, with 4
 
 shanty mane, Armii1n, Bella Mutino
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erezjpg/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/erezjpg/)*

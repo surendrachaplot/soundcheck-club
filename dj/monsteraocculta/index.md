@@ -1,8 +1,8 @@
 # Monstera Occulta
 
-Monstera Occulta is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Paramour, Brussels on Fri, 4 Dec 2026.
+Monstera Occulta is a Techno and EBM artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Paramour, Brussels on Fri, 4 Dec 2026.
 
-Monstera Occulta is a techno and ebm artist based in Belgium, with 26 gigs on soundcheck across Brussels and Paris. Often billed alongside Ottoman Grüw, DJ ATHOME and Dana Kuehr. Next up: Paramour, Brussels on Fri 4 Dec.
+Monstera Occulta is a techno and ebm artist based in Belgium, with 26 gigs on soundcheck across Brussels and Paris. Often billed alongside Ottoman Grüw, Dana Kuehr and DJ ATHOME. Next up: Paramour, Brussels on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Monstera Occulta is a techno and ebm artist based in Belgium, with 26 gigs on so
 
 ## Shares bills with
 
-Ottoman Grüw, DJ ATHOME, Dana Kuehr
+Ottoman Grüw, Dana Kuehr, DJ ATHOME
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monsteraocculta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/monsteraocculta/)*

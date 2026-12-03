@@ -1,6 +1,6 @@
 # CLAWZ
 
-CLAWZ is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
+CLAWZ is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Concourse Project, Austin on Sat, 5 Dec 2026.
 
 CLAWZ is a techno and acid artist based in United States of America, with 49 gigs on soundcheck across Atlanta, Austin, Barcelona and Bologna and 15 more. Often billed alongside X&trick, DYEN and 6EJOU. Next up: The Concourse Project, Austin on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ CLAWZ is a techno and acid artist based in United States of America, with 49 gig
 
 X&trick, DYEN, 6EJOU
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clawz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/clawz/)*

@@ -1,6 +1,6 @@
 # OMFDAN
 
-OMFDAN is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Versalles 64, Mexico City on Thu, 31 Dec 2026.
+OMFDAN is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Versalles 64, Mexico City on Thu, 31 Dec 2026.
 
 OMFDAN is a house and disco artist based in Mexico, with 36 gigs on soundcheck across Guadalajara and Mexico City. Often billed alongside Macarena, Alby Esc and daveh00d. Next up: Versalles 64, Mexico City on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ OMFDAN is a house and disco artist based in Mexico, with 36 gigs on soundcheck a
 
 Macarena, Alby Esc, daveh00d
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omfdan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/omfdan/)*

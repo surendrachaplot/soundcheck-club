@@ -1,8 +1,8 @@
 # marielou
 
-marielou is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
+marielou is a Techno and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Arca, Milan on Fri, 4 Dec 2026.
 
-marielou is a techno and house artist, with 42 gigs on soundcheck across Düsseldorf, Malaga, Milan and Naples and 2 more. Often billed alongside GNMR, Dove Quiete and Marc Anthony Bowen. Next up: Arca, Milan on Fri 4 Dec.
+marielou is a techno and electronica artist, with 42 gigs on soundcheck across Düsseldorf, Malaga, Milan and Naples and 2 more. Often billed alongside GNMR, Dove Quiete and Marc Anthony Bowen. Next up: Arca, Milan on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ marielou is a techno and house artist, with 42 gigs on soundcheck across Düssel
 
 GNMR, Dove Quiete, Marc Anthony Bowen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marielou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/marielou/)*

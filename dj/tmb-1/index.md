@@ -1,8 +1,8 @@
 # TMB (1)
 
-TMB (1) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Toms Hamburg, Hamburg on Sat, 12 Dec 2026.
+TMB (1) is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Toms Hamburg, Hamburg on Sat, 12 Dec 2026.
 
-TMB is a techno and electro artist based in Germany, with 13 gigs on soundcheck across Hamburg. Often billed alongside Eva Nyx, AH-N!CE and Unromantic. Next up: Toms Hamburg, Hamburg on Sat 12 Dec.
+TMB is a techno and electro artist based in Germany, with 13 gigs on soundcheck across Hamburg. Often billed alongside Eva Nyx, AH-N!CE and doesn't matter. Next up: Toms Hamburg, Hamburg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ TMB is a techno and electro artist based in Germany, with 13 gigs on soundcheck 
 
 ## Shares bills with
 
-Eva Nyx, AH-N!CE, Unromantic
+Eva Nyx, AH-N!CE, doesn't matter (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tmb-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tmb-1/)*

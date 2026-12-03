@@ -1,6 +1,6 @@
 # DJ PurRpLeXeD
 
-DJ PurRpLeXeD is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
+DJ PurRpLeXeD is a House and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Denver on Fri, 18 Dec 2026.
 
 DJ PurRpLeXeD is a house and techno artist based in United States of America, with 24 gigs on soundcheck across Denver. Often billed alongside Tailspin, Pounces and Haus Catz. Next up: TBA, Denver on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ DJ PurRpLeXeD is a house and techno artist based in United States of America, wi
 
 Tailspin, Pounces, Haus Catz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpurrplexed/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djpurrplexed/)*

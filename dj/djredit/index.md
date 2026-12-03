@@ -1,8 +1,8 @@
 # DJ Red
 
-DJ Red is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ingang, Amsterdam on Sat, 12 Dec 2026.
+DJ Red is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ingang, Amsterdam on Sat, 12 Dec 2026.
 
-DJ Red is a techno and house artist based in Italy, with 76 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 14 more. Often billed alongside Efdemin, DVS1 and DjRUM. Next up: ingang, Amsterdam on Sat 12 Dec.
+DJ Red is a techno and house artist based in Italy, with 76 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Bristol and 14 more. Often billed alongside Efdemin, DjRUM and DVS1. Next up: ingang, Amsterdam on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ DJ Red is a techno and house artist based in Italy, with 76 gigs on soundcheck a
 
 ## Shares bills with
 
-Efdemin, DVS1, DjRUM
+Efdemin, DjRUM, DVS1
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djredit/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djredit/)*

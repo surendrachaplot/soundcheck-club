@@ -1,8 +1,8 @@
 # Lezzie
 
-Lezzie is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Home Sweet Home, New York City on Thu, 10 Dec 2026.
+Lezzie is a Club and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Home Sweet Home, New York City on Thu, 10 Dec 2026.
 
-Lezzie is a club and techno artist based in United States of America, with 8 gigs on soundcheck across Atlanta and New York City. Often billed alongside LYDO, elle xxo and sola system. Next up: Home Sweet Home, New York City on Thu 10 Dec.
+Lezzie is a club and house artist based in United States of America, with 8 gigs on soundcheck across Atlanta and New York City. Often billed alongside elle xxo, LYDO and sola system. Next up: Home Sweet Home, New York City on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Lezzie is a club and techno artist based in United States of America, with 8 gig
 
 ## Shares bills with
 
-LYDO, elle xxo, sola system
+elle xxo, LYDO, sola system
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lezzie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lezzie/)*

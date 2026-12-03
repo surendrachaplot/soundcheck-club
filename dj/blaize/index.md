@@ -1,6 +1,6 @@
 # BLAIZE
 
-BLAIZE is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Trans-Pecos, New York City on Thu, 17 Dec 2026.
+BLAIZE is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Trans-Pecos, New York City on Thu, 17 Dec 2026.
 
 BLAIZE is a techno and club artist based in United States of America, with 62 gigs on soundcheck across Amsterdam, Budapest, London and New York City and 5 more. Often billed alongside ARCHANGEL (US), SEXINCHURCH and Amarji King. Next up: Trans-Pecos, New York City on Thu 17 Dec.
 
@@ -25,4 +25,4 @@ BLAIZE is a techno and club artist based in United States of America, with 62 gi
 
 ARCHANGEL (US), SEXINCHURCH, Amarji King
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blaize/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/blaize/)*

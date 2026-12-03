@@ -1,6 +1,6 @@
 # TORAO
 
-TORAO is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
+TORAO is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
 
 TORAO is a house and techno artist based in Japan, with 79 gigs on soundcheck across Bangkok, Osaka, Seoul and Tokyo. Often billed alongside Wada Yosuke, Chihoshi and Celter. Next up: Oath, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ TORAO is a house and techno artist based in Japan, with 79 gigs on soundcheck ac
 
 Wada Yosuke, Chihoshi, Celter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/torao/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/torao/)*

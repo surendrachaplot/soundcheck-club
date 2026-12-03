@@ -1,6 +1,6 @@
 # ayaka
 
-ayaka is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 9 Dec 2026.
+ayaka is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at SEL OCTAGON TOKYO, Tokyo on Wed, 9 Dec 2026.
 
 ayaka is a techno and house artist based in Japan, with 102 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside FLEDtokyo, Neon Noir and Crazy Neo. Next up: SEL OCTAGON TOKYO, Tokyo on Wed 9 Dec.
 
@@ -25,4 +25,4 @@ ayaka is a techno and house artist based in Japan, with 102 gigs on soundcheck a
 
 FLEDtokyo, Neon Noir, Crazy Neo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayaka/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ayaka/)*

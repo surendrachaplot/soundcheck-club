@@ -1,6 +1,6 @@
 # Itzvan
 
-Itzvan is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
+Itzvan is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at nueve cero nueve, Mexico City on Fri, 4 Dec 2026.
 
 Itzvan is a house and electronica artist based in Mexico, with 42 gigs on soundcheck across Estado De M Xico, Los Angeles and Mexico City. Often billed alongside Itza Chacón, moog-lee and Ernest Duke. Next up: nueve cero nueve, Mexico City on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Itzvan is a house and electronica artist based in Mexico, with 42 gigs on soundc
 
 Itza Chacón, moog-lee, Ernest Duke
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itzvan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/itzvan/)*

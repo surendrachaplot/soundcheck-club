@@ -1,8 +1,8 @@
 # 3mouth
 
-3mouth is a Jungle and Breakcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Wonderville, New York City on Fri, 4 Dec 2026.
+3mouth is a Breakcore and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Wonderville, New York City on Fri, 4 Dec 2026.
 
-3mouth is a jungle and breakcore artist based in United States of America, with 16 gigs on soundcheck across Los Angeles, New York City and Tokyo. Often billed alongside Yesterdayneverhappened, XXHARDBIT3S and CITYSPROBLEM. Next up: Wonderville, New York City on Fri 4 Dec.
+3mouth is a breakcore and jungle artist based in United States of America, with 16 gigs on soundcheck across Los Angeles, New York City and Tokyo. Often billed alongside Yesterdayneverhappened, XXHARDBIT3S and CITYSPROBLEM. Next up: Wonderville, New York City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@
 
 Yesterdayneverhappened, XXHARDBIT3S, CITYSPROBLEM
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3mouth/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/3mouth/)*

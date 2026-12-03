@@ -1,6 +1,6 @@
 # GLIA
 
-GLIA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
+GLIA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 119, Berlin on Sat, 5 Dec 2026.
 
 GLIA is a techno and house artist based in Germany, with 69 gigs on soundcheck across Barcelona, Belgrade, Berlin and Bogotá and 12 more. Often billed alongside Brtinzz, Pamela Svart and gãl (SI). Next up: 119, Berlin on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ GLIA is a techno and house artist based in Germany, with 69 gigs on soundcheck a
 
 Brtinzz, Pamela Svart, gãl (SI)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/glia/)*

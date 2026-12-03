@@ -1,6 +1,6 @@
 # TWIENA
 
-TWIENA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at nachbar, Amsterdam on Sat, 5 Dec 2026.
+TWIENA is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at nachbar, Amsterdam on Sat, 5 Dec 2026.
 
 TWIENA is a techno and house artist based in Netherlands, with 133 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Brussels and 16 more. Often billed alongside Doppelgang, Faustin (NL) and Mary Lake. Next up: nachbar, Amsterdam on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ TWIENA is a techno and house artist based in Netherlands, with 133 gigs on sound
 
 Doppelgang, Faustin (NL), Mary Lake
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twiena/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/twiena/)*

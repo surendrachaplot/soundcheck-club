@@ -1,6 +1,6 @@
 # Merel Helderman
 
-Merel Helderman is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
+Merel Helderman is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Sat, 5 Dec 2026.
 
 Merel Helderman is a house and techno artist based in Netherlands, with 78 gigs on soundcheck across Amsterdam, Berlin, Melbourne and Sydney and 2 more. Often billed alongside Benny Rodrigues, Boris Coelman and Moody Mehran. Next up: Chinese Laundry, Sydney on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Merel Helderman is a house and techno artist based in Netherlands, with 78 gigs 
 
 Benny Rodrigues, Boris Coelman, Moody Mehran
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merelhelderman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/merelhelderman/)*

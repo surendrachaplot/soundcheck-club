@@ -1,6 +1,6 @@
 # Laylla Dane
 
-Laylla Dane is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tell Me, Sofia on Sat, 19 Dec 2026.
+Laylla Dane is a Techno and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tell Me, Sofia on Sat, 19 Dec 2026.
 
 Laylla Dane is a techno and house artist based in Bulgaria, with 59 gigs on soundcheck across Amsterdam, Athens, Belgrade and Berlin and 7 more. Often billed alongside Bosha, Frykk and Deyan Dimitrov. Next up: Tell Me, Sofia on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Laylla Dane is a techno and house artist based in Bulgaria, with 59 gigs on soun
 
 Bosha, Frykk, Deyan Dimitrov
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laylladane/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/laylladane/)*

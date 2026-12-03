@@ -1,6 +1,6 @@
 # AllaDerivaLontano
 
-AllaDerivaLontano is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
+AllaDerivaLontano is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Studionotte, Milan on Sat, 5 Dec 2026.
 
 AllaDerivaLontano is a techno and electronica artist based in Italy, with 31 gigs on soundcheck across Budapest and Milan. Often billed alongside GLADJEE, Hi/Fi and Re Pigi. Next up: Studionotte, Milan on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ AllaDerivaLontano is a techno and electronica artist based in Italy, with 31 gig
 
 GLADJEE, Hi/Fi, Re Pigi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alladerivalontano/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/alladerivalontano/)*

@@ -1,8 +1,8 @@
 # DJ ANGEL (fr)
 
-DJ ANGEL (fr) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at The Bassement, Madrid on Fri, 4 Dec 2026.
+DJ ANGEL (fr) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at The Bassement, Madrid on Fri, 4 Dec 2026.
 
-DJ ANGEL (fr) is a techno and trance artist based in France, with 35 gigs on soundcheck across Berlin, Hamburg, Lisbon and Madrid and 4 more. Often billed alongside Ketarina, future.666 and Amo (IT). Next up: The Bassement, Madrid on Fri 4 Dec.
+DJ ANGEL (fr) is a techno and trance artist based in France, with 35 gigs on soundcheck across Berlin, Hamburg, Lisbon and Madrid and 4 more. Often billed alongside future.666, Ketarina and Amo (IT). Next up: The Bassement, Madrid on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ DJ ANGEL (fr) is a techno and trance artist based in France, with 35 gigs on sou
 
 ## Shares bills with
 
-Ketarina, future.666, Amo (IT)
+future.666, Ketarina, Amo (IT)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djangelfr/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djangelfr/)*

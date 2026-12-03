@@ -1,14 +1,16 @@
 # Julia Rose
 
-Julia Rose is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
+Julia Rose is a Techno and Club artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Monarch, San Francisco/Oakland on Thu, 31 Dec 2026.
 
-Julia Rose is a techno and club artist based in United States of America, with 4 gigs on soundcheck across San Francisco/Oakland. Often billed alongside NATHALIA, Yuca Frita and 1OO1O. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
+Julia Rose is a techno and club artist based in United States of America, with 6 gigs on soundcheck across San Francisco/Oakland. Often billed alongside NATHALIA, Yuca Frita and 1OO1O. Next up: Monarch, San Francisco/Oakland on Thu 31 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
 | Thu, 31 Dec 2026 | Monarch | San Francisco/Oakland |
+| Fri, 8 Jan 2027 | El Rio | San Francisco/Oakland |
+| Fri, 12 Feb 2027 | El Rio | San Francisco/Oakland |
 
 ## Recently played
 
@@ -20,4 +22,4 @@ Julia Rose is a techno and club artist based in United States of America, with 4
 
 NATHALIA (2), Yuca Frita, 1OO1O
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliarose/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/juliarose/)*

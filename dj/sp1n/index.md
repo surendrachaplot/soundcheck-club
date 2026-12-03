@@ -1,8 +1,8 @@
 # SP1N
 
-SP1N is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
+SP1N is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
 
-SP1N is a bass and techno artist based in Belgium, with 8 gigs on soundcheck across Antwerp and Ghent. Often billed alongside PALA10, ARtroniks and Al Wootton. Next up: Funke, Ghent on Thu 3 Dec.
+SP1N is a bass and techno artist based in Belgium, with 8 gigs on soundcheck across Antwerp and Ghent. Often billed alongside PALA10, Al Wootton and Ampe. Next up: Funke, Ghent on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ SP1N is a bass and techno artist based in Belgium, with 8 gigs on soundcheck acr
 
 ## Shares bills with
 
-PALA10, ARtroniks, Al Wootton
+PALA10, Al Wootton, Ampe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp1n/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/sp1n/)*

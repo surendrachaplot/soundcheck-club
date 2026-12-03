@@ -1,8 +1,8 @@
 # Trancey Beaker
 
-Trancey Beaker is a Trance and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Gut Level, Sheffield on Fri, 18 Dec 2026.
+Trancey Beaker is a Club and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Gut Level, Sheffield on Fri, 18 Dec 2026.
 
-Trancey Beaker is a trance and club artist based in United Kingdom, with 37 gigs on soundcheck across Barcelona, Bristol, Budapest and Glasgow and 6 more. Often billed alongside DJ Fingerblast, Peggy Viennetta and SPINEE. Next up: Gut Level, Sheffield on Fri 18 Dec.
+Trancey Beaker is a club and trance artist based in United Kingdom, with 37 gigs on soundcheck across Barcelona, Bristol, Budapest and Glasgow and 6 more. Often billed alongside DJ Fingerblast, Peggy Viennetta and SPINEE. Next up: Gut Level, Sheffield on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Trancey Beaker is a trance and club artist based in United Kingdom, with 37 gigs
 
 DJ Fingerblast, Peggy Viennetta, SPINEE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tranceybeaker/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tranceybeaker/)*

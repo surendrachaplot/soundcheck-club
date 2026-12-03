@@ -1,6 +1,6 @@
 # Nera (NL)
 
-Nera (NL) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 30 Jan 2027.
+Nera (NL) is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at CLUB RAUM, Amsterdam on Sat, 30 Jan 2027.
 
 Nera (NL) is a techno and trance artist based in Netherlands, with 27 gigs on soundcheck across Amsterdam, Brussels, London and Rotterdam. Often billed alongside Moss M, Brent Jacko and Remma. Next up: CLUB RAUM, Amsterdam on Sat 30 Jan.
 
@@ -25,4 +25,4 @@ Nera (NL) is a techno and trance artist based in Netherlands, with 27 gigs on so
 
 Moss M, Brent Jacko, Remma
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nera-nl/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nera-nl/)*

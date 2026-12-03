@@ -1,6 +1,6 @@
 # Willow
 
-Willow is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Distrikt, Leeds on Sat, 5 Dec 2026.
+Willow is a House and Techno artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Distrikt, Leeds on Sat, 5 Dec 2026.
 
 Willow is a house and techno artist based in United Kingdom, with 138 gigs on soundcheck across Amsterdam, Atlanta, Barcelona and Berlin and 31 more. Often billed alongside Lukas Wigflex, Dr Banana and Bobby.. Next up: Distrikt, Leeds on Sat 5 Dec.
 
@@ -29,4 +29,4 @@ Willow is a house and techno artist based in United Kingdom, with 138 gigs on so
 
 Lukas Wigflex, Dr Banana, Bobby.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willow/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/willow/)*

@@ -1,8 +1,8 @@
 # NANGOBI
 
-NANGOBI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Avondale Music Hall, Chicago on Fri, 11 Dec 2026.
+NANGOBI is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Avondale Music Hall, Chicago on Fri, 11 Dec 2026.
 
-NANGOBI is a techno and house artist based in Uganda, with 11 gigs on soundcheck across Chicago. Often billed alongside ATT1C, Flores Negras and Jon McCray. Next up: Avondale Music Hall, Chicago on Fri 11 Dec.
+NANGOBI is a techno and house artist based in Uganda, with 11 gigs on soundcheck across Chicago. Often billed alongside ATT1C, dirtymoney and Flores Negras. Next up: Avondale Music Hall, Chicago on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ NANGOBI is a techno and house artist based in Uganda, with 11 gigs on soundcheck
 
 ## Shares bills with
 
-ATT1C, Flores Negras, Jon McCray
+ATT1C, dirtymoney, Flores Negras
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nangobi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nangobi/)*

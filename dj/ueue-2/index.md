@@ -1,8 +1,8 @@
 # ueue (2)
 
-ueue (2) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
+ueue (2) is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Daikanyama ORD., Tokyo on Sat, 5 Dec 2026.
 
-ueue is a house and disco artist based in Japan, with 36 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Kairi Komoda, The Library and Kobashi Mitsuki. Next up: Daikanyama ORD., Tokyo on Sat 5 Dec.
+ueue is a house and disco artist based in Japan, with 36 gigs on soundcheck across Osaka and Tokyo. Often billed alongside Kairi Komoda, The Library and hiroto yano. Next up: Daikanyama ORD., Tokyo on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ueue is a house and disco artist based in Japan, with 36 gigs on soundcheck acro
 
 ## Shares bills with
 
-Kairi Komoda, The Library, Kobashi Mitsuki
+Kairi Komoda, The Library, hiroto yano
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ueue-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ueue-2/)*

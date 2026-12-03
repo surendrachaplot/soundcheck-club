@@ -1,8 +1,8 @@
 # ADEAD
 
-ADEAD is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
+ADEAD is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Sat, 5 Dec 2026.
 
-ADEAD is a club and techno artist based in China, with 14 gigs on soundcheck across Hong Kong and Shenzhen. Often billed alongside Warmchainss, anormalturtle300 and zzm. Next up: OIL Club, Shenzhen on Sat 5 Dec.
+ADEAD is a club and techno artist based in China, with 14 gigs on soundcheck across Hong Kong and Shenzhen. Often billed alongside anormalturtle300, Warmchainss and zzm. Next up: OIL Club, Shenzhen on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ ADEAD is a club and techno artist based in China, with 14 gigs on soundcheck acr
 
 ## Shares bills with
 
-Warmchainss, anormalturtle300, zzm (2)
+anormalturtle300, Warmchainss, zzm (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adead/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/adead/)*

@@ -1,6 +1,6 @@
 # Striz
 
-Striz is a House and Downtempo artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Sound-Bar, Chicago on Sat, 5 Dec 2026.
+Striz is a House and Downtempo artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sound-Bar, Chicago on Sat, 5 Dec 2026.
 
 Striz is a house and downtempo artist based in United States of America, with 37 gigs on soundcheck across Chicago. Often billed alongside Duke Shin, Gene Hunt and Justin Reed. Next up: Sound-Bar, Chicago on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Striz is a house and downtempo artist based in United States of America, with 37
 
 Duke Shin, Gene Hunt, Justin Reed
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/striz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/striz/)*

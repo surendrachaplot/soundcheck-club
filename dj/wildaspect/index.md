@@ -1,8 +1,8 @@
 # Wild Aspect
 
-Wild Aspect is a Techno and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Super7, Lyon on Fri, 4 Dec 2026.
+Wild Aspect is a Techno and Drone artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Super7, Lyon on Fri, 4 Dec 2026.
 
-Wild Aspect is a techno and electro artist based in France, with 13 gigs on soundcheck across Lyon. Often billed alongside Diapasøn, E-Care and Stakhan. Next up: Super7, Lyon on Fri 4 Dec.
+Wild Aspect is a techno and drone artist based in France, with 13 gigs on soundcheck across Lyon. Often billed alongside Diapasøn, E-Care and Stakhan. Next up: Super7, Lyon on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Wild Aspect is a techno and electro artist based in France, with 13 gigs on soun
 
 Diapasøn, E-Care, Stakhan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wildaspect/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/wildaspect/)*

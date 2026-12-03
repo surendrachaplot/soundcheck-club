@@ -1,6 +1,6 @@
 # L-CC
 
-L-CC is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Pawnshop, Taipei on Fri, 11 Dec 2026.
+L-CC is a House and Techno artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Pawnshop, Taipei on Fri, 11 Dec 2026.
 
 L-CC is a house and techno artist based in Taiwan, with 113 gigs on soundcheck across Bali, Bangkok, Hanoi and Ho Chi Minh City and 3 more. Often billed alongside Tsui, Gemnital and Diskonnected. Next up: Pawnshop, Taipei on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ L-CC is a house and techno artist based in Taiwan, with 113 gigs on soundcheck a
 
 Tsui, Gemnital, Diskonnected
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/l-cc/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/l-cc/)*

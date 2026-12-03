@@ -1,6 +1,6 @@
 # Axis Operandi
 
-Axis Operandi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sikalafą Freaky Neon bar, Wroclaw on Sat, 5 Dec 2026.
+Axis Operandi is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sikalafą Freaky Neon bar, Wroclaw on Sat, 5 Dec 2026.
 
 Axis Operandi is a techno and house artist based in Poland, with 46 gigs on soundcheck across Krakow, Poznan, Warsaw and Wroclaw. Often billed alongside MaL, Ganna Glass and Salat. Next up: Sikalafą Freaky Neon bar, Wroclaw on Sat 5 Dec.
 
@@ -25,4 +25,4 @@ Axis Operandi is a techno and house artist based in Poland, with 46 gigs on soun
 
 MaL (1), Ganna Glass, Salat
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axisoperandi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/axisoperandi/)*

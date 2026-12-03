@@ -1,6 +1,6 @@
 # ECZODIA
 
-ECZODIA is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
+ECZODIA is a Techno and Hardcore artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Parc Des Expositions, Paris on Sat, 19 Dec 2026.
 
 ECZODIA is a techno and hardcore artist based in France, with 100 gigs on soundcheck across Amsterdam, Antwerp, Barcelona and Belgrade and 43 more. Often billed alongside LESSSS, OMAKS and Jacidorex. Next up: Parc Des Expositions, Paris on Sat 19 Dec.
 
@@ -28,4 +28,4 @@ ECZODIA is a techno and hardcore artist based in France, with 100 gigs on soundc
 
 LESSSS, OMAKS, Jacidorex
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eczodia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/eczodia/)*

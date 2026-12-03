@@ -1,8 +1,8 @@
 # Microchic
 
-Microchic is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
+Microchic is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Subdeck, Bratislava on Sat, 5 Dec 2026.
 
-Microchic is a techno and bass artist based in Slovakia, with 22 gigs on soundcheck across Berlin, Bratislava and Prague. Often billed alongside silver pearl, atomal and BBK. Next up: Subdeck, Bratislava on Sat 5 Dec.
+Microchic is a techno and bass artist based in Slovakia, with 22 gigs on soundcheck across Berlin, Bratislava and Prague. Often billed alongside silver pearl, atomal and Bad Mojo. Next up: Subdeck, Bratislava on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Microchic is a techno and bass artist based in Slovakia, with 22 gigs on soundch
 
 ## Shares bills with
 
-silver pearl, atomal, BBK
+silver pearl, atomal, Bad Mojo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microchic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/microchic/)*

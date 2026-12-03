@@ -1,8 +1,8 @@
 # gaiko
 
-gaiko is a Club and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TRAUM, Antwerp on Fri, 18 Dec 2026.
+gaiko is a Bass and Club artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TRAUM, Antwerp on Fri, 18 Dec 2026.
 
-gaiko is a club and bass artist based in Belgium, with 32 gigs on soundcheck across Antwerp, Brussels, Ghent and Rotterdam. Often billed alongside cyvira, O'SIMMIE and ojoo. Next up: TRAUM, Antwerp on Fri 18 Dec.
+gaiko is a bass and club artist based in Belgium, with 32 gigs on soundcheck across Antwerp, Brussels, Ghent and Rotterdam. Often billed alongside cyvira, O'SIMMIE and ojoo. Next up: TRAUM, Antwerp on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ gaiko is a club and bass artist based in Belgium, with 32 gigs on soundcheck acr
 
 cyvira, O'SIMMIE, ojoo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaiko/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaiko/)*

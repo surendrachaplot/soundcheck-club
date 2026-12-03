@@ -1,8 +1,8 @@
 # Woody McBride
 
-Woody McBride is a Techno and Acid artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at People's Leisure Club, Edinburgh on Fri, 4 Dec 2026.
+Woody McBride is a Acid and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at People's Leisure Club, Edinburgh on Fri, 4 Dec 2026.
 
-Woody McBride is a techno and acid artist based in United States of America, with 15 gigs on soundcheck across Amsterdam, Chicago, Edinburgh and Glasgow and 6 more. Often billed alongside DJ Hyperactive, DJ Nola and Devil Girl. Next up: People's Leisure Club, Edinburgh on Fri 4 Dec.
+Woody McBride is an acid and techno artist based in United States of America, with 15 gigs on soundcheck across Amsterdam, Chicago, Edinburgh and Glasgow and 6 more. Often billed alongside Devil Girl, DJ Hyperactive and DJ Nola. Next up: People's Leisure Club, Edinburgh on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Woody McBride is a techno and acid artist based in United States of America, wit
 
 ## Shares bills with
 
-DJ Hyperactive, DJ Nola, Devil Girl
+Devil Girl, DJ Hyperactive, DJ Nola
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djespakawoodymcbride/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djespakawoodymcbride/)*

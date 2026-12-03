@@ -1,6 +1,6 @@
 # Tomma
 
-Tomma is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 4 Dec 2026.
+Tomma is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mtkvarze, Tbilisi on Fri, 4 Dec 2026.
 
 Tomma is a house and techno artist based in Georgia, with 74 gigs on soundcheck across Berlin and Tbilisi. Often billed alongside Gio Shengelia, Bekuchi and SUMO. Next up: Mtkvarze, Tbilisi on Fri 4 Dec.
 
@@ -27,4 +27,4 @@ Tomma is a house and techno artist based in Georgia, with 74 gigs on soundcheck 
 
 Gio Shengelia, Bekuchi, SUMO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomma/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tomma/)*

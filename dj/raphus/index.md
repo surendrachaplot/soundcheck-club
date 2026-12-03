@@ -1,6 +1,6 @@
 # Raphus
 
-Raphus is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Absturz, Leipzig on Fri, 18 Dec 2026.
+Raphus is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Absturz, Leipzig on Fri, 18 Dec 2026.
 
 Raphus is a techno and trance artist based in Germany, with 27 gigs on soundcheck across Berlin, Leipzig and Lyon. Often billed alongside VLUNA, CAVVØ and Meyhartt. Next up: Absturz, Leipzig on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ Raphus is a techno and trance artist based in Germany, with 27 gigs on soundchec
 
 VLUNA, CAVVØ, Meyhartt
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raphus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/raphus/)*

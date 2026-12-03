@@ -1,6 +1,6 @@
 # Fitzroy
 
-Fitzroy is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
+Fitzroy is a music venue in Berlin with 11 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Last Resort x Radical Sounds Latin America: Siete Catorce/Viiaan/lloydfears/Orieta Chrem/Popon" on Thu, 3 Dec 2026.
 
 Fitzroy is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with line-ups including ADNS, Ahni, Amowia and angelboy and 2 more. See dates, start times and who's playing. Holzmarktstraße 15, 10179 Berlin, Germany.
 
@@ -23,4 +23,4 @@ Fitzroy is a music venue in Berlin listed on soundcheck. 11 upcoming gigs, with 
 
 Holzmarktstraße 15, 10179 Berlin, Germany, Berlin
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/berlin/club/fitzroy/)*

@@ -1,8 +1,8 @@
 # kutscher
 
-kutscher is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
+kutscher is a Techno and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Sat, 19 Dec 2026.
 
-kutscher is a techno and drum & bass artist based in Germany, with 7 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside BENDOM, FRËIHERR and Nilinski. Next up: Void Club, Berlin on Sat 19 Dec.
+kutscher is a techno and drum & bass artist based in Germany, with 7 gigs on soundcheck across Berlin and Copenhagen. Often billed alongside BENDOM, FRËIHERR and loumo. Next up: Void Club, Berlin on Sat 19 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ kutscher is a techno and drum & bass artist based in Germany, with 7 gigs on sou
 
 ## Shares bills with
 
-BENDOM, FRËIHERR, Nilinski
+BENDOM, FRËIHERR, loumo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kutscher/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kutscher/)*

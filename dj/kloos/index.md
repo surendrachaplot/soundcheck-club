@@ -1,8 +1,8 @@
 # Kloos
 
-Kloos is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bukanyr Boat, Prague on Fri, 4 Dec 2026.
+Kloos is a House and Progressive House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bukanyr Boat, Prague on Fri, 4 Dec 2026.
 
-Kloos is a house and techno artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Budapest, Madrid and Prague. Often billed alongside ANESI, Agettro and Cintia. Next up: Bukanyr Boat, Prague on Fri 4 Dec.
+Kloos is a house and progressive house artist based in Spain, with 16 gigs on soundcheck across Amsterdam, Budapest, Madrid and Prague. Often billed alongside ANESI, Agettro and Cintia. Next up: Bukanyr Boat, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Kloos is a house and techno artist based in Spain, with 16 gigs on soundcheck ac
 
 ANESI, Agettro, Cintia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kloos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kloos/)*

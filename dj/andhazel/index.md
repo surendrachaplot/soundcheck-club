@@ -1,8 +1,8 @@
 # And Hazel
 
-And Hazel is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Supermarket, Zurich on Sat, 5 Dec 2026.
+And Hazel is a Tech House and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Supermarket, Zurich on Sat, 5 Dec 2026.
 
-And Hazel is a tech house and house artist based in Switzerland, with 47 gigs on soundcheck across Ibiza, London and Zurich. Often billed alongside De La Maso, ARWIN AZIZ and Alessio da Silva. Next up: Supermarket, Zurich on Sat 5 Dec.
+And Hazel is a tech house and house artist based in Switzerland, with 47 gigs on soundcheck across Ibiza, London and Zurich. Often billed alongside De La Maso, Alessio da Silva and ARWIN AZIZ. Next up: Supermarket, Zurich on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ And Hazel is a tech house and house artist based in Switzerland, with 47 gigs on
 
 ## Shares bills with
 
-De La Maso, ARWIN AZIZ, Alessio da Silva
+De La Maso, Alessio da Silva, ARWIN AZIZ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andhazel/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andhazel/)*

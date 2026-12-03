@@ -1,13 +1,14 @@
 # Tam Tam
 
-Tam Tam is a House and Italo Disco artist with 2 upcoming gigs listed on soundcheck as of Tue, 1 Dec 2026. Next at The Cause, London on Thu, 31 Dec 2026.
+Tam Tam is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Sameheads, Berlin on Sat, 5 Dec 2026.
 
-Tam Tam is a house and italo disco artist based in United Kingdom, with 32 gigs on soundcheck across Amsterdam, Berlin, Brussels and Copenhagen and 7 more. Often billed alongside Richii, DJ Subaru and Jonah Considine. Next up: The Cause, London on Thu 31 Dec.
+Tam Tam is a house and disco artist based in United Kingdom, with 33 gigs on soundcheck across Amsterdam, Berlin, Brussels and Copenhagen and 7 more. Often billed alongside DJ Subaru, Richii and Jonah Considine. Next up: Sameheads, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Sat, 5 Dec 2026 | Sameheads | Berlin |
 | Thu, 31 Dec 2026 | The Cause | London |
 | Fri, 1 Jan 2027 | KREUZWERK | Berlin |
 
@@ -24,6 +25,6 @@ Tam Tam is a house and italo disco artist based in United Kingdom, with 32 gigs 
 
 ## Shares bills with
 
-Richii, DJ Subaru, Jonah Considine
+DJ Subaru, Richii, Jonah Considine
 
-*Updated Tue, 1 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamtam-de/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tamtam-de/)*

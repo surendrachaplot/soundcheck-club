@@ -1,8 +1,8 @@
 # Zillion
 
-Zillion is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Le Bain, New York City on Thu, 31 Dec 2026.
+Zillion is a Club and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Le Bain, New York City on Thu, 31 Dec 2026.
 
-Zillion is a club and techno artist based in United States of America, with 51 gigs on soundcheck across Atlanta, Boston, London and Los Angeles and 4 more. Often billed alongside Annabelle (US), Mondai and Total XTC. Next up: Le Bain, New York City on Thu 31 Dec.
+Zillion is a club and techno artist based in United States of America, with 51 gigs on soundcheck across Atlanta, Boston, London and Los Angeles and 4 more. Often billed alongside Annabelle (US), Mondai and shekdash. Next up: Le Bain, New York City on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Zillion is a club and techno artist based in United States of America, with 51 g
 
 ## Shares bills with
 
-Annabelle (US), Mondai, Total XTC
+Annabelle (US), Mondai, shekdash
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zillion/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/zillion/)*

@@ -1,6 +1,6 @@
 # Kiki LeFreak
 
-Kiki LeFreak is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bambi's, Toronto on Sat, 12 Dec 2026.
+Kiki LeFreak is a House and Disco artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bambi's, Toronto on Sat, 12 Dec 2026.
 
 Kiki LeFreak is a house and disco artist based in Canada, with 129 gigs on soundcheck across Chicago, Detroit, Mexico City and Toronto. Often billed alongside Vjollca, Iced Misto and Eddie C. Next up: Bambi's, Toronto on Sat 12 Dec.
 
@@ -26,4 +26,4 @@ Kiki LeFreak is a house and disco artist based in Canada, with 129 gigs on sound
 
 Vjollca, Iced Misto, Eddie C
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kikilefreak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kikilefreak/)*

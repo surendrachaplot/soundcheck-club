@@ -1,8 +1,8 @@
 # Cornichon
 
-Cornichon is a Techno and Disco artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
+Cornichon is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Marquee Moon, London on Thu, 31 Dec 2026.
 
-Cornichon is a techno and disco artist based in Germany, with 7 gigs on soundcheck across Leipzig and London. Often billed alongside NACHTIGALL, Plateau Bitch and Acid Goldee. Next up: The Marquee Moon, London on Thu 31 Dec.
+Cornichon is a techno and club artist based in Germany, with 7 gigs on soundcheck across Leipzig and London. Often billed alongside NACHTIGALL, Plateau Bitch and Acid Goldee. Next up: The Marquee Moon, London on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Cornichon is a techno and disco artist based in Germany, with 7 gigs on soundche
 
 NACHTIGALL, Plateau Bitch, Acid Goldee
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cornichon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/cornichon/)*

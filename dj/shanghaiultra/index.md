@@ -1,6 +1,6 @@
 # Shanghai Ultra
 
-Shanghai Ultra is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
+Shanghai Ultra is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at OIL Club, Shenzhen on Fri, 4 Dec 2026.
 
 Shanghai Ultra is a techno and electro artist based in China, with 17 gigs on soundcheck across Shanghai and Shenzhen. Often billed alongside Ma Haiping, Illsee and NAXIN. Next up: OIL Club, Shenzhen on Fri 4 Dec.
 
@@ -26,4 +26,4 @@ Shanghai Ultra is a techno and electro artist based in China, with 17 gigs on so
 
 Ma Haiping, Illsee, NAXIN
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanghaiultra/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/shanghaiultra/)*

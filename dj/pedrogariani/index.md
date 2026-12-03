@@ -1,6 +1,6 @@
 # Pedro Gariani
 
-Pedro Gariani is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sao Paulo on Sat, 12 Dec 2026.
+Pedro Gariani is a House and Disco artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sao Paulo on Sat, 12 Dec 2026.
 
 Pedro Gariani is a house and disco artist based in Brazil, with 62 gigs on soundcheck across Amsterdam, Brazil, Buenos Aires and Rio de Janeiro and 1 more. Often billed alongside Dioun, Etcetera and Paulete Lindacelva. Next up: TBA, Sao Paulo on Sat 12 Dec.
 
@@ -27,4 +27,4 @@ Pedro Gariani is a house and disco artist based in Brazil, with 62 gigs on sound
 
 Dioun, Etcetera, Paulete Lindacelva
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrogariani/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedrogariani/)*

@@ -1,6 +1,6 @@
 # Melgar
 
-Melgar is a Tech House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
+Melgar is a Tech House and Minimal artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Spook Club, Valencia on Sat, 19 Dec 2026.
 
 Melgar is a tech house and minimal artist based in Spain, with 7 gigs on soundcheck across Valencia. Often billed alongside Pau Pérez, Varis and Admo. Next up: Spook Club, Valencia on Sat 19 Dec.
 
@@ -23,4 +23,4 @@ Melgar is a tech house and minimal artist based in Spain, with 7 gigs on soundch
 
 Pau Pérez, Varis, Admo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melgar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/melgar/)*

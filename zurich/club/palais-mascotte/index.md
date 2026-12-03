@@ -1,6 +1,6 @@
 # Palais Mascotte
 
-Palais Mascotte is a music venue in Zurich with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Animal Trainer - ARDOUR - Dejan - Ronny Grauer" on Fri, 4 Dec 2026.
+Palais Mascotte is a music venue in Zurich with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Animal Trainer - ARDOUR - Dejan - Ronny Grauer" on Fri, 4 Dec 2026.
 
 Palais Mascotte is a music venue in Zurich listed on soundcheck. 3 upcoming gigs, with line-ups including Animal Trainer, Antal, Danilo Plessow and Dejan and 2 more. See dates, start times and who's playing. Theaterstrasse 10, 8001 Zürich.
 
@@ -16,4 +16,4 @@ Palais Mascotte is a music venue in Zurich listed on soundcheck. 3 upcoming gigs
 
 Theaterstrasse 10, 8001 Zürich, Zurich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/palais-mascotte/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/zurich/club/palais-mascotte/)*

@@ -1,8 +1,8 @@
 # Tin Man
 
-Tin Man is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
+Tin Man is a Techno and Acid artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at M.O.T, London on Fri, 8 Jan 2027.
 
-Tin Man is a techno and acid artist based in United States of America, with 12 gigs on soundcheck across Berlin, Helsinki, London and Lyon and 4 more. Often billed alongside Juhani Oivo, AERAE and Aaron J. Next up: M.O.T, London on Fri 8 Jan.
+Tin Man is a techno and acid artist based in United States of America, with 12 gigs on soundcheck across Berlin, Helsinki, London and Lyon and 4 more. Often billed alongside Juhani Oivo, Aaron J and Actress. Next up: M.O.T, London on Fri 8 Jan.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Tin Man is a techno and acid artist based in United States of America, with 12 g
 
 ## Shares bills with
 
-Juhani Oivo, AERAE, Aaron J
+Juhani Oivo, Aaron J, Actress
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tinman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tinman/)*

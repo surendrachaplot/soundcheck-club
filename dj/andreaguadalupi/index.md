@@ -1,6 +1,6 @@
 # Andrea Guadalupi
 
-Andrea Guadalupi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
+Andrea Guadalupi is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Il Mercato Centrale, Melbourne on Fri, 18 Dec 2026.
 
 Andrea Guadalupi is a techno and tech house artist based in Australia, with 75 gigs on soundcheck across Melbourne and Sydney. Often billed alongside GavWhitehouse, Matteo Freyrie and Etwas. Next up: TBA - Il Mercato Centrale, Melbourne on Fri 18 Dec.
 
@@ -26,4 +26,4 @@ Andrea Guadalupi is a techno and tech house artist based in Australia, with 75 g
 
 GavWhitehouse, Matteo Freyrie, Etwas
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreaguadalupi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/andreaguadalupi/)*

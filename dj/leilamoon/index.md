@@ -1,8 +1,8 @@
 # Leila Moon
 
-Leila Moon is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
+Leila Moon is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mojo, Hamburg on Sat, 12 Dec 2026.
 
-Leila Moon is a techno and house artist based in Switzerland, with 15 gigs on soundcheck across Basel, Berlin, Bordeaux and Geneva and 6 more. Often billed alongside Cheb Mimo, Toumba and 2M. Next up: Mojo, Hamburg on Sat 12 Dec.
+Leila Moon is a house and techno artist based in Switzerland, with 15 gigs on soundcheck across Basel, Berlin, Bordeaux and Geneva and 6 more. Often billed alongside Cheb Mimo, Toumba and 2M. Next up: Mojo, Hamburg on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Leila Moon is a techno and house artist based in Switzerland, with 15 gigs on so
 
 Cheb Mimo, Toumba, 2M
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leilamoon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/leilamoon/)*

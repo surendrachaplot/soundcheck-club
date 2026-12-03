@@ -1,6 +1,6 @@
 # Love, Jess
 
-Love, Jess is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
+Love, Jess is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Barunah Plains, Victoria on Mon, 28 Dec 2026.
 
 Love, Jess are a techno and house duo based in Australia, with 45 gigs on soundcheck across Adelaide, Hobart, Melbourne and Sydney and 1 more. Often billed alongside Black Dave, House Mum and Josh Heywood. Next up: Barunah Plains, Victoria on Mon 28 Dec.
 
@@ -27,4 +27,4 @@ Love, Jess are a techno and house duo based in Australia, with 45 gigs on soundc
 
 Black Dave, House Mum, Josh Heywood
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/love,jess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/love,jess/)*

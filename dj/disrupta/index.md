@@ -1,6 +1,6 @@
 # Disrupta
 
-Disrupta is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Thu, 31 Dec 2026.
+Disrupta is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Beaver Works, Leeds on Thu, 31 Dec 2026.
 
 Disrupta is a drum & bass and jungle artist based in United Kingdom, with 84 gigs on soundcheck across Amsterdam, Antwerp, Auckland and Bali and 26 more. Often billed alongside Kanine, Camo & Krooked and BassLayerz. Next up: Beaver Works, Leeds on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Disrupta is a drum & bass and jungle artist based in United Kingdom, with 84 gig
 
 Kanine, Camo & Krooked, BassLayerz
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disrupta/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/disrupta/)*

@@ -1,6 +1,6 @@
 # Jason Cluff
 
-Jason Cluff is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
+Jason Cluff is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
 
 Jason Cluff is a techno and hardcore artist based in United Kingdom, with 59 gigs on soundcheck across Aberdeen, Belfast, Berlin and Birmingham and 17 more. Often billed alongside Black Traffic, blk. and Jezza & Jod. Next up: NX Newcastle, Newcastle on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Jason Cluff is a techno and hardcore artist based in United Kingdom, with 59 gig
 
 Black Traffic, blk., Jezza & Jod
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasoncluff/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jasoncluff/)*

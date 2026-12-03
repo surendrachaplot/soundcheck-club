@@ -1,8 +1,8 @@
 # Muxus
 
-Muxus is a Techno and Psytrance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at EQ San Diego, San Diego on Thu, 10 Dec 2026.
+Muxus is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at EQ San Diego, San Diego on Thu, 10 Dec 2026.
 
-Muxus is a techno and psytrance artist based in United States of America, with 15 gigs on soundcheck across Houston, Los Angeles and San Diego. Often billed alongside JAQ.XS, AKONA and AuruM.. Next up: EQ San Diego, San Diego on Thu 10 Dec.
+Muxus is a techno and house artist based in United States of America, with 15 gigs on soundcheck across Houston, Los Angeles and San Diego. Often billed alongside JAQ.XS, AKONA and Aöcram. Next up: EQ San Diego, San Diego on Thu 10 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Muxus is a techno and psytrance artist based in United States of America, with 1
 
 ## Shares bills with
 
-JAQ.XS, AKONA, AuruM.
+JAQ.XS, AKONA, Aöcram
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muxus/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muxus/)*

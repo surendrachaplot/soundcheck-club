@@ -1,6 +1,6 @@
 # Riviera Beach Club
 
-Riviera Beach Club is a music venue in Melbourne with 6 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Sundrift x Club Dabke pres. Dj Habibbeats + CHAMOS + Special K" on Sun, 6 Dec 2026.
+Riviera Beach Club is a music venue in Melbourne with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Sundrift x Club Dabke pres. Dj Habibbeats + CHAMOS + Special K" on Sun, 6 Dec 2026.
 
 Riviera Beach Club is a music venue in Melbourne listed on soundcheck. 6 upcoming gigs, with line-ups including Arielle Free, CHAMOS, DJ Habibeats and Elderbrook and 2 more. See dates, start times and who's playing. 42B Marine Parade, Elwood VIC 3184.
 
@@ -19,4 +19,4 @@ Riviera Beach Club is a music venue in Melbourne listed on soundcheck. 6 upcomin
 
 42B Marine Parade, Elwood VIC 3184, Melbourne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/riviera-beach-club/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/melbourne/club/riviera-beach-club/)*

@@ -1,6 +1,6 @@
 # The Kura
 
-The Kura is a music venue in Tokyo with 14 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "KURA Thursday in Kinshicho" on Thu, 3 Dec 2026.
+The Kura is a music venue in Tokyo with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "KURA Thursday in Kinshicho" on Thu, 3 Dec 2026.
 
 The Kura is a music venue in Tokyo listed on soundcheck. 14 upcoming gigs. See dates, start times and who's playing. 3F Mikado Building 3-6-10 Kotobashi Sumida Tokyo.
 
@@ -23,4 +23,4 @@ The Kura is a music venue in Tokyo listed on soundcheck. 14 upcoming gigs. See d
 
 3F Mikado Building 3-6-10 Kotobashi Sumida Tokyo, Tokyo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/the-kura/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/tokyo/club/the-kura/)*

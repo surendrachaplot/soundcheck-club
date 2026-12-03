@@ -1,6 +1,6 @@
 # Ani con Gas (2)
 
-Ani con Gas (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Südpol, Hamburg on Fri, 22 Jan 2027.
+Ani con Gas (2) is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Südpol, Hamburg on Fri, 22 Jan 2027.
 
 Ani con Gas is a techno and house artist based in Germany, with 5 gigs on soundcheck across Hamburg. Often billed alongside SPORTMANN, AKIIM and ANNĒ. Next up: Südpol, Hamburg on Fri 22 Jan.
 
@@ -21,4 +21,4 @@ Ani con Gas is a techno and house artist based in Germany, with 5 gigs on soundc
 
 SPORTMANN, AKIIM, ANNĒ
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anicongas-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/anicongas-2/)*

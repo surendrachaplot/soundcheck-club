@@ -1,8 +1,8 @@
 # Geordie
 
-Geordie is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sneaky Pete's, Edinburgh on Tue, 8 Dec 2026.
+Geordie is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sneaky Pete's, Edinburgh on Tue, 8 Dec 2026.
 
-Geordie is a house and garage artist based in United Kingdom, with 43 gigs on soundcheck across Edinburgh, London and Riga. Often billed alongside Gabriel Griffith, HAPOL and Mixfits. Next up: Sneaky Pete's, Edinburgh on Tue 8 Dec.
+Geordie is a house and garage artist based in United Kingdom, with 43 gigs on soundcheck across Edinburgh, London and Riga. Often billed alongside Gabriel Griffith, HAPOL and Mélanger le Miel. Next up: Sneaky Pete's, Edinburgh on Tue 8 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Geordie is a house and garage artist based in United Kingdom, with 43 gigs on so
 
 ## Shares bills with
 
-Gabriel Griffith, HAPOL, Mixfits (2)
+Gabriel Griffith, HAPOL, Mélanger le Miel
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/geordie/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/geordie/)*

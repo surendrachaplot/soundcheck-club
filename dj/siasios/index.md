@@ -1,8 +1,8 @@
 # siasios
 
-siasios is a Techno and Industrial artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
+siasios is a Techno and Acid artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Castle Club, Cyprus on Fri, 4 Dec 2026.
 
-siasios is a techno and industrial artist based in Greece, with 43 gigs on soundcheck across Athens, Barcelona, Belgrade and Cyprus and 4 more. Often billed alongside Imperium, Pelany and Até.. Next up: Castle Club, Cyprus on Fri 4 Dec.
+siasios is a techno and acid artist based in Greece, with 43 gigs on soundcheck across Athens, Barcelona, Belgrade and Cyprus and 4 more. Often billed alongside Imperium, Pelany and Até.. Next up: Castle Club, Cyprus on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -28,4 +28,4 @@ siasios is a techno and industrial artist based in Greece, with 43 gigs on sound
 
 Imperium, Pelany, Até.
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siasios/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/siasios/)*

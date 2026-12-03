@@ -1,6 +1,6 @@
 # Milzy
 
-Milzy is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
+Milzy is a Garage and Bass artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Beaver Works, Leeds on Fri, 11 Dec 2026.
 
 Milzy is a garage and bass artist based in United Kingdom, with 56 gigs on soundcheck across Bristol, Cardiff, Edinburgh and Leeds and 6 more. Often billed alongside Amelia Leigh, TABZ and Bakey. Next up: Beaver Works, Leeds on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ Milzy is a garage and bass artist based in United Kingdom, with 56 gigs on sound
 
 Amelia Leigh, TABZ, Bakey
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milzy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milzy/)*

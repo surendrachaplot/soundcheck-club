@@ -1,8 +1,8 @@
 # OSKAMAXX
 
-OSKAMAXX is a Trance and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Odonien, Cologne on Sat, 12 Dec 2026.
+OSKAMAXX is a Techno and Trance artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Odonien, Cologne on Sat, 12 Dec 2026.
 
-OSKAMAXX is a trance and techno artist based in Germany, with 37 gigs on soundcheck across Berlin, Cologne and Vienna. Often billed alongside BabaBass3000, Baumeister98 and Ferrand. Next up: Odonien, Cologne on Sat 12 Dec.
+OSKAMAXX is a techno and trance artist based in Germany, with 37 gigs on soundcheck across Berlin, Cologne and Vienna. Often billed alongside BabaBass3000, Baumeister98 and Ferrand. Next up: Odonien, Cologne on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ OSKAMAXX is a trance and techno artist based in Germany, with 37 gigs on soundch
 
 BabaBass3000, Baumeister98, Ferrand
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oskamaxx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/oskamaxx/)*

@@ -1,8 +1,8 @@
 # Myles Apps
 
-Myles Apps is a Electro and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Grub Records, Sheffield on Fri, 18 Dec 2026.
+Myles Apps is a Electro and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Grub Records, Sheffield on Fri, 18 Dec 2026.
 
-Myles Apps is an electro and tech house artist based in United Kingdom, with 14 gigs on soundcheck across London and Sheffield. Often billed alongside Rhys Dyer, Aaron Burr and Brenen. Next up: Grub Records, Sheffield on Fri 18 Dec.
+Myles Apps is an electro and house artist based in United Kingdom, with 14 gigs on soundcheck across London and Sheffield. Often billed alongside Rhys Dyer, Aaron Burr and Brenen. Next up: Grub Records, Sheffield on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Myles Apps is an electro and tech house artist based in United Kingdom, with 14 
 
 Rhys Dyer, Aaron Burr (2), Brenen
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mylesapps/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mylesapps/)*

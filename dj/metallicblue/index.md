@@ -1,8 +1,8 @@
 # Metallicblue
 
-Metallicblue is a Experimental and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Mastak, Warsaw on Sun, 20 Dec 2026.
+Metallicblue is a Downtempo and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Mastak, Warsaw on Sun, 20 Dec 2026.
 
-Metallicblue is an experimental and electronica artist based in Poland, with 8 gigs on soundcheck across Warsaw. Often billed alongside Body Marcus, Puha and Samogulov. Next up: Mastak, Warsaw on Sun 20 Dec.
+Metallicblue is a downtempo and electronica artist based in Poland, with 8 gigs on soundcheck across Warsaw. Often billed alongside Body Marcus, ira mos and Puha. Next up: Mastak, Warsaw on Sun 20 Dec.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Metallicblue is an experimental and electronica artist based in Poland, with 8 g
 
 ## Shares bills with
 
-Body Marcus, Puha, Samogulov
+Body Marcus, ira mos, Puha
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metallicblue/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/metallicblue/)*

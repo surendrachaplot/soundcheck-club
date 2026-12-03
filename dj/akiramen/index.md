@@ -1,6 +1,6 @@
 # AKIRAM EN
 
-AKIRAM EN is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at SHeLTeR, Tokyo on Fri, 11 Dec 2026.
+AKIRAM EN is a Techno and Experimental artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at SHeLTeR, Tokyo on Fri, 11 Dec 2026.
 
 AKIRAM EN is a techno and experimental artist based in Japan, with 175 gigs on soundcheck across Amsterdam, Berlin, Hanoi and Kyoto and 4 more. Often billed alongside Ginji, KIMURA and Chee Shimizu. Next up: SHeLTeR, Tokyo on Fri 11 Dec.
 
@@ -27,4 +27,4 @@ AKIRAM EN is a techno and experimental artist based in Japan, with 175 gigs on s
 
 Ginji, KIMURA, Chee Shimizu
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akiramen/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/akiramen/)*

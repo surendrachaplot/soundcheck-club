@@ -1,8 +1,8 @@
 # Lara Sinclair
 
-Lara Sinclair is a Bass and House artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at West Port Oracle, Edinburgh on Fri, 4 Dec 2026.
+Lara Sinclair is a Bass and House artist with 6 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at West Port Oracle, Edinburgh on Fri, 4 Dec 2026.
 
-Lara Sinclair is a bass and house artist based in United Kingdom, with 212 gigs on soundcheck across Dundee, Edinburgh, Glasgow and London. Often billed alongside ZO3, JI_2001 and DV60. Next up: West Port Oracle, Edinburgh on Fri 4 Dec.
+Lara Sinclair is a bass and house artist based in United Kingdom, with 214 gigs on soundcheck across Dundee, Edinburgh, Glasgow and London. Often billed alongside ZO3, JI_2001 and DV60. Next up: West Port Oracle, Edinburgh on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -10,7 +10,9 @@ Lara Sinclair is a bass and house artist based in United Kingdom, with 212 gigs 
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | West Port Oracle | Edinburgh |
 | Sat, 12 Dec 2026 | People's Leisure Club | Edinburgh |
+| Sat, 12 Dec 2026 | The Hub | Edinburgh |
 | Sat, 19 Dec 2026 | The Bongo Club | Edinburgh |
+| Fri, 25 Dec 2026 | The Mash House | Edinburgh |
 | Thu, 31 Dec 2026 | The Bongo Club | Edinburgh |
 
 ## Recently played
@@ -28,4 +30,4 @@ Lara Sinclair is a bass and house artist based in United Kingdom, with 212 gigs 
 
 ZO3 (1), JI_2001, DV60
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larasinclair/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/larasinclair/)*

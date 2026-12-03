@@ -1,8 +1,8 @@
 # madmami
 
-madmami is a Bass and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
+madmami is a Bass and Breakbeat artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at K-Bar Powiśle, Warsaw on Fri, 11 Dec 2026.
 
-madmami is a bass and electronica artist based in Poland, with 19 gigs on soundcheck across Warsaw. Often billed alongside dd (PL), gummi and Dyktando. Next up: K-Bar Powiśle, Warsaw on Fri 11 Dec.
+madmami is a bass and breakbeat artist based in Poland, with 19 gigs on soundcheck across Warsaw. Often billed alongside dd (PL), gummi and daisy cutter. Next up: K-Bar Powiśle, Warsaw on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ madmami is a bass and electronica artist based in Poland, with 19 gigs on soundc
 
 ## Shares bills with
 
-dd (PL), gummi, Dyktando
+dd (PL), gummi, daisy cutter
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madmami/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/madmami/)*

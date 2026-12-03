@@ -1,6 +1,6 @@
 # Bufiman
 
-Bufiman is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Kauz, Zurich on Fri, 1 Jan 2027.
+Bufiman is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Kauz, Zurich on Fri, 1 Jan 2027.
 
 Bufiman is a house and electronica artist based in Germany, with 39 gigs on soundcheck across Amsterdam, Berlin, Bratislava and Bristol and 15 more. Often billed alongside I:Cube, Ivan Smagghe and Qnete. Next up: Kauz, Zurich on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Bufiman is a house and electronica artist based in Germany, with 39 gigs on soun
 
 I:Cube, Ivan Smagghe, Qnete
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bufiman/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bufiman/)*

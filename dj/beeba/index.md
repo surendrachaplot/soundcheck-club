@@ -1,8 +1,8 @@
 # BEEBA
 
-BEEBA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Process PDX, Portland on Fri, 18 Dec 2026.
+BEEBA is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Process PDX, Portland on Fri, 18 Dec 2026.
 
-BEEBA is a techno and house artist based in United States of America, with 22 gigs on soundcheck across Los Angeles, Orange County, Portland and San Diego and 1 more. Often billed alongside Disfu, FAUNA and JAQ.XS. Next up: Process PDX, Portland on Fri 18 Dec.
+BEEBA is a techno and house artist based in United States of America, with 22 gigs on soundcheck across Los Angeles, Orange County, Portland and San Diego and 1 more. Often billed alongside Disfu, dogtooth and FAUNA. Next up: Process PDX, Portland on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ BEEBA is a techno and house artist based in United States of America, with 22 gi
 
 ## Shares bills with
 
-Disfu, FAUNA (2), JAQ.XS
+Disfu, dogtooth, FAUNA (2)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beeba/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/beeba/)*

@@ -1,6 +1,6 @@
 # Muskila
 
-Muskila is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at ALICE, Copenhagen on Thu, 3 Dec 2026.
+Muskila is a Techno and Bass artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at ALICE, Copenhagen on Thu, 3 Dec 2026.
 
 Muskila is a techno and bass artist based in Denmark, with 40 gigs on soundcheck across Amsterdam, Berlin, Copenhagen and Ghent and 5 more. Often billed alongside N.E.GIRL, Atusa and HEDO HYDR8. Next up: ALICE, Copenhagen on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Muskila is a techno and bass artist based in Denmark, with 40 gigs on soundcheck
 
 N.E.GIRL, Atusa, HEDO HYDR8
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muskila/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/muskila/)*

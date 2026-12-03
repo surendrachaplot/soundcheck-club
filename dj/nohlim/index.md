@@ -1,8 +1,8 @@
 # nohlim
 
-nohlim is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
+nohlim is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at elipamanoke, Leipzig on Sat, 5 Dec 2026.
 
-nohlim is a drum & bass and dubstep artist based in Germany, with 7 gigs on soundcheck across Leipzig. Often billed alongside Relict, audite and ACE. Next up: elipamanoke, Leipzig on Sat 5 Dec.
+nohlim is a drum & bass and dubstep artist based in Germany, with 7 gigs on soundcheck across Leipzig. Often billed alongside audite, Relict and ACE. Next up: elipamanoke, Leipzig on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -21,6 +21,6 @@ nohlim is a drum & bass and dubstep artist based in Germany, with 7 gigs on soun
 
 ## Shares bills with
 
-Relict, audite, ACE
+audite, Relict, ACE
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nohlim/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nohlim/)*

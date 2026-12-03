@@ -1,8 +1,8 @@
 # Tristan Arp
 
-Tristan Arp is a Bass and Techno artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
+Tristan Arp is a Bass and Experimental artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ormside Projects, London on Fri, 4 Dec 2026.
 
-Tristan Arp is a bass and techno artist based in United States of America, with 40 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 18 more. Often billed alongside Coline Cornélis, DJ DEADNAME and Daigos. Next up: Ormside Projects, London on Fri 4 Dec.
+Tristan Arp is a bass and experimental artist based in United States of America, with 40 gigs on soundcheck across Amsterdam, Athens, Atlanta and Austin and 18 more. Often billed alongside Coline Cornélis, Daigos and DJ DEADNAME. Next up: Ormside Projects, London on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@ Tristan Arp is a bass and techno artist based in United States of America, with 
 
 ## Shares bills with
 
-Coline Cornélis, DJ DEADNAME, Daigos
+Coline Cornélis, Daigos, DJ DEADNAME
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tristanarp/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tristanarp/)*

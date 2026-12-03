@@ -1,6 +1,6 @@
 # Aphrodite
 
-Aphrodite is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at 1990, Glasgow on Sat, 19 Dec 2026.
+Aphrodite is a Drum & Bass and Jungle artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at 1990, Glasgow on Sat, 19 Dec 2026.
 
 Aphrodite is a drum & bass and jungle artist based in United Kingdom, with 47 gigs on soundcheck across Athens, Auckland, Berlin and Brighton and 24 more. Often billed alongside Dillinja, MC Det and Navigator. Next up: 1990, Glasgow on Sat 19 Dec.
 
@@ -26,4 +26,4 @@ Aphrodite is a drum & bass and jungle artist based in United Kingdom, with 47 gi
 
 Dillinja, MC Det, Navigator
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aphrodite/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aphrodite/)*

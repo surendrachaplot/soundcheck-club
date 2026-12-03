@@ -1,6 +1,6 @@
 # Mery
 
-Mery is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
+Mery is a House and Electronica artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Malasaña, Madrid on Sat, 12 Dec 2026.
 
 Mery is a house and electronica artist based in France, with 3 gigs on soundcheck across Amsterdam and Madrid. Often billed alongside BELLA (NL), Danielle (UK) and Labouts. Next up: Club Malasaña, Madrid on Sat 12 Dec.
 
@@ -19,4 +19,4 @@ Mery is a house and electronica artist based in France, with 3 gigs on soundchec
 
 BELLA (NL), Danielle (UK), Labouts
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mery/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mery/)*

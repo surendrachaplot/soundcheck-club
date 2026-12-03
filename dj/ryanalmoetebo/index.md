@@ -1,8 +1,8 @@
 # Ryan Almoete Bo
 
-Ryan Almoete Bo is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
+Ryan Almoete Bo is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TRANSMISSION DC, Washington DC on Fri, 18 Dec 2026.
 
-Ryan Almoete Bo is a techno and club artist, with 5 gigs on soundcheck across Washington DC. Often billed alongside LowNotes, El and Ether Pleaser. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
+Ryan Almoete Bo is a techno and club artist, with 5 gigs on soundcheck across Washington DC. Often billed alongside LowNotes, bunnyboygirl and El. Next up: TRANSMISSION DC, Washington DC on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Ryan Almoete Bo is a techno and club artist, with 5 gigs on soundcheck across Wa
 
 ## Shares bills with
 
-LowNotes, El (1), Ether Pleaser
+LowNotes, bunnyboygirl, El (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanalmoetebo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ryanalmoetebo/)*

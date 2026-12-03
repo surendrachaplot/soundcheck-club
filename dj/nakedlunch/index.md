@@ -1,8 +1,8 @@
 # Naked Lunch
 
-Naked Lunch is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
+Naked Lunch is a Acid and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Metropolis Fremantle, Perth on Sat, 30 Jan 2027.
 
-Naked Lunch is a house and acid artist, with 5 gigs on soundcheck across London and Perth. Often billed alongside 4UK, Biz (AU) and Delirium. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
+Naked Lunch is an acid and disco artist, with 5 gigs on soundcheck across London and Perth. Often billed alongside 4UK, Biz (AU) and Delirium. Next up: Metropolis Fremantle, Perth on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -21,4 +21,4 @@ Naked Lunch is a house and acid artist, with 5 gigs on soundcheck across London 
 
 4UK (1), Biz (AU), Delirium
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nakedlunch/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/nakedlunch/)*

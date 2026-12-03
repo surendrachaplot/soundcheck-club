@@ -1,6 +1,6 @@
 # Lynnic
 
-Lynnic is a Deep House and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Werk 21, Zurich on Thu, 3 Dec 2026.
+Lynnic is a Deep House and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Werk 21, Zurich on Thu, 3 Dec 2026.
 
 Lynnic is a deep house and house artist based in Germany, with 14 gigs on soundcheck across Amsterdam, Barcelona, Berlin and Cologne and 9 more. Often billed alongside Palma Palma and ARIUS X. Next up: Werk 21, Zurich on Thu 3 Dec.
 
@@ -16,6 +16,7 @@ Lynnic is a deep house and house artist based in Germany, with 14 gigs on soundc
 
 ## Recently played
 
+- Feierwerk, Munich · Wed, 2 Dec 2026
 - Ponyhof, Frankfurt · Mon, 30 Nov 2026
 - Hebebühne, Hamburg · Wed, 25 Nov 2026
 - Privatclub, Berlin · Tue, 24 Nov 2026
@@ -23,10 +24,9 @@ Lynnic is a deep house and house artist based in Germany, with 14 gigs on soundc
 - Cinetol, Amsterdam · Tue, 17 Nov 2026
 - Cinetol, Amsterdam · Mon, 16 Nov 2026
 - Razzmatazz 3, Barcelona · Sun, 29 Mar 2026
-- Gilda Club, Madrid · Sat, 28 Mar 2026
 
 ## Shares bills with
 
 Palma Palma, ARIUS X
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lynnic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lynnic/)*

@@ -1,6 +1,6 @@
 # Tom Marten
 
-Tom Marten is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
+Tom Marten is a Techno and Industrial artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Der Weiße Hase, Berlin on Sat, 5 Dec 2026.
 
 Tom Marten is a techno and industrial artist based in Germany, with 41 gigs on soundcheck across Berlin. Often billed alongside eliXenia, deKai and Bisk. Next up: Der Weiße Hase, Berlin on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Tom Marten is a techno and industrial artist based in Germany, with 41 gigs on s
 
 eliXenia, deKai, Bisk
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommarten/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tommarten/)*

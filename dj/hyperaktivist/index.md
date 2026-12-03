@@ -1,6 +1,6 @@
 # Hyperaktivist
 
-Hyperaktivist is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Studio Club Malaga, Malaga on Sun, 6 Dec 2026.
+Hyperaktivist is a Techno and House artist with 5 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Studio Club Malaga, Malaga on Sun, 6 Dec 2026.
 
 Hyperaktivist is a techno and house artist based in Germany, with 213 gigs on soundcheck across Amsterdam, Antwerp, Athens and Auckland and 58 more. Often billed alongside DJ TOOL, Yazzus and D.Dan. Next up: Studio Club Malaga, Malaga on Sun 6 Dec.
 
@@ -29,4 +29,4 @@ Hyperaktivist is a techno and house artist based in Germany, with 213 gigs on so
 
 DJ TOOL, Yazzus, D.Dan
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperaktivist/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hyperaktivist/)*

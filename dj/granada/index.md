@@ -1,8 +1,8 @@
 # Granada
 
-Granada is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Cellar, London on Sat, 12 Dec 2026.
+Granada is a House and Garage artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Cellar, London on Sat, 12 Dec 2026.
 
-Granada is a house and techno artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Angela Rose, Artist Lebo and Brink. Next up: Cellar, London on Sat 12 Dec.
+Granada is a house and garage artist based in United Kingdom, with 6 gigs on soundcheck across London. Often billed alongside Angela Rose, Artist Lebo and Brink. Next up: Cellar, London on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Granada is a house and techno artist based in United Kingdom, with 6 gigs on sou
 
 Angela Rose, Artist Lebo, Brink
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/granada/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/granada/)*

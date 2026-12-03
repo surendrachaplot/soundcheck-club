@@ -1,8 +1,8 @@
 # Culo Sucio
 
-Culo Sucio is a House and Minimal artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Bredouille, Berlin on Sat, 5 Dec 2026.
+Culo Sucio is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Bredouille, Berlin on Sat, 5 Dec 2026.
 
-Culo Sucio is a house and minimal artist based in Ecuador, with 10 gigs on soundcheck across Berlin. Often billed alongside DAZA, Daniel Jaramillo and Juan Diego Drouet. Next up: Bredouille, Berlin on Sat 5 Dec.
+Culo Sucio is a house and deep house artist based in Ecuador, with 10 gigs on soundcheck across Berlin. Often billed alongside Daniel Jaramillo, DAZA and Juan Diego Drouet. Next up: Bredouille, Berlin on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Culo Sucio is a house and minimal artist based in Ecuador, with 10 gigs on sound
 
 ## Shares bills with
 
-DAZA, Daniel Jaramillo, Juan Diego Drouet
+Daniel Jaramillo, DAZA, Juan Diego Drouet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/culosucio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/culosucio/)*

@@ -1,8 +1,8 @@
 # Kombo
 
-Kombo is a Jungle and Drum & Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at E1, London on Sun, 27 Dec 2026.
+Kombo is a Drum & Bass and Jungle artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at E1, London on Sun, 27 Dec 2026.
 
-Kombo is a jungle and drum & bass artist, with 5 gigs on soundcheck across London. Often billed alongside Logan D, Eksman and Grima & Azza. Next up: E1, London on Sun 27 Dec.
+Kombo is a drum & bass and jungle artist, with 5 gigs on soundcheck across London. Often billed alongside Logan D, b-line and Eksman. Next up: E1, London on Sun 27 Dec.
 
 ## Upcoming shows
 
@@ -19,6 +19,6 @@ Kombo is a jungle and drum & bass artist, with 5 gigs on soundcheck across Londo
 
 ## Shares bills with
 
-Logan D, Eksman, Grima & Azza
+Logan D, b-line, Eksman
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kombo/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kombo/)*

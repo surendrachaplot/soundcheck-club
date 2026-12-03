@@ -1,6 +1,6 @@
 # Pablo Bolivar
 
-Pablo Bolivar is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Turbina, Budapest on Sat, 26 Dec 2026.
+Pablo Bolivar is a Deep House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Turbina, Budapest on Sat, 26 Dec 2026.
 
 Pablo Bolivar is a deep house and tech house artist based in Spain, with 14 gigs on soundcheck across Barcelona, Budapest, Madrid and Malmo and 4 more. Often billed alongside isu, Palma Palma and Anémi. Next up: Turbina, Budapest on Sat 26 Dec.
 
@@ -25,4 +25,4 @@ Pablo Bolivar is a deep house and tech house artist based in Spain, with 14 gigs
 
 isu, Palma Palma, Anémi
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablobolivar/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pablobolivar/)*

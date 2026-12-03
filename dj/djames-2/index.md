@@ -1,8 +1,8 @@
 # DJames (2)
 
-DJames (2) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
+DJames (2) is a Techno and Trance artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Fuchs2, Prague on Fri, 4 Dec 2026.
 
-DJames is a techno and trance artist based in Spain, with 24 gigs on soundcheck across Prague. Often billed alongside AVHD, Takē and ishka machina. Next up: Fuchs2, Prague on Fri 4 Dec.
+DJames is a techno and trance artist based in Spain, with 24 gigs on soundcheck across Prague. Often billed alongside AVHD, ishka machina and Takē. Next up: Fuchs2, Prague on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -26,6 +26,6 @@ DJames is a techno and trance artist based in Spain, with 24 gigs on soundcheck 
 
 ## Shares bills with
 
-AVHD, Takē, ishka machina
+AVHD, ishka machina, Takē
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djames-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djames-2/)*

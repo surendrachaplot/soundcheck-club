@@ -1,6 +1,6 @@
 # Princess Julia
 
-Princess Julia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
+Princess Julia is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Colour Factory, London on Fri, 26 Feb 2027.
 
 Princess Julia is a house and techno artist based in United Kingdom, with 52 gigs on soundcheck across Birmingham, Leeds and London. Often billed alongside Joshua James, Mike Menace and Fat Tony. Next up: Colour Factory, London on Fri 26 Feb.
 
@@ -25,4 +25,4 @@ Princess Julia is a house and techno artist based in United Kingdom, with 52 gig
 
 Joshua James, Mike Menace, Fat Tony
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princessjulia/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/princessjulia/)*

@@ -1,6 +1,6 @@
 # Fionn Curran
 
-Fionn Curran is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
+Fionn Curran is a Techno and Hardcore artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
 
 Fionn Curran is a techno and hardcore artist based in Ireland, with 36 gigs on soundcheck across Amsterdam, Belfast, Birmingham and Brisbane and 12 more. Often billed alongside Black Traffic, Jason Cluff and DATSKO. Next up: NX Newcastle, Newcastle on Thu 31 Dec.
 
@@ -25,4 +25,4 @@ Fionn Curran is a techno and hardcore artist based in Ireland, with 36 gigs on s
 
 Black Traffic, Jason Cluff, DATSKO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fionncurran/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fionncurran/)*

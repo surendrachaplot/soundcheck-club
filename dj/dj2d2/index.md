@@ -1,13 +1,14 @@
 # DJ2D2
 
-DJ2D2 is a Disco and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 11 Dec 2026.
+DJ2D2 is a Disco and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
-DJ2D2 is a disco and house artist based in Spain, with 112 gigs on soundcheck across Barcelona. Often billed alongside PethbUri, Dirti Larita and Sushinigami. Next up: Razzmatazz, Barcelona on Fri 11 Dec.
+DJ2D2 is a disco and house artist based in Spain, with 113 gigs on soundcheck across Barcelona. Often billed alongside PethbUri, Dirti Larita and Sushinigami. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
+| Fri, 4 Dec 2026 | Razzmatazz | Barcelona |
 | Fri, 11 Dec 2026 | Razzmatazz | Barcelona |
 | Sat, 19 Dec 2026 | Razzmatazz | Barcelona |
 
@@ -26,4 +27,4 @@ DJ2D2 is a disco and house artist based in Spain, with 112 gigs on soundcheck ac
 
 PethbUri, Dirti Larita, Sushinigami
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj2d2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dj2d2/)*

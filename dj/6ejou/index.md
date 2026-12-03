@@ -1,6 +1,6 @@
 # 6EJOU
 
-6EJOU is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
+6EJOU is a Techno and Industrial artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Flanders Expo Centre, Ghent on Sat, 5 Dec 2026.
 
 6EJOU is a techno and industrial artist based in France, with 190 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Atlanta and 64 more. Often billed alongside Raxeller, KARAH and CARV. Next up: Flanders Expo Centre, Ghent on Sat 5 Dec.
 
@@ -31,4 +31,4 @@
 
 Raxeller, KARAH, CARV
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/6ejou/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/6ejou/)*

@@ -1,6 +1,6 @@
 # Dan Santos
 
-Dan Santos is a Tech House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
+Dan Santos is a Tech House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ministry Of Sound, London on Thu, 31 Dec 2026.
 
 Dan Santos is a tech house and deep house artist based in United Kingdom, with 14 gigs on soundcheck across London and Mexico City. Often billed alongside ACAPULCO, Tommy Marcel and Casey Lockhart and Alfie Binet. Next up: Ministry Of Sound, London on Thu 31 Dec.
 
@@ -26,4 +26,4 @@ Dan Santos is a tech house and deep house artist based in United Kingdom, with 1
 
 ACAPULCO, Tommy Marcel, Casey Lockhart and Alfie Binet
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dansantos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dansantos/)*

@@ -1,6 +1,6 @@
 # Kway
 
-Kway is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
+Kway is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Comma Listening Bar, Hanoi on Sat, 19 Dec 2026.
 
 Kway is a techno and house artist based in Vietnam, with 42 gigs on soundcheck across Hanoi and Ho Chi Minh City. Often billed alongside dMb (VN), Yang (VN) and Viet Anh. Next up: Comma Listening Bar, Hanoi on Sat 19 Dec.
 
@@ -25,4 +25,4 @@ Kway is a techno and house artist based in Vietnam, with 42 gigs on soundcheck a
 
 dMb (VN), Yang (VN), Viet Anh
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kway/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kway/)*

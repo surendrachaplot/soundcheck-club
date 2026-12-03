@@ -1,8 +1,8 @@
 # HARI
 
-HARI is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
+HARI is a Techno and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA, Sydney on Fri, 4 Dec 2026.
 
-HARI is a techno and trance artist based in India, with 29 gigs on soundcheck across Barcelona, Detroit and Sydney. Often billed alongside Ezera, XipNoize and Ambarcita. Next up: TBA, Sydney on Fri 4 Dec.
+HARI is a techno and dubstep artist based in India, with 29 gigs on soundcheck across Barcelona, Detroit and Sydney. Often billed alongside Ezera, XipNoize and Ambarcita. Next up: TBA, Sydney on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ HARI is a techno and trance artist based in India, with 29 gigs on soundcheck ac
 
 Ezera, XipNoize, Ambarcita
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hari/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hari/)*

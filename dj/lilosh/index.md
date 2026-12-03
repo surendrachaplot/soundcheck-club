@@ -1,8 +1,8 @@
 # Lilosh
 
-Lilosh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tagada, Vienna on Sat, 5 Dec 2026.
+Lilosh is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tagada, Vienna on Sat, 5 Dec 2026.
 
-Lilosh is a house and techno artist based in Germany, with 9 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Vienna. Often billed alongside 2:cloudy, Ata and Cora Novoa. Next up: Tagada, Vienna on Sat 5 Dec.
+Lilosh is a house and techno artist based in Germany, with 9 gigs on soundcheck across Berlin, Frankfurt, Leipzig and Vienna. Often billed alongside 2:cloudy, adamoandiamo and Ata. Next up: Tagada, Vienna on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Lilosh is a house and techno artist based in Germany, with 9 gigs on soundcheck 
 
 ## Shares bills with
 
-2:cloudy, Ata, Cora Novoa
+2:cloudy, adamoandiamo, Ata
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilosh/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/lilosh/)*

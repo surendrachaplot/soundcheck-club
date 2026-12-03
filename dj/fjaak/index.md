@@ -1,8 +1,8 @@
 # FJAAK
 
-FJAAK is a Techno and House artist with 13 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
+FJAAK is a Techno and House artist with 14 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Razzmatazz, Barcelona on Fri, 4 Dec 2026.
 
-FJAAK is a techno and house artist based in Germany, with 310 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 92 more. Often billed alongside Elli Acula, Anna Z. and Ben Klock. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
+FJAAK is a techno and house artist based in Germany, with 311 gigs on soundcheck across Aberdeen, Amsterdam, Antwerp and Athens and 92 more. Often billed alongside Elli Acula, Anna Z. and Ben Klock. Next up: Razzmatazz, Barcelona on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -13,13 +13,13 @@ FJAAK is a techno and house artist based in Germany, with 310 gigs on soundcheck
 | Fri, 11 Dec 2026 | WDM | Hannover |
 | Sat, 12 Dec 2026 | Distillery | Leipzig |
 | Fri, 18 Dec 2026 | Jaeger | Oslo |
+| Sat, 19 Dec 2026 | RADION | Amsterdam |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Mon, 28 Dec 2026 | Tresor / Globus | Berlin |
 | Sat, 9 Jan 2027 | Open Ground | Wuppertal |
 | Fri, 15 Jan 2027 | Gate Milano | Milan |
 | Sat, 16 Jan 2027 | control | Bucharest |
 | Sat, 13 Feb 2027 | Phonox | London |
-| Fri, 19 Feb 2027 | gallery 1986 | Vilnius |
 
 ## Recently played
 
@@ -36,4 +36,4 @@ FJAAK is a techno and house artist based in Germany, with 310 gigs on soundcheck
 
 Elli Acula, Anna Z., Ben Klock
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fjaak/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/fjaak/)*

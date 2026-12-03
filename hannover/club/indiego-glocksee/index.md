@@ -1,6 +1,6 @@
 # Indiego Glocksee
 
-Indiego Glocksee is a music venue in Hannover with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "MILLIAMPERE with Niotech, DJ Tallboy, VIVUS and YËDM" on Sat, 12 Dec 2026.
+Indiego Glocksee is a music venue in Hannover with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "MILLIAMPERE with Niotech, DJ Tallboy, VIVUS and YËDM" on Sat, 12 Dec 2026.
 
 Indiego Glocksee is a music venue in Hannover listed on soundcheck. 3 upcoming gigs, with line-ups including ANDATA, BNZN, DJ Sonnenbrand and DJ SPORTSCHUH and 2 more. See dates, start times and who's playing. Glockseestr.35; 30169 Hannover; Germany.
 
@@ -16,4 +16,4 @@ Indiego Glocksee is a music venue in Hannover listed on soundcheck. 3 upcoming g
 
 Glockseestr.35; 30169 Hannover; Germany, Hannover
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/indiego-glocksee/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hannover/club/indiego-glocksee/)*

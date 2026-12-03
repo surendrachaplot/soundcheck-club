@@ -1,6 +1,6 @@
 # Ticcle
 
-Ticcle is a music venue in Hobart with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "ticcle presents Marcellus Pittman (Detroit) (all night long)" on Fri, 11 Dec 2026.
+Ticcle is a music venue in Hobart with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "ticcle presents Marcellus Pittman (Detroit) (all night long)" on Fri, 11 Dec 2026.
 
 Ticcle is a music venue in Hobart listed on soundcheck. 8 upcoming gigs, with line-ups including Art (AU), DJ Masda, Jamê and Marcellus Pittman and 2 more. See dates, start times and who's playing. 64 Warwick Street Hobart 7000.
 
@@ -21,4 +21,4 @@ Ticcle is a music venue in Hobart listed on soundcheck. 8 upcoming gigs, with li
 
 64 Warwick Street Hobart 7000, Hobart
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hobart/club/ticcle/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hobart/club/ticcle/)*

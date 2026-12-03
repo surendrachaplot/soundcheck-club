@@ -1,8 +1,8 @@
 # 333CXT
 
-333CXT is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Arts Club, Liverpool on Fri, 4 Dec 2026.
+333CXT is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Arts Club, Liverpool on Fri, 4 Dec 2026.
 
-333CXT is a techno and hardcore artist based in Germany, with 24 gigs on soundcheck across Antwerp, Berlin, Cologne and Glasgow and 7 more. Often billed alongside VECTA, FennX and SCHELLT. Next up: Arts Club, Liverpool on Fri 4 Dec.
+333CXT is a techno and hardcore artist based in Germany, with 24 gigs on soundcheck across Antwerp, Berlin, Cologne and Glasgow and 7 more. Often billed alongside VECTA, FennX and marcelitumelis. Next up: Arts Club, Liverpool on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -24,6 +24,6 @@
 
 ## Shares bills with
 
-VECTA, FennX, SCHELLT
+VECTA, FennX, marcelitumelis
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/333cxt/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/333cxt/)*

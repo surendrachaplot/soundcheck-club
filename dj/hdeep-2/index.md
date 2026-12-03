@@ -1,6 +1,6 @@
 # H Deep (2)
 
-H Deep (2) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at nueve cero nueve, Mexico City on Sat, 12 Dec 2026.
+H Deep (2) is a House and Deep House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at nueve cero nueve, Mexico City on Sat, 12 Dec 2026.
 
 H Deep is a house and deep house artist based in Mexico, with 13 gigs on soundcheck across Mexico City. Often billed alongside Duke Skylocker (Disco Dust), Itza Chacón and Miss Voltaghe. Next up: nueve cero nueve, Mexico City on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ H Deep is a house and deep house artist based in Mexico, with 13 gigs on soundch
 
 Duke Skylocker (Disco Dust), Itza Chacón, Miss Voltaghe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdeep-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/hdeep-2/)*

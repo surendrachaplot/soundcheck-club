@@ -1,6 +1,6 @@
 # GAIA (UK)
 
-GAIA (UK) is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Quarters, Brighton on Fri, 29 Jan 2027.
+GAIA (UK) is a Drum & Bass and Dubstep artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Quarters, Brighton on Fri, 29 Jan 2027.
 
 GAIA (UK) is a drum & bass and dubstep artist based in United Kingdom, with 29 gigs on soundcheck across Brighton, Bristol, Leeds and London and 1 more. Often billed alongside Skantia, Betsy Mae and Command Strange. Next up: Quarters, Brighton on Fri 29 Jan.
 
@@ -25,4 +25,4 @@ GAIA (UK) is a drum & bass and dubstep artist based in United Kingdom, with 29 g
 
 Skantia, Betsy Mae, Command Strange
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaiauk/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/gaiauk/)*

@@ -1,8 +1,8 @@
 # Tchakomi
 
-Tchakomi is a Classical and Dancehall artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
+Tchakomi is a Classical and Afro Tech artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri, 4 Dec 2026.
 
-Tchakomi is a classical and dancehall artist based in France, with 33 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, Bastian Bell and Black Daria. Next up: TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri 4 Dec.
+Tchakomi is a classical and afro tech artist based in France, with 33 gigs on soundcheck across Mexico City. Often billed alongside Dj Dizam, Bastian Bell and Black Daria. Next up: TBA - Salón Obregón (Alvaro Obregón 291, Roma Norte), Mexico City on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Tchakomi is a classical and dancehall artist based in France, with 33 gigs on so
 
 Dj Dizam, Bastian Bell, Black Daria
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tchakomi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/tchakomi/)*

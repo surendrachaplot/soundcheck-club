@@ -1,8 +1,8 @@
 # Luther Vine
 
-Luther Vine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Carpet Shop, London on Sat, 6 Feb 2027.
+Luther Vine is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Carpet Shop, London on Sat, 6 Feb 2027.
 
-Luther Vine is a house and techno artist based in United Kingdom, with 33 gigs on soundcheck across Birmingham, London and Milan. Often billed alongside Avsluta, Kai Campos and Michael J. Blood. Next up: The Carpet Shop, London on Sat 6 Feb.
+Luther Vine is a house and techno artist based in United Kingdom, with 33 gigs on soundcheck across Birmingham, London and Milan. Often billed alongside Avsluta, anu and Kai Campos. Next up: The Carpet Shop, London on Sat 6 Feb.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Luther Vine is a house and techno artist based in United Kingdom, with 33 gigs o
 
 ## Shares bills with
 
-Avsluta, Kai Campos, Michael J. Blood
+Avsluta, anu, Kai Campos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luthervine/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/luthervine/)*

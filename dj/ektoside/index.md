@@ -1,8 +1,8 @@
 # Ektoside
 
-Ektoside is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Void Club, Berlin on Thu, 31 Dec 2026.
+Ektoside is a Drum & Bass and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Void Club, Berlin on Thu, 31 Dec 2026.
 
-Ektoside is a drum & bass and techno artist based in Bosnia and Herzegovina, with 9 gigs on soundcheck across Berlin. Often billed alongside Upzet, Modulatos and Antiquis Anima. Next up: Void Club, Berlin on Thu 31 Dec.
+Ektoside is a drum & bass and techno artist based in Bosnia and Herzegovina, with 9 gigs on soundcheck across Berlin. Often billed alongside Upzet, Honschu Lee and Modulatos. Next up: Void Club, Berlin on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Ektoside is a drum & bass and techno artist based in Bosnia and Herzegovina, wit
 
 ## Shares bills with
 
-Upzet, Modulatos, Antiquis Anima
+Upzet, Honschu Lee, Modulatos
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ektoside/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ektoside/)*

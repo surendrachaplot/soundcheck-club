@@ -1,8 +1,8 @@
 # Drawbridge
 
-Drawbridge is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Poush, Paris on Sat, 12 Dec 2026.
+Drawbridge is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Poush, Paris on Sat, 12 Dec 2026.
 
-Drawbridge is a techno and trance artist based in France, with 23 gigs on soundcheck across Bordeaux, Brussels, Geneva and Melbourne and 6 more. Often billed alongside Khey Mysterio, Forest and Jan Loup. Next up: Poush, Paris on Sat 12 Dec.
+Drawbridge is a techno and experimental artist based in France, with 23 gigs on soundcheck across Bordeaux, Brussels, Geneva and Melbourne and 6 more. Often billed alongside Khey Mysterio, Forest and Jan Loup. Next up: Poush, Paris on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Drawbridge is a techno and trance artist based in France, with 23 gigs on soundc
 
 Khey Mysterio, Forest, Jan Loup
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drawbridge/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/drawbridge/)*

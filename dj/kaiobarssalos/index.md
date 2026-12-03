@@ -1,6 +1,6 @@
 # KaioBarssalos
 
-KaioBarssalos is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 6 Jan 2027.
+KaioBarssalos is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Tresor / Globus, Berlin on Wed, 6 Jan 2027.
 
 KaioBarssalos is a techno and house artist based in Brazil, with 20 gigs on soundcheck across Barcelona, Berlin, Buenos Aires and Madrid and 7 more. Often billed alongside Maccari, Flip Devonian and Lost my Keys. Next up: Tresor / Globus, Berlin on Wed 6 Jan.
 
@@ -25,4 +25,4 @@ KaioBarssalos is a techno and house artist based in Brazil, with 20 gigs on soun
 
 Maccari, Flip Devonian, Lost my Keys
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaiobarssalos/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaiobarssalos/)*

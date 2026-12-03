@@ -1,8 +1,8 @@
 # Slowmode
 
-Slowmode is a Minimal and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at B-SIDE, Warsaw on Sat, 5 Dec 2026.
+Slowmode is a Electronica and Minimal artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at B-SIDE, Warsaw on Sat, 5 Dec 2026.
 
-Slowmode is a minimal and electronica artist based in Ukraine, with 65 gigs on soundcheck across Krakow and Warsaw. Often billed alongside zeroday, Salat and Pean. Next up: B-SIDE, Warsaw on Sat 5 Dec.
+Slowmode is an electronica and minimal artist based in Ukraine, with 65 gigs on soundcheck across Krakow and Warsaw. Often billed alongside zeroday, Salat and Pean. Next up: B-SIDE, Warsaw on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Slowmode is a minimal and electronica artist based in Ukraine, with 65 gigs on s
 
 zeroday, Salat, Pean
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slowmode/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/slowmode/)*

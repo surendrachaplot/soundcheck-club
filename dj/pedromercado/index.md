@@ -1,6 +1,6 @@
 # Pedro Mercado
 
-Pedro Mercado is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Jardin Hospice, Brussels on Sat, 26 Dec 2026.
+Pedro Mercado is a Progressive House and Deep House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Jardin Hospice, Brussels on Sat, 26 Dec 2026.
 
 Pedro Mercado is a progressive house and deep house artist based in Belgium, with 26 gigs on soundcheck across Amsterdam, Antwerp, Berlin and Brussels. Often billed alongside RELO4D, Alex Sharp and Daniel Pinho. Next up: Jardin Hospice, Brussels on Sat 26 Dec.
 
@@ -26,4 +26,4 @@ Pedro Mercado is a progressive house and deep house artist based in Belgium, wit
 
 RELO4D, Alex Sharp, Daniel Pinho
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedromercado/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pedromercado/)*

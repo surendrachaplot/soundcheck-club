@@ -1,6 +1,6 @@
 # Uebel & Gefährlich
 
-Uebel & Gefährlich is a music venue in Hamburg with 8 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "SALTARUS with Svetec & In Verruf" on Fri, 4 Dec 2026.
+Uebel & Gefährlich is a music venue in Hamburg with 8 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "SALTARUS with Svetec & In Verruf" on Fri, 4 Dec 2026.
 
 Uebel & Gefährlich is a music venue in Hamburg listed on soundcheck. 8 upcoming gigs, with line-ups including Bailey Brown, BOVSKI, Cherries040 and Clara Cuvé and 2 more. See dates, start times and who's playing. Feldstrasse 66; 20359 Hamburg; Germany.
 
@@ -21,4 +21,4 @@ Uebel & Gefährlich is a music venue in Hamburg listed on soundcheck. 8 upcoming
 
 Feldstrasse 66; 20359 Hamburg; Germany, Hamburg
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/uebel-gef-hrlich/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/hamburg/club/uebel-gef-hrlich/)*

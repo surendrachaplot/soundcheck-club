@@ -1,6 +1,6 @@
 # Garrett David
 
-Garrett David is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 4 Dec 2026.
+Garrett David is a House and Disco artist with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Tokonoma Club, Frankfurt on Fri, 4 Dec 2026.
 
 Garrett David is a house and disco artist based in United States of America, with 219 gigs on soundcheck across Amsterdam, Atlanta, Austin and Baltimore and 43 more. Often billed alongside Michael Serafini, Derrick Carter and Tomas Station. Next up: Tokonoma Club, Frankfurt on Fri 4 Dec.
 
@@ -9,9 +9,9 @@ Garrett David is a house and disco artist based in United States of America, wit
 | Date | Venue | City |
 | --- | --- | --- |
 | Fri, 4 Dec 2026 | Tokonoma Club | Frankfurt |
+| Fri, 18 Dec 2026 | Sub Club | Glasgow |
 | Fri, 18 Dec 2026 | Circus Osaka | Osaka |
 | Sat, 19 Dec 2026 | VENT | Tokyo |
-| Sun, 20 Dec 2026 | Sub Club | Glasgow |
 | Thu, 14 Jan 2027 | Zanzibar - Various Venues | Tanzania |
 | Thu, 21 Jan 2027 | Soundscapes Zanzi | Tanzania |
 | Sat, 27 Feb 2027 | Mudgeeraba Showground | Gold-coast |
@@ -31,4 +31,4 @@ Garrett David is a house and disco artist based in United States of America, wit
 
 Michael Serafini, Derrick Carter, Tomas Station
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garrettdavid/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/garrettdavid/)*

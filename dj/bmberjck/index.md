@@ -1,8 +1,8 @@
 # Bmberjck
 
-Bmberjck is a Techno and Psytrance artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
+Bmberjck is a Techno and Hardcore artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at NX Newcastle, Newcastle on Thu, 31 Dec 2026.
 
-Bmberjck is a techno and psytrance artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam, Antwerp, Cologne and Glasgow and 2 more. Often billed alongside Revelation, Faceless and Sickmode. Next up: NX Newcastle, Newcastle on Thu 31 Dec.
+Bmberjck is a techno and hardcore artist based in Netherlands, with 7 gigs on soundcheck across Amsterdam, Antwerp, Cologne and Glasgow and 2 more. Often billed alongside Revelation, Faceless and Sickmode. Next up: NX Newcastle, Newcastle on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,4 +23,4 @@ Bmberjck is a techno and psytrance artist based in Netherlands, with 7 gigs on s
 
 Revelation, Faceless, Sickmode
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bmberjck/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/bmberjck/)*

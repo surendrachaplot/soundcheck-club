@@ -1,6 +1,6 @@
 # Matt Vaughan
 
-Matt Vaughan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
+Matt Vaughan is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oxford Art Factory, Sydney on Fri, 1 Jan 2027.
 
 Matt Vaughan is a house and techno artist based in Australia, with 17 gigs on soundcheck across Berlin, Melbourne and Sydney. Often billed alongside Stereogamous, Rakish and Lorna Clarkson. Next up: Oxford Art Factory, Sydney on Fri 1 Jan.
 
@@ -25,4 +25,4 @@ Matt Vaughan is a house and techno artist based in Australia, with 17 gigs on so
 
 Stereogamous, Rakish, Lorna Clarkson
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattvaughan/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mattvaughan/)*

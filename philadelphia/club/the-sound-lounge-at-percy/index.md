@@ -1,6 +1,6 @@
 # The Sound Lounge at Percy
 
-The Sound Lounge at Percy is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Spatial Awareness - Gloorp" on Thu, 3 Dec 2026.
+The Sound Lounge at Percy is a music venue in Philadelphia with 7 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Spatial Awareness - Gloorp" on Thu, 3 Dec 2026.
 
 The Sound Lounge at Percy is a music venue in Philadelphia listed on soundcheck. 7 upcoming gigs, with line-ups including ADAB, Kiernan Laveaux, Mario Cotto and Mx. Blaire and 2 more. See dates, start times and who's playing. 1700 N Front Street, Philadelphia, PA. 19122.
 
@@ -20,4 +20,4 @@ The Sound Lounge at Percy is a music venue in Philadelphia listed on soundcheck.
 
 1700 N Front Street, Philadelphia, PA. 19122, Philadelphia
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/the-sound-lounge-at-percy/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/philadelphia/club/the-sound-lounge-at-percy/)*

@@ -1,6 +1,6 @@
 # NADA Lisbon
 
-NADA Lisbon is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Ctrl - Text Me When She's On" on Fri, 4 Dec 2026.
+NADA Lisbon is a music venue in Lisbon with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Ctrl - Text Me When She's On" on Fri, 4 Dec 2026.
 
 NADA Lisbon is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, with line-ups including Ajja. See dates, start times and who's playing. R. Ary dos Santos 3, Armazém 6, 2685-312 Prior Velho - lisbon portugal.
 
@@ -17,4 +17,4 @@ NADA Lisbon is a music venue in Lisbon listed on soundcheck. 4 upcoming gigs, wi
 
 R. Ary dos Santos 3, Armazém 6, 2685-312 Prior Velho - lisbon portugal, Lisbon
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/nada-lisbon/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/lisbon/club/nada-lisbon/)*

@@ -1,8 +1,8 @@
 # Yuull
 
-Yuull is a Techno and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Sala Muv, Madrid on Fri, 11 Dec 2026.
+Yuull is a Techno and Ambient artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Sala Muv, Madrid on Fri, 11 Dec 2026.
 
-Yuull is a techno and club artist based in Colombia, with 6 gigs on soundcheck across Bogotá, Madrid and Medellin. Often billed alongside Nørbak, Tensal and Andres Gil. Next up: Sala Muv, Madrid on Fri 11 Dec.
+Yuull is a techno and ambient artist based in Colombia, with 6 gigs on soundcheck across Bogotá, Madrid and Medellin. Often billed alongside Nørbak, Tensal and Andres Gil. Next up: Sala Muv, Madrid on Fri 11 Dec.
 
 ## Upcoming shows
 
@@ -22,4 +22,4 @@ Yuull is a techno and club artist based in Colombia, with 6 gigs on soundcheck a
 
 Nørbak, Tensal, Andres Gil
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuull/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yuull/)*

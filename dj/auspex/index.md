@@ -1,6 +1,6 @@
 # Auspex
 
-Auspex is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at TBA - Brooklyn, New York City on Thu, 31 Dec 2026.
+Auspex is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at TBA - Brooklyn, New York City on Thu, 31 Dec 2026.
 
 Auspex is a techno and house artist based in United States of America, with 52 gigs on soundcheck across Amsterdam, Berlin, Boston and Miami and 5 more. Often billed alongside Ne/Re/A, Juana and Phase Fatale. Next up: TBA - Brooklyn, New York City on Thu 31 Dec.
 
@@ -27,4 +27,4 @@ Auspex is a techno and house artist based in United States of America, with 52 g
 
 Ne/Re/A, Juana, Phase Fatale
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auspex/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auspex/)*

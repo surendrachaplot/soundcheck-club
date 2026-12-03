@@ -1,6 +1,6 @@
 # Andi
 
-Andi is a EBM and Italo Disco artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 3 Dec 2026.
+Andi is a EBM and Italo Disco artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Bossa Nova Civic Club, New York City on Thu, 3 Dec 2026.
 
 Andi is an ebm and italo disco artist based in United States of America, with 240 gigs on soundcheck across Austin, Barcelona, Berlin and Chicago and 23 more. Often billed alongside Eli Escobar, Facets and Arvin T. Next up: Bossa Nova Civic Club, New York City on Thu 3 Dec.
 
@@ -28,4 +28,4 @@ Andi is an ebm and italo disco artist based in United States of America, with 24
 
 Eli Escobar, Facets, Arvin T
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djandi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djandi/)*

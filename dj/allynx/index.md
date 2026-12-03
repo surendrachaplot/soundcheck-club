@@ -1,6 +1,6 @@
 # Allynx
 
-Allynx is a Electronica and Jazz artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Gretchen, Berlin on Thu, 3 Dec 2026.
+Allynx is a Electronica and Jazz artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Gretchen, Berlin on Thu, 3 Dec 2026.
 
 Allynx is an electronica and jazz artist based in Germany, with 41 gigs on soundcheck across Berlin and Hamburg. Often billed alongside Daniel Best, Marian Tone and Eddy Ramich. Next up: Gretchen, Berlin on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ Allynx is an electronica and jazz artist based in Germany, with 41 gigs on sound
 
 Daniel Best, Marian Tone, Eddy Ramich
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allynx/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/allynx/)*

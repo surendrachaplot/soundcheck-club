@@ -1,8 +1,8 @@
 # seja (1)
 
-seja (1) is a House and Acid artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
+seja (1) is a Acid and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Funke, Ghent on Thu, 3 Dec 2026.
 
-seja is a house and acid artist, with 26 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 4 more. Often billed alongside Mowgli (NL), essi and Charlie. Next up: Funke, Ghent on Thu 3 Dec.
+seja is an acid and house artist, with 26 gigs on soundcheck across Amsterdam, Antwerp, Brussels and Ghent and 4 more. Often billed alongside essi, Mowgli (NL) and Charlie. Next up: Funke, Ghent on Thu 3 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ seja is a house and acid artist, with 26 gigs on soundcheck across Amsterdam, An
 
 ## Shares bills with
 
-Mowgli (NL), essi, Charlie
+essi, Mowgli (NL), Charlie
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seja-1/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/seja-1/)*

@@ -1,6 +1,6 @@
 # S.H.V
 
-S.H.V is a Techno and Bass artist with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 11 Dec 2026.
+S.H.V is a Techno and Bass artist with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Enter Shibuya, Tokyo on Fri, 11 Dec 2026.
 
 S.H.V is a techno and bass artist based in Japan, with 40 gigs on soundcheck across Tokyo. Often billed alongside MoEPiKA, Romy Mats and Eichi Abe. Next up: Enter Shibuya, Tokyo on Fri 11 Dec.
 
@@ -28,4 +28,4 @@ S.H.V is a techno and bass artist based in Japan, with 40 gigs on soundcheck acr
 
 MoEPiKA, Romy Mats, Eichi Abe
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.h.v/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/s.h.v/)*

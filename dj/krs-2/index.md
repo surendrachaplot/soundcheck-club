@@ -1,6 +1,6 @@
 # kRs (2)
 
-kRs (2) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
+kRs (2) is a House and Electro artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Oath, Tokyo on Fri, 18 Dec 2026.
 
 kRs is a house and electro artist based in Japan, with 10 gigs on soundcheck across Tokyo. Often billed alongside Chihoshi, YOYOHEI and TORAO. Next up: Oath, Tokyo on Fri 18 Dec.
 
@@ -25,4 +25,4 @@ kRs is a house and electro artist based in Japan, with 10 gigs on soundcheck acr
 
 Chihoshi, YOYOHEI, TORAO
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krs-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/krs-2/)*

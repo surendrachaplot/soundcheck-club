@@ -1,8 +1,8 @@
 # Ronya
 
-Ronya is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Jaeger, Oslo on Thu, 31 Dec 2026.
+Ronya is a House and Tech House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Jaeger, Oslo on Thu, 31 Dec 2026.
 
-Ronya is a house and techno artist based in Norway, with 39 gigs on soundcheck across Berlin, Birmingham, London and Oslo. Often billed alongside Tod Louie, Chris Solaris and Tonchius. Next up: Jaeger, Oslo on Thu 31 Dec.
+Ronya is a house and tech house artist based in Norway, with 39 gigs on soundcheck across Berlin, Birmingham, London and Oslo. Often billed alongside Tod Louie, Chris Solaris and Tonchius. Next up: Jaeger, Oslo on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Ronya is a house and techno artist based in Norway, with 39 gigs on soundcheck a
 
 Tod Louie, Chris Solaris, Tonchius
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronya/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/ronya/)*

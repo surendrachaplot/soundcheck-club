@@ -1,6 +1,6 @@
 # D-Edge RIO
 
-D-Edge RIO is a music venue in Rio de Janeiro with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "D-Edge Rio apresenta GIU SOUNDS COOL" on Fri, 11 Dec 2026.
+D-Edge RIO is a music venue in Rio de Janeiro with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "D-Edge Rio apresenta GIU SOUNDS COOL" on Fri, 11 Dec 2026.
 
 D-Edge RIO is a music venue in Rio de Janeiro listed on soundcheck. 3 upcoming gigs, with line-ups including Gadas, HELOAH, Leo Janeiro and Tonaco. See dates, start times and who's playing. Av. Rodrigues Alves, 293, Saúde.
 
@@ -16,4 +16,4 @@ D-Edge RIO is a music venue in Rio de Janeiro listed on soundcheck. 3 upcoming g
 
 Av. Rodrigues Alves, 293, Saúde, Rio de Janeiro
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/d-edge-rio/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/riodejaneiro/club/d-edge-rio/)*

@@ -1,6 +1,6 @@
 # NAXIN
 
-NAXIN is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Goethe Institute. Shanghai, Shanghai on Thu, 3 Dec 2026.
+NAXIN is a Techno and Electro artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Goethe Institute. Shanghai, Shanghai on Thu, 3 Dec 2026.
 
 NAXIN is a techno and electro artist based in China, with 31 gigs on soundcheck across Beijing, Belgrade, Milan and Shanghai and 1 more. Often billed alongside Ma Haiping, Shanghai Ultra and Ecilo. Next up: Goethe Institute. Shanghai, Shanghai on Thu 3 Dec.
 
@@ -26,4 +26,4 @@ NAXIN is a techno and electro artist based in China, with 31 gigs on soundcheck 
 
 Ma Haiping, Shanghai Ultra, Ecilo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naxin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/naxin/)*

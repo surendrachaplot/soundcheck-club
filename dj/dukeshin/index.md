@@ -1,14 +1,14 @@
 # Duke Shin
 
-Duke Shin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 26 Nov 2026. Next at Swig, Chicago on Wed, 25 Nov 2026.
+Duke Shin is a House and Techno artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Swig, Chicago on Fri, 4 Dec 2026.
 
-Duke Shin is a house and techno artist based in United States of America, with 139 gigs on soundcheck across Chicago, Detroit, New Orleans and San Diego. Often billed alongside Gene Hunt, Adorio and Jevon Jackson. Next up: Swig, Chicago on Wed 25 Nov.
+Duke Shin is a house and techno artist based in United States of America, with 141 gigs on soundcheck across Chicago, Detroit, New Orleans and San Diego. Often billed alongside Gene Hunt, Adorio and Jevon Jackson. Next up: Swig, Chicago on Fri 4 Dec.
 
 ## Upcoming shows
 
 | Date | Venue | City |
 | --- | --- | --- |
-| Wed, 25 Nov 2026 | Swig | Chicago |
+| Fri, 4 Dec 2026 | Swig | Chicago |
 
 ## Recently played
 
@@ -18,11 +18,11 @@ Duke Shin is a house and techno artist based in United States of America, with 1
 - TBA, Chicago · Sat, 14 Nov 2026
 - Swig, Chicago · Thu, 12 Nov 2026
 - Podlasie Club, Chicago · Fri, 6 Nov 2026
+- Swig, Chicago · Thu, 5 Nov 2026
 - Le Nocturne, Chicago · Sat, 31 Oct 2026
-- Le Nocturne, Chicago · Fri, 30 Oct 2026
 
 ## Shares bills with
 
 Gene Hunt, Adorio, Jevon Jackson
 
-*Updated Thu, 26 Nov 2026 · source: [soundcheck](https://soundcheck.club/dj/dukeshin/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dukeshin/)*

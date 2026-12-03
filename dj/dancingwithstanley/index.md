@@ -1,6 +1,6 @@
 # DANCING WITH STANLEY
 
-DANCING WITH STANLEY is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at renae, Manchester on Fri, 18 Dec 2026.
+DANCING WITH STANLEY is a Club and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at renae, Manchester on Fri, 18 Dec 2026.
 
 DANCING WITH STANLEY is a club and experimental artist based in United Kingdom, with 9 gigs on soundcheck across Glasgow and Manchester. Often billed alongside Kuriboh, sebastieN and Abena. Next up: renae, Manchester on Fri 18 Dec.
 
@@ -12,6 +12,7 @@ DANCING WITH STANLEY is a club and experimental artist based in United Kingdom, 
 
 ## Recently played
 
+- The DBA, Manchester · Wed, 2 Dec 2026
 - The White Hotel, Manchester · Fri, 23 Oct 2026
 - The DBA, Manchester · Fri, 23 Oct 2026
 - renae, Manchester · Sat, 29 Aug 2026
@@ -24,4 +25,4 @@ DANCING WITH STANLEY is a club and experimental artist based in United Kingdom, 
 
 Kuriboh, sebastieN, Abena
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dancingwithstanley/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dancingwithstanley/)*

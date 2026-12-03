@@ -1,8 +1,8 @@
 # MileZ
 
-MileZ is a Techno and Jungle artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
+MileZ is a Techno and Jungle artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Fri, 4 Dec 2026.
 
-MileZ is a techno and jungle artist based in United Kingdom, with 152 gigs on soundcheck across Beijing, Chubu, Kyoto and London and 4 more. Often billed alongside YUVIE, SAMO (JP) and r1ku. Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
+MileZ is a techno and jungle artist based in United Kingdom, with 152 gigs on soundcheck across Beijing, Chubu, Kyoto and London and 4 more. Often billed alongside YUVIE, r1ku and SAMO (JP). Next up: Circus Tokyo, Tokyo on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ MileZ is a techno and jungle artist based in United Kingdom, with 152 gigs on so
 
 ## Shares bills with
 
-YUVIE, SAMO (JP), r1ku
+YUVIE, r1ku, SAMO (JP)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milez/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/milez/)*

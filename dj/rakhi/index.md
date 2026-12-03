@@ -1,8 +1,8 @@
 # Rakhi
 
-Rakhi is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Solace, Melbourne on Fri, 18 Dec 2026.
+Rakhi is a Techno and Bass artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Solace, Melbourne on Fri, 18 Dec 2026.
 
-Rakhi is a techno and bass artist based in Australia, with 73 gigs on soundcheck across Kyoto, Melbourne, Osaka and Sydney and 1 more. Often billed alongside Brown Suga Princess, Willis Anne and rita bass. Next up: Solace, Melbourne on Fri 18 Dec.
+Rakhi is a techno and bass artist based in Australia, with 73 gigs on soundcheck across Kyoto, Melbourne, Osaka and Sydney and 1 more. Often billed alongside Brown Suga Princess, rita bass and Willis Anne. Next up: Solace, Melbourne on Fri 18 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Rakhi is a techno and bass artist based in Australia, with 73 gigs on soundcheck
 
 ## Shares bills with
 
-Brown Suga Princess, Willis Anne, rita bass
+Brown Suga Princess, rita bass, Willis Anne
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakhi/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/rakhi/)*

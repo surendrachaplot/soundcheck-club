@@ -1,8 +1,8 @@
 # KAïA (2)
 
-KAïA (2) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at MÄX, Zurich on Thu, 31 Dec 2026.
+KAïA (2) is a Techno and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at MÄX, Zurich on Thu, 31 Dec 2026.
 
-KAïA is a techno and electronica artist based in Switzerland, with 17 gigs on soundcheck across Zurich. Often billed alongside Megix, CAERMI and Miska. Next up: MÄX, Zurich on Thu 31 Dec.
+KAïA is a techno and electronica artist based in Switzerland, with 17 gigs on soundcheck across Zurich. Often billed alongside Megix, CAERMI and kso12. Next up: MÄX, Zurich on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ KAïA is a techno and electronica artist based in Switzerland, with 17 gigs on s
 
 ## Shares bills with
 
-Megix, CAERMI, Miska
+Megix, CAERMI, kso12
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaïa-2/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/kaïa-2/)*

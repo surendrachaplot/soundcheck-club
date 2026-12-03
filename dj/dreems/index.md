@@ -1,8 +1,8 @@
 # Dreems
 
-Dreems is a House and Electronica artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Pleasure Club, Sydney on Thu, 31 Dec 2026.
+Dreems is a House and Disco artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Pleasure Club, Sydney on Thu, 31 Dec 2026.
 
-Dreems is a house and electronica artist based in Armenia, with 19 gigs on soundcheck across Berlin, Brisbane, Glasgow and London and 4 more. Often billed alongside Darcy Justice, Babycino and DJ Raff. Next up: Pleasure Club, Sydney on Thu 31 Dec.
+Dreems is a house and disco artist based in Armenia, with 19 gigs on soundcheck across Berlin, Brisbane, Glasgow and London and 4 more. Often billed alongside Darcy Justice, Babycino and DJ Raff. Next up: Pleasure Club, Sydney on Thu 31 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Dreems is a house and electronica artist based in Armenia, with 19 gigs on sound
 
 Darcy Justice, Babycino, DJ Raff
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreems/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dreems/)*

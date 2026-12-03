@@ -1,6 +1,6 @@
 # Yess
 
-Yess is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 5 Dec 2026.
+Yess is a Bass and Garage artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Circus Tokyo, Tokyo on Sat, 5 Dec 2026.
 
 Yess is a bass and garage artist based in Japan, with 13 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside SAKO, VECSILLE and IYO. Next up: Circus Tokyo, Tokyo on Sat 5 Dec.
 
@@ -27,4 +27,4 @@ Yess is a bass and garage artist based in Japan, with 13 gigs on soundcheck acro
 
 SAKO, VECSILLE, IYO (1)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yess/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/yess/)*

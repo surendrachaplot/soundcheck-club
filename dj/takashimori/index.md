@@ -1,8 +1,8 @@
 # Takashi Mori
 
-Takashi Mori is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Metro, Kyoto on Thu, 17 Dec 2026.
+Takashi Mori is a Techno and Experimental artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Metro, Kyoto on Thu, 17 Dec 2026.
 
-Takashi Mori is a techno and experimental artist based in Japan, with 24 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside ACID NAGATA, Arao and MMORITA. Next up: Club Metro, Kyoto on Thu 17 Dec.
+Takashi Mori is a techno and experimental artist based in Japan, with 24 gigs on soundcheck across Kyoto, Osaka and Tokyo. Often billed alongside ACID NAGATA, Arao and k:sea. Next up: Club Metro, Kyoto on Thu 17 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ Takashi Mori is a techno and experimental artist based in Japan, with 24 gigs on
 
 ## Shares bills with
 
-ACID NAGATA, Arao, MMORITA
+ACID NAGATA, Arao, k:sea
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takashimori/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/takashimori/)*

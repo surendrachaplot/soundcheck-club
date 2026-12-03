@@ -1,6 +1,6 @@
 # DJ Andy Smith
 
-DJ Andy Smith is a Funk / Soul and Dub artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Next Door Records, London on Sat, 12 Dec 2026.
+DJ Andy Smith is a Funk / Soul and Dub artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Next Door Records, London on Sat, 12 Dec 2026.
 
 DJ Andy Smith is a funk / soul and dub artist based in United Kingdom, with 13 gigs on soundcheck across Bristol, Cork, Ibiza and Liverpool and 1 more. Often billed alongside Jazzheadchronic, Nick Halkes and Alex Mills. Next up: Next Door Records, London on Sat 12 Dec.
 
@@ -25,4 +25,4 @@ DJ Andy Smith is a funk / soul and dub artist based in United Kingdom, with 13 g
 
 Jazzheadchronic, Nick Halkes, Alex Mills
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djandysmith/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/djandysmith/)*

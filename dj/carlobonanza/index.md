@@ -1,8 +1,8 @@
 # Carlo Bonanza
 
-Carlo Bonanza is a Techno and House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
+Carlo Bonanza is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Kater, Berlin on Sat, 12 Dec 2026.
 
-Carlo Bonanza is a techno and house artist based in Germany, with 46 gigs on soundcheck across Barcelona, Berlin, Cologne and Dresden and 5 more. Often billed alongside lisa luka, Ciao 3lla and bīsu. Next up: Kater, Berlin on Sat 12 Dec.
+Carlo Bonanza is a house and techno artist based in Germany, with 46 gigs on soundcheck across Barcelona, Berlin, Cologne and Dresden and 5 more. Often billed alongside lisa luka, bīsu and Ciao 3lla. Next up: Kater, Berlin on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Carlo Bonanza is a techno and house artist based in Germany, with 46 gigs on sou
 
 ## Shares bills with
 
-lisa luka, Ciao 3lla, bīsu
+lisa luka, bīsu, Ciao 3lla
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlobonanza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/carlobonanza/)*

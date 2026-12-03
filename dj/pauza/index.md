@@ -1,6 +1,6 @@
 # PAUZA
 
-PAUZA is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Hive Club, Zurich on Sat, 19 Dec 2026.
+PAUZA is a House and Afro House artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Hive Club, Zurich on Sat, 19 Dec 2026.
 
 PAUZA is a house and afro house artist based in Cuba, with 50 gigs on soundcheck across Antwerp, Barcelona, Basel and Bogotá and 17 more. Often billed alongside Carl Cox, fajardo and jose fajardo. Next up: Hive Club, Zurich on Sat 19 Dec.
 
@@ -27,4 +27,4 @@ PAUZA is a house and afro house artist based in Cuba, with 50 gigs on soundcheck
 
 Carl Cox, fajardo, jose fajardo
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pauza/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/pauza/)*

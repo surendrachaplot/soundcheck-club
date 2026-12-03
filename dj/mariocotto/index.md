@@ -1,8 +1,8 @@
 # Mario Cotto
 
-Mario Cotto is a Techno and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Fri, 4 Dec 2026.
+Mario Cotto is a Techno and Balearic artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Sound Lounge at Percy, Philadelphia on Fri, 4 Dec 2026.
 
-Mario Cotto is a techno and house artist based in United States of America, with 42 gigs on soundcheck across Los Angeles and Philadelphia. Often billed alongside Zillas on Acid, Westov Temple and Dave P. Next up: The Sound Lounge at Percy, Philadelphia on Fri 4 Dec.
+Mario Cotto is a techno and balearic artist based in United States of America, with 42 gigs on soundcheck across Los Angeles and Philadelphia. Often billed alongside Zillas on Acid, Westov Temple and Dave P. Next up: The Sound Lounge at Percy, Philadelphia on Fri 4 Dec.
 
 ## Upcoming shows
 
@@ -25,4 +25,4 @@ Mario Cotto is a techno and house artist based in United States of America, with
 
 Zillas on Acid, Westov Temple, Dave P
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariocotto/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/mariocotto/)*

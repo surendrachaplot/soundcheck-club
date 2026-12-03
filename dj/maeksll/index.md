@@ -1,6 +1,6 @@
 # Maeksll
 
-Maeksll is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
+Maeksll is a Techno and Trance artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Elysia, Basel on Thu, 31 Dec 2026.
 
 Maeksll is a techno and trance artist based in Switzerland, with 6 gigs on soundcheck across Basel, Berlin and Frankfurt. Often billed alongside kso12, GCOD and AEREA. Next up: Elysia, Basel on Thu 31 Dec.
 
@@ -22,4 +22,4 @@ Maeksll is a techno and trance artist based in Switzerland, with 6 gigs on sound
 
 kso12, GCOD, AEREA
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maeksll/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/maeksll/)*

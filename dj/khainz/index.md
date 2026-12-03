@@ -1,8 +1,8 @@
 # Khainz
 
-Khainz is a Techno and Tech House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Mesones 72, Mexico City on Sat, 30 Jan 2027.
+Khainz is a Techno and Progressive House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Mesones 72, Mexico City on Sat, 30 Jan 2027.
 
-Khainz is a techno and tech house artist based in Switzerland, with 23 gigs on soundcheck across Amsterdam, Bergen, Berlin and Bern and 12 more. Often billed alongside Einmusik, 9OASES and Avocado. Next up: Mesones 72, Mexico City on Sat 30 Jan.
+Khainz is a techno and progressive house artist based in Switzerland, with 23 gigs on soundcheck across Amsterdam, Bergen, Berlin and Bern and 12 more. Often billed alongside Einmusik, 9OASES and Avocado. Next up: Mesones 72, Mexico City on Sat 30 Jan.
 
 ## Upcoming shows
 
@@ -26,4 +26,4 @@ Khainz is a techno and tech house artist based in Switzerland, with 23 gigs on s
 
 Einmusik, 9OASES, Avocado
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khainz/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/khainz/)*

@@ -1,6 +1,6 @@
 # Exchange LA
 
-Exchange LA is a music venue in Los Angeles with 4 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. The next is "Exchange LA" on Thu, 31 Dec 2026.
+Exchange LA is a music venue in Los Angeles with 4 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. The next is "Exchange LA" on Thu, 31 Dec 2026.
 
 Exchange LA is a music venue in Los Angeles listed on soundcheck. 4 upcoming gigs, with line-ups including Eli & Fur and Pawlowski. See dates, start times and who's playing. 618 S. Spring St., Los Angeles, CA 90014.
 
@@ -17,4 +17,4 @@ Exchange LA is a music venue in Los Angeles listed on soundcheck. 4 upcoming gig
 
 618 S. Spring St., Los Angeles, CA 90014, Los Angeles
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/exchange-la/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/losangeles/club/exchange-la/)*

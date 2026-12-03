@@ -1,6 +1,6 @@
 # Auramatic
 
-Auramatic is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
+Auramatic is a Garage and House artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Chinese Laundry, Sydney on Fri, 4 Dec 2026.
 
 Auramatic is a garage and house artist based in United Kingdom, with 63 gigs on soundcheck across Adelaide, Amsterdam, Antwerp and Barcelona and 21 more. Often billed alongside n4tee, DAISY and Mattik (UK). Next up: Chinese Laundry, Sydney on Fri 4 Dec.
 
@@ -25,4 +25,4 @@ Auramatic is a garage and house artist based in United Kingdom, with 63 gigs on 
 
 n4tee, DAISY, Mattik (UK)
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auramatic/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/auramatic/)*

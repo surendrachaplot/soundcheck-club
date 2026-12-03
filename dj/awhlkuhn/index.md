@@ -1,8 +1,8 @@
 # awhlkuhn
 
-awhlkuhn is a Dancehall and Club artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 5 Dec 2026.
+awhlkuhn is a Dancehall and Baile Funk artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at The Grey Space In The Middle, The Hague on Sat, 5 Dec 2026.
 
-awhlkuhn is a dancehall and club artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Berlin, London and New York City and 2 more. Often billed alongside Shinshan Salazar, amara and Jarreau Vandal. Next up: The Grey Space In The Middle, The Hague on Sat 5 Dec.
+awhlkuhn is a dancehall and baile funk artist based in Netherlands, with 21 gigs on soundcheck across Amsterdam, Berlin, London and New York City and 2 more. Often billed alongside amara, Shinshan Salazar and Jarreau Vandal. Next up: The Grey Space In The Middle, The Hague on Sat 5 Dec.
 
 ## Upcoming shows
 
@@ -23,6 +23,6 @@ awhlkuhn is a dancehall and club artist based in Netherlands, with 21 gigs on so
 
 ## Shares bills with
 
-Shinshan Salazar, amara, Jarreau Vandal
+amara, Shinshan Salazar, Jarreau Vandal
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/awhlkuhn/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/awhlkuhn/)*

@@ -1,6 +1,6 @@
 # Punky and the brain
 
-Punky and the brain is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Club Twentyone, Florence on Thu, 3 Dec 2026.
+Punky and the brain is a Electro and House artist with 2 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Club Twentyone, Florence on Thu, 3 Dec 2026.
 
 Punky and the brain are an electro and house duo based in Italy, with 6 gigs on soundcheck across Barcelona, Bordeaux, Florence and London and 2 more. Often billed alongside Paul Lution, Alex Dima and Alexia Glensy. Next up: Club Twentyone, Florence on Thu 3 Dec.
 
@@ -22,4 +22,4 @@ Punky and the brain are an electro and house duo based in Italy, with 6 gigs on 
 
 Paul Lution, Alex Dima, Alexia Glensy
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkyandthebrain/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/punkyandthebrain/)*

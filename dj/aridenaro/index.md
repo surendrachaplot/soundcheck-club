@@ -1,8 +1,8 @@
 # Ari Denaro
 
-Ari Denaro is a Techno and Psytrance artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Lime Milano, Milan on Sat, 12 Dec 2026.
+Ari Denaro is a Techno and Psytrance artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Lime Milano, Milan on Sat, 12 Dec 2026.
 
-Ari Denaro is a techno and psytrance artist based in Germany, with 18 gigs on soundcheck across Berlin and Milan. Often billed alongside Epicx, Bisk and Anubix. Next up: Lime Milano, Milan on Sat 12 Dec.
+Ari Denaro is a techno and psytrance artist based in Germany, with 18 gigs on soundcheck across Berlin and Milan. Often billed alongside Epicx, Bisk and andré wiese. Next up: Lime Milano, Milan on Sat 12 Dec.
 
 ## Upcoming shows
 
@@ -25,6 +25,6 @@ Ari Denaro is a techno and psytrance artist based in Germany, with 18 gigs on so
 
 ## Shares bills with
 
-Epicx, Bisk, Anubix
+Epicx, Bisk, andré wiese
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aridenaro/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/aridenaro/)*

@@ -1,6 +1,6 @@
 # JADALAREIGN
 
-JADALAREIGN is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Wed, 2 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
+JADALAREIGN is a House and Techno artist with 3 upcoming gigs listed on soundcheck as of Thu, 3 Dec 2026. Next at Ausgang Plaza, Montreal on Thu, 3 Dec 2026.
 
 JADALAREIGN is a house and techno artist based in United States of America, with 199 gigs on soundcheck across Amsterdam, Austin, Baltimore and Berlin and 24 more. Often billed alongside Mike Servito, Ash Lauryn and Carlos Souffront. Next up: Ausgang Plaza, Montreal on Thu 3 Dec.
 
@@ -27,4 +27,4 @@ JADALAREIGN is a house and techno artist based in United States of America, with
 
 Mike Servito, Ash Lauryn, Carlos Souffront
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jadalareign/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/jadalareign/)*

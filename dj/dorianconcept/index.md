@@ -1,8 +1,8 @@
 # Dorian Concept
 
-Dorian Concept is a Ambient and Experimental artist with 1 upcoming gig listed on soundcheck as of Wed, 2 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
+Dorian Concept is a Ambient and Electronica artist with 1 upcoming gig listed on soundcheck as of Thu, 3 Dec 2026. Next at Dom im Berg, Austria on Thu, 4 Mar 2027.
 
-Dorian Concept is an ambient and experimental artist based in Austria, with 8 gigs on soundcheck across Amsterdam, Austria, Berlin and Dublin and 3 more. Often billed alongside DJ Ebhardy, ABADIR and Abdullah Miniawy. Next up: Dom im Berg, Austria on Thu 4 Mar.
+Dorian Concept is an ambient and electronica artist based in Austria, with 8 gigs on soundcheck across Amsterdam, Austria, Berlin and Dublin and 3 more. Often billed alongside DJ Ebhardy, ¥ØU$UK€ ¥UK1MAT$U and ABADIR. Next up: Dom im Berg, Austria on Thu 4 Mar.
 
 ## Upcoming shows
 
@@ -22,6 +22,6 @@ Dorian Concept is an ambient and experimental artist based in Austria, with 8 gi
 
 ## Shares bills with
 
-DJ Ebhardy, ABADIR, Abdullah Miniawy
+DJ Ebhardy, ¥ØU$UK€ ¥UK1MAT$U, ABADIR
 
-*Updated Wed, 2 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dorianconcept/)*
+*Updated Thu, 3 Dec 2026 · source: [soundcheck](https://soundcheck.club/dj/dorianconcept/)*
